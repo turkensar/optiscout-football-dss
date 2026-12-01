@@ -223,10 +223,12 @@ def draw_tactical_pitch(xi_df, has_values: bool = False,
                 textposition=("bottom center" if three_cb else "top center") if group == "GK" else "top center",
                 textfont=dict(color="white", size=11),
                 name=group,
+                cliponaxis=False,
             )
         )
 
-    fig.update_xaxes(range=[-5, 105], visible=False)
+    # Kalecinin etiketi sahanın sol çizgisine yakın: kesilmemesi için solda ek boşluk
+    fig.update_xaxes(range=[-16, 106], visible=False)
     fig.update_yaxes(range=[-5, 105], visible=False)
     fig.update_layout(
         height=520,
@@ -334,13 +336,13 @@ st.sidebar.metric("Analiz Edilen Oyuncu Havuzu", f"{len(filtered_df)} Oyuncu")
 st.title("⚽ OptiScout: Oyuncu İzleme (Scouting) & Kadro Optimizasyon KDS")
 st.markdown(
     "FBref **2026-2027** verileri üzerinde **Yüzdelik Dilim (Percentile) Skorlaması**, "
-    "**Kosinüs Benzerliği (Cosine Similarity)** ve **Doğrusal Programlama (MILP)** "
+    "**Stil + Seviye Benzerliği** ve **Doğrusal Programlama (MILP)** "
     "ile çalışan karar destek platformu."
 )
 
 tab1, tab2, tab3, tab4, tab5 = st.tabs([
     "📊 1. Oyuncu Sıralaması & Kadran Analizi",
-    "🔍 2. İkame Oyuncu Bulucu (Kosinüs Benzerliği)",
+    "🔍 2. İkame Oyuncu Bulucu (Benzerlik)",
     "🧠 3. Optimum İlk 11 Çözücü (MILP)",
     "🏟️ 4. Kulüp Boşluk Analizi & Transfer Planı",
     "💎 5. Fırsat Oyuncular (Değer Tahmini)",

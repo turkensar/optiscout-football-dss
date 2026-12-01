@@ -44,9 +44,11 @@ Skorlar rol içinde hesaplanır: kanatlar kanatlarla, bekler beklerle kıyaslan�
 ![Dört kadran haritası](images/quadrant.png)
 
 ### 3. Stil + Seviye Benzerliği ile İkame Oyuncu & Wonderkid Keşfi
+Lamine Yamal'a benzeyen 23 yaş altı kanatlar. **Stil** profilin yönünü, **Seviye** üretim hacminin yakınlığını gösterir; Tidiam Gomis'in stili en benzeri (93,2) olsa da seviyesi daha düşük olduğu için Antonio Nusa'nın arkasında kalır.
 ![Benzerlik motoru](images/similarity.png)
 
 ### 4. Bütçe Kısıtlı Optimum İlk 11 (MILP) ve Taktik Tahtası
+250 milyon € bütçeyle, Arda Güler ve Hakan Çalhanoğlu "Kesin oynasın" olarak kilitlenmiş çözüm (🔒). Model kalan dokuz yeri ve rolleri bu iki oyuncuya göre doldurur; Arda Güler doğal mevkisi (10 Numara) dışında merkez orta sahada oynatıldığı için skoru uygunluk katsayısıyla indirilir.
 ![Optimum ilk 11](images/optimal_xi.png)
 
 ### 5. Bütçe - Performans Eğrisi
@@ -54,7 +56,7 @@ Model farklı bütçeler için yeniden çözülür; eğrinin düzleştiği nokta
 ![Bütçe-performans eğrisi](images/budget_frontier.png)
 
 ### 6. Kulüp Boşluk Analizi & Transfer Planı
-Juventus örneği: kadroda doğal sol bek olmadığı için bir stoper sol bekte oynar; model bütçe içinde sol bek ve santrfor transferi önerir (★ = yeni transfer).
+Galatasaray örneği (50 milyon € bütçe, en fazla 2 transfer): model en zayıf iki mevkiye, kaleye ve stopere transfer önerir (★ = yeni transfer). Altındaki şelale grafiği, ilk 11 ortalamasındaki +5,8 puanlık artışın ne kadarının hangi mevkiden geldiğini gösterir.
 ![Transfer planı](images/transfer_plan.png)
 
 ### 7. Fırsat Oyuncular (Piyasa Değeri Modeli)

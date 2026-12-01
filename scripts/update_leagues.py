@@ -225,20 +225,50 @@ def detect_saved_page(html: str):
     return (folder, name) if folder and name else None
 
 
+def read_saved_page(path: str) -> str:
+    """Kaydedilmis sayfanin HTML'i. .html/.htm dogrudan okunur; .mhtml/.mht (Chrome'un
+    "Web sayfasi, tek dosya" secenegi) icindeki ana HTML belgesi cikarilir."""
+    if path.lower().endswith((".mhtml", ".mht")):
+        import email
+        from email import policy
+        with open(path, "rb") as fh:
+            msg = email.message_from_bytes(fh.read(), policy=policy.default)
+        for part in msg.walk():
+            if part.get_content_type() == "text/html":  # ilk HTML parcasi ana sayfadir
+                raw = part.get_payload(decode=True) or b""
+                # Chrome karakter kumesini her zaman yazmiyor; FBref UTF-8'dir
+                charset = part.get_content_charset() or "utf-8"
+                try:
+                    return raw.decode(charset)
+                except (LookupError, UnicodeDecodeError):
+                    return raw.decode("utf-8", errors="replace")
+        return ""
+    with open(path, encoding="utf-8", errors="replace") as fh:
+        return fh.read()
+
+
+SAVED_EXTENSIONS = (".html", ".htm", ".mhtml", ".mht")
+
+
 def index_saved_pages(html_dir: str) -> dict:
-    """Klasordeki .html dosyalarini {(lig, tablo): html} olarak dondurur."""
-    found = {}
+    """Klasordeki kayitli sayfalari {(lig, tablo): html} olarak dondurur.
+    Ayni lig ve tablo icin birden fazla dosya varsa EN YENI kaydedilen kullanilir."""
+    found, found_mtime = {}, {}
     for fname in sorted(os.listdir(html_dir)):
-        if not fname.lower().endswith((".html", ".htm")):
+        if not fname.lower().endswith(SAVED_EXTENSIONS):
             continue
-        with open(os.path.join(html_dir, fname), encoding="utf-8", errors="replace") as fh:
-            html = fh.read()
-        key = detect_saved_page(html)
-        if key:
-            found[key] = html
-        else:
+        path = os.path.join(html_dir, fname)
+        key = detect_saved_page(read_saved_page(path))
+        if not key:
             print(f"   (tanınmadı, atlandı: {fname})")
-    return found
+            continue
+        mtime = os.path.getmtime(path)
+        if key not in found or mtime > found_mtime[key]:
+            found[key], found_mtime[key] = path, mtime
+    for (folder, name), path in sorted(found.items()):
+        when = dt.datetime.fromtimestamp(found_mtime[(folder, name)]).strftime("%Y-%m-%d %H:%M")
+        print(f"   {folder}/{name}: {os.path.basename(path)} ({when})")
+    return {k: read_saved_page(p) for k, p in found.items()}
 
 
 def update_league(get_html, folder: str, first: bool) -> str:

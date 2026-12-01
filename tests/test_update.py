@@ -108,3 +108,23 @@ def test_stale_source_warning(capsys):
     update_data.warn_if_stale("Big-5", "2026-11-16", dt.date(2026, 11, 17))
     update_data.warn_if_stale("Big-5", None, dt.date(2026, 11, 17))
     assert capsys.readouterr().out == ""
+
+
+def test_mhtml_saved_page_is_read_as_utf8(tmp_path):
+    """Chrome'un 'Web sayfasi, tek dosya' (.mhtml) kaydi: quoted-printable, karakter kumesi yazilmamis."""
+    pytest.importorskip("bs4")
+    import quopri
+    from scripts.update_leagues import detect_saved_page, index_saved_pages
+    html = ('<html><head><link rel="canonical" href="https://fbref.com/en/comps/26/stats/Super-Lig-Stats">'
+            '</head><body>' + FBREF_HTML + '</body></html>')
+    body = quopri.encodestring(html.encode("utf-8")).decode("ascii")
+    mhtml = ("From: <Saved by Blink>\r\nSnapshot-Content-Location: https://fbref.com/en/comps/26/stats/Super-Lig-Stats\r\n"
+             "MIME-Version: 1.0\r\nContent-Type: multipart/related;\r\n\ttype=\"text/html\";\r\n\tboundary=\"----B\"\r\n\r\n"
+             "------B\r\nContent-Type: text/html\r\nContent-Transfer-Encoding: quoted-printable\r\n"
+             "Content-Location: https://fbref.com/en/comps/26/stats/Super-Lig-Stats\r\n\r\n"
+             + body.replace("\n", "\r\n") + "\r\n------B--\r\n")
+    (tmp_path / "Süper Lig Player Stats _ FBref.com.mhtml").write_text(mhtml, encoding="ascii")
+    found = index_saved_pages(str(tmp_path))
+    assert list(found) == [("super_lig", "stats")]
+    text = table_html_to_csv(found[("super_lig", "stats")], "stats_standard")
+    assert "Kerem Aktürkoğlu" in text and "�" not in text

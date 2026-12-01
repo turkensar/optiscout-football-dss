@@ -64,4 +64,16 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Veri guncellemesi: $(date -u +%Y-%m-%d)"
-          git push
+          # GitHub bazen push'u gecici bir sunucu hatasiyla reddeder (ör. "fatal error in
+          # commit_refs_rules") ya da bu arada main'e yeni commit gelmis olur: 3 kez dene,
+          # her denemeden once main'in son haline rebase et.
+          for attempt in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            echo "::warning::Push denemesi $attempt basarisiz; 20 sn sonra tekrar denenecek."
+            sleep 20
+            git pull --rebase origin main
+          done
+          echo "::error::Veri commit'i 3 denemede de gonderilemedi."
+          exit 1
