@@ -58,8 +58,8 @@ Alexandre Alemão|1998|Rayo Vallecano,Alexandre Alemão,Rayo Vallecano,560417,Al
 Carles Aleñá|1998|Alavés,Carles Aleñá,Alavés,284854,Carles Aleñá,Deportivo Alavés,Central Midfield,2029-06-30 00:00:00,left,180.0,3000000.0,exact
 Trent Alexander-Arnold|1998|Real Madrid,Trent Alexander-Arnold,Real Madrid,314353,Trent Alexander-Arnold,Real Madrid,Right-Back,2031-06-30 00:00:00,right,180.0,60000000.0,exact
 Alfon|1999|Sevilla,Alfon,Sevilla,357628,Alfon González,Villarreal CF,Left Winger,2028-06-30 00:00:00,,172.0,3000000.0,tokens
-Mohamed Ali Cho|2004|Hull City,Mohamed Ali Cho,Hull City,670847,Mohamed-Ali Cho,OGC Nice,Right Winger,2028-06-30 00:00:00,left,182.0,15000000.0,exact
 Mohamed Ali Cho|2004|Nice,Mohamed Ali Cho,Nice,670847,Mohamed-Ali Cho,OGC Nice,Right Winger,2028-06-30 00:00:00,left,182.0,15000000.0,exact
+Mohamed Ali Cho|2004|Hull City,Mohamed Ali Cho,Hull City,670847,Mohamed-Ali Cho,OGC Nice,Right Winger,2028-06-30 00:00:00,left,182.0,15000000.0,exact
 Alisson|1992|Liverpool,Alisson,Liverpool,105470,Alisson,Liverpool FC,Goalkeeper,2027-06-30 00:00:00,right,193.0,15000000.0,exact
 Allan|2004|Manchester City,Allan,Manchester City,1082631,Allan,Sociedade Esportiva Palmeiras,Right Winger,2029-12-31 00:00:00,left,174.0,20000000.0,exact
 Jim Allevinah|1995|Angers,Jim Allevinah,Angers,646733,Jim Allevinah,Angers SCO,Right Winger,2027-06-30 00:00:00,right,172.0,1000000.0,exact
@@ -92,6 +92,7 @@ Miguel Ángel Sierra|2004|Sevilla,Miguel Ángel Sierra,Sevilla,1064105,Miguel Si
 Angeliño|1997|Dep. A Coruña,Angeliño,Dep. A Coruña,277179,Angeliño,Associazione Sportiva Roma,Left-Back,2028-06-30 00:00:00,left,171.0,4500000.0,exact
 Frank Anguissa|1995|Napoli,Frank Anguissa,Napoli,354361,Frank Anguissa,SSC Napoli,Central Midfield,2027-06-30 00:00:00,right,184.0,15000000.0,exact
 Nilson Angulo|2003|Sunderland,Nilson Angulo,Sunderland,903611,Nilson Angulo,RSC Anderlecht,Left Winger,2030-06-30 00:00:00,right,184.0,17000000.0,exact
+Ilyas Ansah|2004|Hull City,Ilyas Ansah,Hull City,1035765,Ilyas Ansah,1.FC Union Berlin,Centre-Forward,,right,197.0,12000000.0,exact
 Andrés Antañón|2007|Celta Vigo,Andrés Antañón,Celta Vigo,1293040,Andrés Antañón,Celta de Vigo,Central Midfield,,right,183.0,,exact_position_only
 Jaidon Anthony|1999|Brentford,Jaidon Anthony,Brentford,684210,Jaidon Anthony,Burnley FC,Left Winger,2030-06-30 00:00:00,right,183.0,20000000.0,exact
 Waldemar Anton|1996|Dortmund,Waldemar Anton,Dortmund,193004,Waldemar Anton,Borussia Dortmund,Centre-Back,2028-06-30 00:00:00,right,189.0,18000000.0,exact
@@ -109,6 +110,7 @@ Iñigo Arguibide|2005|Osasuna,Iñigo Arguibide,Osasuna,1065442,Iñigo Arguibide,
 Juan Arizala|2005|Udinese,Juan Arizala,Udinese,1118347,Juan Arizala,Udinese Calcio,Left Midfield,2030-06-30 00:00:00,left,183.0,3500000.0,exact
 Harrison Armstrong|2007|Everton,Harrison Armstrong,Everton,1107733,Harrison Armstrong,Everton FC,Central Midfield,2028-06-30 00:00:00,right,185.0,12000000.0,exact
 Love Arrhov|2008|Frankfurt,Love Arrhov,Frankfurt,1184986,Love Arrhov,Eintracht Frankfurt,Attacking Midfield,2028-06-30 00:00:00,right,178.0,5000000.0,exact
+Kepa Arrizabalaga|1994|Arsenal,Kepa Arrizabalaga,Arsenal,192279,Kepa Arrizabalaga,Arsenal FC,Goalkeeper,2028-06-30 00:00:00,right,188.0,5000000.0,exact
 Arthur|2003|Werder Bremen,Arthur,Werder Bremen,977464,Arthur,Bayer 04 Leverkusen,Right-Back,2031-06-30 00:00:00,right,174.0,8000000.0,exact
 Fisnik Asllani|2002|Hoffenheim,Fisnik Asllani,Hoffenheim,524290,Fisnik Asllani,TSG 1899 Hoffenheim,Centre-Forward,2029-06-30 00:00:00,both,191.0,35000000.0,exact
 Jonathan Asp Jensen|2006|Dep. A Coruña,Jonathan Asp Jensen,Dep. A Coruña,856274,Jonathan Asp Jensen,Grasshopper Club Zurich,Attacking Midfield,2028-06-30 00:00:00,right,182.0,4000000.0,exact
@@ -189,6 +191,7 @@ Maximilian Beier|2002|Dortmund,Maximilian Beier,Dortmund,578392,Maximilian Beier
 Luken Beitia|2004|Real Sociedad,Luken Beitia,Real Sociedad,964190,Luken Beitia,Real Sociedad,Centre-Back,2029-06-30 00:00:00,right,191.0,300000.0,exact
 Reda Belahyane|2004|Lazio,Reda Belahyane,Lazio,982855,Reda Belahyane,Società Sportiva Lazio S.p.A.,Defensive Midfield,2029-06-30 00:00:00,right,173.0,6800000.0,exact
 Rayane Belaid|2005|Rayo Vallecano,Rayane Belaid,Rayo Vallecano,945500,Rayane Belaid,Atlético de Madrid,Attacking Midfield,2029-06-30 00:00:00,right,175.0,600000.0,exact
+Kilian Belazzoug|2006|Rennes,Kilian Belazzoug,Rennes,1169721,Kilian Belazzoug,Stade Rennais FC,Goalkeeper,,right,198.0,,exact_position_only
 Rafik Belghali|2002|Torino,Rafik Belghali,Torino,864306,Rafik Belghali,KV Mechelen,Right-Back,2029-06-30 00:00:00,right,180.0,7000000.0,exact
 Haris Belkebla|1994|Angers,Haris Belkebla,Angers,138055,Haris Belkebla,Angers SCO,Central Midfield,2028-06-30 00:00:00,right,177.0,1800000.0,exact
 Yassin Belkhdim|2002|Angers,Yassin Belkhdim,Angers,807688,Yassin Belkhdim,Angers SCO,Central Midfield,2028-06-30 00:00:00,right,175.0,7000000.0,exact
@@ -364,6 +367,7 @@ Trevoh Chalobah|1999|Como,Trevoh Chalobah,Como,346314,Trevoh Chalobah,Chelsea FC
 Timothy Chandler|1990|Frankfurt,Timothy Chandler,Frankfurt,49723,Timothy Chandler,Eintracht Frankfurt,Right-Back,2027-06-30 00:00:00,right,187.0,350000.0,exact
 Shea Charles|2003|Fulham,Shea Charles,Fulham,747951,Shea Charles,Southampton FC,Defensive Midfield,2027-06-30 00:00:00,right,189.0,15000000.0,exact
 Pep Chavarría|1998|Chelsea,Pep Chavarría,Chelsea,596122,Pep Chavarría,Rayo Vallecano,Left-Back,2030-06-30 00:00:00,left,174.0,10000000.0,exact
+Jhoanner Chávez|2002|Lens,Jhoanner Chávez,Lens,713787,Jhoanner Chávez,AC Sparta Prague,Left-Back,2028-06-30 00:00:00,left,182.0,2200000.0,exact
 Chema|2005|Stuttgart,Chema,Stuttgart,948279,Chema Andrés,VfB Stuttgart,Defensive Midfield,2030-06-30 00:00:00,right,190.0,20000000.0,tokens
 Chema|2005|Brighton,Chema,Brighton,948279,Chema Andrés,VfB Stuttgart,Defensive Midfield,2030-06-30 00:00:00,right,190.0,20000000.0,tokens
 Samir Chergui|1999|Paris FC,Samir Chergui,Paris FC,668167,Samir Chergui,Paris FC,Centre-Back,,right,185.0,3000000.0,exact
@@ -374,6 +378,7 @@ Federico Chiesa|1997|Liverpool,Federico Chiesa,Liverpool,341092,Federico Chiesa,
 Ben Chilwell|1996|Crystal Palace,Ben Chilwell,Crystal Palace,316125,Ben Chilwell,RC Strasbourg Alsace,Left-Back,2027-06-30 00:00:00,left,180.0,10000000.0,exact
 Joris Chotard|2001|Brest,Joris Chotard,Brest,624037,Joris Chotard,Stade Brestois 29,Defensive Midfield,2029-06-30 00:00:00,right,179.0,7000000.0,exact
 Andreas Christensen|1996|Barcelona,Andreas Christensen,Barcelona,196948,Andreas Christensen,FC Barcelona,Centre-Back,2028-06-30 00:00:00,right,189.0,8000000.0,exact
+Oliver Christensen|1999|Fiorentina,Oliver Christensen,Fiorentina,471936,Oliver Christensen,Sportklub Puntigamer Sturm Graz,Goalkeeper,2028-06-30 00:00:00,right,190.0,1400000.0,exact
 Ryan Christie|1995|Bournemouth,Ryan Christie,Bournemouth,188077,Ryan Christie,AFC Bournemouth,Central Midfield,2029-06-30 00:00:00,left,178.0,8000000.0,exact
 Carney Chukwuemeka|2003|Dortmund,Carney Chukwuemeka,Dortmund,659459,Carney Chukwuemeka,Borussia Dortmund,Central Midfield,2030-06-30 00:00:00,right,187.0,20000000.0,exact
 Samuel Chukwueze|1999|Milan,Samuel Chukwueze,Milan,401922,Samuel Chukwueze,AC Milan,Right Winger,2028-06-30 00:00:00,left,172.0,18000000.0,exact
@@ -403,6 +408,7 @@ Francisco Conceição|2002|Juventus,Francisco Conceição,Juventus,487474,Franci
 Amara Conde|1997|Elversberg,Amara Conde,Elversberg,207580,Amara Condé,SC Heerenveen,Defensive Midfield,2028-06-30 00:00:00,right,173.0,800000.0,exact
 Bambasé Conté|2003|Hoffenheim,Bambasé Conté,Hoffenheim,574193,Bambasé Conté,TSG 1899 Hoffenheim,Left Winger,2025-06-30 00:00:00,left,182.0,700000.0,exact
 Lewis Cook|1997|Bournemouth,Lewis Cook,Bournemouth,249089,Lewis Cook,AFC Bournemouth,Central Midfield,2028-06-30 00:00:00,right,175.0,11000000.0,exact
+Copete|1999|Valencia,Copete,Valencia,520840,José Copete,Valencia CF,Centre-Back,2029-06-30 00:00:00,left,190.0,5000000.0,tokens
 Diego Coppola|2003|Paris FC,Diego Coppola,Paris FC,660860,Diego Coppola,Paris FC,Centre-Back,2030-06-30 00:00:00,right,193.0,18000000.0,exact
 Iker Córdoba|2005|Valencia,Iker Córdoba,Valencia,834463,Iker Córdoba,Valencia CF,Centre-Back,2026-06-30 00:00:00,left,190.0,500000.0,exact
 Derek Cornelius|1997|Marseille,Derek Cornelius,Marseille,328609,Derek Cornelius,Olympique Marseille,Centre-Back,2028-06-30 00:00:00,left,186.0,2500000.0,exact
@@ -494,6 +500,7 @@ Mouctar Diakhaby|1996|Valencia,Mouctar Diakhaby,Valencia,346289,Mouctar Diakhaby
 Bafodé Diakité|2001|Bournemouth,Bafodé Diakité,Bournemouth,463605,Bafodé Diakité,AFC Bournemouth,Centre-Back,2030-06-30 00:00:00,right,184.0,25000000.0,exact
 Amad Diallo|2002|Manchester Utd,Amad Diallo,Manchester Utd,536835,Amad Diallo,Manchester United,Right Winger,2030-06-30 00:00:00,left,173.0,45000000.0,exact
 Habib Diallo|1995|Le Mans,Habib Diallo,Le Mans,344888,Habib Diallo,FC Metz,Centre-Forward,2028-06-30 00:00:00,right,186.0,4000000.0,exact
+Selu Diallo|2003|Alavés,Selu Diallo,Alavés,1054931,Selu Diallo,Deportivo Alavés,Central Midfield,2025-06-30 00:00:00,right,187.0,200000.0,exact
 Zoumana Diallo|2005|Nice,Zoumana Diallo,Nice,1004479,Zoumana Diallo,OGC Nice,Centre-Forward,,right,185.0,150000.0,exact
 Mamady Diambou|2002|Brest,Mamady Diambou,Brest,671593,Mamady Diambou,Fußballclub Red Bull Salzburg,Defensive Midfield,2028-06-30 00:00:00,right,176.0,1500000.0,exact
 Grady Diangana|1998|Elche,Grady Diangana,Elche,342048,Grady Diangana,Elche CF,Right Winger,2027-06-30 00:00:00,left,180.0,2000000.0,exact
@@ -504,6 +511,7 @@ Rúben Dias|1997|Manchester City,Rúben Dias,Manchester City,258004,Rúben Dias,
 Bane Diatta|2008|Angers,Bane Diatta,Angers,1382453,Bané Diatta,Angers SCO,Defensive Midfield,,,,,exact_position_only
 Kandet Diawara|2000|Troyes,Kandet Diawara,Troyes,575319,Kandet Diawara,Le Havre AC,Left Winger,2027-06-30 00:00:00,right,180.0,400000.0,exact
 Brahim Díaz|1999|Real Madrid,Brahim Díaz,Real Madrid,314678,Brahim Díaz,Real Madrid,Right Winger,2027-06-30 00:00:00,both,170.0,35000000.0,exact
+Daniel Díaz|2006|Real Sociedad,Daniel Díaz,Real Sociedad,937945,Dani Díaz,Real Sociedad,Right Winger,2029-06-30 00:00:00,left,167.0,400000.0,surname
 Julio Diaz|2005|Sevilla,Julio Diaz,Sevilla,945753,Julio Díaz,Atlético de Madrid,Left-Back,,left,174.0,,exact_position_only
 Junior Diaz|2003|Troyes,Junior Diaz,Troyes,1009596,Junior Diaz,Stade Brestois 29,Centre-Back,2029-06-30 00:00:00,right,193.0,6000000.0,exact
 Luis Díaz|1997|Bayern Munich,Luis Díaz,Bayern Munich,480692,Luis Díaz,Bayern Munich,Left Winger,2029-06-30 00:00:00,right,179.0,70000000.0,exact
@@ -788,7 +796,7 @@ Nemanja Gudelj|1991|Getafe,Nemanja Gudelj,Getafe,74294,Nemanja Gudelj,Sevilla FC
 Gabriel Gudmundsson|1999|Leeds United,Gabriel Gudmundsson,Leeds United,362108,Gabriel Gudmundsson,Leeds United,Left-Back,2029-06-30 00:00:00,left,181.0,20000000.0,exact
 Gonçalo Guedes|1996|Real Sociedad,Gonçalo Guedes,Real Sociedad,225122,Gonçalo Guedes,Real Sociedad,Left Winger,2028-06-30 00:00:00,right,179.0,6000000.0,exact
 Marc Guéhi|2000|Manchester City,Marc Guéhi,Manchester City,392757,Marc Guéhi,Manchester City,Centre-Back,2031-06-30 00:00:00,right,182.0,70000000.0,exact
-Javier Guerra|2003|Valencia,Javier Guerra,Valencia,834764,Javi Guerra,Valencia CF,Central Midfield,2029-06-30 00:00:00,right,187.0,25000000.0,surname
+Javi Guerra|2003|Valencia,Javi Guerra,Valencia,834764,Javi Guerra,Valencia CF,Central Midfield,2029-06-30 00:00:00,right,187.0,25000000.0,exact
 Evann Guessand|2001|Crystal Palace,Evann Guessand,Crystal Palace,500689,Evann Guessand,Crystal Palace,Right Winger,2030-06-30 00:00:00,right,188.0,25000000.0,exact
 Ander Guevara|1997|Alavés,Ander Guevara,Alavés,465967,Ander Guevara,Deportivo Alavés,Central Midfield,2027-06-30 00:00:00,right,180.0,2500000.0,exact
 Idrissa Guèye|2006|Udinese,Idrissa Guèye,Udinese,1178488,Idrissa Gueye,FC Metz,Centre-Forward,2030-06-30 00:00:00,right,185.0,8000000.0,exact
@@ -833,6 +841,7 @@ Luis Hasa|2004|Frosinone,Luis Hasa,Frosinone,724178,Luis Hasa,SSC Napoli,Central
 Daiki Hashioka|1999|Gladbach,Daiki Hashioka,Gladbach,387191,Daiki Hashioka,SK Slavia Prague,Right-Back,2029-06-30 00:00:00,right,184.0,1500000.0,exact
 Ewan Hatfout|2000|Le Mans,Ewan Hatfout,Le Mans,725963,Ewan Hatfout,Dijon FCO,Goalkeeper,,,194.0,,exact_position_only
 Jorrel Hato|2006|Chelsea,Jorrel Hato,Chelsea,904802,Jorrel Hato,Chelsea FC,Left-Back,2032-06-30 00:00:00,left,182.0,40000000.0,exact
+Elias Havel|2003|Genoa,Elias Havel,Genoa,566626,Elias Havel,TSV Hartberg,Centre-Forward,2030-06-30 00:00:00,right,184.0,2200000.0,exact
 Kai Havertz|1999|Arsenal,Kai Havertz,Arsenal,309400,Kai Havertz,Arsenal FC,Centre-Forward,2028-06-30 00:00:00,left,193.0,55000000.0,exact
 Thorgan Hazard|1993|Lens,Thorgan Hazard,Lens,102226,Thorgan Hazard,RSC Anderlecht,Attacking Midfield,,right,175.0,2000000.0,exact
 Ayden Heaven|2006|Manchester Utd,Ayden Heaven,Manchester Utd,1078163,Ayden Heaven,Manchester United,Centre-Back,2029-06-30 00:00:00,left,189.0,30000000.0,exact
@@ -849,6 +858,7 @@ Benjamin Henrichs|1997|RB Leipzig,Benjamin Henrichs,RB Leipzig,202591,Benjamin H
 Luis Henrique|2001|Inter,Luis Henrique,Inter,691316,Luis Henrique,Inter Milan,Right Midfield,2030-06-30 00:00:00,right,181.0,22000000.0,exact
 Rico Henry|1997|Brentford,Rico Henry,Brentford,339556,Rico Henry,Brentford FC,Left-Back,2027-06-30 00:00:00,left,170.0,13000000.0,exact
 Mario Hermoso|1995|Roma,Mario Hermoso,Roma,281769,Mario Hermoso,Associazione Sportiva Roma,Centre-Back,2027-06-30 00:00:00,left,184.0,7000000.0,exact
+Javi Hernández|2004|Espanyol,Javi Hernández,Espanyol,946279,Javi Hernández,RCD Espanyol Barcelona,Attacking Midfield,,left,175.0,,exact_position_only
 Lucas Hernández|1996|Paris SG,Lucas Hernández,Paris SG,281963,Lucas Hernández,Paris Saint-Germain,Left-Back,2028-06-30 00:00:00,left,184.0,18000000.0,exact
 Manu Hernando|1998|Racing Sant,Manu Hernando,Racing Sant,396161,Manu Hernando,CD Tondela,Centre-Back,,right,183.0,,exact_position_only
 Jorge Herrando|2001|Osasuna,Jorge Herrando,Osasuna,555500,Jorge Herrando,CA Osasuna,Centre-Back,2030-06-30 00:00:00,left,192.0,3500000.0,exact
@@ -1109,6 +1119,7 @@ Fedde Leysen|2003|Sassuolo,Fedde Leysen,Sassuolo,660746,Fedde Leysen,Union Saint
 Mattia Liberali|2007|Como,Mattia Liberali,Como,988964,Mattia Liberali,AC Milan,Attacking Midfield,,left,172.0,,exact_position_only
 Isac Lidberg|1998|Gladbach,Isac Lidberg,Gladbach,322073,Isac Lidberg,SV Darmstadt 98,Centre-Forward,2027-06-30 00:00:00,right,187.0,5000000.0,exact
 Philipp Lienhart|1996|Freiburg,Philipp Lienhart,Freiburg,225657,Philipp Lienhart,SC Freiburg,Centre-Back,,right,189.0,10000000.0,exact
+Matthijs de Ligt|1999|Manchester Utd,Matthijs de Ligt,Manchester Utd,326031,Matthijs de Ligt,Manchester United,Centre-Back,2029-06-30 00:00:00,right,189.0,30000000.0,exact
 Victor Lindelöf|1994|Aston Villa,Victor Lindelöf,Aston Villa,184573,Victor Lindelöf,Aston Villa,Centre-Back,2027-06-30 00:00:00,right,187.0,5000000.0,exact
 Luca Lipani|2005|Sassuolo,Luca Lipani,Sassuolo,724106,Luca Lipani,US Sassuolo,Defensive Midfield,2028-06-30 00:00:00,right,185.0,7500000.0,exact
 Joseph Liteta|2006|Cagliari,Joseph Liteta,Cagliari,1134304,Joseph Liteta,Cagliari Calcio,Central Midfield,2030-06-30 00:00:00,right,175.0,3500000.0,exact
@@ -1219,6 +1230,7 @@ Lautaro Martínez|1997|Inter,Lautaro Martínez,Inter,406625,Lautaro Martínez,In
 Lisandro Martínez|1998|Manchester Utd,Lisandro Martínez,Manchester Utd,480762,Lisandro Martínez,Manchester United,Centre-Back,2027-06-30 00:00:00,left,175.0,40000000.0,exact
 Pablo Martínez|1998|Málaga,Pablo Martínez,Málaga,568835,Pablo Martínez,Levante UD,Central Midfield,,right,182.0,3000000.0,exact
 Toni Martínez|1997|Alavés,Toni Martínez,Alavés,302371,Toni Martínez,Deportivo Alavés,Centre-Forward,2028-06-30 00:00:00,right,187.0,7500000.0,exact
+Thomás de Martis|2008|Parma,Thomás de Martis,Parma,1231230,Thomás De Martis,Club Atlético Lanús,Centre-Forward,2027-12-31 00:00:00,right,185.0,125000.0,exact
 Adam Marušić|1992|Lazio,Adam Marušić,Lazio,239802,Adam Marusic,Società Sportiva Lazio S.p.A.,Right-Back,2028-06-30 00:00:00,right,185.0,2500000.0,exact
 Patrizio Masini|2001|Frosinone,Patrizio Masini,Frosinone,459665,Patrizio Masini,Genoa CFC,Central Midfield,2028-06-30 00:00:00,right,182.0,4200000.0,exact
 Han-Noah Massengo|2001|Augsburg,Han-Noah Massengo,Augsburg,536508,Han-Noah Massengo,FC Augsburg,Central Midfield,2030-06-30 00:00:00,right,178.0,8000000.0,exact
@@ -1237,6 +1249,7 @@ Neal Maupay|1996|Marseille,Neal Maupay,Marseille,217115,Neal Maupay,Olympique Ma
 Christian Mawissa|2005|Monaco,Christian Mawissa,Monaco,1005240,Christian Mawissa,AS Monaco,Centre-Back,2029-06-30 00:00:00,left,184.0,15000000.0,exact
 Yvan Maye|2006|Monza,Yvan Maye,Monza,1041129,Yvan Maye,Inter Milan,Centre-Back,,left,190.0,,exact_position_only
 Eliezer Mayenda|2005|Rennes,Eliezer Mayenda,Rennes,967346,Eliezer Mayenda,Sunderland AFC,Centre-Forward,2031-06-30 00:00:00,left,183.0,16000000.0,exact
+Aaron Mayol|2008|Valencia,Aaron Mayol,Valencia,1515724,Aaron Mayol,Valencia CF,Central Midfield,,,,,exact_position_only
 Borja Mayoral|1997|Getafe,Borja Mayoral,Getafe,298976,Borja Mayoral,Getafe CF,Centre-Forward,2027-06-30 00:00:00,right,182.0,6000000.0,exact
 Senny Mayulu|2006|Paris SG,Senny Mayulu,Paris SG,903693,Senny Mayulu,Paris Saint-Germain,Central Midfield,2027-06-30 00:00:00,both,183.0,40000000.0,exact
 Ibrahim Maza|2005|Leverkusen,Ibrahim Maza,Leverkusen,905011,Ibrahim Maza,Bayer 04 Leverkusen,Attacking Midfield,2030-06-30 00:00:00,right,180.0,45000000.0,exact
@@ -1425,6 +1438,7 @@ Brooke Norton-Cuffy|2004|Genoa,Brooke Norton-Cuffy,Genoa,728733,Brooke Norton-Cu
 Brooke Norton-Cuffy|2004|Hull City,Brooke Norton-Cuffy,Hull City,728733,Brooke Norton-Cuffy,Genoa CFC,Right-Back,2029-06-30 00:00:00,right,181.0,15000000.0,exact
 Tijjani Noslin|1999|Lazio,Tijjani Noslin,Lazio,457736,Tijjani Noslin,Società Sportiva Lazio S.p.A.,Right Winger,2029-06-30 00:00:00,right,178.0,8000000.0,exact
 Lucas Noubi|2005|Dep. A Coruña,Lucas Noubi,Dep. A Coruña,743379,Lucas Noubi,Standard Liège,Centre-Back,2029-06-30 00:00:00,right,184.0,3000000.0,exact
+Tyrese Noubissié|2009|Strasbourg,Tyrese Noubissié,Strasbourg,1170718,Tyrese Noubissie,RC Strasbourg Alsace,Central Midfield,,left,188.0,,exact_position_only
 Hugo Novoa|2003|Alavés,Hugo Novoa,Alavés,668276,Hugo Novoa,Deportivo Alavés,Right-Back,2026-06-30 00:00:00,right,182.0,1000000.0,exact
 Randy Nteka|1997|Rayo Vallecano,Randy Nteka,Rayo Vallecano,560483,Randy Nteka,Rayo Vallecano,Attacking Midfield,2028-06-30 00:00:00,left,189.0,1000000.0,exact
 Ernest Nuamah|2003|Lyon,Ernest Nuamah,Lyon,955070,Ernest Nuamah,Olympique Lyon,Right Winger,2028-06-30 00:00:00,left,178.0,10000000.0,exact
@@ -1450,6 +1464,7 @@ Relja Obrić|2006|Atalanta,Relja Obrić,Atalanta,940553,Relja Obric,Atalanta BC,
 Job Ochieng'|2003|Real Sociedad,Job Ochieng',Real Sociedad,1105810,Job Ochieng,Real Sociedad,Right Winger,,right,185.0,,exact_position_only
 Cas Odenthal|2000|Sassuolo,Cas Odenthal,Sassuolo,406632,Cas Odenthal,US Sassuolo,Centre-Back,2027-06-30 00:00:00,right,190.0,1500000.0,exact
 Jens Odgaard|1999|Bologna,Jens Odgaard,Bologna,345590,Jens Odgaard,Bologna Football Club 1909,Attacking Midfield,2029-06-30 00:00:00,left,188.0,12000000.0,exact
+Tim Oermann|2003|Leverkusen,Tim Oermann,Leverkusen,696164,Tim Oermann,Sportklub Puntigamer Sturm Graz,Centre-Back,2029-06-30 00:00:00,right,189.0,4000000.0,exact
 Uchenna Ogundu|2006|Augsburg,Uchenna Ogundu,Augsburg,1309324,Uchenna Ogundu,Alanyaspor,Centre-Forward,2031-06-30 00:00:00,right,180.0,4000000.0,exact
 Noah Okafor|2000|Leeds United,Noah Okafor,Leeds United,346890,Noah Okafor,Leeds United,Left Winger,2029-06-30 00:00:00,right,185.0,25000000.0,exact
 Paul Okon-Engstler|2005|Köln,Paul Okon-Engstler,Köln,1064377,Paul Okon-Engstler,Sydney FC,Defensive Midfield,2028-06-30 00:00:00,left,185.0,1200000.0,exact
@@ -1506,6 +1521,7 @@ Matteo Palma|2008|Udinese,Matteo Palma,Udinese,1058354,Matteo Palma,Udinese Calc
 Cole Palmer|2002|Chelsea,Cole Palmer,Chelsea,568177,Cole Palmer,Chelsea FC,Attacking Midfield,2033-06-30 00:00:00,left,185.0,100000000.0,exact
 Emerson Palmieri|1994|Marseille,Emerson Palmieri,Marseille,181778,Emerson,Olympique Marseille,Left-Back,2027-06-30 00:00:00,left,176.0,9000000.0,tokens
 Lorenzo Palmisani|2004|Frosinone,Lorenzo Palmisani,Frosinone,705355,Lorenzo Palmisani,Frosinone Calcio,Goalkeeper,2025-06-30 00:00:00,right,,200000.0,exact
+Matteo Papaccioli|2008|Como,Matteo Papaccioli,Como,1211326,Matteo Papaccioli,Como 1907,Central Midfield,,left,175.0,,exact_position_only
 Aitor Paredes|2000|Athletic Club,Aitor Paredes,Athletic Club,591916,Aitor Paredes,Athletic Bilbao,Centre-Back,2029-06-30 00:00:00,right,185.0,7500000.0,exact
 Troy Parrott|2002|Real Betis,Troy Parrott,Real Betis,552655,Troy Parrott,AZ Alkmaar,Centre-Forward,2029-06-30 00:00:00,right,185.0,25000000.0,exact
 Mario Pašalić|1995|Atalanta,Mario Pašalić,Atalanta,205938,Mario Pašalić,Atalanta BC,Central Midfield,2028-06-30 00:00:00,right,188.0,6000000.0,exact
@@ -1521,7 +1537,9 @@ Pedri|2002|Barcelona,Pedri,Barcelona,683840,Pedri,FC Barcelona,Central Midfield,
 Zé Pedro Figueiredo|1997|Cagliari,Zé Pedro Figueiredo,Cagliari,406151,Zé Pedro,Cagliari Calcio,Centre-Back,2028-06-30 00:00:00,right,187.0,3000000.0,tokens
 Adrià Pedrosa|1998|Rayo Vallecano,Adrià Pedrosa,Rayo Vallecano,501418,Adrià Pedrosa,Elche CF,Left-Back,2028-06-30 00:00:00,left,172.0,2800000.0,exact
 Dženan Pejčinović|2005|Stuttgart,Dženan Pejčinović,Stuttgart,819636,Dzenan Pejcinovic,VfL Wolfsburg,Centre-Forward,2029-06-30 00:00:00,left,190.0,15000000.0,exact
+Pietro Pellegri|2001|Torino,Pietro Pellegri,Torino,364133,Pietro Pellegri,Torino FC,Centre-Forward,2026-06-30 00:00:00,right,189.0,3000000.0,exact
 Lorenzo Pellegrini|1996|Roma,Lorenzo Pellegrini,Roma,286297,Lorenzo Pellegrini,Associazione Sportiva Roma,Attacking Midfield,,right,186.0,8000000.0,exact
+Luca Pellegrini|1999|Lazio,Luca Pellegrini,Lazio,346567,Luca Pellegrini,Società Sportiva Lazio S.p.A.,Left-Back,2027-06-30 00:00:00,left,178.0,4500000.0,exact
 Mateo Pellegrino|2001|Fiorentina,Mateo Pellegrino,Fiorentina,856530,Mateo Pellegrino,Parma Calcio 1913,Centre-Forward,2030-06-30 00:00:00,left,192.0,15000000.0,exact
 Timothee Pembele|2002|Le Havre,Timothee Pembele,Le Havre,538998,Timothée Pembélé,Le Havre AC,Right-Back,2028-06-30 00:00:00,right,183.0,1800000.0,exact
 Faris Pemi Moumbagna|2000|Marseille,Faris Pemi Moumbagna,Marseille,599663,Faris Moumbagna,US Cremonese,Centre-Forward,2028-06-30 00:00:00,left,185.0,3500000.0,tokens
@@ -1540,6 +1558,7 @@ Lucas Perri|1997|Torino,Lucas Perri,Torino,352041,Lucas Perri,Leeds United,Goalk
 Gaëtan Perrin|1996|Lille,Gaëtan Perrin,Lille,353404,Gaëtan Perrin,LOSC Lille,Right Winger,2028-06-30 00:00:00,right,169.0,5000000.0,exact
 Máximo Perrone|2003|Como,Máximo Perrone,Como,668547,Máximo Perrone,Como 1907,Defensive Midfield,2029-06-30 00:00:00,left,177.0,35000000.0,exact
 Massimo Pessina|2007|Bologna,Massimo Pessina,Bologna,992569,Massimo Pessina,Bologna Football Club 1909,Goalkeeper,2029-06-30 00:00:00,right,188.0,3500000.0,exact
+Matteo Pessina|1997|Monza,Matteo Pessina,Monza,332179,Matteo Pessina,AC Monza,Central Midfield,2027-06-30 00:00:00,left,187.0,5000000.0,exact
 Prosper Peter|2007|Angers,Prosper Peter,Angers,1103958,Prosper Peter,Angers SCO,Centre-Forward,2028-06-30 00:00:00,right,188.0,15000000.0,exact
 Lukas Petkov|2000|Elversberg,Lukas Petkov,Elversberg,401639,Lukas Petkov,,Right Winger,2027-06-30 00:00:00,right,183.0,3000000.0,exact
 Đorđe Petrović|1999|Bournemouth,Đorđe Petrović,Bournemouth,465555,Djordje Petrovic,AFC Bournemouth,Goalkeeper,2030-06-30 00:00:00,right,194.0,28000000.0,fuzzy
@@ -1729,6 +1748,7 @@ Alisson Santos|2002|Napoli,Alisson Santos,Napoli,830365,Alisson Santos,SSC Napol
 Andrey Santos|2004|Manchester Utd,Andrey Santos,Manchester Utd,743600,Andrey Santos,Chelsea FC,Central Midfield,2030-06-30 00:00:00,right,180.0,40000000.0,exact
 Tiago Santos|2002|Lille,Tiago Santos,Lille,816580,Tiago Santos,LOSC Lille,Right-Back,2029-06-30 00:00:00,right,175.0,10000000.0,exact
 Unai Santos|2005|Osasuna,Unai Santos,Osasuna,1065454,Unai Santos,CA Osasuna,Centre-Back,,left,180.0,,exact_position_only
+Bara Sapoko Ndiaye|2007|Bayern Munich,Bara Sapoko Ndiaye,Bayern Munich,1497653,Bara Sapoko Ndiaye,Bayern Munich,Central Midfield,,right,180.0,4000000.0,exact
 Ismaila Sarr|1998|Crystal Palace,Ismaila Sarr,Crystal Palace,410225,Ismaïla Sarr,Crystal Palace,Right Winger,2029-06-30 00:00:00,right,185.0,40000000.0,exact
 Mamadou Sarr|2005|Real Sociedad,Mamadou Sarr,Real Sociedad,910905,Mamadou Sarr,Chelsea FC,Centre-Back,2033-06-30 00:00:00,right,194.0,22000000.0,exact
 Vincent Sasso|1991|Le Havre,Vincent Sasso,Le Havre,122115,Vincent Sasso,Boavista FC,Centre-Back,,right,190.0,200000.0,exact
@@ -1818,6 +1838,7 @@ Djibril Sow|1997|Genoa,Djibril Sow,Genoa,212723,Djibril Sow,Sevilla FC,Central M
 Yanik Spalt|2007|Stuttgart,Yanik Spalt,Stuttgart,960462,Yanik Spalt,VfB Stuttgart,Central Midfield,,left,184.0,,exact_position_only
 Djed Spence|2000|Inter,Djed Spence,Inter,483348,Djed Spence,Tottenham Hotspur,Left-Back,2029-06-30 00:00:00,right,184.0,30000000.0,exact
 Leonardo Spinazzola|1993|Napoli,Leonardo Spinazzola,Napoli,118689,Leonardo Spinazzola,SSC Napoli,Left-Back,2028-06-30 00:00:00,right,186.0,3500000.0,exact
+Marco Sportiello|1992|Atalanta,Marco Sportiello,Atalanta,199976,Marco Sportiello,Atalanta BC,Goalkeeper,2028-06-30 00:00:00,right,192.0,800000.0,exact
 Anton Stach|1998|Leeds United,Anton Stach,Leeds United,344069,Anton Stach,Leeds United,Defensive Midfield,2029-06-30 00:00:00,right,194.0,28000000.0,exact
 Josip Stanišić|2000|Bayern Munich,Josip Stanišić,Bayern Munich,483046,Josip Stanisic,Bayern Munich,Right-Back,2029-06-30 00:00:00,both,187.0,40000000.0,exact
 Aleksandar Stanković|2005|Inter,Aleksandar Stanković,Inter,780136,Aleksandar Stanković,Club Brugge KV,Defensive Midfield,2031-06-30 00:00:00,right,185.0,32000000.0,exact
@@ -1977,6 +1998,7 @@ Joey Veerman|1998|Dortmund,Joey Veerman,Dortmund,408574,Joey Veerman,PSV Eindhov
 Danilo Veiga|2002|Lecce,Danilo Veiga,Lecce,728485,Danilo Veiga,US Lecce,Right-Back,2027-06-30 00:00:00,right,183.0,2500000.0,exact
 Renato Veiga|2003|Villarreal,Renato Veiga,Villarreal,805714,Renato Veiga,Villarreal CF,Centre-Back,2032-06-30 00:00:00,left,188.0,25000000.0,exact
 Micky van de Ven|2001|Tottenham,Micky van de Ven,Tottenham,557459,Micky van de Ven,Tottenham Hotspur,Centre-Back,2029-06-30 00:00:00,left,193.0,50000000.0,exact
+Lorenzo Venturino|2006|Genoa,Lorenzo Venturino,Genoa,1061820,Lorenzo Venturino,Associazione Sportiva Roma,Right Winger,2029-06-30 00:00:00,right,178.0,5000000.0,exact
 Bart Verbruggen|2002|Brighton,Bart Verbruggen,Brighton,565093,Bart Verbruggen,Brighton & Hove Albion,Goalkeeper,2028-06-30 00:00:00,right,193.0,40000000.0,exact
 Calvin Verdonk|1997|Lille,Calvin Verdonk,Lille,258364,Calvin Verdonk,LOSC Lille,Left-Back,2028-06-30 00:00:00,left,174.0,2500000.0,exact
 Antonio Vergara|2003|Napoli,Antonio Vergara,Napoli,703245,Antonio Vergara,SSC Napoli,Attacking Midfield,2030-06-30 00:00:00,left,182.0,15000000.0,exact
@@ -1992,8 +2014,8 @@ Julián Vignolo|2006|Toulouse,Julián Vignolo,Toulouse,1234988,Julián Vignolo,F
 Asier Villalibre|1997|Racing Sant,Asier Villalibre,Racing Sant,251897,Asier Villalibre,Deportivo Alavés,Centre-Forward,2026-06-30 00:00:00,left,182.0,2500000.0,exact
 Gonzalo Villar|1998|Elche,Gonzalo Villar,Elche,398163,Gonzalo Villar,GNK Dinamo Zagreb,Central Midfield,2029-06-30 00:00:00,right,181.0,1800000.0,exact
 Martin Vitík|2003|Bologna,Martin Vitík,Bologna,652054,Martin Vitík,Bologna Football Club 1909,Centre-Back,2029-06-30 00:00:00,right,193.0,13000000.0,exact
-Vitinha|2000|Genoa,Vitinha,Genoa,586853,Vitinha,Genoa CFC,Centre-Forward,2028-06-30 00:00:00,right,178.0,8000000.0,exact
 Vitinha|2000|Paris SG,Vitinha,Paris SG,487469,Vitinha,Paris Saint-Germain,Defensive Midfield,2029-06-30 00:00:00,right,170.0,140000000.0,exact
+Vitinha|2000|Genoa,Vitinha,Genoa,586853,Vitinha,Genoa CFC,Centre-Forward,2028-06-30 00:00:00,right,178.0,8000000.0,exact
 Daniel Vivian|1999|Athletic Club,Daniel Vivian,Athletic Club,524000,Dani Vivian,Athletic Bilbao,Centre-Back,2032-06-30 00:00:00,right,184.0,20000000.0,surname
 Odysseas Vlachodimos|1994|Sevilla,Odysseas Vlachodimos,Sevilla,124419,Odysseas Vlachodimos,Sevilla FC,Goalkeeper,2027-06-30 00:00:00,right,191.0,3000000.0,exact
 Nikola Vlašić|1997|Torino,Nikola Vlašić,Torino,293200,Nikola Vlašić,Torino FC,Attacking Midfield,2027-06-30 00:00:00,right,179.0,10000000.0,exact
@@ -2071,6 +2093,7 @@ Robin Zentner|1994|Mainz 05,Robin Zentner,Mainz 05,160963,Robin Zentner,1.FSV Ma
 Alessio Zerbin|1999|Frosinone,Alessio Zerbin,Frosinone,433584,Alessio Zerbin,US Cremonese,Right Midfield,2028-06-30 00:00:00,right,182.0,2000000.0,exact
 Edon Zhegrova|1999|Juventus,Edon Zhegrova,Juventus,496857,Edon Zhegrova,Juventus FC,Right Winger,2030-06-30 00:00:00,left,180.0,10000000.0,exact
 Piotr Zieliński|1994|Inter,Piotr Zieliński,Inter,181136,Piotr Zielinski,Inter Milan,Central Midfield,2028-06-30 00:00:00,both,180.0,10000000.0,exact
+Jan Ziółkowski|2005|Monza,Jan Ziółkowski,Monza,1046867,Jan Ziolkowski,Associazione Sportiva Roma,Centre-Back,2030-06-30 00:00:00,right,194.0,12000000.0,exact
 Joshua Zirkzee|2001|Manchester Utd,Joshua Zirkzee,Manchester Utd,435648,Joshua Zirkzee,Manchester United,Centre-Forward,2029-06-30 00:00:00,right,193.0,20000000.0,exact
 Luck Zogbé|2005|Brest,Luck Zogbé,Brest,1144999,Luck Zogbé,Stade Brestois 29,Right-Back,2029-06-30 00:00:00,right,178.0,1200000.0,exact
 Nadir Zortea|1999|Bologna,Nadir Zortea,Bologna,392966,Nadir Zortea,Bologna Football Club 1909,Right-Back,2029-06-30 00:00:00,right,187.0,7000000.0,exact
