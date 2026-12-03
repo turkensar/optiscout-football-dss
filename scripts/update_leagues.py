@@ -299,13 +299,19 @@ def update_league(get_html, folder: str, first: bool) -> str:
     return out
 
 
-def mark_updated():
+def mark_updated(folders):
+    """Yalnizca gercekten guncellenen liglerin tarihini yazar (data_versions.json > leagues)."""
     path = os.path.join(DATA_DIR, "data_versions.json")
     versions = {}
     if os.path.exists(path):
         with open(path, encoding="utf-8") as fh:
             versions = json.load(fh)
-    versions["leagues_updated"] = dt.date.today().isoformat()
+    today = dt.date.today().isoformat()
+    leagues = versions.get("leagues", {})
+    for folder in folders:
+        leagues[folder] = today
+    versions["leagues"] = leagues
+    versions.pop("leagues_updated", None)  # eski tek tarihli alan
     with open(path, "w", encoding="utf-8") as fh:
         json.dump(versions, fh, ensure_ascii=False, indent=2, sort_keys=True)
         fh.write("\n")
@@ -371,7 +377,9 @@ def main(argv=None) -> int:
         browser.close()
 
     if done:
-        mark_updated()
+        mark_updated(done)
+        from scripts.snapshot import main as snapshot
+        snapshot([])
         if not args.skip_market_values:
             from scripts.build_market_values import main as build_market_values
             tm_args = ["--tm", args.tm] if args.tm else []

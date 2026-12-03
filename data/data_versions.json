@@ -1,5 +1,11 @@
 {
   "big5_updated": "2026-11-30",
-  "leagues_updated": "2026-12-01",
-  "transfermarkt_snapshot": "2026-09-05"
+  "leagues": {
+    "belgian_pro_league": "2026-11-17",
+    "eredivisie": "2026-11-17",
+    "primeira_liga": "2026-11-17",
+    "super_lig": "2026-12-01"
+  },
+  "transfermarkt_sha256": "b94216cf2ff8777b5eddd4fd91402c19e757b366fbdeb4f4437580c302ff2d66",
+  "transfermarkt_snapshot": "2026-07-06"
 }

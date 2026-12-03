@@ -1,6 +1,8 @@
-pandas>=2.0.0
-numpy>=1.24.0
-scikit-learn>=1.3.0
-scipy>=1.11.0
-plotly>=5.18.0
-streamlit>=1.50.0
+# Alt sinir: test edilen en eski surum. Ust sinir: bir sonraki ana surum habersizce
+# Streamlit Cloud'daki uygulamayi bozmasin diye (ana surum degisince bilerek yukseltilir).
+pandas>=2.0.0,<4
+numpy>=1.24.0,<3
+scikit-learn>=1.3.0,<2
+scipy>=1.11.0,<2
+plotly>=5.18.0,<8
+streamlit>=1.50.0,<2

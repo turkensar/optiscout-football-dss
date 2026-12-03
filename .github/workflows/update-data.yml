@@ -56,8 +56,8 @@ jobs:
 
       - name: Degisiklik varsa commit'le
         run: |
-          git add data/players_data_light-2026_2027.csv data/market_values.csv data/data_versions.json
-          if git diff --cached --quiet -- data/players_data_light-2026_2027.csv data/market_values.csv; then
+          git add data/players_data_light-2026_2027.csv data/market_values.csv data/data_versions.json data/history
+          if git diff --cached --quiet -- data/players_data_light-2026_2027.csv data/market_values.csv data/history; then
             echo "Veride degisiklik yok; commit atilmadi."
             exit 0
           fi

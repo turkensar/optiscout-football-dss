@@ -20,6 +20,7 @@ import argparse
 import csv
 import datetime as dt
 import glob
+import hashlib
 import io
 import json
 import os
@@ -153,6 +154,35 @@ def update_transfermarkt(tm_src: str) -> dict:
     return {"players": int(len(tm)), "latest_season": int(tm["last_season"].max())}
 
 
+def file_sha256(path: str) -> str:
+    h = hashlib.sha256()
+    with open(path, "rb") as fh:
+        for chunk in iter(lambda: fh.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def read_versions() -> dict:
+    if os.path.exists(VERSIONS_PATH):
+        with open(VERSIONS_PATH, encoding="utf-8") as fh:
+            return json.load(fh)
+    return {}
+
+
+def transfermarkt_date(src_sha: str, candidate_date: str, versions: dict) -> str:
+    """Transfermarkt verisinin tarihi.
+
+    Kaynak dosya bir onceki calistirmayla AYNIYSA (ayni SHA-256) tarih ilerletilmez: veri
+    degismedigi halde "guncel" gorunmesin ve sozlesme hesaplari kaymasin. Transfermarkt-datasets
+    projesi Temmuz 2026'dan beri guncellenmiyor; Kaggle'daki dosyanin yayin tarihi (5 Eylul)
+    bile verinin gercek tarihi (6 Temmuz) degil, bu yuzden bu kontrol onemli.
+    Dosya degistiyse eldeki en iyi tahmin olan yayin tarihi kullanilir.
+    """
+    if versions.get("transfermarkt_sha256") == src_sha and versions.get("transfermarkt_snapshot"):
+        return versions["transfermarkt_snapshot"]
+    return candidate_date
+
+
 def write_versions(**updates) -> dict:
     versions = {}
     if os.path.exists(VERSIONS_PATH):
@@ -194,7 +224,10 @@ def main(argv=None) -> int:
                     kaggle_download(TM_DATASET, os.path.join(tmp, "tm"), TM_FILE_NAME)
                     src = find_file(os.path.join(tmp, "tm"), TM_FILE_NAME)
                 tm_info = update_transfermarkt(src)
-                print(f"Transfermarkt: {tm_info['players']} oyuncu")
+                tm_info["sha256"] = file_sha256(src)
+                unchanged = read_versions().get("transfermarkt_sha256") == tm_info["sha256"]
+                print(f"Transfermarkt: {tm_info['players']} oyuncu"
+                      + (" (kaynak degismemis; veri tarihi ayni kaliyor)" if unchanged else ""))
             def file_date(path, kaggle_date):
                 # Elle verilen dosya: degistirilme tarihi; Kaggle: yayin tarihi (yoksa bugun)
                 if path:
@@ -202,11 +235,18 @@ def main(argv=None) -> int:
                 return kaggle_date or today
             today_d = dt.date.fromisoformat(today)
             warn_if_stale("Big-5 (Kaggle)", big5_date, today_d)
-            warn_if_stale("Transfermarkt (Kaggle)", tm_date, today_d)
+            versions = read_versions()
+            tm_snapshot = (transfermarkt_date(tm_info["sha256"], file_date(args.tm_file, tm_date), versions)
+                           if tm_info else None)
+            warn_if_stale("Transfermarkt", tm_snapshot, today_d)
             write_versions(
                 big5_updated=file_date(args.big5_file, big5_date) if big5_info else None,
-                transfermarkt_snapshot=file_date(args.tm_file, tm_date) if tm_info else None,
+                transfermarkt_snapshot=tm_snapshot,
+                transfermarkt_sha256=tm_info["sha256"] if tm_info else None,
             )
+        # Form gecmisi: guncel verinin skorlarini data/history'ye ekle (veri degismediyse yazmaz)
+        from scripts.snapshot import main as snapshot
+        snapshot([])
     except UpdateError as exc:
         print(f"HATA: {exc}", file=sys.stderr)
         return 1

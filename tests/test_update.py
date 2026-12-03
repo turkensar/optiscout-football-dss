@@ -88,8 +88,11 @@ def test_committed_light_file_matches_versions_file():
     base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     with open(os.path.join(base, "data", "data_versions.json"), encoding="utf-8") as fh:
         versions = json.load(fh)
-    for key in ("big5_updated", "transfermarkt_snapshot", "leagues_updated"):
+    for key in ("big5_updated", "transfermarkt_snapshot"):
         pd.Timestamp(versions[key])  # gecerli tarih
+    assert set(versions["leagues"]) == {"super_lig", "primeira_liga", "eredivisie", "belgian_pro_league"}
+    for d in versions["leagues"].values():
+        pd.Timestamp(d)
 
 
 def test_saved_page_detection():
@@ -128,3 +131,53 @@ def test_mhtml_saved_page_is_read_as_utf8(tmp_path):
     assert list(found) == [("super_lig", "stats")]
     text = table_html_to_csv(found[("super_lig", "stats")], "stats_standard")
     assert "Kerem Aktürkoğlu" in text and "�" not in text
+
+
+def test_transfermarkt_date_does_not_advance_when_source_unchanged():
+    v = {"transfermarkt_sha256": "abc", "transfermarkt_snapshot": "2026-07-06"}
+    assert update_data.transfermarkt_date("abc", "2026-12-03", v) == "2026-07-06"
+    assert update_data.transfermarkt_date("def", "2026-12-03", v) == "2026-12-03"
+    assert update_data.transfermarkt_date("abc", "2026-12-03", {}) == "2026-12-03"
+
+
+def test_mark_updated_writes_only_updated_leagues(tmp_path, monkeypatch):
+    from scripts import update_leagues
+    (tmp_path / "data_versions.json").write_text(
+        json.dumps({"leagues": {"super_lig": "2026-11-01", "eredivisie": "2026-11-01"}, "leagues_updated": "x"}),
+        encoding="utf-8")
+    monkeypatch.setattr(update_leagues, "DATA_DIR", str(tmp_path))
+    update_leagues.mark_updated(["super_lig"])
+    v = json.loads((tmp_path / "data_versions.json").read_text(encoding="utf-8"))
+    assert v["leagues"]["eredivisie"] == "2026-11-01"
+    assert v["leagues"]["super_lig"] != "2026-11-01"
+    assert "leagues_updated" not in v
+
+
+def test_snapshot_skips_unchanged_data_and_is_reproducible(tmp_path):
+    from scripts.snapshot import save_snapshot, same_data
+    snap = pd.DataFrame({"Player_ID": ["a|2000", "b|1999"], "Squad": ["X", "Y"], "Min": [900, 450],
+                         "OptiScout_Score": [55.0, None]})
+    p1 = save_snapshot(snap, "2026-11-30", history_dir=str(tmp_path))
+    assert p1 and os.path.exists(p1)
+    # Ayni veri -> yeni dosya yok
+    assert save_snapshot(snap.copy(), "2026-12-07", history_dir=str(tmp_path)) is None
+    # Dakika degisti -> yazilir
+    snap2 = snap.assign(Min=[990, 450])
+    assert not same_data(snap, snap2)
+    p2 = save_snapshot(snap2, "2026-12-07", history_dir=str(tmp_path))
+    assert p2.endswith("2026-12-07.csv.gz")
+    # Ayni icerik ayni bayt dizisini uretir (gzip zaman damgasi yok): git gereksiz fark gormez
+    before = open(p2, "rb").read()
+    save_snapshot(snap2, "2026-12-07", history_dir=str(tmp_path), force=True)
+    assert open(p2, "rb").read() == before
+
+
+def test_committed_history_is_consistent():
+    import glob
+    base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    files = sorted(glob.glob(os.path.join(base, "data", "history", "*.csv.gz")))
+    assert len(files) >= 3
+    for f in files:
+        h = pd.read_csv(f)
+        assert {"Player_ID", "League", "Min", "OptiScout_Score"} <= set(h.columns)
+        assert h["OptiScout_Score"].dropna().between(0, 100).all()

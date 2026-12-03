@@ -275,16 +275,22 @@ df, source_file, has_values = load_processed_data(data_key)
 st.sidebar.caption(f"Veri kaynağı: `{source_file}`")
 _versions = load_data_versions()
 if _versions:
+    _league_names = {"super_lig": "Süper Lig", "primeira_liga": "Portekiz", "eredivisie": "Hollanda",
+                     "belgian_pro_league": "Belçika"}
+    _lg_dates = _versions.get("leagues", {})
+    if not _lg_dates and _versions.get("leagues_updated"):  # eski bicim
+        _lg_dates = {k: _versions["leagues_updated"] for k in _league_names}
     st.sidebar.caption(
         "Son güncelleme: Big-5 " + _versions.get("big5_updated", "—")
-        + " · Ek ligler " + _versions.get("leagues_updated", "—")
+        + "".join(f" · {name} {_lg_dates[k]}" for k, name in _league_names.items() if k in _lg_dates)
         + " · Transfermarkt " + _versions.get("transfermarkt_snapshot", "—")
     )
     _tm_date = _versions.get("transfermarkt_snapshot")
     if _tm_date and (pd.Timestamp.today().normalize() - pd.Timestamp(_tm_date)).days > 60:
         st.sidebar.warning(
-            f"Transfermarkt verisi {_tm_date} tarihli. Piyasa değerleri ve sözleşmeler o tarihten "
-            "sonraki değişiklikleri içermiyor; bedel ve transfer önerilerini buna göre yorumlayın."
+            f"Transfermarkt verisi {_tm_date} tarihli: kaynak proje (transfermarkt-datasets) o tarihten beri "
+            "güncellenmiyor. Piyasa değerleri ve sözleşmeler yaz transferlerini ve uzatmaları içermiyor; "
+            "bedel ve transfer önerilerini buna göre yorumlayın."
         )
 if has_values:
     matched_share = df["Market_Value_EUR"].notna().mean() * 100

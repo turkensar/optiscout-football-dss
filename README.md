@@ -110,7 +110,11 @@ Karar vericinin asıl sorusu "en iyi 11 kim?" değil, **"bu bütçeyle kurabilec
 
 ### Piyasa değeri verisi
 
-Değerler, Transfermarkt verisinden derlenen açık lisanslı (CC0) [transfermarkt-datasets](https://github.com/dcaribou/transfermarkt-datasets) projesinin `players` tablosundan alınır. Eşleştirmeyi yeniden üretmek için:
+Değerler, Transfermarkt verisinden derlenen açık lisanslı (CC0) [transfermarkt-datasets](https://github.com/dcaribou/transfermarkt-datasets) projesinin `players` tablosundan alınır.
+
+> ⚠️ **Kaynak Temmuz 2026'dan beri güncellenmiyor.** transfermarkt-datasets projesinin otomatik veri toplama hattı Temmuz 2026 ortasından beri çalışmıyor; proje Eylül 2026'da güncellemelerin durduğunu ve yeniden başlama tarihi olmadığını duyurdu. Veri **6 Temmuz 2026** tarihlidir (piyasa değeri kayıtları 12 Haziran'a kadar); yaz transferleri, sözleşme uzatmaları ve 2026/27 kadroları yer almaz. Haftalık iş kaynağı yine indirir: dosya değişmediyse (aynı SHA-256 özeti) veri tarihi ilerletilmez, yalnızca yeni FBref oyuncuları eşleştirilir. Kaynak yeniden güncellenirse sistem bunu kendiliğinden fark eder.
+
+Eşleştirmeyi yeniden üretmek için:
 
 ```bash
 # players.csv(.gz) dosyasını data/ klasörüne indirin, ardından:
@@ -320,15 +324,15 @@ Varsayılan değerlerle Premier League oyuncularının skoru ortalama +1,2 artar
 
 ## 🔄 Veri Güncelleme
 
-Sezon ilerledikçe veriler iki yoldan güncellenir. Son güncelleme tarihleri `data/data_versions.json` dosyasında tutulur ve uygulamanın kenar çubuğunda gösterilir.
+Sezon ilerledikçe veriler iki yoldan güncellenir. Son güncelleme tarihleri (her ek lig için ayrı) `data/data_versions.json` dosyasında tutulur ve uygulamanın kenar çubuğunda gösterilir.
 
 | Veri | Kaynak | Nasıl | Sıklık |
 |---|---|---|---|
 | Big-5 istatistikleri | Kaggle `hubertsidorowicz/football-players-stats-2026-2027` | GitHub Actions (`update-data.yml`) | Her pazartesi, otomatik |
-| Piyasa değeri, sözleşme, mevki | Kaggle `davidcariboo/player-scores` (Transfermarkt) | GitHub Actions (`update-data.yml`) | Her pazartesi, otomatik |
+| Piyasa değeri, sözleşme, mevki | Kaggle `davidcariboo/player-scores` (Transfermarkt) | GitHub Actions (`update-data.yml`) | Her pazartesi denenir; kaynak 6 Temmuz 2026'dan beri donuk (yukarıdaki not) |
 | Süper Lig, Portekiz, Hollanda, Belçika | FBref | Yerelde `python scripts/update_leagues.py` | İstendiğinde |
 
-**Otomatik iş (Big-5 + Transfermarkt):** `scripts/update_data.py` iki veri setini indirir, repodaki dosyayla aynı sütunları seçerek `players_data_light` dosyasını yeniden üretir, piyasa değerlerini yeniden eşleştirir ve testleri çalıştırır. Veri değiştiyse ve testler geçtiyse sonuç repoya commit'lenir. Yeni dosya bozuk görünürse (sütun eksik, oyuncu sayısı %20'den fazla düşmüş) hiçbir şey yazılmaz. Verinin tarihi indirme günü değil, kaynağın dosyayı Kaggle'da yayınladığı gündür; kaynak 45 günden uzun süredir yenilenmediyse iş sarı bir uyarı verir, uygulama da 60 günden eski Transfermarkt verisinde kenar çubuğunda uyarı gösterir. Kurulum için repo ayarlarında (*Settings → Secrets and variables → Actions*) Kaggle API anahtarından iki sır tanımlanır: `KAGGLE_USERNAME` ve `KAGGLE_KEY`. İş, *Actions → update-data → Run workflow* ile elle de başlatılabilir.
+**Otomatik iş (Big-5 + Transfermarkt):** `scripts/update_data.py` iki veri setini indirir, repodaki dosyayla aynı sütunları seçerek `players_data_light` dosyasını yeniden üretir, piyasa değerlerini yeniden eşleştirir ve testleri çalıştırır. Veri değiştiyse ve testler geçtiyse sonuç repoya commit'lenir. Yeni dosya bozuk görünürse (sütun eksik, oyuncu sayısı %20'den fazla düşmüş) hiçbir şey yazılmaz. Verinin tarihi indirme günü değil, kaynağın dosyayı Kaggle'da yayınladığı gündür; Transfermarkt dosyası bir önceki çalıştırmayla aynıysa tarih hiç ilerletilmez. Kaynak 45 günden uzun süredir yenilenmediyse iş sarı bir uyarı verir, uygulama da 60 günden eski Transfermarkt verisinde kenar çubuğunda uyarı gösterir. Kurulum için repo ayarlarında (*Settings → Secrets and variables → Actions*) Kaggle API anahtarından iki sır tanımlanır: `KAGGLE_USERNAME` ve `KAGGLE_KEY`. İş, *Actions → update-data → Run workflow* ile elle de başlatılabilir.
 
 **Ek ligler (yerel):** FBref otomatik istekleri Cloudflare ile engellediği için ek ligler bulut yerine kendi bilgisayarında, gerçek bir tarayıcı penceresiyle çekilir. Doğrulama çıkarsa pencerede kullanıcı tamamlar; betik sayfalar arasında birkaç saniye bekleyerek 20 tabloyu (4 lig × 5 tablo) indirir, `add_league.py` ile birleştirir. Bir ligin tablolarından biri eksik gelirse o lig hiç değiştirilmez.
 
@@ -339,8 +343,10 @@ python scripts/update_leagues.py        # ya da --league super_lig
 python -m pytest -q
 ```
 
-Otomatik pencere doğrulamada takılırsa yedek yol: 20 sayfayı kendi tarayıcında açıp her birini **Ctrl+S → "Web sayfası, tamamı"** ile tek bir klasöre kaydet, sonra `python scripts/update_leagues.py --html-dir <klasör>` çalıştır. Betik hangi sayfanın hangi lig ve tabloya ait olduğunu kendisi tanır; dosya adları önemli değildir.
+Cloudflare otomatik açılan pencereyi doğrulamada takarsa yedek yol: sayfaları kendi tarayıcında açıp tek bir klasöre kaydet, sonra `python scripts/update_leagues.py --html-dir <klasör>` çalıştır. Kaydetmenin iki yolu da çalışır: **Ctrl+U** ile kaynak kodunu açıp **Ctrl+S** (`.html`), ya da doğrudan **Ctrl+S → "Web sayfası, tek dosya"** (`.mhtml`). Betik hangi sayfanın hangi lig ve tabloya ait olduğunu kendisi tanır; dosya adları önemli değildir ve aynı sayfanın birden fazla kaydı varsa en yenisini kullanır. Yalnızca bir ligi güncellemek için `--league super_lig` eklenir; tarih yalnızca güncellenen lig için yazılır.
 
+
+**Form geçmişi (`data/history/`).** Veri dosyaları her güncellemede üzerine yazıldığı için, her güncellemeden sonra oyuncu skorlarının küçük bir anlık görüntüsü (`<veri tarihi>.csv.gz`, ~110 KB) saklanır: oyuncu, kulüp, lig, rol, dakika, gol/asist, OptiScout skoru ve alt skorlar. Görüntüler sabit ayarlarla (en az 90 dakika, varsayılan lig katsayıları) alınır ki farklı tarihlerdeki skorlar kıyaslanabilsin; veri değişmediyse yeni dosya yazılmaz. Haftalık iş ve `update_leagues.py` bunu kendiliğinden yapar (elle: `python scripts/snapshot.py`). İlk üç nokta (11 Kasım, 17 Kasım, 1 Aralık) repo geçmişindeki veri dosyalarından bugünkü kodla yeniden hesaplanmıştır. Bu geçmiş, "formu yükselen/düşen oyuncular" ve oyuncu form grafikleri için temel oluşturur.
 ---
 
 ## ⚠️ Bilinen Sınırlamalar
@@ -352,7 +358,7 @@ Otomatik pencere doğrulamada takılırsa yedek yol: 20 sayfayı kendi tarayıc�
 * **Penaltısız, dakika başına üretim:** Skorlar toplam gol sayısını değil penaltısız 90 dakika başına üretimi ödüllendirir. Bu yüzden örneğin penaltı golleri olan ve çok oynayan bir yıldız, daha az oynayıp yüksek oranla gol atan bir oyuncunun gerisinde kalabilir.
 * **Rol verisi:** Roller Transfermarkt'ın tek bir "ana" alt mevkisine dayanır; birden fazla rolde oynayan oyuncular yalnızca ana rolünde puanlanır (MILP'de diğer rollere uygunluk katsayısıyla yerleştirilebilir). Rol ağırlıkları uzman görüşüne dayalı varsayımlardır.
 * **Takım ve lig bağlamı:** Savunma aksiyonları topa sahip olma oranından, kaleci metrikleri takım savunmasından etkilenir. Big-5 ligleri arasındaki farklar yalnızca yumuşak bir katsayıyla (%2-3) yansıtılır; her lig için tek bir lig katsayısı kullanılır ve bu katsayı her metrik ve her rol için aynıdır (gerçekte ligler arası fark mevkiye göre değişebilir).
-* **Piyasa değeri tarihi:** Transfermarkt verisi haftalık güncellenir, ancak Transfermarkt değerleri kendi içinde yılda birkaç kez revize edilir. Tarih kenar çubuğunda görünür. Piyasa değeri bir tahmindir, gerçek bonservis bedeli değildir.
+* **Piyasa değeri tarihi:** Transfermarkt verisi 6 Temmuz 2026'da donmuştur (kaynak proje güncellemeleri durdurdu); yaz transferleri ve sözleşme uzatmaları yoktur. Ayrıca Transfermarkt değerleri kendi içinde yılda yalnızca birkaç kez revize edilir. Tarih kenar çubuğunda görünür. Piyasa değeri bir tahmindir, gerçek bonservis bedeli değildir.
 * **Oyuncu kimliği:** Veride benzersiz oyuncu ID'si yok; kimlik `isim + doğum yılı` ile kurulur. Aynı isim ve doğum yılına sahip iki farklı oyuncu (ör. iki "Vitinha") tek kişi sayılır. Yaşı ve doğum yılı boş olan oyuncular analizden çıkarılır.
 
 ---

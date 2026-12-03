@@ -3254,6 +3254,7 @@ Dan Agyei|1997|Kocaelispor,Dan Agyei,Kocaelispor,367195,Dan Agyei,Kocaelispor,Ri
 Lawrence Agyekum|2003|Erzurum BB,Lawrence Agyekum,Erzurum BB,733410,Lawrence Agyekum,Cercle Brugge,Central Midfield,2029-06-30 00:00:00,right,174.0,1500000.0,exact
 Samet Akaydın|1994|Trabzonspor,Samet Akaydın,Trabzonspor,295024,Samet Akaydin,Caykur Rizespor,Centre-Back,2028-06-30 00:00:00,right,190.0,1200000.0,exact
 Ümit Akdag|2003|Alanyaspor,Ümit Akdag,Alanyaspor,958647,Ümit Akdağ,Alanyaspor,Centre-Back,2028-06-30 00:00:00,left,192.0,6000000.0,exact
+Ümit Akdag|2003|Beşiktaş,Ümit Akdag,Beşiktaş,958647,Ümit Akdağ,Alanyaspor,Centre-Back,2028-06-30 00:00:00,left,192.0,6000000.0,exact
 Nathan Aké|1995|Fenerbahçe,Nathan Aké,Fenerbahçe,177476,Nathan Aké,Manchester City,Centre-Back,,left,180.0,12000000.0,exact
 Sefa Akgün|2000|Erzurum BB,Sefa Akgün,Erzurum BB,321705,Sefa Akgün,Erzurumspor FK,Central Midfield,,left,174.0,,exact_position_only
 Yunus Akgün|2000|Galatasaray,Yunus Akgün,Galatasaray,396908,Yunus Akgün,Galatasaray,Right Winger,2029-06-30 00:00:00,left,173.0,18000000.0,exact
@@ -3277,6 +3278,7 @@ Alexis Antunes|2000|Göztepe,Alexis Antunes,Göztepe,346898,Alexis Antunes,Gözt
 Sinclair Armstrong|2003|Göztepe,Sinclair Armstrong,Göztepe,724532,Sinclair Armstrong,,Centre-Forward,2028-06-30 00:00:00,right,182.0,2500000.0,exact
 Adem Arous|2004|Kasımpaşa,Adem Arous,Kasımpaşa,1071742,Adem Arous,Kasimpasa,Centre-Back,2028-06-30 00:00:00,right,188.0,4000000.0,exact
 Marco Asensio|1996|Fenerbahçe,Marco Asensio,Fenerbahçe,296622,Marco Asensio,Fenerbahce,Attacking Midfield,2028-06-30 00:00:00,left,182.0,15000000.0,exact
+Erk Aslan|2008|Gençlerbirliği,Erk Aslan,Gençlerbirliği,1438144,Erk Aslan,Gençlerbirliği Spor Kulübü,Left Winger,,right,,,exact_position_only
 Chidozie Awaziem|1997|Konyaspor,Chidozie Awaziem,Konyaspor,358143,Chidozie Awaziem,FC Nantes,Centre-Back,2028-06-30 00:00:00,right,189.0,2500000.0,exact
 Oğuz Aydın|2000|Fenerbahçe,Oğuz Aydın,Fenerbahçe,563749,Oğuz Aydın,Fenerbahce,Right Winger,2028-06-30 00:00:00,right,183.0,7000000.0,exact
 Florian Ayé|1997|Kocaelispor,Florian Ayé,Kocaelispor,372713,Florian Ayé,Servette FC,Centre-Forward,2028-06-30 00:00:00,right,184.0,2000000.0,exact
@@ -3297,6 +3299,7 @@ David Bates|1996|Amedspor,David Bates,Amedspor,272539,David Bates,Standard Lièg
 Bilal Bayazit|1999|Samsunspor,Bilal Bayazit,Samsunspor,361032,Bilal Bayazıt,Kayserispor,Goalkeeper,2030-06-30 00:00:00,right,185.0,1800000.0,exact
 Ogün Bayrak|1998|Göztepe,Ogün Bayrak,Göztepe,545550,Ogün Bayrak,Göztepe,Right Midfield,2028-06-30 00:00:00,right,178.0,700000.0,exact
 Emin Bayram|2003|Başakşehir,Emin Bayram,Başakşehir,655902,Emin Bayram,KVC Westerlo,Centre-Back,2030-06-30 00:00:00,right,192.0,4000000.0,exact
+Ömer Bayram|1991|Kasımpaşa,Ömer Bayram,Kasımpaşa,117586,Ömer Bayram,Galatasaray,Left-Back,,left,175.0,,exact_position_only
 Efkan Bekiroğlu|1995|Göztepe,Efkan Bekiroğlu,Göztepe,327402,Efkan Bekiroğlu,Göztepe,Attacking Midfield,2027-06-30 00:00:00,right,185.0,1000000.0,exact
 Mortadha Ben Ouanes|1994|Kasımpaşa,Mortadha Ben Ouanes,Kasımpaşa,230921,Mortadha Ben Ouanes,Kasimpasa,Left Winger,2027-06-30 00:00:00,left,188.0,1500000.0,exact
 Adrian Benedyczak|2000|Kasımpaşa,Adrian Benedyczak,Kasımpaşa,454386,Adrian Benedyczak,Kasimpasa,Centre-Forward,2028-06-30 00:00:00,both,191.0,5000000.0,exact
@@ -3368,6 +3371,7 @@ Eren Elmalı|2000|Galatasaray,Eren Elmalı,Galatasaray,616894,Eren Elmalı,Galat
 Bartuğ Elmaz|2003|Fenerbahçe,Bartuğ Elmaz,Fenerbahçe,655895,Bartuğ Elmaz,Fatih Karagümrük,Defensive Midfield,2028-06-30 00:00:00,right,179.0,1500000.0,exact
 Yunus Emre Çift|2003|Samsunspor,Yunus Emre Çift,Samsunspor,821622,Yunus Emre Çift,Samsunspor,Centre-Back,2027-06-30 00:00:00,right,188.0,600000.0,exact
 Strahinja Eraković|2001|Samsunspor,Strahinja Eraković,Samsunspor,574660,Strahinja Erakovic,AO FK Zenit Sankt-Peterburg,Centre-Back,2026-08-31 00:00:00,right,186.0,7000000.0,exact
+Erhan Erentürk|1995|Yeni Çorumspor,Erhan Erentürk,Yeni Çorumspor,342065,Erhan Erentürk,Gençlerbirliği Spor Kulübü,Goalkeeper,2028-06-30 00:00:00,right,190.0,200000.0,exact
 Onur Ergün|1992|Başakşehir,Onur Ergün,Başakşehir,293998,Onur Ergün,Basaksehir FK,Defensive Midfield,2027-06-30 00:00:00,right,185.0,150000.0,exact
 Deniz Ertaş|2005|Konyaspor,Deniz Ertaş,Konyaspor,882568,Deniz Ertaş,Konyaspor,Goalkeeper,2027-06-30 00:00:00,right,193.0,3500000.0,exact
 Mustafa Eskihellaç|1997|Trabzonspor,Mustafa Eskihellaç,Trabzonspor,390379,Mustafa Eskihellaç,Trabzonspor,Left-Back,2027-06-30 00:00:00,right,175.0,4000000.0,exact
@@ -3504,6 +3508,7 @@ Renato Nhaga|2007|Galatasaray,Renato Nhaga,Galatasaray,1396595,Renato Nhaga,Gala
 Cheikh Niasse|2000|Gençlerbirliği,Cheikh Niasse,Gençlerbirliği,644032,Cheikh Niasse,Hellas Verona,Defensive Midfield,2029-06-30 00:00:00,right,188.0,2000000.0,exact
 Alexander Nübel|1996|Beşiktaş,Alexander Nübel,Beşiktaş,195778,Alexander Nübel,VfB Stuttgart,Goalkeeper,2029-06-30 00:00:00,right,193.0,12000000.0,exact
 Chibuike Nwaiwu|2003|Trabzonspor,Chibuike Nwaiwu,Trabzonspor,985825,Chibuike Nwaiwu,Trabzonspor,Centre-Back,2030-06-30 00:00:00,right,193.0,10000000.0,exact
+Ahmet Oğuz|1993|Konyaspor,Ahmet Oğuz,Konyaspor,291758,Ahmet Oğuz,Kocaelispor,Right-Back,,right,176.0,400000.0,exact
 Junior Olaitan|2002|Beşiktaş,Junior Olaitan,Beşiktaş,900938,Junior Olaitan,Beşiktaş Jimnastik Kulübü,Attacking Midfield,2029-06-30 00:00:00,right,174.0,7000000.0,exact
 Ibrahim Olawoyin|1997|Rizespor,Ibrahim Olawoyin,Rizespor,672597,Ibrahim Olawoyin,Caykur Rizespor,Central Midfield,2027-06-30 00:00:00,right,178.0,2200000.0,exact
 André Onana|1996|Trabzonspor,André Onana,Trabzonspor,234509,André Onana,Trabzonspor,Goalkeeper,2027-06-30 00:00:00,right,190.0,10000000.0,exact
@@ -3520,6 +3525,7 @@ Orhan Ovacıklı|1988|Erzurum BB,Orhan Ovacıklı,Erzurum BB,170239,Orhan Ovacik
 Elisha Owusu|1997|Erzurum BB,Elisha Owusu,Erzurum BB,395695,Elisha Owusu,AJ Auxerre,Defensive Midfield,2027-06-30 00:00:00,right,182.0,4000000.0,exact
 Berkay Özcan|1998|Başakşehir,Berkay Özcan,Başakşehir,249952,Berkay Özcan,Fatih Karagümrük,Central Midfield,2027-06-30 00:00:00,right,178.0,1200000.0,exact
 Salih Özcan|1998|Beşiktaş,Salih Özcan,Beşiktaş,244940,Salih Özcan,Borussia Dortmund,Defensive Midfield,2029-06-30 00:00:00,right,182.0,3500000.0,exact
+Yasin Özcan|2006|Beşiktaş,Yasin Özcan,Beşiktaş,1043003,Yasin Özcan,RSC Anderlecht,Centre-Back,2027-01-27 00:00:00,left,185.0,5000000.0,exact
 Ogün Özçiçek|1999|Gaziantep,Ogün Özçiçek,Gaziantep,701845,Ogün Özçiçek,Gaziantep FK,Defensive Midfield,2027-06-30 00:00:00,right,172.0,500000.0,exact
 Arda Özçimen|2002|Göztepe,Arda Özçimen,Göztepe,615430,Arda Özçimen,Göztepe,Goalkeeper,2026-06-30 00:00:00,left,202.0,400000.0,exact
 Berat Özdemir|1998|Yeni Çorumspor,Berat Özdemir,Yeni Çorumspor,483063,Berat Özdemir,Basaksehir FK,Defensive Midfield,2027-06-30 00:00:00,right,187.0,2500000.0,exact
