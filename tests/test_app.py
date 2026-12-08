@@ -28,7 +28,7 @@ def app():
 
 
 def test_app_starts_with_all_tabs(app):
-    assert len(app.tabs) == 5
+    assert len(app.tabs) == 6
     assert len(app.sidebar.slider) >= 3
     assert len(app.get("plotly_chart")) >= 3
 
@@ -49,3 +49,8 @@ def test_interactions_run_without_errors(app):
     btn = next(b for b in app.button if "Eğriyi hesapla" in b.label)
     btn.click().run()
     _no_errors(app)
+
+    # Kafa kafaya: oyuncu moduna gec (kart ve form grafigi uretilir)
+    app.radio(key="h2h_mode").set_value("Oyuncu vs oyuncu").run()
+    _no_errors(app)
+    assert app.get("download_button"), "paylasilabilir kart indirme dugmesi yok"

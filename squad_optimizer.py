@@ -436,6 +436,25 @@ class SquadOptimizer:
             "total_value_eur": total_value,
         }
 
+    def club_xi(self, club: str, formation: str = "4-3-3", allow_out_of_position: bool = True,
+                emergency_fit: float = 0.5) -> dict:
+        """Kulübün kendi kadrosundan kurulabilecek en iyi 11 (transfersiz).
+
+        Kadroda bir rol için doğal oyuncu yoksa en uygun saha oyuncusu `emergency_fit`
+        katsayısıyla o role yerleştirilir (kaleci hariç), böylece 11 her zaman kurulabilir.
+        """
+        if formation not in self.FORMATIONS:
+            raise ValueError(f"Gecersiz formasyon: {formation}")
+        own = self.df[self.df["Squad"] == club].reset_index(drop=True)
+        if own.empty:
+            raise ValueError(f"Kulup bulunamadi: {club}")
+        return self._solve(
+            own, formation,
+            allow_out_of_position=allow_out_of_position,
+            emergency_mask=np.ones(len(own), dtype=bool),
+            emergency_fit=emergency_fit,
+        )
+
     def plan_transfers(
         self,
         club: str,
@@ -495,13 +514,7 @@ class SquadOptimizer:
         n_unrealistic = n_before - len(ext)
 
         # 1) Mevcut 11
-        own_pool = own.reset_index(drop=True)
-        baseline = self._solve(
-            own_pool, formation,
-            allow_out_of_position=allow_out_of_position,
-            emergency_mask=np.ones(len(own_pool), dtype=bool),
-            emergency_fit=emergency_fit,
-        )
+        baseline = self.club_xi(club, formation, allow_out_of_position, emergency_fit)
 
         # 3) Transfer planı
         pool = pd.concat([own, ext], ignore_index=True)

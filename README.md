@@ -346,7 +346,19 @@ python -m pytest -q
 Cloudflare otomatik açılan pencereyi doğrulamada takarsa yedek yol: sayfaları kendi tarayıcında açıp tek bir klasöre kaydet, sonra `python scripts/update_leagues.py --html-dir <klasör>` çalıştır. Kaydetmenin iki yolu da çalışır: **Ctrl+U** ile kaynak kodunu açıp **Ctrl+S** (`.html`), ya da doğrudan **Ctrl+S → "Web sayfası, tek dosya"** (`.mhtml`). Betik hangi sayfanın hangi lig ve tabloya ait olduğunu kendisi tanır; dosya adları önemli değildir ve aynı sayfanın birden fazla kaydı varsa en yenisini kullanır. Yalnızca bir ligi güncellemek için `--league super_lig` eklenir; tarih yalnızca güncellenen lig için yazılır.
 
 
-**Form geçmişi (`data/history/`).** Veri dosyaları her güncellemede üzerine yazıldığı için, her güncellemeden sonra oyuncu skorlarının küçük bir anlık görüntüsü (`<veri tarihi>.csv.gz`, ~110 KB) saklanır: oyuncu, kulüp, lig, rol, dakika, gol/asist, OptiScout skoru ve alt skorlar. Görüntüler sabit ayarlarla (en az 90 dakika, varsayılan lig katsayıları) alınır ki farklı tarihlerdeki skorlar kıyaslanabilsin; veri değişmediyse yeni dosya yazılmaz. Haftalık iş ve `update_leagues.py` bunu kendiliğinden yapar (elle: `python scripts/snapshot.py`). İlk üç nokta (11 Kasım, 17 Kasım, 1 Aralık) repo geçmişindeki veri dosyalarından bugünkü kodla yeniden hesaplanmıştır. Bu geçmiş, "formu yükselen/düşen oyuncular" ve oyuncu form grafikleri için temel oluşturur.
+**Form geçmişi (`data/history/`).** Veri dosyaları her güncellemede üzerine yazıldığı için, her güncellemeden sonra oyuncu skorlarının küçük bir anlık görüntüsü (`<veri tarihi>.csv.gz`, ~110 KB) saklanır: oyuncu, kulüp, lig, rol, dakika, gol/asist, OptiScout skoru ve alt skorlar. Görüntüler sabit ayarlarla (en az 90 dakika, varsayılan lig katsayıları) alınır ki farklı tarihlerdeki skorlar kıyaslanabilsin; veri değişmediyse yeni dosya yazılmaz. Haftalık iş ve `update_leagues.py` bunu kendiliğinden yapar (elle: `python scripts/snapshot.py`). İlk üç nokta (11 Kasım, 17 Kasım, 1 Aralık) repo geçmişindeki veri dosyalarından bugünkü kodla yeniden hesaplanmıştır. Bu geçmiş, 1. sekmedeki "formu yükselenler ve düşenler" listesini ve 6. sekmedeki oyuncu form grafiklerini besler.
+
+---
+
+## ⚔️ Kafa Kafaya (6. sekme)
+
+İki takımı ya da iki oyuncuyu karşılaştırır ve sonucu sosyal medyada paylaşılabilir bir PNG kartı (1080×1350) olarak indirir.
+
+- **Takım vs takım:** Her takımın yalnızca kendi kadrosuyla kurabileceği en iyi 11 MILP ile bulunur (`SquadOptimizer.club_xi`, transfer planının başlangıç 11'iyle aynı model). Aynı mevkideki oyuncular eşlenir (iki stoper varsa iyisi iyisiyle); her eşleşmede rol uyumlu karar skoru büyük olan "üstün" sayılır. Özet: kazanılan eşleşme sayısı, ortalama skor farkı ve en büyük farkın olduğu mevki.
+- **Oyuncu vs oyuncu:** OptiScout ve karar skoru, rolüne uygun alt skorlar ve rolün temel istatistikleri (ör. kaleci için kurtarış yüzdesi ve maç başı yenilen gol; "az olan iyi" ölçütlerde düşük değer kazanır). Form geçmişinde iki ya da daha fazla nokta varsa skorların zaman içindeki seyri de çizilir. Farklı rollerdeki oyuncularda skorlar her oyuncunun kendi rolündeki sırasıdır.
+
+Kartlardaki yazı tipi [Inter](https://rsms.me/inter/)'dir (`assets/fonts/`, SIL Open Font License 1.1, lisans metni `assets/fonts/LICENSE-Inter.txt`). Kart mantığı ve çizimi `headtohead.py` içindedir.
+
 ---
 
 ## ⚠️ Bilinen Sınırlamalar
