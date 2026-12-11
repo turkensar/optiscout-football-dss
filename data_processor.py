@@ -84,6 +84,27 @@ DEFAULT_LEAGUE_STRENGTH = {
     "Primeira Liga": 0.80,       # Opta kulüp ortalaması ~80
     "Belgian Pro League": 0.80,  # son Opta sıralamasında Süper Lig'in üstünde
     "Eredivisie": 0.75,          # Opta kulüp ortalaması ~79
+    # update_leagues.py ile eklenebilecek diğer ligler (adlar FBref URL'sinden gelir).
+    # Kaba VARSAYIMLAR: Opta kulüp ortalamaları ve UEFA ülke sıralaması esas alındı.
+    "Championship": 0.75,
+    "Brasileirão": 0.75,
+    "Liga Profesional Argentina": 0.70,
+    "MLS": 0.70,
+    "Liga MX": 0.70,
+    "Austrian Bundesliga": 0.72,
+    "Swiss Super League": 0.70,
+    "Super League Greece": 0.70,
+    "Danish Superliga": 0.68,
+    "Czech First League": 0.68,
+    "Croatian Football League": 0.68,
+    "Serbian SuperLiga": 0.65,
+    "Scottish Premiership": 0.65,
+    "Ekstraklasa": 0.65,
+    "Saudi Professional League": 0.65,
+    "2 Bundesliga": 0.72,
+    "Serie B": 0.68,
+    "Ligue 2": 0.68,
+    "Segunda Division": 0.70,
 }
 # Listede olmayan EK bir lig (Big-5 dışı) için temkinli varsayılan
 UNKNOWN_LEAGUE_STRENGTH = 0.75

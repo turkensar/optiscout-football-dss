@@ -45,12 +45,47 @@ DELAY_RANGE = (4.0, 6.5)        # FBref: dakikada en fazla ~10 istek
 CHALLENGE_TIMEOUT_S = 180       # Cloudflare dogrulamasi icin beklenecek sure
 
 # klasor adi -> (FBref lig no, URL adi, Comp degeri)
-LEAGUES = {
+BUILTIN_LEAGUES = {
     "super_lig": (26, "Super-Lig", "tr Süper Lig"),
     "primeira_liga": (32, "Primeira-Liga", "pt Primeira Liga"),
     "eredivisie": (23, "Eredivisie", "nl Eredivisie"),
     "belgian_pro_league": (37, "Belgian-Pro-League", "be Belgian Pro League"),
 }
+# --html-dir ile kaydedilen sayfalardan tanınan YENİ ligler buraya yazılır; sonraki
+# çalıştırmalarda (tarayıcı modu, --league) da bilinirler.
+REGISTRY_PATH = os.path.join(DATA_DIR, "extra_leagues.json")
+# Big-5 lig adları: yeni bir lig bu adlardan biriyle çakışırsa (Brezilya "Serie A") ayrıştırılır
+BIG5_NAMES = {"Premier League", "La Liga", "Bundesliga", "Serie A", "Ligue 1"}
+# URL adından okunur lig adı üretilemeyen ya da çakışan ligler için güzel adlar (ülke kodu, URL adı)
+NICE_NAMES = {("BRA", "Serie-A"): "Brasileirão", (24, "Serie-A"): "Brasileirão",
+              ("USA", "Major-League-Soccer"): "MLS", (22, "Major-League-Soccer"): "MLS"}
+
+
+def load_registry() -> dict:
+    if not os.path.exists(REGISTRY_PATH):
+        return {}
+    with open(REGISTRY_PATH, encoding="utf-8") as fh:
+        return {k: tuple(v) for k, v in json.load(fh).items()}
+
+
+def save_registry(registry: dict) -> None:
+    with open(REGISTRY_PATH, "w", encoding="utf-8") as fh:
+        json.dump({k: list(v) for k, v in sorted(registry.items())}, fh, ensure_ascii=False, indent=2)
+        fh.write("\n")
+
+
+LEAGUES = {**BUILTIN_LEAGUES, **load_registry()}
+
+
+def new_league_entry(comp_id: int, slug: str, country: str = None, flag: str = None):
+    """Bilinmeyen bir FBref ligi için (klasör, (lig no, URL adı, Comp)) üretir."""
+    name = NICE_NAMES.get((country, slug)) or NICE_NAMES.get((comp_id, slug)) or slug.replace("-", " ")
+    folder = re.sub(r"[^a-z0-9]+", "_", name.lower().replace("ã", "a")).strip("_")
+    if name in BIG5_NAMES:
+        tag = country or str(comp_id)
+        name, folder = f"{name} ({tag})", f"{folder}_{tag.lower()}"
+    code = flag or (country or "xx").lower()
+    return folder, (comp_id, slug, f"{code} {name}")
 
 # dosya adi -> (FBref sayfa adi, oyuncu tablosunun id'si)
 PAGES = {
@@ -214,14 +249,30 @@ class FBrefBrowser:
             self._pw.stop()
 
 
-def detect_saved_page(html: str):
-    """Kaydedilmis bir FBref sayfasinin (lig klasoru, tablo adi) ikilisini bulur; taninmazsa None."""
+COMP_URL = r'/en/comps/(\d+)/(?:[a-z]+/)?(?:\d{4}(?:-\d{4})?/)?(?:[a-z]+/)?([A-Za-z0-9-]+?)-Stats'
+
+
+def detect_saved_page(html: str, register: bool = False):
+    """Kaydedilmis bir FBref sayfasinin (lig klasoru, tablo adi) ikilisini bulur; taninmazsa None.
+    register=True ise listede olmayan bir lig de taninir ve LEAGUES'e eklenir."""
     m = re.search(r'<link[^>]+rel="canonical"[^>]+href="[^"]*/en/comps/(\d+)/', html) or \
         re.search(r'<meta[^>]+property="og:url"[^>]+content="[^"]*/en/comps/(\d+)/', html)
     if not m:
         return None
-    folder = next((f for f, (cid, _, _) in LEAGUES.items() if cid == int(m.group(1))), None)
+    comp_id = int(m.group(1))
     name = next((n for n, (_, tid) in PAGES.items() if f'id="{tid}"' in html), None)
+    folder = next((f for f, (cid, _, _) in LEAGUES.items() if cid == comp_id), None)
+    if folder is None and register and name:
+        full = re.search(r'(?:rel="canonical"|property="og:url")[^>]+"[^"]*' + COMP_URL, html) or \
+            re.search(r'"[^"]*' + COMP_URL, html)
+        slug = full.group(2) if full and int(full.group(1)) == comp_id else None
+        if slug:
+            # Sayfanin ust menusu tum ulkeleri listeler; ligin ulkesi "Governing Country" satirindadir
+            c = re.search(r'Governing Country</strong>:\s*<a[^>]+/en/country/([A-Z]{3})/[^>]*>[^<]*</a>'
+                          r'\s*(?:<span[^>]*>([a-z-]+)</span>)?', html)
+            folder, entry = new_league_entry(comp_id, slug, c.group(1) if c else None,
+                                             c.group(2) if c else None)
+            LEAGUES[folder] = entry
     return (folder, name) if folder and name else None
 
 
@@ -248,6 +299,10 @@ def read_saved_page(path: str) -> str:
 
 
 SAVED_EXTENSIONS = (".html", ".htm", ".mhtml", ".mht")
+# Bir ligin 5 sayfasi en fazla bu kadar farkli zamanlarda kaydedilmis olabilir; daha fazlasi
+# farkli haftalarin tablolarini karistirir (ör. yeni istatistik + eski oynama suresi)
+MAX_SAVE_SPREAD_H = 12
+SAVED_MTIMES = {}
 
 
 def index_saved_pages(html_dir: str) -> dict:
@@ -258,7 +313,7 @@ def index_saved_pages(html_dir: str) -> dict:
         if not fname.lower().endswith(SAVED_EXTENSIONS):
             continue
         path = os.path.join(html_dir, fname)
-        key = detect_saved_page(read_saved_page(path))
+        key = detect_saved_page(read_saved_page(path), register=True)
         if not key:
             print(f"   (tanınmadı, atlandı: {fname})")
             continue
@@ -268,7 +323,18 @@ def index_saved_pages(html_dir: str) -> dict:
     for (folder, name), path in sorted(found.items()):
         when = dt.datetime.fromtimestamp(found_mtime[(folder, name)]).strftime("%Y-%m-%d %H:%M")
         print(f"   {folder}/{name}: {os.path.basename(path)} ({when})")
+    SAVED_MTIMES.clear()
+    SAVED_MTIMES.update(found_mtime)
     return {k: read_saved_page(p) for k, p in found.items()}
+
+
+def stale_pages(folder: str) -> list:
+    """Ligin en yeni kaydindan MAX_SAVE_SPREAD_H saatten eski kaydedilmis sayfalari."""
+    times = {n: SAVED_MTIMES[(folder, n)] for n in PAGES if (folder, n) in SAVED_MTIMES}
+    if not times:
+        return []
+    newest = max(times.values())
+    return [n for n, t in times.items() if newest - t > MAX_SAVE_SPREAD_H * 3600]
 
 
 def update_league(get_html, folder: str, first: bool) -> str:
@@ -335,10 +401,22 @@ def main(argv=None) -> int:
               file=sys.stderr)
         return 1
 
-    leagues = args.league or list(LEAGUES)
     if args.html_dir:
-        saved = index_saved_pages(args.html_dir)
-        leagues = [f for f in leagues if any((f, n) in saved for n in PAGES)]
+        saved = index_saved_pages(args.html_dir)  # klasordeki yeni ligleri de LEAGUES'e ekler
+        leagues = [f for f in (args.league or list(LEAGUES)) if any((f, n) in saved for n in PAGES)]
+        for f in leagues:
+            missing = [n for n in PAGES if (f, n) not in saved]
+            if missing:
+                print(f"   UYARI: {f} icin eksik sayfa: {', '.join(missing)} (bu lig atlanacak)")
+        old = {f: stale_pages(f) for f in leagues}
+        for f, pages in old.items():
+            if pages:
+                print(f"   UYARI: {f} icin su sayfalar digerlerinden eski: {', '.join(pages)}. "
+                      "Farkli tarihli tablolar karisacagi icin bu lig atlanacak; o sayfalari yeniden kaydet.")
+        leagues = [f for f in leagues if not old[f]]
+        if not leagues:
+            print("Guncellenecek lig kalmadi.", file=sys.stderr)
+            return 1
         if not leagues:
             print("Klasorde taninan FBref sayfasi yok.", file=sys.stderr)
             return 1
@@ -355,6 +433,7 @@ def main(argv=None) -> int:
                 pass
         browser = _NoBrowser()
     else:
+        leagues = args.league or list(LEAGUES)
         browser = FBrefBrowser()
 
         def get_html(url, table_id, name, first):
@@ -377,6 +456,15 @@ def main(argv=None) -> int:
         browser.close()
 
     if done:
+        new = {f: LEAGUES[f] for f in done if f not in BUILTIN_LEAGUES}
+        if new:
+            save_registry({**load_registry(), **new})
+            from data_processor import DEFAULT_LEAGUE_STRENGTH, UNKNOWN_LEAGUE_STRENGTH
+            for f, (_, _, comp) in new.items():
+                lg = comp.split(" ", 1)[1]
+                k = DEFAULT_LEAGUE_STRENGTH.get(lg)
+                print(f"   Yeni lig: {lg} -> lig katsayisi "
+                      + (f"{k:.2f}" if k else f"{UNKNOWN_LEAGUE_STRENGTH:.2f} (varsayilan; data_processor.py'de ayarla)"))
         mark_updated(done)
         from scripts.snapshot import main as snapshot
         snapshot([])

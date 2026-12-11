@@ -1,29 +1,30 @@
 ,,,,,,,Playing Time,Playing Time,Playing Time,Playing Time,Performance,Performance,Performance,Performance,Performance,Performance,Performance,Performance,Performance,Performance,Penalty Kicks,Penalty Kicks,Penalty Kicks,Penalty Kicks,Penalty Kicks,,-additional
 Rk,Player,Nation,Pos,Squad,Age,Born,MP,Starts,Min,90s,GA,GA90,SoTA,Saves,Save%,W,D,L,CS,CS%,PKatt,PKA,PKsv,PKm,Save%,Matches,-9999
-1,Louis Bostyn,be BEL,GK,Zulte Waregem,33-044,1993,7,7,585,6.5,5,0.77,26,21,80.8,3,2,2,3,42.9,1,1,0,0,0.0,Matches,e66a1ad7
-2,Lucca Brughmans,be BEL,GK,Genk,18-153,2008,11,11,990,11.0,15,1.36,41,26,63.4,4,3,4,3,27.3,1,1,0,0,0.0,Matches,b2e93cc1
-3,Vic Chambaere,be BEL,GK,Union SG,23-311,2003,1,1,90,1.0,1,1.00,3,2,66.7,1,0,0,0,0.0,0,0,0,0,,Matches,93fcad19
-4,Colin Coosemans,be BEL,GK,Anderlecht,34-106,1992,11,11,990,11.0,12,1.09,48,36,75.0,6,2,3,4,36.4,0,0,0,0,,Matches,cd7dade5
-5,Gaëtan Coucke,be BEL,GK,Cercle Brugge,27-349,1998,11,11,990,11.0,22,2.00,52,30,57.7,2,3,6,1,9.1,4,2,1,1,33.3,Matches,c56ee8f7
-6,Ortwin De Wolf,be BEL,GK,Mechelen,29-208,1997,3,3,270,3.0,3,1.00,13,10,76.9,2,0,1,1,33.3,0,0,0,0,,Matches,6ce46a59
-7,Martin Delavallée,be BEL,GK,Charleroi,22-244,2004,1,1,90,1.0,0,0.00,0,0,,1,0,0,1,100.0,0,0,0,0,,Matches,6e9c13e6
-8,Dani van den Heuvel,nl NED,GK,OH Leuven,23-173,2003,10,10,900,10.0,16,1.60,45,29,64.4,3,2,5,2,20.0,5,3,2,0,40.0,Matches,8952e826
-9,Matthieu Epolo,cd COD,GK,Standard Liège,21-306,2005,10,10,842,9.4,14,1.50,38,24,63.2,4,2,4,3,30.0,2,2,0,0,0.0,Matches,6ee69cca
-10,Brent Gabriël,be BEL,GK,Zulte Waregem,27-294,1999,5,4,405,4.5,15,3.33,37,22,59.5,0,0,4,0,0.0,1,1,0,0,0.0,Matches,4413097c
-11,Patrik Gunnarsson,is ISL,GK,Kortrijk,26-002,2000,2,2,180,2.0,6,3.00,13,7,53.8,0,0,2,0,0.0,0,0,0,0,,Matches,4d39152d
-12,Marko Ilić,rs SRB,GK,Kortrijk,28-287,1998,9,9,810,9.0,17,1.89,51,34,66.7,1,1,7,1,11.1,1,1,0,0,0.0,Matches,2010815f
-13,Andreas Jungdal,dk DEN,GK,Westerlo,24-268,2002,11,11,990,11.0,30,2.73,65,34,53.8,4,2,5,2,18.2,2,2,0,0,0.0,Matches,66c6680a
-14,Hervé Koffi,bf BFA,GK,Union SG,30-032,1996,10,10,900,10.0,6,0.60,25,19,76.0,8,2,0,6,60.0,1,1,0,0,0.0,Matches,faf873a7
-15,Leo Kokubo,jp JPN,GK,Sint-Truiden,25-298,2001,11,11,990,11.0,22,2.00,56,34,60.7,3,2,6,1,9.1,2,2,0,0,0.0,Matches,ac83bce2
-16,Mohamed Koné,ci CIV,GK,Charleroi,24-255,2002,10,10,900,10.0,13,1.30,37,24,64.9,8,0,2,3,30.0,2,2,0,0,0.0,Matches,24f1fe8c
-17,Nacho Miras,es ESP,GK,Mechelen,29-121,1997,8,8,720,8.0,17,2.12,40,23,57.5,1,3,4,1,12.5,0,0,0,0,,Matches,b0ba77a5
-18,Taishi Nozawa,jp JPN,GK,Antwerp,23-327,2002,11,11,990,11.0,24,2.18,65,41,63.1,3,2,6,2,18.2,3,2,1,0,33.3,Matches,f7d2b7fe
-19,Marcos Peano,ar ARG,GK,La Louvière,28-033,1998,11,11,981,10.9,23,2.11,59,36,61.0,2,1,8,2,18.2,2,2,0,0,0.0,Matches,e40f365c
-20,Matthias Pieklak,be BEL,GK,Lommel,20-064,2006,11,11,990,11.0,13,1.18,51,38,74.5,4,4,3,4,36.4,0,0,0,0,,Matches,10f2ea83
-21,Lucas Pirard,be BEL,GK,Standard Liège,31-252,1995,2,1,145,1.6,2,1.24,10,8,80.0,0,1,0,0,0.0,1,1,0,0,0.0,Matches,85f61a89
-22,Théo Radelet,be BEL,GK,La Louvière,19-002,2007,1,0,7,0.1,1,12.86,1,0,0.0,0,0,0,0,,0,0,0,0,,Matches,e0637b60
-23,Davy Roef,be BEL,GK,Gent,32-284,1994,11,11,990,11.0,6,0.55,43,36,86.0,9,1,1,6,54.5,1,0,1,0,100.0,Matches,6fe2aba3
-24,Johannes Schenk,de GER,GK,Beveren,23-308,2003,11,11,931,10.3,23,2.22,56,31,58.9,3,1,7,3,27.3,4,4,0,0,0.0,Matches,5b74bf2b
-25,Yann Sommer,ch SUI,GK,Club Brugge,37-335,1988,11,11,990,11.0,9,0.82,34,25,73.5,9,1,1,5,45.5,1,1,0,0,0.0,Matches,420c18a1
-26,Josua Tshiolola,,GK,Beveren,21-339,2004,1,0,55,0.6,1,1.64,4,3,75.0,0,0,0,0,,0,0,0,0,,Matches,84184a91
-27,Kiany Vroman,be BEL,GK,OH Leuven,22-300,2004,1,1,90,1.0,1,1.00,3,2,66.7,0,1,0,0,0.0,0,0,0,0,,Matches,4b1a3b4b
+1,Tristen Alliet,be BEL,GK,Kortrijk,21-236,2005,2,2,180,2.0,3,1.50,12,9,75.0,0,1,1,0,0.0,0,0,0,0,,Matches,042c7489
+2,Louis Bostyn,be BEL,GK,Zulte Waregem,33-068,1993,7,7,585,6.5,5,0.77,26,21,80.8,3,2,2,3,42.9,1,1,0,0,0.0,Matches,e66a1ad7
+3,Lucca Brughmans,be BEL,GK,Genk,18-177,2008,13,13,1170,13.0,18,1.38,50,32,64.0,5,4,4,4,30.8,1,1,0,0,0.0,Matches,b2e93cc1
+4,Vic Chambaere,be BEL,GK,Union SG,23-335,2003,1,1,90,1.0,1,1.00,3,2,66.7,1,0,0,0,0.0,0,0,0,0,,Matches,93fcad19
+5,Colin Coosemans,be BEL,GK,Anderlecht,34-130,1992,13,13,1170,13.0,12,0.92,54,42,77.8,8,2,3,6,46.2,0,0,0,0,,Matches,cd7dade5
+6,Gaëtan Coucke,be BEL,GK,Cercle Brugge,28-008,1998,13,13,1170,13.0,23,1.77,61,38,62.3,4,3,6,2,15.4,4,2,1,1,33.3,Matches,c56ee8f7
+7,Ortwin De Wolf,be BEL,GK,Mechelen,29-232,1997,3,3,270,3.0,3,1.00,13,10,76.9,2,0,1,1,33.3,0,0,0,0,,Matches,6ce46a59
+8,Martin Delavallée,be BEL,GK,Charleroi,22-268,2004,1,1,90,1.0,0,0.00,0,0,,1,0,0,1,100.0,0,0,0,0,,Matches,6e9c13e6
+9,Dani van den Heuvel,nl NED,GK,OH Leuven,23-197,2003,12,12,1080,12.0,19,1.58,51,32,62.7,3,3,6,2,16.7,7,5,2,0,28.6,Matches,8952e826
+10,Matthieu Epolo,cd COD,GK,Standard Liège,21-330,2005,12,12,1022,11.4,16,1.41,49,33,67.3,6,2,4,3,25.0,3,3,0,0,0.0,Matches,6ee69cca
+11,Brent Gabriël,be BEL,GK,Zulte Waregem,27-318,1999,7,6,585,6.5,17,2.62,45,28,62.2,1,1,4,1,16.7,1,1,0,0,0.0,Matches,4413097c
+12,Patrik Gunnarsson,is ISL,GK,Kortrijk,26-026,2000,2,2,180,2.0,6,3.00,13,7,53.8,0,0,2,0,0.0,0,0,0,0,,Matches,4d39152d
+13,Marko Ilić,rs SRB,GK,Kortrijk,28-311,1998,9,9,810,9.0,17,1.89,51,34,66.7,1,1,7,1,11.1,1,1,0,0,0.0,Matches,2010815f
+14,Andreas Jungdal,dk DEN,GK,Westerlo,24-292,2002,13,13,1170,13.0,33,2.54,73,39,54.8,4,2,7,2,15.4,3,2,1,0,33.3,Matches,66c6680a
+15,Hervé Koffi,bf BFA,GK,Union SG,30-056,1996,12,12,1080,12.0,7,0.58,29,22,75.9,10,2,0,7,58.3,1,1,0,0,0.0,Matches,faf873a7
+16,Leo Kokubo,jp JPN,GK,Sint-Truiden,25-322,2001,13,13,1170,13.0,27,2.08,62,35,56.5,3,4,6,1,7.7,2,2,0,0,0.0,Matches,ac83bce2
+17,Mohamed Koné,ci CIV,GK,Charleroi,24-279,2002,12,12,1079,12.0,15,1.25,50,35,70.0,8,2,2,4,33.3,2,2,0,0,0.0,Matches,24f1fe8c
+18,Nacho Miras,es ESP,GK,Mechelen,29-145,1997,10,10,900,10.0,25,2.50,53,28,52.8,1,3,6,1,10.0,1,1,0,0,0.0,Matches,b0ba77a5
+19,Taishi Nozawa,jp JPN,GK,Antwerp,23-351,2002,13,13,1170,13.0,27,2.08,78,51,65.4,3,3,7,2,15.4,4,2,2,0,50.0,Matches,f7d2b7fe
+20,Marcos Peano,ar ARG,GK,La Louvière,28-057,1998,13,13,1161,12.9,26,2.02,68,42,61.8,3,1,9,3,23.1,2,2,0,0,0.0,Matches,e40f365c
+21,Matthias Pieklak,be BEL,GK,Lommel,20-088,2006,13,13,1170,13.0,16,1.23,60,44,73.3,4,4,5,4,30.8,0,0,0,0,,Matches,10f2ea83
+22,Lucas Pirard,be BEL,GK,Standard Liège,31-276,1995,2,1,145,1.6,2,1.24,10,8,80.0,0,1,0,0,0.0,1,1,0,0,0.0,Matches,85f61a89
+23,Théo Radelet,be BEL,GK,La Louvière,19-026,2007,1,0,7,0.1,1,12.86,1,0,0.0,0,0,0,0,,0,0,0,0,,Matches,e0637b60
+24,Davy Roef,be BEL,GK,Gent,32-308,1994,13,13,1170,13.0,10,0.77,55,44,81.8,9,1,3,6,46.2,1,0,1,0,100.0,Matches,6fe2aba3
+25,Johannes Schenk,de GER,GK,Beveren,23-332,2003,13,13,1111,12.3,23,1.86,66,41,65.2,4,2,7,5,38.5,4,4,0,0,0.0,Matches,5b74bf2b
+26,Yann Sommer,ch SUI,GK,Club Brugge,37-359,1988,13,13,1170,13.0,13,1.00,45,32,71.1,10,1,2,5,38.5,1,1,0,0,0.0,Matches,420c18a1
+27,Josua Tshiolola,,GK,Beveren,21-363,2004,1,0,55,0.6,1,1.64,4,3,75.0,0,0,0,0,,0,0,0,0,,Matches,84184a91
+28,Kiany Vroman,be BEL,GK,OH Leuven,22-324,2004,1,1,90,1.0,1,1.00,3,2,66.7,0,1,0,0,0.0,0,0,0,0,,Matches,4b1a3b4b

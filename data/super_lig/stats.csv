@@ -1,443 +1,446 @@
 ,,,,,,,Playing Time,Playing Time,Playing Time,Playing Time,Performance,Performance,Performance,Performance,Performance,Performance,Performance,Performance,Per 90 Minutes,Per 90 Minutes,Per 90 Minutes,Per 90 Minutes,Per 90 Minutes,,-additional
 Rk,Player,Nation,Pos,Squad,Age,Born,MP,Starts,Min,90s,Gls,Ast,G+A,G-PK,PK,PKatt,CrdY,CrdR,Gls,Ast,G+A,G-PK,G+A-PK,Matches,-9999
-1,Ahmed Abdullahi,ng NGA,FW,Eyüpspor,22-165,2004,10,9,681,7.6,2,0,2,2,0,0,1,1,0.26,0.00,0.26,0.26,0.26,Matches,8073edf4
-2,Myenty Abena,sr SUR,DF,Gaziantep,31-354,1994,12,12,1021,11.3,1,0,1,1,0,0,4,0,0.09,0.00,0.09,0.09,0.09,Matches,8c6239f2
-3,Miraç Acer,,DF,Amedspor,30-120,1996,4,0,18,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,41adbb60
-4,Emmanuel Agbadou,ci CIV,DF,Beşiktaş,29-167,1997,13,12,1086,12.1,0,1,1,0,0,0,1,0,0.00,0.08,0.08,0.00,0.08,Matches,75f1ed80
-5,Dan Agyei,gh GHA,"FW,MF",Kocaelispor,29-183,1997,13,10,791,8.8,3,0,3,2,1,1,2,0,0.34,0.00,0.34,0.23,0.23,Matches,5c374509
-6,Lawrence Agyekum,gh GHA,MF,Erzurum BB,23-008,2003,2,0,18,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,414d77f9
-7,Samet Akaydın,tr TUR,DF,Trabzonspor,32-263,1994,2,0,12,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7328bee5
-8,Ümit Akdag,ro ROU,DF,Alanyaspor,23-056,2003,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,d746900e
-9,Ümit Akdag,ro ROU,DF,Beşiktaş,23-056,2003,1,0,2,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d746900e
-10,Nathan Aké,nl NED,DF,Fenerbahçe,31-286,1995,8,8,720,8.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,eaeca114
-11,Sefa Akgün,tr TUR,MF,Erzurum BB,26-154,2000,9,1,189,2.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,212a551c
-12,Yunus Akgün,tr TUR,MF,Galatasaray,26-147,2000,13,12,987,11.0,3,0,3,3,0,0,1,0,0.27,0.00,0.27,0.27,0.27,Matches,1453e3cf
-13,Hamza Akman,tr TUR,MF,Eyüpspor,22-065,2004,10,2,314,3.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7d7b0a55
-14,Richard Akonnor,ae UAE,MF,Göztepe,22-298,2004,12,11,960,10.7,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,ed64556f
-15,Fatih Aksoy,tr TUR,"DF,MF",Alanyaspor,29-025,1997,6,6,507,5.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,c6e7789b
-16,Kerem Aktürkoğlu,tr TUR,"MF,FW",Fenerbahçe,28-041,1998,12,6,586,6.5,1,5,6,1,0,0,2,0,0.15,0.77,0.92,0.15,0.92,Matches,f28659fb
-17,Enes Albak,tr TUR,DF,Samsunspor,21-199,2005,1,0,22,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,dc242329
-18,Ömer Ali Şahiner,tr TUR,DF,Başakşehir,34-333,1992,9,6,563,6.3,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,2b59d76f
-19,Fidan Aliti,xk KVX,DF,Alanyaspor,33-059,1993,13,13,1170,13.0,0,0,0,0,0,0,4,0,0.00,0.00,0.00,0.00,0.00,Matches,5c46e908
-20,Sinan Alkaş,,FW,Kasımpaşa,20-024,2006,1,0,1,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,028cbd01
-21,Barış Alper Yılmaz,tr TUR,"MF,FW",Galatasaray,26-192,2000,12,10,903,10.0,3,1,4,3,0,0,3,0,0.30,0.10,0.40,0.30,0.40,Matches,414b2ce4
-22,Taha Altıkardeş,tr TUR,DF,Göztepe,23-101,2003,13,13,1170,13.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,3871f0ee
-23,Metehan Altunbaş,tr TUR,FW,Kocaelispor,23-328,2003,13,3,430,4.8,1,0,1,1,0,0,1,0,0.21,0.00,0.21,0.21,0.21,Matches,1a915382
-24,Michael Amir Murillo,pa PAN,DF,Beşiktaş,30-293,1996,12,11,963,10.7,1,2,3,1,0,0,3,0,0.09,0.19,0.28,0.09,0.28,Matches,349cae8f
-25,Charles André Raux,fr FRA,MF,Eyüpspor,25-016,2001,13,10,866,9.6,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,32b2bbde
-26,Yhoan Andzouana,cg CGO,DF,Konyaspor,29-353,1996,10,7,679,7.5,0,1,1,0,0,0,0,0,0.00,0.13,0.13,0.00,0.13,Matches,d91b8b16
-27,Seyfettin Anıl Yaşar,tr TUR,DF,Eyüpspor,24-153,2002,9,7,665,7.4,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,214eb160
-28,Faustino Anjorin,eng ENG,MF,Göztepe,25-008,2001,10,1,260,2.9,0,1,1,0,0,0,1,0,0.00,0.35,0.35,0.00,0.35,Matches,b105919e
-29,Taylan Antalyalı,tr TUR,MF,Rizespor,31-327,1995,13,11,947,10.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,4374d81c
-30,Alexis Antunes,ch SUI,MF,Göztepe,26-123,2000,11,8,662,7.4,1,2,3,1,0,0,3,0,0.14,0.27,0.41,0.14,0.41,Matches,c0eeaa39
-31,Zakaria Ariss,fr FRA,DF,Rizespor,22-167,2004,12,11,980,10.9,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,5572af2d
-32,Sinclair Armstrong,ie IRL,FW,Göztepe,23-162,2003,12,2,308,3.4,2,0,2,2,0,0,2,0,0.58,0.00,0.58,0.58,0.58,Matches,c2bf2522
-33,Adem Arous,tn TUN,DF,Kasımpaşa,22-137,2004,12,10,876,9.7,2,1,3,2,0,0,3,0,0.21,0.10,0.31,0.21,0.31,Matches,9fce7801
-34,Marco Asensio,es ESP,MF,Fenerbahçe,30-314,1996,3,3,184,2.0,2,0,2,2,0,0,0,0,0.98,0.00,0.98,0.98,0.98,Matches,45af8a54
-35,Erk Aslan,tr TUR,FW,Gençlerbirliği,18-024,2008,1,0,3,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d05ac791
-36,Kouadou Assoumou,fr FRA,MF,Samsunspor,24-045,2002,3,0,44,0.5,0,1,1,0,0,0,0,0,0.00,2.05,2.05,0.00,2.05,Matches,4de89eb7
-37,Chidozie Awaziem,ng NGA,DF,Konyaspor,29-334,1997,9,7,694,7.7,2,0,2,2,0,0,2,0,0.26,0.00,0.26,0.26,0.26,Matches,70d8e84c
-38,Nəriman Axundzadə,az AZE,MF,Erzurum BB,22-222,2004,4,0,68,0.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,b7bf9318
-39,Furkan Ayaz,,,Gençlerbirliği,17-061,2009,1,0,5,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,bfd94418
-40,Yiğit Aydar,tr TUR,DF,Gençlerbirliği,18-072,2008,5,4,382,4.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,1ef064bc
-41,Oğuz Aydın,tr TUR,MF,Fenerbahçe,26-035,2000,13,9,803,8.9,4,5,9,4,0,0,2,0,0.45,0.56,1.01,0.45,1.01,Matches,a7b98226
-42,Florian Ayé,fr FRA,FW,Kocaelispor,29-316,1997,10,6,572,6.4,1,1,2,1,0,0,0,0,0.16,0.16,0.31,0.16,0.31,Matches,718b8afd
-43,Kaan Ayhan,tr TUR,DF,Galatasaray,32-021,1994,2,1,92,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,2200181e
-44,Ousseynou Ba,sn SEN,DF,Başakşehir,31-020,1995,7,6,503,5.6,1,0,1,1,0,0,3,0,0.18,0.00,0.18,0.18,0.18,Matches,60c07b31
-45,Mame Baba Thiam,sn SEN,"FW,MF",Yeni Çorumspor,34-053,1992,5,0,136,1.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,ec304819
-46,Juninho Bacuna,cw CUW,MF,Gaziantep,29-116,1997,7,5,389,4.3,0,1,1,0,0,0,2,1,0.00,0.23,0.23,0.00,0.23,Matches,aaf1bf05
-47,Ali Badra Diabaté,ci CIV,DF,Samsunspor,19-361,2006,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,bbab35d7
-48,Brandon Baiye,be BEL,MF,Erzurum BB,25-339,2000,13,13,1158,12.9,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,7e3e825e
-49,Siaka Bakayoko,ci CIV,DF,Rizespor,21-189,2005,8,6,560,6.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a3b9a61a
-50,Makana Baku,de GER,"MF,FW",Kocaelispor,28-237,1998,13,8,688,7.6,1,0,1,1,0,0,1,0,0.13,0.00,0.13,0.13,0.13,Matches,d2b262fe
-51,Samuel Ballet,ch SUI,MF,Amedspor,25-264,2001,10,9,776,8.6,4,1,5,3,1,1,2,1,0.46,0.12,0.58,0.35,0.46,Matches,51a8246e
-52,Halil Balta,,FW,Eyüpspor,18-092,2008,2,0,35,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,38531eeb
-53,Metehan Baltacı,tr TUR,DF,Gençlerbirliği,24-028,2002,10,6,492,5.5,0,0,0,0,0,0,3,1,0.00,0.00,0.00,0.00,0.00,Matches,601a0704
-54,Rayyan Baniya,,DF,Konyaspor,27-286,1999,11,9,820,9.1,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,cfc4b498
-55,Yusuf Barasi,tr TUR,FW,Eyüpspor,23-245,2003,13,5,553,6.1,1,0,1,1,0,0,1,0,0.16,0.00,0.16,0.16,0.16,Matches,5c0466ba
-56,Abdülkerim Bardakcı,tr TUR,DF,Galatasaray,32-085,1994,11,10,845,9.4,2,0,2,2,0,0,1,1,0.21,0.00,0.21,0.21,0.21,Matches,5d9cff53
-57,Enis Bardhi,mk MKD,MF,Konyaspor,31-152,1995,11,1,266,3.0,0,0,0,0,0,0,1,1,0.00,0.00,0.00,0.00,0.00,Matches,cac2537b
-58,Emir Bars,tr TUR,MF,Konyaspor,21-234,2005,3,0,56,0.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,63057e9f
-59,David Bates,sct SCO,DF,Amedspor,30-057,1996,13,13,1140,12.7,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,90423c73
-60,Aleksei Batrakov,ru RUS,MF,Galatasaray,21-175,2005,11,8,688,7.6,2,3,5,2,0,0,0,0,0.26,0.39,0.65,0.26,0.65,Matches,970a4129
-61,Fuat Bavuk,,FW,Gaziantep,26-112,2000,2,1,54,0.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,67c26890
-62,Bilal Bayazit,nl NED,GK,Samsunspor,27-237,1999,5,5,450,5.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,f0a63d14
-63,Cengizhan Bayrak,,DF,Erzurum BB,27-016,1999,1,0,1,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,55aa2499
-64,Ogün Bayrak,,MF,Göztepe,28-052,1998,4,1,117,1.3,0,0,0,0,0,0,0,1,0.00,0.00,0.00,0.00,0.00,Matches,0626e591
-65,Emin Bayram,tr TUR,DF,Başakşehir,23-243,2003,12,12,972,10.8,1,0,1,1,0,0,0,0,0.09,0.00,0.09,0.09,0.09,Matches,e58328b6
-66,Ömer Bayram,tr TUR,"DF,FW",Kasımpaşa,35-127,1991,2,0,15,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7bcc0708
-67,Efkan Bekiroğlu,,MF,Göztepe,31-078,1995,10,2,244,2.7,3,0,3,2,1,1,1,0,1.11,0.00,1.11,0.74,0.74,Matches,6233f5f9
-68,Omar Ben Ali,tn TUN,FW,Alanyaspor,21-223,2005,10,1,233,2.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,02db3038
-69,Mortadha Ben Ouanes,tn TUN,MF,Kasımpaşa,32-152,1994,1,1,77,0.9,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,1798891a
-70,Adrian Benedyczak,pl POL,FW,Kasımpaşa,26-007,2000,13,13,1124,12.5,9,2,11,6,3,3,1,0,0.72,0.16,0.88,0.48,0.64,Matches,3f448184
-71,Emre Bilgin,tr TUR,GK,Eyüpspor,22-278,2004,6,5,495,5.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c93ca6cd
-72,Ege Bilim,,,Kocaelispor,20-231,2006,4,0,44,0.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a76c63e6
-73,Tayfur Bingöl,tr TUR,"MF,FW",Kocaelispor,33-324,1993,7,4,382,4.2,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,ad163246
-74,Malcom Bokélé,cm CMR,DF,Göztepe,26-292,2000,12,12,1080,12.0,0,0,0,0,0,1,2,0,0.00,0.00,0.00,0.00,0.00,Matches,51af19f7
-75,Toni Borevkovic,hr CRO,DF,Samsunspor,29-166,1997,3,3,225,2.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,d05eeced
-76,Gennaro Borrelli,it ITA,FW,Rizespor,26-266,2000,5,2,154,1.7,3,0,3,3,0,0,2,0,1.75,0.00,1.75,1.75,1.75,Matches,04c4edc1
-77,Andrei Borza,ro ROU,"DF,MF",Yeni Çorumspor,21-019,2005,12,12,948,10.5,1,2,3,1,0,0,2,0,0.09,0.19,0.28,0.09,0.28,Matches,dbde8f74
-78,Arif Boşluk,,DF,Konyaspor,23-178,2003,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d25d144f
-79,Benjamin Bouchouari,ma MAR,MF,Trabzonspor,25-018,2001,2,1,100,1.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,599f9013
-80,Bilal Boutobba,fr FRA,MF,Eyüpspor,28-094,1998,11,8,521,5.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e8a65bc8
-81,Emi̇rhan Boz,tr TUR,MF,Kasımpaşa,20-292,2006,6,1,120,1.3,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,6f45fbe8
-82,Can Bozdogan,de GER,MF,Rizespor,25-240,2001,3,0,54,0.6,0,1,1,0,0,0,0,0,0.00,1.67,1.67,0.00,1.67,Matches,b797f558
-83,Umut Bozok,tr TUR,"FW,MF",Başakşehir,30-073,1996,8,3,269,3.0,1,2,3,1,0,0,0,1,0.33,0.67,1.00,0.33,1.00,Matches,6e2c94ad
-84,Ivan Brnić,hr CRO,MF,Başakşehir,25-100,2001,11,7,657,7.3,0,5,5,0,0,0,0,0,0.00,0.68,0.68,0.00,0.68,Matches,4dbf6ef0
-85,Archie Brown,eng ENG,DF,Fenerbahçe,24-187,2002,9,8,699,7.8,0,1,1,0,0,0,1,1,0.00,0.13,0.13,0.00,0.13,Matches,028b8d59
-86,Tahsin Bülbül,,MF,Samsunspor,20-175,2006,2,0,11,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e339d97c
-87,Emrecan Bulut,,"MF,FW",Rizespor,24-309,2002,13,5,506,5.6,3,1,4,3,0,0,1,0,0.53,0.18,0.71,0.53,0.71,Matches,b219c992
-88,Onur Bulut,tr TUR,DF,Başakşehir,32-229,1994,3,1,148,1.6,1,2,3,1,0,0,0,0,0.61,1.22,1.82,0.61,1.82,Matches,32e96d52
-89,Taylan Bulut,de GER,DF,Beşiktaş,20-316,2006,5,2,207,2.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c42309e9
-90,Arda Çağan Çelik,,DF,Gençlerbirliği,21-247,2005,4,4,360,4.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,9b912eea
-91,Uğurcan Çakır,tr TUR,GK,Galatasaray,30-240,1996,12,12,1080,12.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f63a8347
-92,Lucas Calegari,br BRA,DF,Eyüpspor,24-277,2002,1,1,89,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a564fe91
-93,Kerim Calhanoglu,de GER,DF,Gaziantep,24-097,2002,11,7,693,7.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d1db4b83
-94,Drissa Camara,ci CIV,MF,Gaziantep,24-286,2002,12,8,770,8.6,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,543d9d2b
-95,İrfan Can Eğribayat,tr TUR,GK,Gençlerbirliği,28-154,1998,13,13,1170,13.0,0,1,1,0,0,0,2,0,0.00,0.08,0.08,0.00,0.08,Matches,b3c67ed0
-96,İrfan Can Kahveci,tr TUR,MF,Fenerbahçe,31-139,1995,12,9,746,8.3,5,4,9,5,0,0,2,0,0.60,0.48,1.09,0.60,1.09,Matches,d2800f47
-97,Miguel Cardoso,pt POR,"MF,FW",Erzurum BB,32-165,1994,12,8,648,7.2,3,0,3,3,0,0,3,0,0.42,0.00,0.42,0.42,0.42,Matches,f9c7bf18
-98,Iván Cédric,cm CMR,FW,Alanyaspor,24-344,2001,7,3,330,3.7,0,1,1,0,0,0,0,0,0.00,0.27,0.27,0.00,0.27,Matches,9896ccbc
-99,İzzet Çelik,tr TUR,MF,Alanyaspor,22-164,2004,2,0,34,0.4,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,a3255b25
-100,Murat Cem Akpınar,tr TUR,MF,Erzurum BB,27-311,1999,1,0,16,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,9254c532
-101,Václav Černý,cz CZE,MF,Beşiktaş,29-045,1997,12,9,674,7.5,3,1,4,3,0,0,1,0,0.40,0.13,0.53,0.40,0.53,Matches,bb1cf301
-102,Tarık Çetin,tr TUR,GK,Fenerbahçe,29-327,1997,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,452f6d51
-103,Ömer Ceyhan,,DF,Eyüpspor,19-101,2007,1,1,62,0.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,555bd008
-104,El Chadaille Bitshiabu,fr FRA,DF,Galatasaray,21-199,2005,1,0,22,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,2180c761
-105,Amine Cherni,tn TUN,MF,Göztepe,25-147,2001,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,88b540f7
-106,Muharrem Cinan,,DF,Kocaelispor,28-202,1998,8,1,191,2.1,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,9df3c525
-107,Amadou Cissé,gn GUI,DF,Amedspor,20-277,2006,7,2,291,3.2,0,0,0,0,0,0,2,1,0.00,0.00,0.00,0.00,0.00,Matches,c2574fe6
-108,Ebrima Colley,gm GAM,MF,Konyaspor,26-303,2000,10,5,339,3.8,1,0,1,1,0,0,0,0,0.27,0.00,0.27,0.27,0.27,Matches,bf356094
-109,David Costa,,"MF,DF",Eyüpspor,22-323,2004,12,10,837,9.3,0,1,1,0,0,0,3,1,0.00,0.11,0.11,0.00,0.11,Matches,d116d03e
-110,Tanguy Coulibaly,fr FRA,"MF,FW",Samsunspor,25-286,2001,8,7,589,6.5,4,2,6,4,0,0,0,0,0.61,0.31,0.92,0.61,0.92,Matches,05ba9d7c
-111,Mehmet Dadakdeniz,tr TUR,GK,Gaziantep,27-118,1999,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,0964e30c
-112,Ahmet Dağbaşı,,DF,Kasımpaşa,21-244,2005,4,1,79,0.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,19841582
-113,Lumbardh Dellova,xk KVX,DF,Amedspor,27-334,1999,9,9,775,8.6,0,1,1,0,0,0,4,0,0.00,0.12,0.12,0.00,0.12,Matches,7e14b8a0
-114,Mete-Kaan Demir,tr TUR,"DF,MF",Eyüpspor,28-202,1998,8,4,417,4.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,587b600e
-115,Yiğit Demir,,DF,Eyüpspor,23-284,2003,2,2,163,1.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b1cfacd7
-116,Adil Demirbağ,tr TUR,DF,Konyaspor,28-356,1997,7,7,562,6.2,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,e43a256f
-117,Kerem Demirbay,de GER,MF,Kasımpaşa,33-151,1993,12,12,997,11.1,0,2,2,0,0,0,3,0,0.00,0.18,0.18,0.00,0.18,Matches,54b4dc4e
-118,Kahraman Demirtapa,tr TUR,DF,Amedspor,32-275,1994,1,0,6,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b659f6f3
-119,Halil Dervişoğlu,tr TUR,FW,Gaziantep,26-358,1999,10,6,475,5.3,1,0,1,1,0,0,1,0,0.19,0.00,0.19,0.19,0.19,Matches,9d8cf204
-120,Enis Destan,tr TUR,"FW,MF",Konyaspor,24-169,2002,7,3,266,3.0,1,0,1,1,0,0,1,0,0.34,0.00,0.34,0.34,0.34,Matches,4fe1f01d
-121,Sabahattin Destici,,MF,Gaziantep,26-179,2000,7,0,104,1.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a7f57902
-122,Fousseni Diabaté,ml MLI,MF,Kasımpaşa,31-044,1995,3,2,180,2.0,1,0,1,1,0,0,0,0,0.50,0.00,0.50,0.50,0.50,Matches,d07e3b41
-123,Ibrahim Diabaté,ci CIV,FW,Erzurum BB,27-014,1999,11,3,429,4.8,2,0,2,2,0,0,0,0,0.42,0.00,0.42,0.42,0.42,Matches,41463424
-124,Ousmane Dıabate,gn GUI,MF,Gençlerbirliği,19-068,2007,11,10,857,9.5,1,1,2,1,0,0,5,0,0.11,0.11,0.21,0.11,0.21,Matches,647ceda5
-125,Mbaye Diagne,sn SEN,FW,Amedspor,35-034,1991,9,4,299,3.3,2,0,2,2,0,1,2,1,0.60,0.00,0.60,0.60,0.60,Matches,dda3969e
-126,Moussa Diakité,ml MLI,MF,Rizespor,23-027,2003,9,2,231,2.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,d925b04e
-127,Thiémoko Diarra,ml MLI,FW,Kasımpaşa,23-226,2003,8,0,156,1.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,46be4a90
-128,Anfernee Dijksteel,sr SUR,DF,Kocaelispor,30-035,1996,12,12,1080,12.0,0,1,1,0,0,0,1,0,0.00,0.08,0.08,0.00,0.08,Matches,1ecc03bc
-129,Deniz Dilmen,tr TUR,GK,Başakşehir,21-179,2005,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,f4a8c4ea
-130,Mohamed Diomandé,ci CIV,MF,Yeni Çorumspor,25-032,2001,13,12,944,10.5,1,2,3,1,0,0,4,0,0.10,0.19,0.29,0.10,0.29,Matches,663629ae
-131,Novatus Dismas,tz TAN,MF,Göztepe,24-090,2002,11,11,853,9.5,2,0,2,2,0,1,1,0,0.21,0.00,0.21,0.21,0.21,Matches,c632fa35
-132,Tiago Djaló,pt POR,DF,Beşiktaş,26-236,2000,7,5,434,4.8,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,b2336681
-133,Franculino Djú,gw GNB,FW,Trabzonspor,22-156,2004,6,4,374,4.2,4,2,6,4,0,0,0,0,0.96,0.48,1.44,0.96,1.44,Matches,5bd13551
-134,Iustin Doicaru,ro ROU,MF,Rizespor,19-297,2007,8,1,183,2.0,1,1,2,1,0,0,0,0,0.49,0.49,0.98,0.49,0.98,Matches,3ed86330
-135,Jean-Luc Dompé,fr FRA,MF,Konyaspor,31-111,1995,9,5,486,5.4,1,1,2,1,0,0,0,0,0.19,0.19,0.37,0.19,0.37,Matches,9ffdf29a
-136,Nene Dorgeles,ml MLI,"FW,MF",Fenerbahçe,23-343,2002,8,0,127,1.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e2f16dcc
-137,Igor Drapinski,pl POL,DF,Samsunspor,22-184,2004,6,5,444,4.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,9c5827ab
-138,Abdurrahim Dursun,tr TUR,"DF,MF",Gençlerbirliği,28-000,1998,7,6,507,5.6,0,1,1,0,0,0,1,0,0.00,0.18,0.18,0.00,0.18,Matches,36d836c9
-139,Serdar Dursun,tr TUR,FW,Gaziantep,35-043,1991,10,0,323,3.6,2,0,2,2,0,0,2,0,0.56,0.00,0.56,0.56,0.56,Matches,a80d2da5
-140,Festy Ebosele,ie IRL,DF,Erzurum BB,24-121,2002,8,1,182,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,dbfa4f16
-141,Yiğit Efe Demir,tr TUR,DF,Fenerbahçe,22-121,2004,1,0,7,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7a04d899
-142,Meschak Elia,cd COD,FW,Alanyaspor,29-117,1997,9,1,350,3.9,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,5d51b074
-143,Eren Elmalı,tr TUR,"DF,MF",Galatasaray,26-147,2000,13,6,582,6.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,8eeb8ba4
-144,Bartuğ Elmaz,tr TUR,MF,Fenerbahçe,23-285,2003,3,0,15,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,64748421
-145,Yunus Emre Çift,,DF,Samsunspor,23-091,2003,6,3,325,3.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,a59c7d0d
-146,Muhammet Ensar Çavuşoğlu,,DF,Gençlerbirliği,24-334,2002,2,0,62,0.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,98c1458f
-147,Strahinja Eraković,rs SRB,DF,Samsunspor,25-313,2001,9,7,654,7.3,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,ea770abf
-148,Göktuğ Erdem,,FW,Gençlerbirliği,23-093,2003,1,0,11,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,3a7cc5cd
-149,Umut Erdem,tr TUR,DF,Rizespor,22-299,2004,2,0,25,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,147ca5c3
-150,Musa Eren Karakaş,,FW,Eyüpspor,22-137,2004,1,0,6,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,20f9cbe8
-151,Erhan Erentürk,tr TUR,GK,Yeni Çorumspor,31-185,1995,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,37871662
-152,Onur Ergün,tr TUR,MF,Başakşehir,34-016,1992,7,0,156,1.7,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,e887928a
-153,Deniz Ertaş,tr TUR,GK,Konyaspor,21-256,2005,5,3,344,3.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,a038e138
-154,Mustafa Eskihellaç,tr TUR,DF,Trabzonspor,29-210,1997,12,9,764,8.5,0,2,2,0,0,0,1,0,0.00,0.24,0.24,0.00,0.24,Matches,a9dddaed
-155,Oghenekaro Etebo,ng NGA,"FW,MF",Gençlerbirliği,31-022,1995,1,0,16,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b579e83d
-156,Fabinho,br BRA,MF,Trabzonspor,33-039,1993,11,11,901,10.0,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,7f3b388c
-157,Ilhan Fakili,tr TUR,MF,Beşiktaş,20-315,2006,11,2,379,4.2,1,1,2,1,0,0,2,0,0.24,0.24,0.47,0.24,0.47,Matches,eabef312
-158,Kenan Fakılı,fr FRA,MF,Yeni Çorumspor,24-089,2002,1,0,13,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,61d5141e
-159,Andri Fannar Baldursson,is ISL,MF,Kasımpaşa,24-325,2002,9,7,616,6.8,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,61f2f56a
-160,Abbosbek Fayzullayev,uz UZB,MF,Başakşehir,23-059,2003,8,5,338,3.8,1,1,2,1,0,0,1,0,0.27,0.27,0.53,0.27,0.53,Matches,ef1d36a1
-161,Marcos Felipe,br BRA,GK,Yeni Çorumspor,30-232,1996,12,12,1080,12.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,453bdfb9
-162,Paolo Fernandes,es ESP,"FW,MF",Alanyaspor,28-114,1998,6,3,231,2.6,1,0,1,1,0,0,0,0,0.39,0.00,0.39,0.39,0.39,Matches,8559fbe6
-163,Fernando,br BRA,MF,Erzurum BB,33-327,1993,2,1,84,0.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,ccd88b8e
-164,Mustafa Fettahoğlu,,MF,Erzurum BB,25-333,2001,11,4,387,4.3,0,1,1,0,0,0,0,0,0.00,0.23,0.23,0.00,0.23,Matches,5485f1a6
-165,Yahia Fofana,ci CIV,GK,Rizespor,26-102,2000,9,9,810,9.0,0,1,1,0,0,0,0,0,0.00,0.11,0.11,0.00,0.11,Matches,9d420dad
-166,Fredy,ao ANG,MF,Yeni Çorumspor,36-249,1990,7,5,424,4.7,0,2,2,0,0,0,0,0,0.00,0.42,0.42,0.00,0.42,Matches,91d6f393
-167,Karamba Gassama,gm GAM,MF,Gaziantep,21-333,2005,6,0,156,1.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,9f1f72b9
-168,Amar Gerxhaliu,xk KVX,DF,Erzurum BB,24-219,2002,13,13,1170,13.0,1,0,1,1,0,0,1,0,0.08,0.00,0.08,0.08,0.08,Matches,4a9fd879
-169,Baran Gezek,tr TUR,MF,Alanyaspor,21-097,2005,13,10,878,9.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,cfa935e1
-170,Andreas Gianniotis,gr GRE,GK,Kasımpaşa,33-354,1992,13,13,1170,13.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,8ae07c1c
-171,Victor Gidado,ng NGA,"MF,FW",Gaziantep,22-140,2004,12,9,765,8.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,47380a5f
-172,Guram Giorbelidze,ge GEO,DF,Erzurum BB,30-279,1996,11,11,974,10.8,1,2,3,1,0,0,2,0,0.09,0.18,0.28,0.09,0.28,Matches,57a0ea13
-173,Simone Giordano,it ITA,"DF,MF",Eyüpspor,24-345,2001,9,7,650,7.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,87ae6474
-174,Allan Godói,br BRA,DF,Göztepe,33-241,1993,4,3,222,2.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,f1568759
-175,Diogo Gonçalves,pt POR,MF,Konyaspor,29-298,1997,11,9,662,7.4,0,1,1,0,0,0,0,0,0.00,0.14,0.14,0.00,0.14,Matches,f4b52308
-176,Rafael Gonçalves,pt POR,MF,Gençlerbirliği,21-286,2005,10,5,538,6.0,1,0,1,1,0,0,0,0,0.17,0.00,0.17,0.17,0.17,Matches,3d08559e
-177,Zafer Görgen,,GK,Rizespor,26-163,2000,4,4,360,4.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,87cf60fa
-178,Dimitris Goutas,gr GRE,DF,Gençlerbirliği,32-241,1994,9,9,749,8.3,0,1,1,0,0,0,1,0,0.00,0.12,0.12,0.00,0.12,Matches,56f5e78f
-179,Tiago Gouveia,pt POR,MF,Gençlerbirliği,25-166,2001,12,11,906,10.1,2,1,3,2,0,0,1,0,0.20,0.10,0.30,0.20,0.30,Matches,68cf59f0
-180,Mason Greenwood,eng ENG,MF,Fenerbahçe,25-061,2001,12,11,891,9.9,8,4,12,7,1,3,2,0,0.81,0.40,1.21,0.71,1.11,Matches,58eee997
-181,Gabriele Guarino,it ITA,DF,Samsunspor,22-231,2004,9,8,670,7.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e49193cf
-182,Mattéo Guendouzi,fr FRA,MF,Fenerbahçe,27-231,1999,13,12,1039,11.5,2,1,3,2,0,0,2,0,0.17,0.09,0.26,0.17,0.26,Matches,5ea8ef20
-183,Luka Gugeshashvili,ge GEO,GK,Göztepe,27-216,1999,4,4,315,3.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f05b0000
-184,Deniz Gül,tr TUR,FW,Galatasaray,22-152,2004,9,4,413,4.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,f0fb443e
-185,Gökhan Gül,de GER,MF,Amedspor,28-137,1998,10,3,308,3.4,1,0,1,1,0,0,0,0,0.29,0.00,0.29,0.29,0.29,Matches,9112b074
-186,Tobias Gulliksen,no NOR,"FW,MF",Kocaelispor,23-145,2003,8,0,140,1.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,7f24d8d9
-187,İlkay Gündoğan,de GER,MF,Galatasaray,36-038,1990,4,0,78,0.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,819b3158
-188,Umut Güneş,tr TUR,MF,Başakşehir,26-260,2000,8,6,542,6.0,1,0,1,1,0,0,3,0,0.17,0.00,0.17,0.17,0.17,Matches,b40fec30
-189,Bahadır Güngördü,,GK,Konyaspor,28-358,1997,10,10,826,9.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,485d9a8a
-190,Hamza Güreler,tr TUR,DF,Başakşehir,20-235,2006,4,0,99,1.1,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,089c2240
-191,Serdar Gürler,tr TUR,MF,Yeni Çorumspor,35-078,1991,3,3,170,1.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,8d2ad5c0
-192,Emircan Gürlük,tr TUR,MF,Yeni Çorumspor,23-047,2003,5,1,159,1.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,dc3e330b
-193,Göktan Gürpüz,de GER,MF,Yeni Çorumspor,23-313,2003,6,1,135,1.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,199f7008
-194,Ali Habeşoğlu,tr TUR,FW,Trabzonspor,22-125,2004,1,0,2,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a5a1ae98
-195,Florent Hadergjonaj,xk KVX,"MF,DF",Alanyaspor,32-123,1994,13,13,1170,13.0,1,2,3,0,1,1,2,0,0.08,0.15,0.23,0.00,0.15,Matches,9aa186b2
-196,Ianis Hagi,ro ROU,"MF,FW",Alanyaspor,28-040,1998,10,4,423,4.7,1,1,2,1,0,0,1,0,0.21,0.21,0.43,0.21,0.43,Matches,0127419a
-197,Massadio Haïdara,ml MLI,DF,Kocaelispor,33-364,1992,6,6,473,5.3,1,0,1,1,0,0,1,0,0.19,0.00,0.19,0.19,0.19,Matches,5167c97e
-198,Haris Hajradinović,ba BIH,MF,Kasımpaşa,32-286,1994,9,5,512,5.7,1,4,5,1,0,0,1,0,0.18,0.70,0.88,0.18,0.88,Matches,4e07366b
-199,Sontje Hansen,cw CUW,MF,Gaziantep,24-197,2002,7,1,126,1.4,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,70bad10b
-200,Arda Hilmi Şengül,,DF,Yeni Çorumspor,27-355,1998,6,0,143,1.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,b55805c5
-201,Oh Hyeon-gyu,kr KOR,FW,Beşiktaş,25-233,2001,10,2,282,3.1,1,1,2,1,0,0,0,0,0.32,0.32,0.64,0.32,0.64,Matches,d25422fb
-202,Melih Ibrahimoglu,tr TUR,MF,Konyaspor,26-137,2000,13,13,1119,12.4,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,6fa87bf4
-203,Ahmed Ildiz,tr TUR,MF,Yeni Çorumspor,30-002,1996,5,0,97,1.1,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,0601e541
-204,Matei Ilie,ro ROU,DF,Kasımpaşa,23-355,2002,13,13,1169,13.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,6ccfb640
-205,Tim Jabol-Folcarelli,fr FRA,MF,Trabzonspor,26-360,1999,4,0,125,1.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,1f62900e
-206,Ismail Jakobs,sn SEN,DF,Galatasaray,27-106,1999,11,9,749,8.3,0,1,1,0,0,0,1,0,0.00,0.12,0.12,0.00,0.12,Matches,a0415710
-207,Janderson,br BRA,FW,Göztepe,27-209,1999,13,7,621,6.9,0,2,2,0,0,0,0,0,0.00,0.29,0.29,0.00,0.29,Matches,8b89c34e
-208,Saikuba Jarju,gm GAM,"FW,MF",Samsunspor,18-357,2007,9,6,468,5.2,0,2,2,0,0,0,0,0,0.00,0.38,0.38,0.00,0.38,Matches,280358eb
-209,Jakob Jessen,dk DEN,DF,Kasımpaşa,22-271,2004,8,4,394,4.4,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,a3a8d58b
-210,Marko Jevtović,rs SRB,MF,Konyaspor,33-130,1993,12,8,778,8.6,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,b12c68bf
-211,Zak Jules,sct SCO,DF,Eyüpspor,29-152,1997,13,13,1170,13.0,1,1,2,1,0,0,2,0,0.08,0.08,0.15,0.08,0.15,Matches,0a143120
-212,Uğur Kaan Yıldız,tr TUR,"DF,MF",Kocaelispor,24-117,2002,13,10,887,9.9,0,1,1,0,0,0,1,0,0.00,0.10,0.10,0.00,0.10,Matches,07a25142
-213,Melih Kabasakal,tr TUR,MF,Trabzonspor,30-286,1996,11,6,517,5.7,1,0,1,1,0,0,1,1,0.17,0.00,0.17,0.17,0.17,Matches,853101c2
-214,N'Golo Kanté,fr FRA,MF,Fenerbahçe,35-247,1991,13,10,880,9.8,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,b9fbae28
-215,Ayberk Karapo,tr TUR,DF,Kasımpaşa,22-133,2004,12,9,799,8.9,0,0,0,0,0,0,4,0,0.00,0.00,0.00,0.00,0.00,Matches,472e5294
-216,Kazımcan Karataş,tr TUR,DF,Galatasaray,23-319,2003,4,0,42,0.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,812e5ded
-217,Michał Karbownik,pl POL,DF,Başakşehir,25-263,2001,11,8,757,8.4,0,1,1,0,0,0,1,0,0.00,0.12,0.12,0.00,0.12,Matches,1b280c66
-218,Markus Karlsbakk,no NOR,MF,Yeni Çorumspor,26-208,2000,8,3,276,3.1,1,0,1,1,0,0,0,0,0.33,0.00,0.33,0.33,0.33,Matches,c69c78ac
-219,Fatih Kaya,,FW,Samsunspor,27-018,1999,5,2,180,2.0,1,1,2,1,0,0,0,0,0.50,0.50,1.00,0.50,1.00,Matches,3e56a918
-220,İbrahim Kaya,,"FW,MF",Alanyaspor,25-267,2001,12,9,642,7.1,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,1641a8c0
-221,Yalçın Kayan,tr TUR,MF,Samsunspor,27-305,1999,10,6,552,6.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c9cc1e5b
-222,Jakub Kałuziński,pl POL,MF,Başakşehir,24-031,2002,12,9,730,8.1,0,3,3,0,0,0,2,0,0.00,0.37,0.37,0.00,0.37,Matches,28683ce2
-223,Thalisson Kelven,br BRA,DF,Gençlerbirliği,28-208,1998,8,8,650,7.2,1,0,1,1,0,0,2,0,0.14,0.00,0.14,0.14,0.14,Matches,18e87471
-224,Ensar Kemaloğlu,,MF,Gençlerbirliği,28-057,1998,2,1,76,0.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c99901cf
-225,Olivier Kemen,cm CMR,MF,Başakşehir,30-134,1996,13,13,1091,12.1,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,22f1de6c
-226,Gyrano Kerk,sr SUR,"MF,FW",Erzurum BB,30-364,1995,9,3,305,3.4,0,2,2,0,0,0,2,0,0.00,0.59,0.59,0.00,0.59,Matches,eb907bfc
-227,Enes Keskin,,MF,Alanyaspor,25-180,2001,8,0,150,1.7,0,1,1,0,0,0,1,0,0.00,0.60,0.60,0.00,0.60,Matches,7ac041cb
-228,Mohamed Khalil,,MF,Amedspor,26-023,2000,8,4,275,3.1,0,1,1,0,0,0,1,0,0.00,0.33,0.33,0.00,0.33,Matches,f51397fe
-229,Saba Kharebashvili,ge GEO,DF,Başakşehir,18-089,2008,8,7,585,6.5,0,2,2,0,0,0,2,0,0.00,0.31,0.31,0.00,0.31,Matches,ad3719a2
-230,Semih Kılıçsoy,tr TUR,FW,Beşiktaş,21-108,2005,2,1,67,0.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,3064f033
-231,Emre Kılınç,tr TUR,"MF,FW",Samsunspor,32-100,1994,10,8,716,8.0,1,1,2,1,0,0,1,0,0.13,0.13,0.25,0.13,0.25,Matches,bab440b1
-232,Yakup Kırtay,,DF,Erzurum BB,23-138,2003,8,3,393,4.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,8f25ba5b
-233,Arda Kızıldağ,tr TUR,DF,Gaziantep,28-047,1998,8,6,565,6.3,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,035379ae
-234,Berk Kizildemir,tr TUR,MF,Amedspor,19-355,2006,1,0,10,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,3882d4f2
-235,Okan Kocuk,tr TUR,GK,Samsunspor,31-127,1995,8,8,720,8.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7e9fd9b9
-236,Sekou Koita,ml MLI,FW,Gençlerbirliği,27-003,1999,11,5,412,4.6,1,1,2,1,0,0,0,0,0.22,0.22,0.44,0.22,0.44,Matches,6747869d
-237,Orkun Kökçü,tr TUR,MF,Beşiktaş,25-337,2000,9,9,741,8.2,2,3,5,1,1,1,5,0,0.24,0.36,0.61,0.12,0.49,Matches,9bf914b4
-238,Kacper Kozłowski,pl POL,MF,Gaziantep,23-046,2003,13,13,1041,11.6,2,1,3,2,0,0,3,0,0.17,0.09,0.26,0.17,0.26,Matches,3ece036c
-239,Blaž Kramer,si SVN,FW,Konyaspor,30-183,1996,2,0,41,0.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,32523fce
-240,Ermal Krasniqi,xk KVX,"DF,MF",Amedspor,28-085,1998,12,12,969,10.8,1,2,3,1,0,0,3,0,0.09,0.19,0.28,0.09,0.28,Matches,3f33834e
-241,Enver Kulasin,ba BIH,FW,Gaziantep,23-081,2003,1,0,26,0.3,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,54ec086f
-242,Arda Kurtulan,al ALB,MF,Göztepe,24-012,2002,13,13,1160,12.9,1,0,1,1,0,0,4,0,0.08,0.00,0.08,0.08,0.08,Matches,633acacc
-243,Berhan Kutlay Şatlı,,DF,Eyüpspor,20-321,2006,2,0,45,0.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,24a4754d
-244,Berkan Kutlu,tr TUR,MF,Kocaelispor,28-310,1998,13,13,1093,12.1,6,1,7,4,2,2,1,0,0.49,0.08,0.58,0.33,0.41,Matches,794364d7
-245,Ahmed Kutucu,tr TUR,MF,Rizespor,26-275,2000,11,8,751,8.3,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,beda9675
-246,Moussa Kyabou,ml MLI,MF,Gençlerbirliği,28-227,1998,1,0,25,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,9f115e20
-247,Alexandros Kyziridis,gr GRE,"MF,FW",Yeni Çorumspor,26-076,2000,11,11,907,10.1,4,4,8,4,0,0,1,1,0.40,0.40,0.79,0.40,0.79,Matches,f02723b0
-248,Qazim Laçi,al ALB,MF,Rizespor,30-316,1996,13,13,1042,11.6,4,1,5,3,1,1,1,0,0.35,0.09,0.43,0.26,0.35,Matches,eb0db257
-249,Alban Lafont,ci CIV,GK,Amedspor,27-312,1999,13,13,1170,13.0,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,4e7db402
-250,Mohamed Lamine Bayo,gn GUI,FW,Samsunspor,28-180,1998,9,8,714,7.9,2,1,3,2,0,0,0,0,0.25,0.13,0.38,0.25,0.38,Matches,01870104
-251,Rafael Leão,pt POR,MF,Galatasaray,27-174,1999,8,5,446,5.0,2,0,2,1,1,1,3,0,0.40,0.00,0.40,0.20,0.20,Matches,20730eae
-252,Mario Lemina,ga GAB,"MF,DF",Galatasaray,33-091,1993,10,7,629,7.0,1,0,1,1,0,0,1,0,0.14,0.00,0.14,0.14,0.14,Matches,2b471f99
-253,Nuno Lima,pt POR,DF,Alanyaspor,25-260,2001,13,13,1169,13.0,1,0,1,1,0,0,3,0,0.08,0.00,0.08,0.08,0.08,Matches,a70b0a9f
-254,Sidny Lopes Cabral,cv CPV,DF,Trabzonspor,24-074,2002,13,6,682,7.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,20700569
-255,Romelu Lukaku,be BEL,FW,Fenerbahçe,33-202,1993,12,6,548,6.1,1,3,4,1,0,0,2,0,0.16,0.49,0.66,0.16,0.66,Matches,5eae500a
-256,Rayan Lutin,km COM,MF,Amedspor,23-319,2003,9,4,366,4.1,0,2,2,0,0,0,1,0,0.00,0.49,0.49,0.00,0.49,Matches,bec3e63d
-257,Maestro,ao ANG,MF,Alanyaspor,23-119,2003,7,5,493,5.5,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,a990d452
-258,Matej Maglica,hr CRO,DF,Kocaelispor,28-067,1998,8,5,486,5.4,2,0,2,2,0,0,1,0,0.37,0.00,0.37,0.37,0.37,Matches,36cf2caf
-259,Ermin Mahmić,ba BIH,"FW,MF",Yeni Çorumspor,21-262,2005,11,3,390,4.3,3,1,4,3,0,0,1,0,0.69,0.23,0.92,0.69,0.92,Matches,86e34165
-260,Antoine Makoumbou,cg CGO,MF,Samsunspor,28-136,1998,1,1,69,0.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f37f3522
-261,Gaius Makouta,cg CGO,MF,Alanyaspor,29-129,1997,12,12,907,10.1,2,0,2,2,0,0,1,0,0.20,0.00,0.20,0.20,0.20,Matches,0909f91d
-262,Ruslan Malinovskyi,ua UKR,MF,Trabzonspor,33-211,1993,2,2,163,1.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,48d5bd33
-263,Andre Martins,br BRA,"FW,MF",Göztepe,24-349,2001,13,9,715,7.9,4,1,5,3,1,1,2,0,0.50,0.13,0.63,0.38,0.50,Matches,56224aa6
-264,Prince Martor Jr.,lr LBR,FW,Gençlerbirliği,19-145,2007,5,0,34,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d81a3d55
-265,Chandrel Massanga,cg CGO,MF,Eyüpspor,27-106,1999,11,11,969,10.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,bf964c0c
-266,Arthur Masuaku,cd COD,DF,Konyaspor,33-024,1993,12,10,922,10.2,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,57df7a11
-267,Alex Matos,eng ENG,MF,Göztepe,22-059,2004,9,4,336,3.7,1,0,1,1,0,0,4,0,0.27,0.00,0.27,0.27,0.27,Matches,ed383e43
-268,Alexandru Maxim,ro ROU,MF,Gaziantep,36-146,1990,13,10,855,9.5,0,2,2,0,0,0,0,0,0.00,0.21,0.21,0.00,0.21,Matches,61fc9685
-269,Dire Mebude,sct SCO,MF,Rizespor,22-187,2004,10,9,615,6.8,0,3,3,0,0,0,2,0,0.00,0.44,0.44,0.00,0.44,Matches,112bd859
-270,Ulrich Meleke,ci CIV,"MF,DF",Gaziantep,27-191,1999,9,8,705,7.8,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,0a583ff5
-271,Elson Mendes,,MF,Kasımpaşa,21-074,2005,12,10,900,10.0,1,1,2,1,0,0,4,0,0.10,0.10,0.20,0.10,0.20,Matches,b7af71c6
-272,Joe Mendes,se SWE,"DF,MF",Samsunspor,23-335,2002,13,13,1149,12.8,1,2,3,1,0,0,2,0,0.08,0.16,0.23,0.08,0.23,Matches,f882b0a1
-273,Pedro Mendes,pt POR,FW,Gençlerbirliği,27-122,1999,10,9,749,8.3,2,0,2,2,0,0,1,0,0.24,0.00,0.24,0.24,0.24,Matches,85c25f57
-274,Umut Meraş,tr TUR,DF,Amedspor,30-346,1995,13,11,1035,11.5,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,c8112d1e
-275,Levent Mercan,de GER,DF,Fenerbahçe,25-356,2000,10,7,615,6.8,0,3,3,0,0,0,1,0,0.00,0.44,0.44,0.00,0.44,Matches,33340bd6
-276,Konrad Michalak,pl POL,"MF,DF",Eyüpspor,29-073,1997,12,8,679,7.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,d2047a08
-277,Valentin Mihaila,ro ROU,MF,Rizespor,26-302,2000,6,2,213,2.4,0,0,0,0,0,0,1,1,0.00,0.00,0.00,0.00,0.00,Matches,81a4c239
-278,Metehan Mimaroğlu,,MF,Trabzonspor,32-147,1994,5,1,125,1.4,0,1,1,0,0,0,0,0,0.00,0.72,0.72,0.00,0.72,Matches,d515ee3e
-279,Fabio Miretti,it ITA,MF,Beşiktaş,23-120,2003,5,2,250,2.8,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,34693494
-280,Attila Mocsi,hu HUN,DF,Rizespor,26-186,2000,10,10,892,9.9,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,c9019400
-281,Mostafa Mohamed,eg EGY,FW,Konyaspor,29-003,1997,10,1,228,2.5,1,0,1,0,1,1,1,0,0.39,0.00,0.39,0.00,0.00,Matches,595e6f3e
-282,Horaţiu Moldovan,ro ROU,GK,Eyüpspor,28-315,1998,8,8,675,7.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,771ded26
-283,Mame Mor Faye,sn SEN,FW,Rizespor,21-142,2005,2,0,21,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,0a331b26
-284,Ederson Moraes,br BRA,GK,Fenerbahçe,33-106,1993,12,12,1080,12.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,3bb7b8b4
-285,Marius Mouandilmadji,td CHA,FW,Samsunspor,28-313,1998,2,2,180,2.0,1,0,1,0,1,2,0,0,0.50,0.00,0.50,0.00,0.00,Matches,ae546ee9
-286,Kevin Mouanga,cg CGO,DF,Kasımpaşa,26-130,2000,4,3,275,3.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b095d5b8
-287,Youssoufa Moukoko,de GER,FW,Yeni Çorumspor,22-011,2004,10,0,210,2.3,1,1,2,1,0,0,1,0,0.43,0.43,0.86,0.43,0.86,Matches,6ce43701
-288,Ernest Muçi,al ALB,MF,Trabzonspor,25-257,2001,12,12,870,9.7,4,6,10,4,0,0,2,0,0.41,0.62,1.03,0.41,1.03,Matches,1f1229a9
-289,Nihad Mujakić,ba BIH,DF,Erzurum BB,28-230,1998,13,13,1092,12.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,8eff6286
-290,Atakan Müjde,,DF,Kasımpaşa,23-310,2003,2,0,10,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,25cf7c9a
-291,Mervan Müjdeci,,DF,Gaziantep,18-334,2008,1,0,1,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b5ebe9ba
-292,Mert Müldür,tr TUR,DF,Fenerbahçe,27-242,1999,6,2,220,2.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,1295552e
-293,Jackson Muleka,cd COD,FW,Konyaspor,27-058,1999,13,12,979,10.9,1,0,1,1,0,0,2,0,0.09,0.00,0.09,0.09,0.09,Matches,383e8f03
-294,Vedat Muriqi,xk KVX,FW,Fenerbahçe,32-221,1994,13,6,579,6.4,7,1,8,7,0,0,1,0,1.09,0.16,1.24,1.09,1.24,Matches,0cadc46d
-295,Umut Nayir,tr TUR,FW,Trabzonspor,33-156,1993,2,0,31,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,fc4ab056
-296,Wilfred Ndidi,ng NGA,MF,Beşiktaş,29-350,1996,12,6,520,5.8,0,1,1,0,0,0,1,0,0.00,0.17,0.17,0.00,0.17,Matches,6b47c5db
-297,Renato Nhaga,gw GNB,MF,Galatasaray,19-249,2007,5,0,62,0.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e30ffc05
-298,Cheikh Niasse,sn SEN,"MF,DF",Gençlerbirliği,26-316,2000,5,4,369,4.1,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,ff20acfe
-299,Alexander Nübel,de GER,GK,Beşiktaş,30-062,1996,13,13,1170,13.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,afb0c500
-300,Chibuike Nwaiwu,ng NGA,DF,Trabzonspor,23-131,2003,12,12,1072,11.9,1,1,2,1,0,0,4,0,0.08,0.08,0.17,0.08,0.17,Matches,3caedd17
-301,Ahmet Oğuz,tr TUR,DF,Konyaspor,33-319,1993,2,2,155,1.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a84d1dc0
-302,Junior Olaitan,bj BEN,MF,Beşiktaş,24-206,2002,12,9,786,8.7,1,2,3,1,0,0,0,0,0.11,0.23,0.34,0.11,0.34,Matches,481e0606
-303,Ibrahim Olawoyin,ng NGA,MF,Rizespor,29-000,1997,13,12,1005,11.2,1,2,3,1,0,0,1,0,0.09,0.18,0.27,0.09,0.27,Matches,d666bbe6
-304,André Onana,cm CMR,GK,Trabzonspor,30-243,1996,13,13,1170,13.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,e9c0c1b2
-305,Paul Onuachu,ng NGA,FW,Trabzonspor,32-187,1994,11,9,775,8.6,2,1,3,2,0,0,0,0,0.23,0.12,0.35,0.23,0.35,Matches,c06d1086
-306,Samed Onur,tr TUR,MF,Samsunspor,24-139,2002,11,5,472,5.2,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,14866457
-307,Christopher Opéri,ci CIV,DF,Başakşehir,29-216,1997,5,5,422,4.7,1,0,1,1,0,0,2,0,0.21,0.00,0.21,0.21,0.21,Matches,914bb955
-308,Jerome Opoku,gh GHA,DF,Başakşehir,28-048,1998,8,7,635,7.1,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,091d6ee5
-309,Victor Orakpo,ng NGA,FW,Gençlerbirliği,20-321,2006,7,0,86,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,cbfb7cd7
-310,Gift Orban,ng NGA,FW,Amedspor,24-137,2002,13,11,1015,11.3,12,4,16,11,1,1,3,0,1.06,0.35,1.42,0.98,1.33,Matches,de17db90
-311,Matija Orbanić,hr CRO,GK,Erzurum BB,26-186,2000,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f9d07a91
-312,Emir Ortakaya,tr TUR,DF,Kocaelispor,22-162,2004,11,7,679,7.5,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,132d6c0e
-313,Victor Osimhen,ng NGA,FW,Galatasaray,27-337,1998,8,7,553,6.1,9,3,12,8,1,1,1,0,1.46,0.49,1.95,1.30,1.79,Matches,8c90fd7a
-314,Kassoum Ouattara,ci CIV,DF,Beşiktaş,22-048,2004,7,1,229,2.5,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,6620c21a
-315,Orhan Ovacıklı,tr TUR,DF,Erzurum BB,38-008,1988,13,13,1072,11.9,0,1,1,0,0,0,1,0,0.00,0.08,0.08,0.00,0.08,Matches,2fc359a0
-316,Elisha Owusu,gh GHA,MF,Erzurum BB,29-024,1997,12,12,987,11.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,e2781082
-317,Berkay Özcan,tr TUR,MF,Başakşehir,28-289,1998,2,0,22,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,31114001
-318,Salih Özcan,tr TUR,MF,Beşiktaş,28-324,1998,13,13,1084,12.0,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,15413fa5
-319,Yasin Özcan,tr TUR,DF,Beşiktaş,20-225,2006,1,0,2,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,3c841afd
-320,Ogün Özçiçek,,MF,Gaziantep,27-311,1999,5,3,257,2.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,6057d4ff
-321,Arda Özçimen,tr TUR,GK,Göztepe,24-327,2002,10,9,855,9.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,111e4cd3
-322,Berat Özdemir,tr TUR,MF,Yeni Çorumspor,28-192,1998,8,5,403,4.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,90ba61ce
-323,Yusuf Özdemir,tr TUR,"DF,MF",Alanyaspor,25-325,2001,9,3,394,4.4,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,fc1e9483
-324,Cenk Özkacar,tr TUR,DF,Trabzonspor,26-056,2000,6,1,137,1.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,9a93efc9
-325,Serhat Öztaşdelen,tr TUR,GK,Kocaelispor,21-357,2004,13,13,1170,13.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,bec58e8c
-326,Onur Öztonga,,DF,Kocaelispor,26-329,2000,2,1,87,1.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,0a722100
-327,Arda Özyar,,FW,Kocaelispor,19-229,2007,2,0,11,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f10c0d90
-328,Bedirhan Özyurt,,DF,Alanyaspor,23-251,2003,5,2,170,1.9,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,d6584270
-329,Mithat Pala,,DF,Rizespor,26-108,2000,13,13,1170,13.0,0,2,2,0,0,0,3,0,0.00,0.15,0.15,0.00,0.15,Matches,d1379e43
-330,Alexandre Penetra,pt POR,DF,Yeni Çorumspor,25-083,2001,11,9,811,9.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,df4b73f0
-331,Kojo Peprah Oppong,gh GHA,DF,Fenerbahçe,22-180,2004,6,3,323,3.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,37a6fdb3
-332,Pedro Pereira,pt POR,DF,Gençlerbirliği,28-313,1998,8,7,627,7.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,c77be0cf
-333,Luis Pérez,es ESP,DF,Gaziantep,31-300,1995,12,11,945,10.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b7c04927
-334,Wagner Pina,cv CPV,DF,Trabzonspor,24-028,2002,12,11,1010,11.2,1,2,3,1,0,0,0,0,0.09,0.18,0.27,0.09,0.27,Matches,9bf22b95
-335,Lenny Pintor,fr FRA,MF,Eyüpspor,26-118,2000,10,5,432,4.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,6453830e
-336,Ernest Poku,nl NED,MF,Beşiktaş,22-307,2004,7,3,263,2.9,1,1,2,1,0,0,0,0,0.34,0.34,0.68,0.34,0.68,Matches,ddc31375
-337,Marcus Rafferty,se SWE,MF,Kasımpaşa,22-061,2004,11,3,315,3.5,1,1,2,1,0,0,0,0,0.29,0.29,0.57,0.29,0.57,Matches,a1fbaeb3
-338,Jesurun Rak Sakyi,gh GHA,MF,Kasımpaşa,24-057,2002,9,7,561,6.2,1,2,3,1,0,0,1,0,0.16,0.32,0.48,0.16,0.48,Matches,45685411
-339,Ylber Ramadani,al ALB,MF,Yeni Çorumspor,30-233,1996,12,10,920,10.2,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,ef3c876b
-340,Jesús Ramírez,ve VEN,FW,Yeni Çorumspor,28-211,1998,13,13,1068,11.9,7,1,8,6,1,1,1,0,0.59,0.08,0.67,0.51,0.59,Matches,89d1f3ba
-341,Milot Rashica,xk KVX,"FW,MF",Beşiktaş,30-156,1996,3,0,31,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,6c6a3300
-342,Rayan Raveloson,mg MAD,MF,Amedspor,29-319,1997,13,13,1158,12.9,0,3,3,0,0,0,3,0,0.00,0.23,0.23,0.00,0.23,Matches,fb3236a7
-343,Rhaldney,br BRA,MF,Göztepe,28-011,1998,13,11,966,10.7,1,0,1,1,0,0,2,0,0.09,0.00,0.09,0.09,0.09,Matches,ae3ef77f
-344,Rigoberto Rivas,hn HON,DF,Kocaelispor,28-123,1998,8,6,553,6.1,0,2,2,0,0,0,1,0,0.00,0.33,0.33,0.00,0.33,Matches,85c18ac5
-345,Martín Rodríguez,cl CHI,MF,Erzurum BB,32-118,1994,13,12,947,10.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,c075b5f0
-346,Ruan,br BRA,MF,Alanyaspor,21-212,2005,13,13,1092,12.1,2,1,3,2,0,0,0,0,0.16,0.08,0.25,0.16,0.25,Matches,07c41bf4
-347,Serdar Saatçı,tr TUR,DF,Yeni Çorumspor,23-290,2003,4,4,294,3.3,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,760fd987
-348,Dia Saba,il ISR,MF,Amedspor,34-013,1992,13,13,1115,12.4,6,2,8,5,1,1,3,0,0.48,0.16,0.65,0.40,0.57,Matches,576c084f
-349,Abdelhamid Sabiri,ma MAR,MF,Eyüpspor,30-003,1996,6,3,231,2.6,0,1,1,0,0,0,0,0,0.00,0.39,0.39,0.00,0.39,Matches,4830e0af
-350,Christ Sadia,ci CIV,FW,Eyüpspor,19-234,2007,4,2,246,2.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,85acd002
-351,Modibo Sagnan,ml MLI,DF,Rizespor,27-231,1999,11,10,908,10.1,0,0,0,0,0,0,4,0,0.00,0.00,0.00,0.00,0.00,Matches,76d679c7
-352,Mohamed Salah,eg EGY,"MF,FW",Trabzonspor,34-169,1992,13,12,1090,12.1,9,4,13,8,1,1,2,0,0.74,0.33,1.07,0.66,0.99,Matches,e342ad68
-353,Roland Sallai,hu HUN,DF,Galatasaray,29-193,1997,10,10,857,9.5,1,1,2,1,0,0,3,0,0.11,0.11,0.21,0.11,0.21,Matches,bf075f6b
-354,Davinson Sánchez,co COL,DF,Galatasaray,30-172,1996,12,12,1038,11.5,1,1,2,1,0,0,3,0,0.09,0.09,0.17,0.09,0.17,Matches,da7b447d
-355,Leroy Sané,de GER,MF,Galatasaray,30-324,1996,13,4,490,5.4,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,2b114be3
-356,Juan Santos,br BRA,FW,Göztepe,24-270,2002,13,10,878,9.8,7,2,9,4,3,3,3,0,0.72,0.21,0.92,0.41,0.62,Matches,ad89aa96
-357,Gabriel Sara,br BRA,MF,Galatasaray,27-158,1999,13,10,819,9.1,2,6,8,2,0,0,1,0,0.22,0.66,0.88,0.22,0.88,Matches,135d500d
-358,Yusuf Sari,tr TUR,MF,Başakşehir,28-011,1998,7,1,252,2.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a2da58b1
-359,Efe Sarikaya,tr TUR,DF,Gaziantep,21-001,2005,3,3,261,2.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f842dd5c
-360,Stefan Savić,me MNE,DF,Trabzonspor,35-327,1991,13,13,1168,13.0,1,0,1,1,0,0,4,0,0.08,0.00,0.08,0.08,0.08,Matches,f6ac68c1
-361,Noah Saviolo,pt POR,"MF,FW",Trabzonspor,22-269,2004,11,7,567,6.3,2,1,3,2,0,0,0,0,0.32,0.16,0.48,0.32,0.48,Matches,6e881861
-362,Gökhan Sazdağı,tr TUR,"DF,MF",Yeni Çorumspor,32-072,1994,10,10,867,9.6,0,2,2,0,0,0,4,0,0.00,0.21,0.21,0.00,0.21,Matches,01fed96a
-363,Anto Sekongo,ci CIV,"MF,FW",Samsunspor,22-171,2004,13,7,668,7.4,1,1,2,1,0,0,1,0,0.13,0.13,0.27,0.13,0.27,Matches,d328b70e
-364,Davie Selke,de GER,FW,Başakşehir,31-315,1995,9,4,358,4.0,2,0,2,1,1,1,1,0,0.50,0.00,0.50,0.25,0.25,Matches,1238a3f9
-365,Nélson Semedo,pt POR,DF,Fenerbahçe,33-015,1993,13,11,955,10.6,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,d04b94db
-366,Muhammed Şengezer,tr TUR,GK,Başakşehir,29-330,1997,10,10,900,10.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,fa71b998
-367,Cemalil Sertel,tr TUR,DF,Yeni Çorumspor,26-329,2000,1,0,13,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b0cc02e2
-368,İlkan Sever,,FW,Erzurum BB,22-045,2004,1,0,9,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,9caa2675
-369,Eldor Shomurodov,uz UZB,"MF,FW",Başakşehir,31-155,1995,13,13,1093,12.1,9,1,10,7,2,2,0,0,0.74,0.08,0.82,0.58,0.66,Matches,57469b2d
-370,Show,ao ANG,"MF,DF",Kocaelispor,27-270,1999,11,11,905,10.1,1,1,2,1,0,0,2,0,0.10,0.10,0.20,0.10,0.20,Matches,b9392438
-371,Aral Şimşir,tr TUR,"MF,FW",Trabzonspor,24-165,2002,9,7,575,6.4,1,1,2,1,0,0,1,0,0.16,0.16,0.31,0.16,0.31,Matches,f91fa277
-372,Wilfried Singo,ci CIV,DF,Galatasaray,25-341,2000,7,3,324,3.6,0,1,1,0,0,0,1,0,0.00,0.28,0.28,0.00,0.28,Matches,8b609c34
-373,Andreas Skov Olsen,dk DEN,MF,Başakşehir,26-337,1999,13,13,946,10.5,3,2,5,3,0,0,0,0,0.29,0.19,0.48,0.29,0.48,Matches,c50cee19
-374,Milan Škriniar,sk SVK,DF,Fenerbahçe,31-293,1995,13,13,1148,12.8,3,0,3,3,0,0,3,0,0.24,0.00,0.24,0.24,0.24,Matches,30f5ffa9
-375,Hrvoje Smolčić,hr CRO,DF,Yeni Çorumspor,26-106,2000,12,12,1056,11.7,0,1,1,0,0,0,0,0,0.00,0.09,0.09,0.00,0.09,Matches,c967f6b8
-376,Noah Sonko Sundberg,gm GAM,DF,Göztepe,30-178,1996,6,6,540,6.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f18c0f1f
-377,Yira Sor,ng NGA,MF,Amedspor,26-130,2000,7,5,435,4.8,2,0,2,2,0,0,0,0,0.41,0.00,0.41,0.41,0.41,Matches,c5f32d2c
-378,Deian Sorescu,ro ROU,"MF,DF",Gaziantep,29-094,1997,13,13,1058,11.8,2,1,3,2,0,0,2,0,0.17,0.09,0.26,0.17,0.26,Matches,15e1f59b
-379,Afonso Sousa,pt POR,"MF,FW",Samsunspor,26-212,2000,7,4,328,3.6,0,1,1,0,0,0,3,1,0.00,0.27,0.27,0.00,0.27,Matches,f3f47ebd
-380,Gonçalo Sousa,pt POR,"FW,MF",Kocaelispor,20-154,2006,12,11,886,9.8,0,2,2,0,0,0,2,0,0.00,0.20,0.20,0.00,0.20,Matches,56488520
-381,Ali Sowe,gm GAM,FW,Rizespor,32-170,1994,13,11,1019,11.3,6,0,6,6,0,0,1,0,0.53,0.00,0.53,0.53,0.53,Matches,84e5adcd
-382,Furkan Soyalp,tr TUR,MF,Amedspor,31-172,1995,12,9,733,8.1,1,3,4,1,0,0,3,0,0.12,0.37,0.49,0.12,0.49,Matches,d740fd7c
-383,Çağlar Söyüncü,tr TUR,DF,Yeni Çorumspor,30-192,1996,8,7,619,6.9,1,0,1,1,0,0,3,0,0.15,0.00,0.15,0.15,0.15,Matches,21166ff4
-384,Florin Ștefan,ro ROU,"MF,DF",Gaziantep,30-206,1996,3,3,244,2.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,681eadc5
-385,Trivante Stewart,jm JAM,FW,Gaziantep,26-254,2000,8,6,403,4.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,75bd6f48
-386,Mahamadou Susoho,es ESP,MF,Kocaelispor,21-315,2005,12,11,908,10.1,0,0,0,0,0,0,4,0,0.00,0.00,0.00,0.00,0.00,Matches,6cdd9d3d
-387,Abakar Sylla,ci CIV,DF,Gaziantep,23-341,2002,7,5,436,4.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,29c91632
-388,Muhammet Taha Şahin,,DF,Rizespor,26-040,2000,2,2,147,1.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a73db1eb
-389,Tayyib Talha Sanuç,tr TUR,DF,Rizespor,26-349,1999,5,1,85,0.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7d4f9ee6
-390,Talisca,br BRA,FW,Fenerbahçe,32-303,1994,1,1,90,1.0,1,0,1,1,0,0,0,0,1.00,0.00,1.00,1.00,1.00,Matches,5c4f4e43
-391,Haluk Tan,tr TUR,DF,Samsunspor,21-218,2005,3,0,10,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,1675a04d
-392,Ilter Tashkin,az AZE,MF,Eyüpspor,32-149,1994,6,5,454,5.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,5eea0a9e
-393,Ertuğrul Taşkıran,tr TUR,GK,Erzurum BB,37-026,1989,11,11,990,11.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,cf8c553e
-394,Elayis Tavsan,nl NED,"FW,MF",Samsunspor,25-215,2001,6,0,129,1.4,1,0,1,1,0,0,2,0,0.70,0.00,0.70,0.70,0.70,Matches,928143e7
-395,Kacper Tobiasz,pl POL,GK,Gaziantep,24-027,2002,11,11,990,11.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,caeeffe7
-396,Logi Tómasson,is ISL,"DF,MF",Samsunspor,26-079,2000,13,13,1170,13.0,2,0,2,2,0,0,2,0,0.15,0.00,0.15,0.15,0.15,Matches,3d38dfe9
-397,Franco Tongya,it ITA,MF,Gençlerbirliği,24-263,2002,12,12,1015,11.3,2,2,4,2,0,1,0,0,0.18,0.18,0.35,0.18,0.35,Matches,ae7907a4
-398,Emirhan Topçu,tr TUR,DF,Beşiktaş,26-051,2000,10,9,806,9.0,1,0,1,1,0,0,3,0,0.11,0.00,0.11,0.11,0.11,Matches,1828145a
-399,Lucas Torreira,uy URU,MF,Galatasaray,30-293,1996,12,12,927,10.3,2,3,5,2,0,0,0,1,0.19,0.29,0.49,0.19,0.49,Matches,52611641
-400,Mustafa Tosun,tr TUR,FW,Rizespor,17-329,2009,2,0,12,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a3c39b45
-401,Rajmund Tóth,hu HUN,MF,Konyaspor,22-236,2004,12,9,758,8.4,1,0,1,1,0,0,1,0,0.12,0.00,0.12,0.12,0.12,Matches,db1c1148
-402,Eren Tozlu,tr TUR,FW,Erzurum BB,35-339,1990,13,10,822,9.1,3,1,4,3,0,0,2,0,0.33,0.11,0.44,0.33,0.44,Matches,f47ef6b0
-403,Adama Traoré,ml MLI,MF,Gençlerbirliği,31-179,1995,11,10,825,9.2,2,2,4,2,0,0,2,0,0.22,0.22,0.44,0.22,0.44,Matches,f9edc384
-404,Leandro Trossard,be BEL,MF,Beşiktaş,31-362,1994,12,12,1002,11.1,3,4,7,3,0,0,3,0,0.27,0.36,0.63,0.27,0.63,Matches,38ceb24a
-405,Ozan Tufan,tr TUR,MF,Trabzonspor,31-253,1995,13,6,592,6.6,2,1,3,2,0,0,0,0,0.30,0.15,0.46,0.30,0.46,Matches,17d45fb2
-406,Bekír Turaç Böke,,FW,Göztepe,27-163,1999,5,0,39,0.4,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,a1320d78
-407,Ali Turap Bülbül,tr TUR,DF,Amedspor,21-310,2005,7,0,203,2.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,cbbfbf38
-408,Deniz Turuc,tr TUR,MF,Konyaspor,33-306,1993,12,11,934,10.4,1,3,4,1,0,0,6,0,0.10,0.29,0.39,0.10,0.39,Matches,ed140063
-409,Salih Uçan,tr TUR,MF,Gençlerbirliği,32-329,1994,12,2,364,4.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,fe154b26
-410,Lesley Ugochukwu,fr FRA,MF,Galatasaray,22-250,2004,7,0,123,1.4,0,0,0,0,0,0,0,1,0.00,0.00,0.00,0.00,0.00,Matches,1df4a109
-411,Hwang Ui-jo,kr KOR,"FW,MF",Alanyaspor,34-095,1992,11,9,597,6.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a2d873dd
-412,Oğulcan Ülgün,tr TUR,"MF,FW",Gençlerbirliği,28-204,1998,12,10,896,10.0,2,2,4,2,0,0,2,0,0.20,0.20,0.40,0.20,0.40,Matches,4a083f3f
-413,Talha Ulvan,be BEL,DF,Eyüpspor,25-225,2001,11,8,722,8.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,f9c959d2
-414,Cengiz Ünder,tr TUR,"MF,FW",Yeni Çorumspor,29-140,1997,10,9,676,7.5,4,2,6,4,0,0,2,0,0.53,0.27,0.80,0.53,0.80,Matches,1880614f
-415,Arda Usluoğlu,tr TUR,FW,Alanyaspor,20-050,2006,9,7,490,5.4,2,0,2,2,0,0,1,0,0.37,0.00,0.37,0.37,0.37,Matches,1fe13b98
-416,Cem Üstündag,at AUT,MF,Amedspor,25-315,2001,8,2,164,1.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f745d7cc
-417,Fıratcan Üzüm,,"DF,MF",Gençlerbirliği,27-180,1999,10,4,345,3.8,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,40ca6712
-418,Dal Varesanovic,ba BIH,MF,Rizespor,25-192,2001,8,1,133,1.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,361b24bb
-419,Paulo Victor Vidotti,br BRA,GK,Alanyaspor,39-323,1987,13,13,1170,13.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,68a3e731
-420,Edin Višća,ba BIH,"DF,FW",Başakşehir,36-287,1990,5,0,116,1.3,2,1,3,2,0,0,0,0,1.55,0.78,2.33,1.55,2.33,Matches,da1185fc
-421,Dušan Vlahović,rs SRB,FW,Beşiktaş,26-307,2000,11,10,901,10.0,12,0,12,10,2,2,2,0,1.20,0.00,1.20,1.00,1.00,Matches,79443529
-422,Elliot Watt,sct SCO,MF,Samsunspor,26-265,2000,10,10,825,9.2,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,07e1fc03
-423,Cláudio Winck,br BRA,DF,Kasımpaşa,32-230,1994,13,13,1164,12.9,3,2,5,3,0,0,3,0,0.23,0.15,0.39,0.23,0.39,Matches,a71dc814
-424,Güven Yalçın,tr TUR,"MF,FW",Kasımpaşa,27-317,1999,13,6,541,6.0,2,0,2,2,0,0,2,0,0.33,0.00,0.33,0.33,0.33,Matches,7f5a2470
-425,Jawad El Yamiq,ma MAR,DF,Eyüpspor,34-275,1992,9,9,765,8.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,f6f6b6e8
-426,Mert Yandaş,tr TUR,MF,Fenerbahçe,32-104,1994,3,0,41,0.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,6510079f
-427,Arda Yavuz,,DF,Eyüpspor,20-195,2006,4,0,23,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,5022b2c8
-428,Ali Yavuz Kol,tr TUR,MF,Kasımpaşa,25-306,2001,12,10,819,9.1,0,1,1,0,0,0,4,0,0.00,0.11,0.11,0.00,0.11,Matches,a0f96745
-429,Uğurcan Yazgılı,tr TUR,"DF,MF",Konyaspor,27-236,1999,11,9,733,8.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,0caa0427
-430,Mehmet Yeşil,tr TUR,DF,Amedspor,28-184,1998,12,6,570,6.3,0,1,1,0,0,0,2,0,0.00,0.16,0.16,0.00,0.16,Matches,98c2d5b2
-431,Bertuğ Yıldırım,tr TUR,FW,Başakşehir,24-142,2002,11,4,434,4.8,4,0,4,4,0,0,1,0,0.83,0.00,0.83,0.83,0.83,Matches,7410d325
-432,Ege Yıldırım,,DF,Göztepe,19-227,2007,8,5,460,5.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,032572ba
-433,Jankat Yilmaz,tr TUR,GK,Galatasaray,22-107,2004,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,54c8d831
-434,Kartal Yılmaz,tr TUR,MF,Beşiktaş,26-027,2000,4,0,50,0.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7e763ddc
-435,Rıdvan Yılmaz,tr TUR,DF,Beşiktaş,25-194,2001,12,12,941,10.5,1,1,2,1,0,0,1,0,0.10,0.10,0.19,0.10,0.19,Matches,94721522
-436,İsmail Yüksek,tr TUR,MF,Fenerbahçe,27-309,1999,10,5,483,5.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,6c5af908
-437,Celil Yüksel,tr TUR,MF,Samsunspor,28-334,1998,8,8,574,6.4,1,0,1,1,0,0,0,0,0.16,0.00,0.16,0.16,0.16,Matches,064b336e
-438,Mustafa Yumlu,tr TUR,DF,Erzurum BB,39-067,1987,10,9,749,8.3,0,1,1,0,0,0,2,0,0.00,0.12,0.12,0.00,0.12,Matches,90decc12
-439,Tanguy Zoukrou,fr FRA,DF,Kocaelispor,23-208,2003,5,5,414,4.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,aefa3050
-440,Žan Žužek,si SVN,DF,Gençlerbirliği,29-309,1997,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,4f7c59dc
-441,Oskar Øhlenschlæger,dk DEN,MF,Samsunspor,22-226,2004,6,2,278,3.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,88171255
+1,Ahmed Abdullahi,ng NGA,FW,Eyüpspor,22-175,2004,10,9,681,7.6,2,0,2,2,0,0,1,1,0.26,0.00,0.26,0.26,0.26,Matches,8073edf4
+2,Myenty Abena,sr SUR,DF,Gaziantep,31-364,1994,13,13,1111,12.3,1,0,1,1,0,0,4,0,0.08,0.00,0.08,0.08,0.08,Matches,8c6239f2
+3,Miraç Acer,,DF,Amedspor,30-130,1996,4,0,18,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,41adbb60
+4,Emmanuel Agbadou,ci CIV,DF,Beşiktaş,29-177,1997,14,13,1171,13.0,0,1,1,0,0,0,1,0,0.00,0.08,0.08,0.00,0.08,Matches,75f1ed80
+5,Dan Agyei,gh GHA,"FW,MF",Kocaelispor,29-193,1997,13,10,791,8.8,3,0,3,2,1,1,2,0,0.34,0.00,0.34,0.23,0.23,Matches,5c374509
+6,Lawrence Agyekum,gh GHA,MF,Erzurum BB,23-018,2003,2,0,18,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,414d77f9
+7,Samet Akaydın,tr TUR,DF,Trabzonspor,32-273,1994,2,0,12,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7328bee5
+8,Ümit Akdag,ro ROU,DF,Alanyaspor,23-066,2003,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,d746900e
+9,Ümit Akdag,ro ROU,DF,Beşiktaş,23-066,2003,1,0,2,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d746900e
+10,Nathan Aké,nl NED,DF,Fenerbahçe,31-296,1995,9,8,739,8.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,eaeca114
+11,Sefa Akgün,tr TUR,MF,Erzurum BB,26-164,2000,10,1,190,2.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,212a551c
+12,Yunus Akgün,tr TUR,MF,Galatasaray,26-157,2000,14,13,1050,11.7,3,1,4,3,0,0,1,0,0.26,0.09,0.34,0.26,0.34,Matches,1453e3cf
+13,Hamza Akman,tr TUR,MF,Eyüpspor,22-075,2004,11,3,382,4.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7d7b0a55
+14,Richard Akonnor,ae UAE,MF,Göztepe,22-308,2004,13,12,1045,11.6,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,ed64556f
+15,Fatih Aksoy,tr TUR,"DF,MF",Alanyaspor,29-035,1997,7,7,597,6.6,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,c6e7789b
+16,Kerem Aktürkoğlu,tr TUR,"MF,FW",Fenerbahçe,28-051,1998,13,7,631,7.0,1,5,6,1,0,0,2,0,0.14,0.71,0.86,0.14,0.86,Matches,f28659fb
+17,Enes Albak,tr TUR,DF,Samsunspor,21-209,2005,1,0,22,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,dc242329
+18,Ömer Ali Şahiner,tr TUR,DF,Başakşehir,34-343,1992,9,6,563,6.3,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,2b59d76f
+19,Fidan Aliti,xk KVX,DF,Alanyaspor,33-069,1993,14,14,1260,14.0,0,0,0,0,0,0,4,0,0.00,0.00,0.00,0.00,0.00,Matches,5c46e908
+20,Sinan Alkaş,,FW,Kasımpaşa,20-034,2006,1,0,1,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,028cbd01
+21,Barış Alper Yılmaz,tr TUR,"MF,FW",Galatasaray,26-202,2000,13,11,973,10.8,5,1,6,4,1,1,3,0,0.46,0.09,0.55,0.37,0.46,Matches,414b2ce4
+22,Taha Altıkardeş,tr TUR,DF,Göztepe,23-111,2003,14,14,1260,14.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,3871f0ee
+23,Metehan Altunbaş,tr TUR,FW,Kocaelispor,23-338,2003,14,3,452,5.0,2,0,2,2,0,0,1,0,0.40,0.00,0.40,0.40,0.40,Matches,1a915382
+24,Michael Amir Murillo,pa PAN,DF,Beşiktaş,30-303,1996,13,12,1053,11.7,1,3,4,1,0,0,3,0,0.09,0.26,0.34,0.09,0.34,Matches,349cae8f
+25,Charles André Raux,fr FRA,MF,Eyüpspor,25-026,2001,14,11,940,10.4,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,32b2bbde
+26,Yhoan Andzouana,cg CGO,DF,Konyaspor,29-363,1996,11,7,688,7.6,0,1,1,0,0,0,0,0,0.00,0.13,0.13,0.00,0.13,Matches,d91b8b16
+27,Seyfettin Anıl Yaşar,tr TUR,DF,Eyüpspor,24-163,2002,10,8,755,8.4,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,214eb160
+28,Faustino Anjorin,eng ENG,MF,Göztepe,25-018,2001,11,2,335,3.7,0,1,1,0,0,0,1,0,0.00,0.27,0.27,0.00,0.27,Matches,b105919e
+29,Taylan Antalyalı,tr TUR,MF,Rizespor,31-337,1995,14,12,1037,11.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,4374d81c
+30,Alexis Antunes,ch SUI,MF,Göztepe,26-133,2000,12,9,752,8.4,1,2,3,1,0,0,3,0,0.12,0.24,0.36,0.12,0.36,Matches,c0eeaa39
+31,Zakaria Ariss,fr FRA,DF,Rizespor,22-177,2004,13,12,1070,11.9,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,5572af2d
+32,Sinclair Armstrong,ie IRL,FW,Göztepe,23-172,2003,13,2,323,3.6,2,0,2,2,0,0,3,0,0.56,0.00,0.56,0.56,0.56,Matches,c2bf2522
+33,Adem Arous,tn TUN,DF,Kasımpaşa,22-147,2004,13,11,966,10.7,2,1,3,2,0,0,4,0,0.19,0.09,0.28,0.19,0.28,Matches,9fce7801
+34,Marco Asensio,es ESP,MF,Fenerbahçe,30-324,1996,3,3,184,2.0,2,0,2,2,0,0,0,0,0.98,0.00,0.98,0.98,0.98,Matches,45af8a54
+35,Erk Aslan,tr TUR,FW,Gençlerbirliği,18-034,2008,1,0,3,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d05ac791
+36,Kouadou Assoumou,fr FRA,MF,Samsunspor,24-055,2002,4,0,64,0.7,0,1,1,0,0,0,0,0,0.00,1.41,1.41,0.00,1.41,Matches,4de89eb7
+37,Chidozie Awaziem,ng NGA,DF,Konyaspor,29-344,1997,9,7,694,7.7,2,0,2,2,0,0,2,0,0.26,0.00,0.26,0.26,0.26,Matches,70d8e84c
+38,Nəriman Axundzadə,az AZE,MF,Erzurum BB,22-232,2004,4,0,68,0.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,b7bf9318
+39,Furkan Ayaz,,,Gençlerbirliği,17-071,2009,1,0,5,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,bfd94418
+40,Yiğit Aydar,tr TUR,DF,Gençlerbirliği,18-082,2008,5,4,382,4.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,1ef064bc
+41,Oğuz Aydın,tr TUR,MF,Fenerbahçe,26-045,2000,14,10,893,9.9,4,6,10,4,0,0,2,0,0.40,0.60,1.01,0.40,1.01,Matches,a7b98226
+42,Florian Ayé,fr FRA,FW,Kocaelispor,29-326,1997,11,7,640,7.1,2,1,3,2,0,0,0,0,0.28,0.14,0.42,0.28,0.42,Matches,718b8afd
+43,Kaan Ayhan,tr TUR,DF,Galatasaray,32-031,1994,2,1,92,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,2200181e
+44,Ousseynou Ba,sn SEN,DF,Başakşehir,31-030,1995,8,6,506,5.6,1,0,1,1,0,0,3,0,0.18,0.00,0.18,0.18,0.18,Matches,60c07b31
+45,Mame Baba Thiam,sn SEN,"FW,MF",Yeni Çorumspor,34-063,1992,5,0,136,1.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,ec304819
+46,Juninho Bacuna,cw CUW,MF,Gaziantep,29-126,1997,8,5,408,4.5,0,1,1,0,0,0,2,1,0.00,0.22,0.22,0.00,0.22,Matches,aaf1bf05
+47,Ali Badra Diabaté,ci CIV,DF,Samsunspor,20-006,2006,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,bbab35d7
+48,Brandon Baiye,be BEL,MF,Erzurum BB,25-349,2000,14,14,1248,13.9,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,7e3e825e
+49,Siaka Bakayoko,ci CIV,DF,Rizespor,21-199,2005,9,7,650,7.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a3b9a61a
+50,Makana Baku,de GER,"FW,MF",Kocaelispor,28-247,1998,14,9,778,8.6,1,0,1,1,0,0,1,0,0.12,0.00,0.12,0.12,0.12,Matches,d2b262fe
+51,Samuel Ballet,ch SUI,MF,Amedspor,25-274,2001,11,10,866,9.6,5,1,6,4,1,1,3,1,0.52,0.10,0.62,0.42,0.52,Matches,51a8246e
+52,Halil Balta,,FW,Eyüpspor,18-102,2008,3,0,51,0.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,38531eeb
+53,Metehan Baltacı,tr TUR,DF,Gençlerbirliği,24-038,2002,11,7,582,6.5,0,0,0,0,0,0,3,1,0.00,0.00,0.00,0.00,0.00,Matches,601a0704
+54,Rayyan Baniya,,DF,Konyaspor,27-296,1999,12,10,880,9.8,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,cfc4b498
+55,Yusuf Barasi,tr TUR,FW,Eyüpspor,23-255,2003,14,6,621,6.9,1,0,1,1,0,0,1,0,0.14,0.00,0.14,0.14,0.14,Matches,5c0466ba
+56,Abdülkerim Bardakcı,tr TUR,DF,Galatasaray,32-095,1994,12,11,935,10.4,2,0,2,2,0,0,1,1,0.19,0.00,0.19,0.19,0.19,Matches,5d9cff53
+57,Enis Bardhi,mk MKD,MF,Konyaspor,31-162,1995,12,1,275,3.1,0,0,0,0,0,0,1,1,0.00,0.00,0.00,0.00,0.00,Matches,cac2537b
+58,Emir Bars,tr TUR,MF,Konyaspor,21-244,2005,4,0,65,0.7,1,0,1,1,0,0,0,0,1.38,0.00,1.38,1.38,1.38,Matches,63057e9f
+59,David Bates,sct SCO,DF,Amedspor,30-067,1996,14,14,1230,13.7,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,90423c73
+60,Aleksei Batrakov,ru RUS,MF,Galatasaray,21-185,2005,12,9,733,8.1,2,3,5,2,0,0,0,0,0.25,0.37,0.61,0.25,0.61,Matches,970a4129
+61,Fuat Bavuk,,FW,Gaziantep,26-122,2000,2,1,54,0.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,67c26890
+62,Bilal Bayazit,nl NED,GK,Samsunspor,27-247,1999,6,6,540,6.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,f0a63d14
+63,Cengizhan Bayrak,,DF,Erzurum BB,27-026,1999,1,0,1,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,55aa2499
+64,Ogün Bayrak,,MF,Göztepe,28-062,1998,4,1,117,1.3,0,0,0,0,0,0,0,1,0.00,0.00,0.00,0.00,0.00,Matches,0626e591
+65,Emin Bayram,tr TUR,DF,Başakşehir,23-253,2003,12,12,972,10.8,1,0,1,1,0,0,0,0,0.09,0.00,0.09,0.09,0.09,Matches,e58328b6
+66,Ömer Bayram,tr TUR,"DF,FW",Kasımpaşa,35-137,1991,2,0,15,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7bcc0708
+67,Efkan Bekiroğlu,,MF,Göztepe,31-088,1995,10,2,244,2.7,3,0,3,2,1,1,1,0,1.11,0.00,1.11,0.74,0.74,Matches,6233f5f9
+68,Omar Ben Ali,tn TUN,FW,Alanyaspor,21-233,2005,10,1,233,2.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,02db3038
+69,Mortadha Ben Ouanes,tn TUN,MF,Kasımpaşa,32-162,1994,1,1,77,0.9,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,1798891a
+70,Adrian Benedyczak,pl POL,FW,Kasımpaşa,26-017,2000,14,14,1214,13.5,9,2,11,6,3,3,1,0,0.67,0.15,0.82,0.44,0.59,Matches,3f448184
+71,Emre Bilgin,tr TUR,GK,Eyüpspor,22-288,2004,7,6,585,6.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c93ca6cd
+72,Ege Bilim,,,Kocaelispor,20-241,2006,4,0,44,0.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a76c63e6
+73,Tayfur Bingöl,tr TUR,"MF,FW",Kocaelispor,33-334,1993,8,5,456,5.1,0,0,0,0,0,0,4,0,0.00,0.00,0.00,0.00,0.00,Matches,ad163246
+74,Malcom Bokélé,cm CMR,DF,Göztepe,26-302,2000,13,13,1170,13.0,0,0,0,0,0,1,2,0,0.00,0.00,0.00,0.00,0.00,Matches,51af19f7
+75,Toni Borevkovic,hr CRO,DF,Samsunspor,29-176,1997,3,3,225,2.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,d05eeced
+76,Gennaro Borrelli,it ITA,FW,Rizespor,26-276,2000,6,2,185,2.1,4,0,4,4,0,0,2,0,1.95,0.00,1.95,1.95,1.95,Matches,04c4edc1
+77,Andrei Borza,ro ROU,"DF,MF",Yeni Çorumspor,21-029,2005,13,12,961,10.7,1,2,3,1,0,0,2,0,0.09,0.19,0.28,0.09,0.28,Matches,dbde8f74
+78,Arif Boşluk,,DF,Konyaspor,23-188,2003,3,2,210,2.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d25d144f
+79,Benjamin Bouchouari,ma MAR,MF,Trabzonspor,25-028,2001,2,1,100,1.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,599f9013
+80,Bilal Boutobba,fr FRA,MF,Eyüpspor,28-104,1998,11,8,521,5.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e8a65bc8
+81,Emi̇rhan Boz,tr TUR,MF,Kasımpaşa,20-302,2006,6,1,120,1.3,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,6f45fbe8
+82,Can Bozdogan,de GER,MF,Rizespor,25-250,2001,3,0,54,0.6,0,1,1,0,0,0,0,0,0.00,1.67,1.67,0.00,1.67,Matches,b797f558
+83,Umut Bozok,tr TUR,"FW,MF",Başakşehir,30-083,1996,8,3,269,3.0,1,2,3,1,0,0,0,1,0.33,0.67,1.00,0.33,1.00,Matches,6e2c94ad
+84,Ivan Brnić,hr CRO,MF,Başakşehir,25-110,2001,12,8,740,8.2,0,6,6,0,0,0,0,0,0.00,0.73,0.73,0.00,0.73,Matches,4dbf6ef0
+85,Archie Brown,eng ENG,DF,Fenerbahçe,24-197,2002,10,9,789,8.8,0,1,1,0,0,0,1,1,0.00,0.11,0.11,0.00,0.11,Matches,028b8d59
+86,Tahsin Bülbül,,MF,Samsunspor,20-185,2006,2,0,11,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e339d97c
+87,Emrecan Bulut,,"MF,FW",Rizespor,24-319,2002,14,5,537,6.0,4,2,6,4,0,0,1,0,0.67,0.34,1.01,0.67,1.01,Matches,b219c992
+88,Onur Bulut,tr TUR,DF,Başakşehir,32-239,1994,4,2,238,2.6,1,2,3,1,0,0,1,0,0.38,0.76,1.13,0.38,1.13,Matches,32e96d52
+89,Taylan Bulut,de GER,DF,Beşiktaş,20-326,2006,5,2,207,2.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c42309e9
+90,Arda Çağan Çelik,,DF,Gençlerbirliği,21-257,2005,5,5,438,4.9,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,9b912eea
+91,Uğurcan Çakır,tr TUR,GK,Galatasaray,30-250,1996,13,13,1170,13.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f63a8347
+92,Lucas Calegari,br BRA,DF,Eyüpspor,24-287,2002,1,1,89,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a564fe91
+93,Kerim Calhanoglu,de GER,DF,Gaziantep,24-107,2002,11,7,693,7.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d1db4b83
+94,Drissa Camara,ci CIV,MF,Gaziantep,24-296,2002,13,9,777,8.6,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,543d9d2b
+95,İrfan Can Eğribayat,tr TUR,GK,Gençlerbirliği,28-164,1998,14,14,1260,14.0,0,1,1,0,0,0,2,0,0.00,0.07,0.07,0.00,0.07,Matches,b3c67ed0
+96,İrfan Can Kahveci,tr TUR,MF,Fenerbahçe,31-149,1995,13,9,791,8.8,5,4,9,5,0,0,2,0,0.57,0.46,1.02,0.57,1.02,Matches,d2800f47
+97,Miguel Cardoso,pt POR,"FW,MF",Erzurum BB,32-175,1994,13,9,737,8.2,3,0,3,3,0,0,3,0,0.37,0.00,0.37,0.37,0.37,Matches,f9c7bf18
+98,Iván Cédric,cm CMR,FW,Alanyaspor,24-354,2001,8,4,358,4.0,0,1,1,0,0,0,0,0,0.00,0.25,0.25,0.00,0.25,Matches,9896ccbc
+99,İzzet Çelik,tr TUR,MF,Alanyaspor,22-174,2004,2,0,34,0.4,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,a3255b25
+100,Murat Cem Akpınar,tr TUR,MF,Erzurum BB,27-321,1999,1,0,16,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,9254c532
+101,Václav Černý,cz CZE,MF,Beşiktaş,29-055,1997,13,10,737,8.2,3,1,4,3,0,0,1,0,0.37,0.12,0.49,0.37,0.49,Matches,bb1cf301
+102,Tarık Çetin,tr TUR,GK,Fenerbahçe,29-337,1997,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,452f6d51
+103,Ömer Ceyhan,,DF,Eyüpspor,19-111,2007,1,1,62,0.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,555bd008
+104,El Chadaille Bitshiabu,fr FRA,DF,Galatasaray,21-209,2005,1,0,22,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,2180c761
+105,Amine Cherni,tn TUN,MF,Göztepe,25-157,2001,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,88b540f7
+106,Muharrem Cinan,,DF,Kocaelispor,28-212,1998,9,1,197,2.2,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,9df3c525
+107,Amadou Cissé,gn GUI,DF,Amedspor,20-287,2006,8,2,317,3.5,0,0,0,0,0,0,2,1,0.00,0.00,0.00,0.00,0.00,Matches,c2574fe6
+108,Ebrima Colley,gm GAM,MF,Konyaspor,26-313,2000,10,5,339,3.8,1,0,1,1,0,0,0,0,0.27,0.00,0.27,0.27,0.27,Matches,bf356094
+109,David Costa,,"MF,DF",Eyüpspor,22-333,2004,13,11,927,10.3,0,1,1,0,0,0,3,1,0.00,0.10,0.10,0.00,0.10,Matches,d116d03e
+110,Tanguy Coulibaly,fr FRA,"MF,FW",Samsunspor,25-296,2001,9,8,659,7.3,4,3,7,4,0,0,1,0,0.55,0.41,0.96,0.55,0.96,Matches,05ba9d7c
+111,Mehmet Dadakdeniz,tr TUR,GK,Gaziantep,27-128,1999,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,0964e30c
+112,Ahmet Dağbaşı,,DF,Kasımpaşa,21-254,2005,4,1,79,0.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,19841582
+113,Lumbardh Dellova,xk KVX,DF,Amedspor,27-344,1999,10,10,865,9.6,0,1,1,0,0,0,5,0,0.00,0.10,0.10,0.00,0.10,Matches,7e14b8a0
+114,Mete-Kaan Demir,tr TUR,"DF,MF",Eyüpspor,28-212,1998,9,5,507,5.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,587b600e
+115,Yiğit Demir,,DF,Eyüpspor,23-294,2003,3,3,252,2.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,b1cfacd7
+116,Adil Demirbağ,tr TUR,DF,Konyaspor,29-001,1997,7,7,562,6.2,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,e43a256f
+117,Kerem Demirbay,de GER,MF,Kasımpaşa,33-161,1993,12,12,997,11.1,0,2,2,0,0,0,3,0,0.00,0.18,0.18,0.00,0.18,Matches,54b4dc4e
+118,Kahraman Demirtapa,tr TUR,DF,Amedspor,32-285,1994,1,0,6,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b659f6f3
+119,Halil Dervişoğlu,tr TUR,FW,Gaziantep,27-003,1999,11,7,565,6.3,1,0,1,1,0,0,1,0,0.16,0.00,0.16,0.16,0.16,Matches,9d8cf204
+120,Enis Destan,tr TUR,"FW,MF",Konyaspor,24-179,2002,8,4,338,3.8,1,0,1,1,0,0,1,0,0.27,0.00,0.27,0.27,0.27,Matches,4fe1f01d
+121,Sabahattin Destici,,MF,Gaziantep,26-189,2000,7,0,104,1.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a7f57902
+122,Fousseni Diabaté,ml MLI,MF,Kasımpaşa,31-054,1995,3,2,180,2.0,1,0,1,1,0,0,0,0,0.50,0.00,0.50,0.50,0.50,Matches,d07e3b41
+123,Ibrahim Diabaté,ci CIV,FW,Erzurum BB,27-024,1999,12,3,453,5.0,2,0,2,2,0,0,0,0,0.40,0.00,0.40,0.40,0.40,Matches,41463424
+124,Ousmane Dıabate,gn GUI,MF,Gençlerbirliği,19-078,2007,11,10,857,9.5,1,1,2,1,0,0,5,0,0.11,0.11,0.21,0.11,0.21,Matches,647ceda5
+125,Mbaye Diagne,sn SEN,FW,Amedspor,35-044,1991,9,4,299,3.3,2,0,2,2,0,1,2,1,0.60,0.00,0.60,0.60,0.60,Matches,dda3969e
+126,Moussa Diakité,ml MLI,MF,Rizespor,23-037,2003,9,2,231,2.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,d925b04e
+127,Thiémoko Diarra,ml MLI,MF,Kasımpaşa,23-236,2003,9,1,235,2.6,1,0,1,1,0,0,0,0,0.38,0.00,0.38,0.38,0.38,Matches,46be4a90
+128,Anfernee Dijksteel,sr SUR,DF,Kocaelispor,30-045,1996,13,13,1170,13.0,0,1,1,0,0,0,1,0,0.00,0.08,0.08,0.00,0.08,Matches,1ecc03bc
+129,Deniz Dilmen,tr TUR,GK,Başakşehir,21-189,2005,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,f4a8c4ea
+130,Mohamed Diomandé,ci CIV,MF,Yeni Çorumspor,25-042,2001,13,12,944,10.5,1,2,3,1,0,0,4,0,0.10,0.19,0.29,0.10,0.29,Matches,663629ae
+131,Novatus Dismas,tz TAN,MF,Göztepe,24-100,2002,11,11,853,9.5,2,0,2,2,0,1,1,0,0.21,0.00,0.21,0.21,0.21,Matches,c632fa35
+132,Tiago Djaló,pt POR,DF,Beşiktaş,26-246,2000,8,5,439,4.9,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,b2336681
+133,Franculino Djú,gw GNB,FW,Trabzonspor,22-166,2004,6,4,374,4.2,4,2,6,4,0,0,0,0,0.96,0.48,1.44,0.96,1.44,Matches,5bd13551
+134,Efe Doğan,,GK,Rizespor,22-113,2004,1,0,19,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,55fa5f29
+135,Iustin Doicaru,ro ROU,MF,Rizespor,19-307,2007,9,1,202,2.2,1,1,2,1,0,0,0,0,0.45,0.45,0.89,0.45,0.89,Matches,3ed86330
+136,Jean-Luc Dompé,fr FRA,MF,Konyaspor,31-121,1995,10,6,567,6.3,1,1,2,1,0,0,0,0,0.16,0.16,0.32,0.16,0.32,Matches,9ffdf29a
+137,Nene Dorgeles,ml MLI,"FW,MF",Fenerbahçe,23-353,2002,9,0,145,1.6,1,0,1,1,0,0,0,0,0.62,0.00,0.62,0.62,0.62,Matches,e2f16dcc
+138,Igor Drapinski,pl POL,DF,Samsunspor,22-194,2004,7,6,534,5.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,9c5827ab
+139,Abdurrahim Dursun,tr TUR,"DF,MF",Gençlerbirliği,28-010,1998,7,6,507,5.6,0,1,1,0,0,0,1,0,0.00,0.18,0.18,0.00,0.18,Matches,36d836c9
+140,Serdar Dursun,tr TUR,FW,Gaziantep,35-053,1991,11,0,342,3.8,2,0,2,2,0,0,2,0,0.53,0.00,0.53,0.53,0.53,Matches,a80d2da5
+141,Festy Ebosele,ie IRL,DF,Erzurum BB,24-131,2002,8,1,182,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,dbfa4f16
+142,Yiğit Efe Demir,tr TUR,DF,Fenerbahçe,22-131,2004,1,0,7,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7a04d899
+143,Meschak Elia,cd COD,FW,Alanyaspor,29-127,1997,10,1,412,4.6,0,0,0,0,0,0,4,0,0.00,0.00,0.00,0.00,0.00,Matches,5d51b074
+144,Eren Elmalı,tr TUR,"DF,MF",Galatasaray,26-157,2000,13,6,582,6.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,8eeb8ba4
+145,Bartuğ Elmaz,tr TUR,MF,Fenerbahçe,23-295,2003,3,0,15,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,64748421
+146,Yunus Emre Çift,,DF,Samsunspor,23-101,2003,6,3,325,3.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,a59c7d0d
+147,Muhammet Ensar Çavuşoğlu,,DF,Gençlerbirliği,24-344,2002,2,0,62,0.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,98c1458f
+148,Strahinja Eraković,rs SRB,DF,Samsunspor,25-323,2001,10,8,744,8.3,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,ea770abf
+149,Göktuğ Erdem,,FW,Gençlerbirliği,23-103,2003,1,0,11,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,3a7cc5cd
+150,Umut Erdem,tr TUR,DF,Rizespor,22-309,2004,2,0,25,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,147ca5c3
+151,Musa Eren Karakaş,,FW,Eyüpspor,22-147,2004,1,0,6,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,20f9cbe8
+152,Erhan Erentürk,tr TUR,GK,Yeni Çorumspor,31-195,1995,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,37871662
+153,Onur Ergün,tr TUR,MF,Başakşehir,34-026,1992,8,0,163,1.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,e887928a
+154,Deniz Ertaş,tr TUR,GK,Konyaspor,21-266,2005,5,3,344,3.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,a038e138
+155,Mustafa Eskihellaç,tr TUR,DF,Trabzonspor,29-220,1997,13,9,780,8.7,0,2,2,0,0,0,1,0,0.00,0.23,0.23,0.00,0.23,Matches,a9dddaed
+156,Oghenekaro Etebo,ng NGA,"FW,MF",Gençlerbirliği,31-032,1995,1,0,16,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b579e83d
+157,Fabinho,br BRA,MF,Trabzonspor,33-049,1993,12,12,983,10.9,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,7f3b388c
+158,Ilhan Fakili,tr TUR,MF,Beşiktaş,20-325,2006,11,2,379,4.2,1,1,2,1,0,0,2,0,0.24,0.24,0.47,0.24,0.47,Matches,eabef312
+159,Kenan Fakılı,fr FRA,MF,Yeni Çorumspor,24-099,2002,1,0,13,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,61d5141e
+160,Andri Fannar Baldursson,is ISL,MF,Kasımpaşa,24-335,2002,10,8,706,7.8,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,61f2f56a
+161,Abbosbek Fayzullayev,uz UZB,MF,Başakşehir,23-069,2003,8,5,338,3.8,1,1,2,1,0,0,1,0,0.27,0.27,0.53,0.27,0.53,Matches,ef1d36a1
+162,Marcos Felipe,br BRA,GK,Yeni Çorumspor,30-242,1996,13,13,1170,13.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,453bdfb9
+163,Paolo Fernandes,es ESP,"FW,MF",Alanyaspor,28-124,1998,6,3,231,2.6,1,0,1,1,0,0,0,0,0.39,0.00,0.39,0.39,0.39,Matches,8559fbe6
+164,Fernando,br BRA,MF,Erzurum BB,33-337,1993,2,1,84,0.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,ccd88b8e
+165,Mustafa Fettahoğlu,,MF,Erzurum BB,25-343,2001,12,4,404,4.5,0,1,1,0,0,0,1,0,0.00,0.22,0.22,0.00,0.22,Matches,5485f1a6
+166,Yahia Fofana,ci CIV,GK,Rizespor,26-112,2000,9,9,810,9.0,0,1,1,0,0,0,0,0,0.00,0.11,0.11,0.00,0.11,Matches,9d420dad
+167,Fredy,ao ANG,MF,Yeni Çorumspor,36-259,1990,8,6,501,5.6,0,2,2,0,0,0,0,0,0.00,0.36,0.36,0.00,0.36,Matches,91d6f393
+168,Karamba Gassama,gm GAM,MF,Gaziantep,21-343,2005,7,0,220,2.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,9f1f72b9
+169,Amar Gerxhaliu,xk KVX,DF,Erzurum BB,24-229,2002,14,14,1260,14.0,2,0,2,2,0,0,2,0,0.14,0.00,0.14,0.14,0.14,Matches,4a9fd879
+170,Baran Gezek,tr TUR,MF,Alanyaspor,21-107,2005,14,11,952,10.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,cfa935e1
+171,Andreas Gianniotis,gr GRE,GK,Kasımpaşa,33-364,1992,14,14,1260,14.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,8ae07c1c
+172,Victor Gidado,ng NGA,"MF,FW",Gaziantep,22-150,2004,13,10,820,9.1,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,47380a5f
+173,Guram Giorbelidze,ge GEO,DF,Erzurum BB,30-289,1996,12,12,1064,11.8,1,2,3,1,0,0,2,0,0.08,0.17,0.25,0.08,0.25,Matches,57a0ea13
+174,Simone Giordano,it ITA,"DF,MF",Eyüpspor,24-355,2001,10,7,672,7.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,87ae6474
+175,Allan Godói,br BRA,DF,Göztepe,33-251,1993,5,3,228,2.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,f1568759
+176,Diogo Gonçalves,pt POR,MF,Konyaspor,29-308,1997,11,9,662,7.4,0,1,1,0,0,0,0,0,0.00,0.14,0.14,0.00,0.14,Matches,f4b52308
+177,Rafael Gonçalves,pt POR,MF,Gençlerbirliği,21-296,2005,11,5,542,6.0,1,0,1,1,0,0,0,0,0.17,0.00,0.17,0.17,0.17,Matches,3d08559e
+178,Zafer Görgen,,GK,Rizespor,26-173,2000,5,5,431,4.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,87cf60fa
+179,Dimitris Goutas,gr GRE,DF,Gençlerbirliği,32-251,1994,9,9,749,8.3,0,1,1,0,0,0,1,0,0.00,0.12,0.12,0.00,0.12,Matches,56f5e78f
+180,Tiago Gouveia,pt POR,MF,Gençlerbirliği,25-176,2001,13,12,968,10.8,2,1,3,2,0,0,1,0,0.19,0.09,0.28,0.19,0.28,Matches,68cf59f0
+181,Mason Greenwood,eng ENG,MF,Fenerbahçe,25-071,2001,13,12,981,10.9,9,4,13,8,1,3,2,0,0.83,0.37,1.19,0.73,1.10,Matches,58eee997
+182,Gabriele Guarino,it ITA,DF,Samsunspor,22-241,2004,9,8,670,7.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e49193cf
+183,Mattéo Guendouzi,fr FRA,MF,Fenerbahçe,27-241,1999,14,12,1058,11.8,2,1,3,2,0,0,2,0,0.17,0.09,0.26,0.17,0.26,Matches,5ea8ef20
+184,Luka Gugeshashvili,ge GEO,GK,Göztepe,27-226,1999,4,4,315,3.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f05b0000
+185,Deniz Gül,tr TUR,FW,Galatasaray,22-162,2004,10,5,503,5.6,1,0,1,1,0,0,1,0,0.18,0.00,0.18,0.18,0.18,Matches,f0fb443e
+186,Gökhan Gül,de GER,MF,Amedspor,28-147,1998,10,3,308,3.4,1,0,1,1,0,0,0,0,0.29,0.00,0.29,0.29,0.29,Matches,9112b074
+187,Tobias Gulliksen,no NOR,"FW,MF",Kocaelispor,23-155,2003,9,0,156,1.7,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,7f24d8d9
+188,İlkay Gündoğan,de GER,MF,Galatasaray,36-048,1990,5,0,82,0.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,819b3158
+189,Umut Güneş,tr TUR,MF,Başakşehir,26-270,2000,8,6,542,6.0,1,0,1,1,0,0,3,0,0.17,0.00,0.17,0.17,0.17,Matches,b40fec30
+190,Bahadır Güngördü,,GK,Konyaspor,29-003,1997,11,11,916,10.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,485d9a8a
+191,Hamza Güreler,tr TUR,DF,Başakşehir,20-245,2006,4,0,99,1.1,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,089c2240
+192,Serdar Gürler,tr TUR,MF,Yeni Çorumspor,35-088,1991,3,3,170,1.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,8d2ad5c0
+193,Emircan Gürlük,tr TUR,MF,Yeni Çorumspor,23-057,2003,5,1,159,1.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,dc3e330b
+194,Göktan Gürpüz,de GER,MF,Yeni Çorumspor,23-323,2003,7,2,163,1.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,199f7008
+195,Ali Habeşoğlu,tr TUR,FW,Trabzonspor,22-135,2004,2,1,75,0.8,1,0,1,1,0,0,0,0,1.20,0.00,1.20,1.20,1.20,Matches,a5a1ae98
+196,Florent Hadergjonaj,xk KVX,"MF,DF",Alanyaspor,32-133,1994,14,14,1260,14.0,1,2,3,0,1,1,2,0,0.07,0.14,0.21,0.00,0.14,Matches,9aa186b2
+197,Ianis Hagi,ro ROU,"MF,FW",Alanyaspor,28-050,1998,11,5,480,5.3,2,1,3,2,0,0,1,0,0.37,0.19,0.56,0.37,0.56,Matches,0127419a
+198,Massadio Haïdara,ml MLI,DF,Kocaelispor,34-009,1992,6,6,473,5.3,1,0,1,1,0,0,1,0,0.19,0.00,0.19,0.19,0.19,Matches,5167c97e
+199,Haris Hajradinović,ba BIH,MF,Kasımpaşa,32-296,1994,10,6,602,6.7,1,4,5,1,0,0,1,0,0.15,0.60,0.75,0.15,0.75,Matches,4e07366b
+200,Sontje Hansen,cw CUW,MF,Gaziantep,24-207,2002,8,1,160,1.8,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,70bad10b
+201,Arda Hilmi Şengül,,DF,Yeni Çorumspor,28-000,1998,7,1,230,2.6,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,b55805c5
+202,Oh Hyeon-gyu,kr KOR,FW,Beşiktaş,25-243,2001,11,2,327,3.6,3,2,5,3,0,0,0,0,0.83,0.55,1.38,0.83,1.38,Matches,d25422fb
+203,Melih Ibrahimoglu,tr TUR,MF,Konyaspor,26-147,2000,14,14,1200,13.3,0,0,0,0,0,0,4,0,0.00,0.00,0.00,0.00,0.00,Matches,6fa87bf4
+204,Ahmed Ildiz,tr TUR,MF,Yeni Çorumspor,30-012,1996,5,0,97,1.1,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,0601e541
+205,Matei Ilie,ro ROU,DF,Kasımpaşa,24-000,2002,14,14,1259,14.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,6ccfb640
+206,Tim Jabol-Folcarelli,fr FRA,MF,Trabzonspor,27-005,1999,5,0,133,1.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,1f62900e
+207,Ismail Jakobs,sn SEN,DF,Galatasaray,27-116,1999,12,10,839,9.3,0,1,1,0,0,0,1,0,0.00,0.11,0.11,0.00,0.11,Matches,a0415710
+208,Janderson,br BRA,FW,Göztepe,27-219,1999,14,8,688,7.6,0,2,2,0,0,0,0,0,0.00,0.26,0.26,0.00,0.26,Matches,8b89c34e
+209,Saikuba Jarju,gm GAM,"FW,MF",Samsunspor,19-002,2007,9,6,468,5.2,0,2,2,0,0,0,0,0,0.00,0.38,0.38,0.00,0.38,Matches,280358eb
+210,Jakob Jessen,dk DEN,DF,Kasımpaşa,22-281,2004,8,4,394,4.4,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,a3a8d58b
+211,Marko Jevtović,rs SRB,MF,Konyaspor,33-140,1993,13,8,796,8.8,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,b12c68bf
+212,Zak Jules,sct SCO,DF,Eyüpspor,29-162,1997,14,14,1260,14.0,1,1,2,1,0,0,2,0,0.07,0.07,0.14,0.07,0.14,Matches,0a143120
+213,Uğur Kaan Yıldız,tr TUR,"DF,MF",Kocaelispor,24-127,2002,14,11,977,10.9,0,1,1,0,0,0,1,0,0.00,0.09,0.09,0.00,0.09,Matches,07a25142
+214,Melih Kabasakal,tr TUR,MF,Trabzonspor,30-296,1996,12,6,546,6.1,1,0,1,1,0,0,1,1,0.16,0.00,0.16,0.16,0.16,Matches,853101c2
+215,N'Golo Kanté,fr FRA,MF,Fenerbahçe,35-257,1991,14,11,959,10.7,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,b9fbae28
+216,Ömer Kara,tr TUR,,Erzurum BB,19-041,2007,1,0,1,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,85de2a08
+217,Ayberk Karapo,tr TUR,DF,Kasımpaşa,22-143,2004,13,10,889,9.9,0,0,0,0,0,0,4,0,0.00,0.00,0.00,0.00,0.00,Matches,472e5294
+218,Kazımcan Karataş,tr TUR,DF,Galatasaray,23-329,2003,4,0,42,0.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,812e5ded
+219,Michał Karbownik,pl POL,DF,Başakşehir,25-273,2001,12,9,847,9.4,0,1,1,0,0,0,1,0,0.00,0.11,0.11,0.00,0.11,Matches,1b280c66
+220,Markus Karlsbakk,no NOR,MF,Yeni Çorumspor,26-218,2000,9,3,289,3.2,1,0,1,1,0,0,0,0,0.31,0.00,0.31,0.31,0.31,Matches,c69c78ac
+221,Fatih Kaya,,FW,Samsunspor,27-028,1999,5,2,180,2.0,1,1,2,1,0,0,0,0,0.50,0.50,1.00,0.50,1.00,Matches,3e56a918
+222,İbrahim Kaya,,"FW,MF",Alanyaspor,25-277,2001,12,9,642,7.1,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,1641a8c0
+223,Yalçın Kayan,tr TUR,MF,Samsunspor,27-315,1999,11,6,556,6.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c9cc1e5b
+224,Jakub Kałuziński,pl POL,MF,Başakşehir,24-041,2002,13,10,813,9.0,0,3,3,0,0,0,3,0,0.00,0.33,0.33,0.00,0.33,Matches,28683ce2
+225,Thalisson Kelven,br BRA,DF,Gençlerbirliği,28-218,1998,9,9,740,8.2,1,0,1,1,0,0,2,0,0.12,0.00,0.12,0.12,0.12,Matches,18e87471
+226,Ensar Kemaloğlu,,MF,Gençlerbirliği,28-067,1998,2,1,76,0.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c99901cf
+227,Olivier Kemen,cm CMR,MF,Başakşehir,30-144,1996,14,14,1181,13.1,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,22f1de6c
+228,Gyrano Kerk,sr SUR,"MF,FW",Erzurum BB,31-009,1995,10,4,378,4.2,0,2,2,0,0,0,2,0,0.00,0.48,0.48,0.00,0.48,Matches,eb907bfc
+229,Enes Keskin,,MF,Alanyaspor,25-190,2001,9,0,166,1.8,0,1,1,0,0,0,1,0,0.00,0.54,0.54,0.00,0.54,Matches,7ac041cb
+230,Mohamed Khalil,,MF,Amedspor,26-033,2000,8,4,275,3.1,0,1,1,0,0,0,1,0,0.00,0.33,0.33,0.00,0.33,Matches,f51397fe
+231,Saba Kharebashvili,ge GEO,DF,Başakşehir,18-099,2008,9,8,675,7.5,0,2,2,0,0,0,3,0,0.00,0.27,0.27,0.00,0.27,Matches,ad3719a2
+232,Semih Kılıçsoy,tr TUR,FW,Beşiktaş,21-118,2005,2,1,67,0.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,3064f033
+233,Emre Kılınç,tr TUR,"MF,FW",Samsunspor,32-110,1994,11,8,736,8.2,1,2,3,1,0,0,1,0,0.12,0.24,0.37,0.12,0.37,Matches,bab440b1
+234,Yakup Kırtay,,DF,Erzurum BB,23-148,2003,9,4,483,5.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,8f25ba5b
+235,Arda Kızıldağ,tr TUR,DF,Gaziantep,28-057,1998,9,7,655,7.3,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,035379ae
+236,Berk Kizildemir,tr TUR,MF,Amedspor,20-000,2006,1,0,10,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,3882d4f2
+237,Okan Kocuk,tr TUR,GK,Samsunspor,31-137,1995,8,8,720,8.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7e9fd9b9
+238,Sekou Koita,ml MLI,FW,Gençlerbirliği,27-013,1999,12,5,440,4.9,1,1,2,1,0,0,0,0,0.20,0.20,0.41,0.20,0.41,Matches,6747869d
+239,Orkun Kökçü,tr TUR,MF,Beşiktaş,25-347,2000,10,10,831,9.2,2,3,5,1,1,1,5,0,0.22,0.32,0.54,0.11,0.43,Matches,9bf914b4
+240,Kacper Kozłowski,pl POL,MF,Gaziantep,23-056,2003,14,14,1097,12.2,2,1,3,2,0,0,3,0,0.16,0.08,0.25,0.16,0.25,Matches,3ece036c
+241,Blaž Kramer,si SVN,FW,Konyaspor,30-193,1996,2,0,41,0.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,32523fce
+242,Ermal Krasniqi,xk KVX,"DF,MF",Amedspor,28-095,1998,12,12,969,10.8,1,2,3,1,0,0,3,0,0.09,0.19,0.28,0.09,0.28,Matches,3f33834e
+243,Enver Kulasin,ba BIH,FW,Gaziantep,23-091,2003,1,0,26,0.3,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,54ec086f
+244,Arda Kurtulan,al ALB,MF,Göztepe,24-022,2002,14,14,1244,13.8,1,0,1,1,0,0,4,0,0.07,0.00,0.07,0.07,0.07,Matches,633acacc
+245,Berhan Kutlay Şatlı,,DF,Eyüpspor,20-331,2006,3,0,46,0.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,24a4754d
+246,Berkan Kutlu,tr TUR,MF,Kocaelispor,28-320,1998,14,14,1183,13.1,6,2,8,4,2,2,1,0,0.46,0.15,0.61,0.30,0.46,Matches,794364d7
+247,Ahmed Kutucu,tr TUR,MF,Rizespor,26-285,2000,12,9,822,9.1,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,beda9675
+248,Moussa Kyabou,ml MLI,MF,Gençlerbirliği,28-237,1998,1,0,25,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,9f115e20
+249,Alexandros Kyziridis,gr GRE,"MF,FW",Yeni Çorumspor,26-086,2000,12,12,997,11.1,4,4,8,4,0,0,1,1,0.36,0.36,0.72,0.36,0.72,Matches,f02723b0
+250,Qazim Laçi,al ALB,MF,Rizespor,30-326,1996,14,14,1132,12.6,4,2,6,3,1,1,2,0,0.32,0.16,0.48,0.24,0.40,Matches,eb0db257
+251,Alban Lafont,ci CIV,GK,Amedspor,27-322,1999,14,14,1260,14.0,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,4e7db402
+252,Mohamed Lamine Bayo,gn GUI,FW,Samsunspor,28-190,1998,10,9,804,8.9,4,1,5,4,0,0,0,0,0.45,0.11,0.56,0.45,0.56,Matches,01870104
+253,Rafael Leão,pt POR,MF,Galatasaray,27-184,1999,8,5,446,5.0,2,0,2,1,1,1,3,0,0.40,0.00,0.40,0.20,0.20,Matches,20730eae
+254,Mario Lemina,ga GAB,"MF,DF",Galatasaray,33-101,1993,11,7,649,7.2,1,0,1,1,0,0,2,0,0.14,0.00,0.14,0.14,0.14,Matches,2b471f99
+255,Nuno Lima,pt POR,DF,Alanyaspor,25-270,2001,14,14,1259,14.0,1,0,1,1,0,0,4,0,0.07,0.00,0.07,0.07,0.07,Matches,a70b0a9f
+256,Sidny Lopes Cabral,cv CPV,DF,Trabzonspor,24-084,2002,14,7,772,8.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,20700569
+257,Romelu Lukaku,be BEL,FW,Fenerbahçe,33-212,1993,13,6,559,6.2,1,3,4,1,0,0,2,0,0.16,0.48,0.64,0.16,0.64,Matches,5eae500a
+258,Rayan Lutin,km COM,MF,Amedspor,23-329,2003,10,4,392,4.4,0,2,2,0,0,0,1,0,0.00,0.46,0.46,0.00,0.46,Matches,bec3e63d
+259,Maestro,ao ANG,MF,Alanyaspor,23-129,2003,8,6,583,6.5,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,a990d452
+260,Matej Maglica,hr CRO,DF,Kocaelispor,28-077,1998,9,6,576,6.4,2,0,2,2,0,0,1,0,0.31,0.00,0.31,0.31,0.31,Matches,36cf2caf
+261,Ermin Mahmić,ba BIH,"FW,MF",Yeni Çorumspor,21-272,2005,12,3,452,5.0,3,1,4,3,0,0,2,0,0.60,0.20,0.80,0.60,0.80,Matches,86e34165
+262,Antoine Makoumbou,cg CGO,MF,Samsunspor,28-146,1998,1,1,69,0.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f37f3522
+263,Gaius Makouta,cg CGO,MF,Alanyaspor,29-139,1997,13,12,940,10.4,2,0,2,2,0,0,1,0,0.19,0.00,0.19,0.19,0.19,Matches,0909f91d
+264,Ruslan Malinovskyi,ua UKR,MF,Trabzonspor,33-221,1993,3,2,171,1.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,48d5bd33
+265,Andre Martins,br BRA,"FW,MF",Göztepe,24-359,2001,14,9,738,8.2,5,1,6,4,1,1,2,0,0.61,0.12,0.73,0.49,0.61,Matches,56224aa6
+266,Prince Martor Jr.,lr LBR,FW,Gençlerbirliği,19-155,2007,5,0,34,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d81a3d55
+267,Chandrel Massanga,cg CGO,MF,Eyüpspor,27-116,1999,12,11,991,11.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,bf964c0c
+268,Arthur Masuaku,cd COD,DF,Konyaspor,33-034,1993,13,11,1012,11.2,0,1,1,0,0,0,2,0,0.00,0.09,0.09,0.00,0.09,Matches,57df7a11
+269,Alex Matos,eng ENG,MF,Göztepe,22-069,2004,9,4,336,3.7,1,0,1,1,0,0,4,0,0.27,0.00,0.27,0.27,0.27,Matches,ed383e43
+270,Alexandru Maxim,ro ROU,MF,Gaziantep,36-156,1990,13,10,855,9.5,0,2,2,0,0,0,0,0,0.00,0.21,0.21,0.00,0.21,Matches,61fc9685
+271,Dire Mebude,sct SCO,MF,Rizespor,22-197,2004,11,10,674,7.5,0,3,3,0,0,0,2,0,0.00,0.40,0.40,0.00,0.40,Matches,112bd859
+272,Ulrich Meleke,ci CIV,"MF,DF",Gaziantep,27-201,1999,10,9,776,8.6,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,0a583ff5
+273,Elson Mendes,,MF,Kasımpaşa,21-084,2005,13,11,990,11.0,1,1,2,1,0,0,4,0,0.09,0.09,0.18,0.09,0.18,Matches,b7af71c6
+274,Joe Mendes,se SWE,"DF,MF",Samsunspor,23-345,2002,14,14,1193,13.3,1,2,3,1,0,0,2,1,0.08,0.15,0.23,0.08,0.23,Matches,f882b0a1
+275,Pedro Mendes,pt POR,FW,Gençlerbirliği,27-132,1999,11,10,827,9.2,2,0,2,2,0,0,1,0,0.22,0.00,0.22,0.22,0.22,Matches,85c25f57
+276,Umut Meraş,tr TUR,DF,Amedspor,30-356,1995,14,12,1125,12.5,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,c8112d1e
+277,Levent Mercan,de GER,DF,Fenerbahçe,26-001,2000,10,7,615,6.8,0,3,3,0,0,0,1,0,0.00,0.44,0.44,0.00,0.44,Matches,33340bd6
+278,Konrad Michalak,pl POL,"MF,DF",Eyüpspor,29-083,1997,12,8,679,7.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,d2047a08
+279,Valentin Mihaila,ro ROU,MF,Rizespor,26-312,2000,6,2,213,2.4,0,0,0,0,0,0,1,1,0.00,0.00,0.00,0.00,0.00,Matches,81a4c239
+280,Metehan Mimaroğlu,,MF,Trabzonspor,32-157,1994,5,1,125,1.4,0,1,1,0,0,0,0,0,0.00,0.72,0.72,0.00,0.72,Matches,d515ee3e
+281,Fabio Miretti,it ITA,MF,Beşiktaş,23-130,2003,6,2,277,3.1,3,0,3,3,0,0,2,0,0.97,0.00,0.97,0.97,0.97,Matches,34693494
+282,Attila Mocsi,hu HUN,DF,Rizespor,26-196,2000,11,11,921,10.2,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,c9019400
+283,Mostafa Mohamed,eg EGY,FW,Konyaspor,29-013,1997,10,1,228,2.5,1,0,1,0,1,1,1,0,0.39,0.00,0.39,0.00,0.00,Matches,595e6f3e
+284,Horaţiu Moldovan,ro ROU,GK,Eyüpspor,28-325,1998,8,8,675,7.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,771ded26
+285,Mame Mor Faye,sn SEN,FW,Rizespor,21-152,2005,2,0,21,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,0a331b26
+286,Ederson Moraes,br BRA,GK,Fenerbahçe,33-116,1993,13,13,1170,13.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,3bb7b8b4
+287,Marius Mouandilmadji,td CHA,FW,Samsunspor,28-323,1998,2,2,180,2.0,1,0,1,0,1,2,0,0,0.50,0.00,0.50,0.00,0.00,Matches,ae546ee9
+288,Kevin Mouanga,cg CGO,DF,Kasımpaşa,26-140,2000,4,3,275,3.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b095d5b8
+289,Youssoufa Moukoko,de GER,FW,Yeni Çorumspor,22-021,2004,11,1,287,3.2,1,1,2,1,0,0,1,0,0.31,0.31,0.63,0.31,0.63,Matches,6ce43701
+290,Ernest Muçi,al ALB,MF,Trabzonspor,25-267,2001,13,13,931,10.3,4,6,10,4,0,0,2,0,0.39,0.58,0.97,0.39,0.97,Matches,1f1229a9
+291,Nihad Mujakić,ba BIH,DF,Erzurum BB,28-240,1998,13,13,1092,12.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,8eff6286
+292,Atakan Müjde,,DF,Kasımpaşa,23-320,2003,2,0,10,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,25cf7c9a
+293,Mervan Müjdeci,,DF,Gaziantep,18-344,2008,1,0,1,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b5ebe9ba
+294,Mert Müldür,tr TUR,DF,Fenerbahçe,27-252,1999,6,2,220,2.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,1295552e
+295,Jackson Muleka,cd COD,FW,Konyaspor,27-068,1999,14,13,1069,11.9,2,0,2,2,0,0,2,0,0.17,0.00,0.17,0.17,0.17,Matches,383e8f03
+296,Vedat Muriqi,xk KVX,FW,Fenerbahçe,32-231,1994,14,7,669,7.4,7,1,8,7,0,1,1,0,0.94,0.13,1.08,0.94,1.08,Matches,0cadc46d
+297,Umut Nayir,tr TUR,FW,Trabzonspor,33-166,1993,2,0,31,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,fc4ab056
+298,Wilfred Ndidi,ng NGA,MF,Beşiktaş,29-360,1996,12,6,520,5.8,0,1,1,0,0,0,1,0,0.00,0.17,0.17,0.00,0.17,Matches,6b47c5db
+299,Renato Nhaga,gw GNB,MF,Galatasaray,19-259,2007,5,0,62,0.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e30ffc05
+300,Cheikh Niasse,sn SEN,"MF,DF",Gençlerbirliği,26-326,2000,6,5,459,5.1,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,ff20acfe
+301,Alexander Nübel,de GER,GK,Beşiktaş,30-072,1996,14,14,1260,14.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,afb0c500
+302,Chibuike Nwaiwu,ng NGA,DF,Trabzonspor,23-141,2003,13,13,1162,12.9,1,1,2,1,0,0,4,0,0.08,0.08,0.15,0.08,0.15,Matches,3caedd17
+303,Ahmet Oğuz,tr TUR,DF,Konyaspor,33-329,1993,3,3,236,2.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,a84d1dc0
+304,Junior Olaitan,bj BEN,MF,Beşiktaş,24-216,2002,13,10,849,9.4,1,2,3,1,0,0,0,0,0.11,0.21,0.32,0.11,0.32,Matches,481e0606
+305,Ibrahim Olawoyin,ng NGA,MF,Rizespor,29-010,1997,14,13,1095,12.2,1,2,3,1,0,0,1,0,0.08,0.16,0.25,0.08,0.25,Matches,d666bbe6
+306,André Onana,cm CMR,GK,Trabzonspor,30-253,1996,14,14,1260,14.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,e9c0c1b2
+307,Paul Onuachu,ng NGA,FW,Trabzonspor,32-197,1994,12,9,792,8.8,3,1,4,3,0,0,0,0,0.34,0.11,0.45,0.34,0.45,Matches,c06d1086
+308,Samed Onur,tr TUR,MF,Samsunspor,24-149,2002,12,6,517,5.7,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,14866457
+309,Christopher Opéri,ci CIV,DF,Başakşehir,29-226,1997,5,5,422,4.7,1,0,1,1,0,0,2,0,0.21,0.00,0.21,0.21,0.21,Matches,914bb955
+310,Jerome Opoku,gh GHA,DF,Başakşehir,28-058,1998,9,8,725,8.1,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,091d6ee5
+311,Victor Orakpo,ng NGA,FW,Gençlerbirliği,20-331,2006,8,0,98,1.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,cbfb7cd7
+312,Gift Orban,ng NGA,FW,Amedspor,24-147,2002,14,12,1105,12.3,12,4,16,11,1,1,3,0,0.98,0.33,1.30,0.90,1.22,Matches,de17db90
+313,Matija Orbanić,hr CRO,GK,Erzurum BB,26-196,2000,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f9d07a91
+314,Emir Ortakaya,tr TUR,DF,Kocaelispor,22-172,2004,12,8,763,8.5,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,132d6c0e
+315,Victor Osimhen,ng NGA,FW,Galatasaray,27-347,1998,8,7,553,6.1,9,3,12,8,1,1,1,0,1.46,0.49,1.95,1.30,1.79,Matches,8c90fd7a
+316,Kassoum Ouattara,ci CIV,DF,Beşiktaş,22-058,2004,8,2,319,3.5,0,1,1,0,0,0,2,0,0.00,0.28,0.28,0.00,0.28,Matches,6620c21a
+317,Orhan Ovacıklı,tr TUR,DF,Erzurum BB,38-018,1988,14,14,1162,12.9,0,1,1,0,0,0,1,0,0.00,0.08,0.08,0.00,0.08,Matches,2fc359a0
+318,Elisha Owusu,gh GHA,MF,Erzurum BB,29-034,1997,13,13,1053,11.7,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,e2781082
+319,Berkay Özcan,tr TUR,MF,Başakşehir,28-299,1998,2,0,22,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,31114001
+320,Salih Özcan,tr TUR,MF,Beşiktaş,28-334,1998,14,14,1169,13.0,0,1,1,0,0,0,3,0,0.00,0.08,0.08,0.00,0.08,Matches,15413fa5
+321,Yasin Özcan,tr TUR,DF,Beşiktaş,20-235,2006,1,0,2,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,3c841afd
+322,Ogün Özçiçek,,MF,Gaziantep,27-321,1999,6,4,347,3.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,6057d4ff
+323,Arda Özçimen,tr TUR,GK,Göztepe,24-337,2002,11,10,945,10.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,111e4cd3
+324,Berat Özdemir,tr TUR,MF,Yeni Çorumspor,28-202,1998,8,5,403,4.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,90ba61ce
+325,Yusuf Özdemir,tr TUR,"MF,DF",Alanyaspor,25-335,2001,10,4,422,4.7,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,fc1e9483
+326,Cenk Özkacar,tr TUR,DF,Trabzonspor,26-066,2000,7,2,227,2.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,9a93efc9
+327,Serhat Öztaşdelen,tr TUR,GK,Kocaelispor,22-002,2004,14,14,1260,14.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,bec58e8c
+328,Onur Öztonga,,DF,Kocaelispor,26-339,2000,2,1,87,1.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,0a722100
+329,Arda Özyar,,FW,Kocaelispor,19-239,2007,2,0,11,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f10c0d90
+330,Bedirhan Özyurt,,DF,Alanyaspor,23-261,2003,5,2,170,1.9,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,d6584270
+331,Mithat Pala,,DF,Rizespor,26-118,2000,14,14,1260,14.0,0,2,2,0,0,0,3,0,0.00,0.14,0.14,0.00,0.14,Matches,d1379e43
+332,Alexandre Penetra,pt POR,DF,Yeni Çorumspor,25-093,2001,12,10,901,10.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,df4b73f0
+333,Kojo Peprah Oppong,gh GHA,DF,Fenerbahçe,22-190,2004,7,4,394,4.4,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,37a6fdb3
+334,Pedro Pereira,pt POR,DF,Gençlerbirliği,28-323,1998,9,8,717,8.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,c77be0cf
+335,Luis Pérez,es ESP,DF,Gaziantep,31-310,1995,13,11,980,10.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b7c04927
+336,Bruno Petković,hr CRO,FW,Kocaelispor,32-086,1994,1,0,6,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,24228180
+337,Wagner Pina,cv CPV,DF,Trabzonspor,24-038,2002,13,12,1100,12.2,1,3,4,1,0,0,0,0,0.08,0.25,0.33,0.08,0.33,Matches,9bf22b95
+338,Lenny Pintor,fr FRA,MF,Eyüpspor,26-128,2000,11,5,443,4.9,0,0,0,0,0,0,2,1,0.00,0.00,0.00,0.00,0.00,Matches,6453830e
+339,Ernest Poku,nl NED,MF,Beşiktaş,22-317,2004,8,3,290,3.2,1,1,2,1,0,0,0,0,0.31,0.31,0.62,0.31,0.62,Matches,ddc31375
+340,Marcus Rafferty,se SWE,MF,Kasımpaşa,22-071,2004,12,3,326,3.6,1,1,2,1,0,0,0,0,0.28,0.28,0.55,0.28,0.55,Matches,a1fbaeb3
+341,Jesurun Rak Sakyi,gh GHA,MF,Kasımpaşa,24-067,2002,10,8,640,7.1,1,2,3,1,0,0,1,0,0.14,0.28,0.42,0.14,0.42,Matches,45685411
+342,Ylber Ramadani,al ALB,MF,Yeni Çorumspor,30-243,1996,13,11,1010,11.2,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,ef3c876b
+343,Jesús Ramírez,ve VEN,FW,Yeni Çorumspor,28-221,1998,14,14,1158,12.9,7,1,8,6,1,1,1,0,0.54,0.08,0.62,0.47,0.54,Matches,89d1f3ba
+344,Milot Rashica,xk KVX,"FW,MF",Beşiktaş,30-166,1996,3,0,31,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,6c6a3300
+345,Rayan Raveloson,mg MAD,MF,Amedspor,29-329,1997,14,14,1248,13.9,0,3,3,0,0,0,3,0,0.00,0.22,0.22,0.00,0.22,Matches,fb3236a7
+346,Rhaldney,br BRA,MF,Göztepe,28-021,1998,14,12,1056,11.7,1,0,1,1,0,0,2,0,0.09,0.00,0.09,0.09,0.09,Matches,ae3ef77f
+347,Rigoberto Rivas,hn HON,"DF,MF",Kocaelispor,28-133,1998,9,7,643,7.1,0,2,2,0,0,0,2,0,0.00,0.28,0.28,0.00,0.28,Matches,85c18ac5
+348,Martín Rodríguez,cl CHI,MF,Erzurum BB,32-128,1994,14,13,1036,11.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,c075b5f0
+349,Ruan,br BRA,MF,Alanyaspor,21-222,2005,14,13,1154,12.8,2,1,3,2,0,0,0,0,0.16,0.08,0.23,0.16,0.23,Matches,07c41bf4
+350,Serdar Saatçı,tr TUR,DF,Yeni Çorumspor,23-300,2003,5,5,384,4.3,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,760fd987
+351,Dia Saba,il ISR,MF,Amedspor,34-023,1992,14,14,1205,13.4,6,3,9,5,1,1,4,0,0.45,0.22,0.67,0.37,0.60,Matches,576c084f
+352,Abdelhamid Sabiri,ma MAR,MF,Eyüpspor,30-013,1996,6,3,231,2.6,0,1,1,0,0,0,0,0,0.00,0.39,0.39,0.00,0.39,Matches,4830e0af
+353,Christ Sadia,ci CIV,FW,Eyüpspor,19-244,2007,5,3,336,3.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,85acd002
+354,Modibo Sagnan,ml MLI,DF,Rizespor,27-241,1999,12,10,969,10.8,0,0,0,0,0,0,4,0,0.00,0.00,0.00,0.00,0.00,Matches,76d679c7
+355,Mohamed Salah,eg EGY,"MF,FW",Trabzonspor,34-179,1992,14,13,1164,12.9,10,4,14,9,1,1,2,0,0.77,0.31,1.08,0.70,1.01,Matches,e342ad68
+356,Roland Sallai,hu HUN,DF,Galatasaray,29-203,1997,11,10,877,9.7,1,1,2,1,0,0,3,0,0.10,0.10,0.21,0.10,0.21,Matches,bf075f6b
+357,Davinson Sánchez,co COL,DF,Galatasaray,30-182,1996,13,13,1128,12.5,1,1,2,1,0,0,4,0,0.08,0.08,0.16,0.08,0.16,Matches,da7b447d
+358,Leroy Sané,de GER,MF,Galatasaray,30-334,1996,14,4,517,5.7,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,2b114be3
+359,Juan Santos,br BRA,FW,Göztepe,24-280,2002,14,11,968,10.8,7,2,9,4,3,3,3,0,0.65,0.19,0.84,0.37,0.56,Matches,ad89aa96
+360,Gabriel Sara,br BRA,MF,Galatasaray,27-168,1999,14,11,905,10.1,2,6,8,2,0,0,1,0,0.20,0.60,0.80,0.20,0.80,Matches,135d500d
+361,Yusuf Sari,tr TUR,MF,Başakşehir,28-021,1998,7,1,252,2.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a2da58b1
+362,Efe Sarikaya,tr TUR,DF,Gaziantep,21-011,2005,4,4,351,3.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f842dd5c
+363,Stefan Savić,me MNE,DF,Trabzonspor,35-337,1991,13,13,1168,13.0,1,0,1,1,0,0,4,0,0.08,0.00,0.08,0.08,0.08,Matches,f6ac68c1
+364,Noah Saviolo,pt POR,"MF,FW",Trabzonspor,22-279,2004,12,8,657,7.3,2,2,4,2,0,0,0,0,0.27,0.27,0.55,0.27,0.55,Matches,6e881861
+365,Gökhan Sazdağı,tr TUR,"DF,MF",Yeni Çorumspor,32-082,1994,10,10,867,9.6,0,2,2,0,0,0,4,0,0.00,0.21,0.21,0.00,0.21,Matches,01fed96a
+366,Anto Sekongo,ci CIV,"MF,FW",Samsunspor,22-181,2004,14,8,738,8.2,1,1,2,1,0,0,2,0,0.12,0.12,0.24,0.12,0.24,Matches,d328b70e
+367,Davie Selke,de GER,FW,Başakşehir,31-325,1995,10,5,426,4.7,3,0,3,2,1,1,1,0,0.63,0.00,0.63,0.42,0.42,Matches,1238a3f9
+368,Nélson Semedo,pt POR,DF,Fenerbahçe,33-025,1993,14,12,1027,11.4,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,d04b94db
+369,Muhammed Şengezer,tr TUR,GK,Başakşehir,29-340,1997,11,11,990,11.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,fa71b998
+370,Cemalil Sertel,tr TUR,DF,Yeni Çorumspor,26-339,2000,1,0,13,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b0cc02e2
+371,İlkan Sever,,FW,Erzurum BB,22-055,2004,1,0,9,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,9caa2675
+372,Eldor Shomurodov,uz UZB,"MF,FW",Başakşehir,31-165,1995,14,14,1183,13.1,9,1,10,7,2,2,0,0,0.68,0.08,0.76,0.53,0.61,Matches,57469b2d
+373,Show,ao ANG,"MF,DF",Kocaelispor,27-280,1999,11,11,905,10.1,1,1,2,1,0,0,2,0,0.10,0.10,0.20,0.10,0.20,Matches,b9392438
+374,Aral Şimşir,tr TUR,"MF,FW",Trabzonspor,24-175,2002,9,7,575,6.4,1,1,2,1,0,0,1,0,0.16,0.16,0.31,0.16,0.31,Matches,f91fa277
+375,Wilfried Singo,ci CIV,DF,Galatasaray,25-351,2000,8,4,414,4.6,0,1,1,0,0,0,1,0,0.00,0.22,0.22,0.00,0.22,Matches,8b609c34
+376,Andreas Skov Olsen,dk DEN,MF,Başakşehir,26-347,1999,14,14,1033,11.5,3,2,5,3,0,0,0,0,0.26,0.17,0.44,0.26,0.44,Matches,c50cee19
+377,Milan Škriniar,sk SVK,DF,Fenerbahçe,31-303,1995,14,14,1238,13.8,3,0,3,3,0,0,3,0,0.22,0.00,0.22,0.22,0.22,Matches,30f5ffa9
+378,Hrvoje Smolčić,hr CRO,DF,Yeni Çorumspor,26-116,2000,13,12,1059,11.8,0,1,1,0,0,0,0,0,0.00,0.08,0.08,0.00,0.08,Matches,c967f6b8
+379,Noah Sonko Sundberg,gm GAM,DF,Göztepe,30-188,1996,7,7,630,7.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f18c0f1f
+380,Yira Sor,ng NGA,MF,Amedspor,26-140,2000,8,6,525,5.8,2,0,2,2,0,0,0,0,0.34,0.00,0.34,0.34,0.34,Matches,c5f32d2c
+381,Deian Sorescu,ro ROU,"MF,DF",Gaziantep,29-104,1997,14,14,1148,12.8,2,1,3,2,0,0,3,0,0.16,0.08,0.24,0.16,0.24,Matches,15e1f59b
+382,Afonso Sousa,pt POR,"MF,FW",Samsunspor,26-222,2000,8,5,373,4.1,0,1,1,0,0,0,3,1,0.00,0.24,0.24,0.00,0.24,Matches,f3f47ebd
+383,Gonçalo Sousa,pt POR,"FW,MF",Kocaelispor,20-164,2006,13,12,970,10.8,0,2,2,0,0,0,2,0,0.00,0.19,0.19,0.00,0.19,Matches,56488520
+384,Ali Sowe,gm GAM,FW,Rizespor,32-180,1994,14,12,1078,12.0,6,0,6,6,0,0,1,0,0.50,0.00,0.50,0.50,0.50,Matches,84e5adcd
+385,Furkan Soyalp,tr TUR,MF,Amedspor,31-182,1995,13,10,797,8.9,1,3,4,1,0,0,4,0,0.11,0.34,0.45,0.11,0.45,Matches,d740fd7c
+386,Çağlar Söyüncü,tr TUR,DF,Yeni Çorumspor,30-202,1996,9,8,709,7.9,1,0,1,1,0,0,3,0,0.13,0.00,0.13,0.13,0.13,Matches,21166ff4
+387,Florin Ștefan,ro ROU,"MF,DF",Gaziantep,30-216,1996,3,3,244,2.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,681eadc5
+388,Trivante Stewart,jm JAM,FW,Gaziantep,26-264,2000,8,6,403,4.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,75bd6f48
+389,Mahamadou Susoho,es ESP,MF,Kocaelispor,21-325,2005,12,11,908,10.1,0,0,0,0,0,0,4,0,0.00,0.00,0.00,0.00,0.00,Matches,6cdd9d3d
+390,Abakar Sylla,ci CIV,DF,Gaziantep,23-351,2002,7,5,436,4.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,29c91632
+391,Muhammet Taha Şahin,,DF,Rizespor,26-050,2000,2,2,147,1.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a73db1eb
+392,Tayyib Talha Sanuç,tr TUR,DF,Rizespor,26-359,1999,5,1,85,0.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7d4f9ee6
+393,Talisca,br BRA,FW,Fenerbahçe,32-313,1994,1,1,90,1.0,1,0,1,1,0,0,0,0,1.00,0.00,1.00,1.00,1.00,Matches,5c4f4e43
+394,Haluk Tan,tr TUR,DF,Samsunspor,21-228,2005,4,0,55,0.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,1675a04d
+395,Ilter Tashkin,az AZE,MF,Eyüpspor,32-159,1994,7,6,522,5.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,5eea0a9e
+396,Ertuğrul Taşkıran,tr TUR,GK,Erzurum BB,37-036,1989,11,11,990,11.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,cf8c553e
+397,Elayis Tavsan,nl NED,"FW,MF",Samsunspor,25-225,2001,6,0,129,1.4,1,0,1,1,0,0,2,0,0.70,0.00,0.70,0.70,0.70,Matches,928143e7
+398,Kacper Tobiasz,pl POL,GK,Gaziantep,24-037,2002,11,11,990,11.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,caeeffe7
+399,Logi Tómasson,is ISL,"DF,MF",Samsunspor,26-089,2000,14,14,1260,14.0,2,0,2,2,0,0,2,0,0.14,0.00,0.14,0.14,0.14,Matches,3d38dfe9
+400,Franco Tongya,it ITA,MF,Gençlerbirliği,24-273,2002,13,12,1043,11.6,2,2,4,2,0,1,0,0,0.17,0.17,0.35,0.17,0.35,Matches,ae7907a4
+401,Emirhan Topçu,tr TUR,DF,Beşiktaş,26-061,2000,11,10,896,10.0,1,0,1,1,0,0,3,0,0.10,0.00,0.10,0.10,0.10,Matches,1828145a
+402,Lucas Torreira,uy URU,MF,Galatasaray,30-303,1996,13,13,997,11.1,2,3,5,2,0,0,0,1,0.18,0.27,0.45,0.18,0.45,Matches,52611641
+403,Mustafa Tosun,tr TUR,FW,Rizespor,17-339,2009,2,0,12,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a3c39b45
+404,Rajmund Tóth,hu HUN,MF,Konyaspor,22-246,2004,13,10,848,9.4,1,0,1,1,0,0,1,0,0.11,0.00,0.11,0.11,0.11,Matches,db1c1148
+405,Eren Tozlu,tr TUR,FW,Erzurum BB,35-349,1990,14,11,912,10.1,4,1,5,3,1,1,2,0,0.39,0.10,0.49,0.30,0.39,Matches,f47ef6b0
+406,Adama Traoré,ml MLI,MF,Gençlerbirliği,31-189,1995,12,11,915,10.2,2,2,4,2,0,0,2,0,0.20,0.20,0.39,0.20,0.39,Matches,f9edc384
+407,Leandro Trossard,be BEL,MF,Beşiktaş,32-007,1994,13,13,1092,12.1,3,5,8,3,0,0,4,0,0.25,0.41,0.66,0.25,0.66,Matches,38ceb24a
+408,Ozan Tufan,tr TUR,MF,Trabzonspor,31-263,1995,14,7,674,7.5,2,2,4,2,0,0,0,0,0.27,0.27,0.53,0.27,0.53,Matches,17d45fb2
+409,Bekír Turaç Böke,,FW,Göztepe,27-173,1999,5,0,39,0.4,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,a1320d78
+410,Ali Turap Bülbül,tr TUR,DF,Amedspor,21-320,2005,7,0,203,2.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,cbbfbf38
+411,Deniz Turuc,tr TUR,MF,Konyaspor,33-316,1993,13,12,1024,11.4,1,4,5,1,0,0,6,0,0.09,0.35,0.44,0.09,0.44,Matches,ed140063
+412,Salih Uçan,tr TUR,MF,Gençlerbirliği,32-339,1994,13,3,426,4.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,fe154b26
+413,Lesley Ugochukwu,fr FRA,MF,Galatasaray,22-260,2004,8,0,168,1.9,0,0,0,0,0,0,0,1,0.00,0.00,0.00,0.00,0.00,Matches,1df4a109
+414,Hwang Ui-jo,kr KOR,"FW,MF",Alanyaspor,34-105,1992,12,10,670,7.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a2d873dd
+415,Oğulcan Ülgün,tr TUR,MF,Gençlerbirliği,28-214,1998,13,11,982,10.9,2,2,4,2,0,0,3,0,0.18,0.18,0.37,0.18,0.37,Matches,4a083f3f
+416,Talha Ulvan,be BEL,DF,Eyüpspor,25-235,2001,11,8,722,8.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,f9c959d2
+417,Cengiz Ünder,tr TUR,"MF,FW",Yeni Çorumspor,29-150,1997,10,9,676,7.5,4,2,6,4,0,0,2,0,0.53,0.27,0.80,0.53,0.80,Matches,1880614f
+418,Arda Usluoğlu,tr TUR,FW,Alanyaspor,20-060,2006,10,7,507,5.6,2,0,2,2,0,0,1,0,0.36,0.00,0.36,0.36,0.36,Matches,1fe13b98
+419,Cem Üstündag,at AUT,MF,Amedspor,25-325,2001,8,2,164,1.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f745d7cc
+420,Fıratcan Üzüm,,"DF,MF",Gençlerbirliği,27-190,1999,11,4,357,4.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,40ca6712
+421,Dal Varesanovic,ba BIH,MF,Rizespor,25-202,2001,8,1,133,1.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,361b24bb
+422,Paulo Victor Vidotti,br BRA,GK,Alanyaspor,39-333,1987,14,14,1260,14.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,68a3e731
+423,Edin Višća,ba BIH,"DF,FW",Başakşehir,36-297,1990,6,0,123,1.4,2,1,3,2,0,0,0,0,1.46,0.73,2.20,1.46,2.20,Matches,da1185fc
+424,Dušan Vlahović,rs SRB,FW,Beşiktaş,26-317,2000,12,11,946,10.5,13,0,13,11,2,2,2,0,1.24,0.00,1.24,1.05,1.05,Matches,79443529
+425,Elliot Watt,sct SCO,MF,Samsunspor,26-275,2000,11,11,911,10.1,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,07e1fc03
+426,Cláudio Winck,br BRA,DF,Kasımpaşa,32-240,1994,14,14,1254,13.9,3,3,6,3,0,0,4,0,0.22,0.22,0.43,0.22,0.43,Matches,a71dc814
+427,Güven Yalçın,tr TUR,"MF,FW",Kasımpaşa,27-327,1999,14,6,552,6.1,2,0,2,2,0,0,2,0,0.33,0.00,0.33,0.33,0.33,Matches,7f5a2470
+428,Jawad El Yamiq,ma MAR,DF,Eyüpspor,34-285,1992,9,9,765,8.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,f6f6b6e8
+429,Mert Yandaş,tr TUR,MF,Fenerbahçe,32-114,1994,3,0,41,0.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,6510079f
+430,Arda Yavuz,,DF,Eyüpspor,20-205,2006,4,0,23,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,5022b2c8
+431,Ali Yavuz Kol,tr TUR,MF,Kasımpaşa,25-316,2001,12,10,819,9.1,0,1,1,0,0,0,4,0,0.00,0.11,0.11,0.00,0.11,Matches,a0f96745
+432,Uğurcan Yazgılı,tr TUR,"DF,MF",Konyaspor,27-246,1999,12,10,823,9.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,0caa0427
+433,Mehmet Yeşil,tr TUR,DF,Amedspor,28-194,1998,13,7,634,7.0,0,1,1,0,0,0,3,0,0.00,0.14,0.14,0.00,0.14,Matches,98c2d5b2
+434,Bertuğ Yıldırım,tr TUR,FW,Başakşehir,24-152,2002,12,4,456,5.1,4,0,4,4,0,0,1,0,0.79,0.00,0.79,0.79,0.79,Matches,7410d325
+435,Ege Yıldırım,,DF,Göztepe,19-237,2007,9,5,465,5.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,032572ba
+436,Jankat Yilmaz,tr TUR,GK,Galatasaray,22-117,2004,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,54c8d831
+437,Kartal Yılmaz,tr TUR,MF,Beşiktaş,26-037,2000,5,0,55,0.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7e763ddc
+438,Rıdvan Yılmaz,tr TUR,DF,Beşiktaş,25-204,2001,12,12,941,10.5,1,1,2,1,0,0,1,0,0.10,0.10,0.19,0.10,0.19,Matches,94721522
+439,İsmail Yüksek,tr TUR,MF,Fenerbahçe,27-319,1999,11,6,554,6.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,6c5af908
+440,Celil Yüksel,tr TUR,MF,Samsunspor,28-344,1998,8,8,574,6.4,1,0,1,1,0,0,0,0,0.16,0.00,0.16,0.16,0.16,Matches,064b336e
+441,Mustafa Yumlu,tr TUR,DF,Erzurum BB,39-077,1987,10,9,749,8.3,0,1,1,0,0,0,2,0,0.00,0.12,0.12,0.00,0.12,Matches,90decc12
+442,Tanguy Zoukrou,fr FRA,DF,Kocaelispor,23-218,2003,5,5,414,4.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,aefa3050
+443,Žan Žužek,si SVN,DF,Gençlerbirliği,29-319,1997,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,4f7c59dc
+444,Oskar Øhlenschlæger,dk DEN,MF,Samsunspor,22-236,2004,7,2,323,3.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,88171255
