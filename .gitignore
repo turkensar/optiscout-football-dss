@@ -8,3 +8,9 @@ data/players_data-2026_2027.csv
 # Transfermarkt ham verisi (büyük); eşleştirilmiş özet data/market_values.csv repoda tutulur
 data/players.csv
 data/players.csv.gz
+
+# Yerel denemeler / lisansli ham veri (repoya girmez)
+data/raw/
+api_football_test.py
+fetch_players.py
+superlig_page1.json
