@@ -1,5 +1,7 @@
 ﻿import json
 import os
+import re
+import unicodedata
 import numpy as np
 import pandas as pd
 
@@ -38,6 +40,10 @@ def load_data_versions() -> dict:
 TM_SNAPSHOT_DATE = pd.Timestamp(load_data_versions().get("transfermarkt_snapshot", "2026-07-06"))
 FEE_FACTOR_FREE = 0.15
 FEE_FACTOR_LAST_YEAR = 0.60
+# Veri tarihinden sonra kulüp değiştiren oyuncu yeni kulübüne yeni imza atmıştır: eski
+# sözleşme tarihi geçersizdir ve kulüp oyuncuyu piyasa değerinin altında bırakmaz.
+# Rol primiyle çarpılmaz; ikisinden büyük olanı uygulanır (kilit oyuncu ×1.4).
+FEE_FACTOR_RECENT_MOVE = 1.2
 # Takımdaki rol -> bedel çarpanı. Kulüp kilit oyuncusunu piyasa değerine bırakmaz (prim
 # ister), kenarda kalan oyuncuyu ise indirimli verir. Rol, oyuncunun takımının toplam
 # dakikalarından aldığı paydan (Min%) belirlenir. Sözleşmesi biten oyuncuya prim uygulanmaz.
@@ -51,7 +57,62 @@ CONTRACT_STATUS_LABELS = {
     "last_year": "Son yılı",
     "long": "Uzun",
     "unknown": "—",
+    "moved": "Yaz transferi – sözleşme bilgisi güncel değil",
 }
+
+# Kulüp adı karşılaştırması (FBref `Squad` <-> Transfermarkt `TM_Club`).
+# NFKD'nin ayrıştırmadığı harfler:
+_CLUB_CHARS = str.maketrans({"ø": "o", "ß": "ss", "æ": "ae", "ł": "l", "đ": "d", "ı": "i", "œ": "oe"})
+# Kulübü ayırt etmeyen ekler. "united" / "city" bilerek yok: Dundee ile Dundee United ayrı kulüp.
+CLUB_NAME_NOISE = {"fc", "afc", "ac", "sc", "cf", "rcd", "aj", "ss", "ssc", "as", "rc", "ud", "cd",
+                   "ca", "fk", "nk", "sk", "sv", "1", "calcio", "club"}
+# Adın sonuna eklenen şehir: yalnızca başka kelime kalıyorsa atılır ("FC Barcelona" korunur).
+CLUB_CITY_SUFFIXES = {"barcelona"}
+# Normalize edilmiş ad -> ortak ad. Yalnızca kurallarla ve çoğunluk eşleşmesiyle bulunamayanlar.
+CLUB_ALIASES = {
+    "paris sg": "paris saint germain",
+    "inter milan": "inter",
+    "qpr": "queens park rangers",
+    "erzurum bb": "erzurumspor",
+    "estac troyes": "troyes",
+    "willem ii tilburg": "willem ii",
+}
+# Bir kadronun en sık görülen TM_Club'ı, adı hiç benzemese de o kulüp sayılır
+# (ör. "AEK Athens" <-> "Athlitiki Enosi Konstantinoupoleos"), en az bu kadar oyuncu ve pay ile.
+CLUB_MAJORITY_MIN_PLAYERS = 5
+CLUB_MAJORITY_MIN_SHARE = 0.3
+
+
+def normalize_club(name: str) -> str:
+    """Kulüp adını karşılaştırma için sadeleştirir: küçük harf, aksansız, eksiz."""
+    text = unicodedata.normalize("NFKD", str(name).lower().translate(_CLUB_CHARS))
+    text = "".join(ch for ch in text if not unicodedata.combining(ch))
+    words = re.sub(r"[^a-z0-9]+", " ", text).split()
+    words = [w for w in words if w not in CLUB_NAME_NOISE] or words
+    words = [w for w in words if w not in CLUB_CITY_SUFFIXES] or words
+    key = " ".join(words)
+    return CLUB_ALIASES.get(key, key)
+
+
+def moved_since_snapshot(df: pd.DataFrame) -> pd.Series:
+    """FBref kulübü ile Transfermarkt kulübü farklı olan satırlar (TM_Club bilinmiyorsa False).
+
+    Aynı kulüp sayılma koşulu: normalize adlar eşit, ya da TM_Club o kadronun oyuncularının
+    çoğunda görülen ad.
+    """
+    known = df["TM_Club"].notna()
+    counts = df[known].groupby(["Squad", "TM_Club"]).size()
+    majority = set()
+    for squad, grp in counts.groupby(level="Squad"):
+        top, n = grp.idxmax()[1], grp.max()
+        if n >= CLUB_MAJORITY_MIN_PLAYERS and n >= CLUB_MAJORITY_MIN_SHARE * grp.sum():
+            majority.add((squad, top))
+    moved = [
+        bool(k) and (squad, tm) not in majority and normalize_club(squad) != normalize_club(tm)
+        for squad, tm, k in zip(df["Squad"], df["TM_Club"], known)
+    ]
+    return pd.Series(moved, index=df.index, dtype=bool)
+
 
 # Transfermarkt alt mevkisi -> skorlama rol grubu
 SUB_POSITION_TO_ROLE_GROUP = {
@@ -203,6 +264,7 @@ class FootballDataProcessor:
         market_path: str = "data/market_values.csv",
         leagues_dir: str = "data/leagues",
         overrides_path: str = "data/position_overrides.csv",
+        contract_overrides_path: str = "data/contract_overrides.csv",
     ):
         base_dir = os.path.dirname(os.path.abspath(__file__))
         self.light_path = os.path.join(base_dir, light_path) if not os.path.isabs(light_path) else light_path
@@ -211,6 +273,9 @@ class FootballDataProcessor:
         self.leagues_dir = os.path.join(base_dir, leagues_dir) if not os.path.isabs(leagues_dir) else leagues_dir
         self.overrides_path = (os.path.join(base_dir, overrides_path)
                                if not os.path.isabs(overrides_path) else overrides_path)
+        self.contract_overrides_path = (
+            os.path.join(base_dir, contract_overrides_path)
+            if not os.path.isabs(contract_overrides_path) else contract_overrides_path)
         self.source_file = None
         self.has_market_values = False
 
@@ -230,12 +295,15 @@ class FootballDataProcessor:
         return sorted(names)
 
     def load_raw_data(self) -> pd.DataFrame:
-        if os.path.exists(self.full_path):
-            path = self.full_path
-        elif os.path.exists(self.light_path):
-            path = self.light_path
-        else:
+        found = [p for p in (self.full_path, self.light_path) if os.path.exists(p)]
+        if not found:
             raise FileNotFoundError(f"Veri dosyasi bulunamadi: {self.light_path}")
+        # İki dosya da varsa güncel olan: en yüksek dakika (dosya tarihi git ile değiştiği için
+        # güvenilmez). Eşitlikte tam dosya (ilk sırada).
+        path = found[0]
+        if len(found) > 1:
+            path = max(found, key=lambda p: pd.to_numeric(
+                pd.read_csv(p, usecols=["Min"])["Min"], errors="coerce").max())
         main = pd.read_csv(path)
         main["Is_Reference"] = True  # Big-5: yüzdelik sıralamanın referans havuzu
         frames = [main]
@@ -405,7 +473,7 @@ class FootballDataProcessor:
     def _attach_market_values(self, df: pd.DataFrame) -> pd.DataFrame:
         if os.path.exists(self.market_path):
             mv = pd.read_csv(self.market_path)
-            wanted = ["Row_Key", "Market_Value_EUR", "TM_Sub_Position",
+            wanted = ["Row_Key", "Market_Value_EUR", "TM_Sub_Position", "TM_Club",
                       "TM_Contract_Expiry", "TM_Foot", "TM_Height_cm"]
             for col in wanted:
                 if col not in mv.columns:  # eski market_values.csv ile geriye uyumluluk
@@ -415,10 +483,13 @@ class FootballDataProcessor:
             self.has_market_values = bool(mv["Market_Value_EUR"].notna().any())
         else:
             df["Market_Value_EUR"] = np.nan
+            df["TM_Club"] = None
             df["TM_Sub_Position"] = None
             df["TM_Contract_Expiry"] = np.nan
             df["TM_Foot"] = None
             df["TM_Height_cm"] = np.nan
+        df["Moved_Since_Snapshot"] = moved_since_snapshot(df)
+        df = self._apply_contract_overrides(df)
         df["Market_Value_M"] = (df["Market_Value_EUR"] / 1e6).round(1)
         df = self._apply_position_overrides(df)
         return self._attach_contract_costs(df)
@@ -451,20 +522,77 @@ class FootballDataProcessor:
             df.loc[mask, "Position_Source"] = "Elle düzeltme"
         return df
 
+    def _apply_contract_overrides(self, df: pd.DataFrame) -> pd.DataFrame:
+        """`data/contract_overrides.csv` ile sözleşme bitişi ve piyasa değerini elle düzeltir.
+
+        Sütunlar: Player, Squad, Contract_Expiry (YYYY-MM-DD)[, Market_Value_EUR, Note].
+        Squad boşsa tüm kulüplerde uygulanır. Boş bırakılan alan değiştirilmez.
+        """
+        df["Contract_Source"] = np.select(
+            [df["Moved_Since_Snapshot"], df["TM_Club"].notna()],
+            ["Yaz transferi", "Transfermarkt"], default="—",
+        )
+        df["Override_Expiry"] = pd.NaT
+        path = self.contract_overrides_path
+        if not os.path.exists(path):
+            return df
+        ov = pd.read_csv(path, dtype=str, skipinitialspace=True).fillna("")
+        missing = {"Player", "Squad", "Contract_Expiry"} - set(ov.columns)
+        if missing:
+            raise ValueError(f"{path}: eksik sütun(lar) {sorted(missing)}")
+        if "Market_Value_EUR" not in ov.columns:
+            ov["Market_Value_EUR"] = ""
+        df["Market_Value_EUR"] = df["Market_Value_EUR"].astype(float)
+        for row in ov.itertuples(index=False):
+            player, squad = row.Player.strip(), row.Squad.strip()
+            expiry = value = None
+            if row.Contract_Expiry.strip():
+                try:
+                    expiry = pd.to_datetime(row.Contract_Expiry.strip(), format="%Y-%m-%d")
+                except ValueError:
+                    raise ValueError(f"{path}: {player} için tarih '{row.Contract_Expiry}' "
+                                     "okunamadı (beklenen biçim YYYY-MM-DD)") from None
+            if row.Market_Value_EUR.strip():
+                value = pd.to_numeric(row.Market_Value_EUR.strip(), errors="coerce")
+                if not value > 0:
+                    raise ValueError(f"{path}: {player} için Market_Value_EUR "
+                                     f"'{row.Market_Value_EUR}' pozitif bir sayı olmalı")
+            mask = df["Player"] == player
+            if squad:
+                mask &= df["Squad"] == squad
+            if expiry is not None:
+                df.loc[mask, "Override_Expiry"] = expiry
+            if value is not None:
+                df.loc[mask, "Market_Value_EUR"] = float(value)
+            if expiry is not None or value is not None:
+                df.loc[mask, "Contract_Source"] = "Elle düzeltme"
+                self.has_market_values |= bool(value is not None and mask.any())
+        return df
+
     @staticmethod
     def _attach_contract_costs(df: pd.DataFrame) -> pd.DataFrame:
         """Sözleşme bitişinden tahmini transfer maliyeti (Est_Fee_EUR) üretir."""
         expiry = pd.to_datetime(df["TM_Contract_Expiry"], errors="coerce")
         # Veri tarihinden önce bitmiş görünen sözleşmeler eskimiş kayıttır (yenilenmiş olabilir)
         expiry = expiry.where(expiry >= TM_SNAPSHOT_DATE)
+        # Veri tarihinden sonra kulüp değiştirenin TM sözleşmesi eski kulübe aittir
+        moved = (df["Moved_Since_Snapshot"] if "Moved_Since_Snapshot" in df.columns
+                 else pd.Series(False, index=df.index))
+        expiry = expiry.mask(moved)
+        # Elle girilen tarih hem TM verisini hem "kulüp değiştirdi" kuralını ezer
+        if "Override_Expiry" in df.columns:
+            override = pd.to_datetime(df["Override_Expiry"])
+            expiry = expiry.mask(override.notna(), override)
+            moved = moved & override.isna()
         years_left = (expiry - TRANSFER_WINDOW).dt.days / 365.25
         status = np.select(
-            [expiry.isna(), years_left <= 0.05, years_left <= 1.05],
-            ["unknown", "free", "last_year"],
+            [moved, expiry.isna(), years_left <= 0.05, years_left <= 1.05],
+            ["moved", "unknown", "free", "last_year"],
             default="long",
         )
         factor = pd.Series(status, index=df.index).map(
-            {"free": FEE_FACTOR_FREE, "last_year": FEE_FACTOR_LAST_YEAR, "long": 1.0, "unknown": 1.0}
+            {"free": FEE_FACTOR_FREE, "last_year": FEE_FACTOR_LAST_YEAR, "long": 1.0, "unknown": 1.0,
+             "moved": 1.0}
         )
         # Takımdaki rol primi/indirimi (sözleşmesi biten oyuncuda kulübün pazarlık gücü yoktur)
         share = df["Min%"] if "Min%" in df.columns else pd.Series(np.nan, index=df.index)
@@ -477,7 +605,7 @@ class FootballDataProcessor:
         df["Importance"] = importance
         df["Importance_Label"] = importance.map(IMPORTANCE_LABELS)
         df["Key_Player"] = importance == "key"
-        factor = factor * imp_factor
+        factor = (factor * imp_factor).mask(moved, imp_factor.clip(lower=FEE_FACTOR_RECENT_MOVE))
         df["Contract_Expiry"] = expiry.dt.strftime("%Y-%m")
         df["Contract_Years_Left"] = years_left.clip(lower=0).round(1)
         df["Contract_Status"] = status
