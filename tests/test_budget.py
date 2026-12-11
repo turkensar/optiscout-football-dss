@@ -114,3 +114,41 @@ def test_matcher_rejects_conflicting_position_and_keeps_position_only_records():
     assert row["TM_Sub_Position"] == "Left Winger"
     assert pd.isna(row["Market_Value_EUR"])
     assert row["Match_Method"].endswith("_position_only")
+
+
+def test_matcher_requires_club_for_first_name_only_match():
+    """Tek kelimelik ad, digerinin yalnizca ILK ismiyse (ör. 'Rayan' <-> 'Rayan Kwedi Mandengue')
+    bu ortak bir ilk isimdir: ancak kulup de tutuyorsa eslesir. Soyad olarak ortaksa eslesir."""
+    fb = pd.DataFrame([
+        dict(Player="Rayan Kwedi Mandengue", Squad="Auxerre", Born=2006, Nation="CMR"),
+        dict(Player="Gabriel Magalhães", Squad="Arsenal", Born=1997, Nation="BRA"),
+        dict(Player="Bremer", Squad="Juventus", Born=1997, Nation="BRA"),
+        dict(Player="Ederson Moraes", Squad="Fenerbahçe", Born=1993, Nation="BRA"),  # transfer
+        dict(Player="Pedro", Squad="Flamengo", Born=1997, Nation="BRA"),
+        dict(Player="Pedro Perotti", Squad="Chapecoense", Born=1997, Nation="BRA"),
+    ])
+    fb["norm_name"] = fb["Player"].map(normalize)
+    fb["Row_Key"] = fb["Player"] + "|" + fb["Born"].astype(str) + "|" + fb["Squad"]
+    tm = pd.DataFrame([
+        dict(player_id=1, name="Rayan", current_club_name="AFC Bournemouth",
+             birth_year=2006, market_value_in_eur=60_000_000, sub_position="Right Winger"),
+        dict(player_id=2, name="Gabriel", current_club_name="Arsenal Football Club",
+             birth_year=1997, market_value_in_eur=75_000_000, sub_position="Centre-Back"),
+        dict(player_id=3, name="Gleison Bremer", current_club_name="Juventus Football Club",
+             birth_year=1997, market_value_in_eur=40_000_000, sub_position="Centre-Back"),
+        dict(player_id=4, name="Ederson", current_club_name="Manchester City Football Club",
+             birth_year=1993, market_value_in_eur=10_000_000, sub_position="Goalkeeper"),
+        dict(player_id=5, name="Pedro", current_club_name="Clube de Regatas do Flamengo",
+             birth_year=1997, market_value_in_eur=20_000_000, sub_position="Centre-Forward"),
+    ])
+    tm["country_of_citizenship"] = ["Brazil"] * len(tm)
+    tm["norm_name"] = tm["name"].map(normalize)
+    out = match(fb, tm).set_index("Row_Key")
+    assert "Rayan Kwedi Mandengue|2006|Auxerre" not in out.index
+    assert out.loc["Gabriel Magalhães|1997|Arsenal", "Match_Method"] == "tokens_first"
+    assert out.loc["Bremer|1997|Juventus", "Match_Method"] == "tokens"
+    # Kulup farkli ama uyruk tutuyor: transfer olmus oyuncu korunur
+    assert out.loc["Ederson Moraes|1993|Fenerbahçe", "Market_Value_EUR"] == 10_000_000
+    # Ayni kaydi birebir isim eslesmesi sahiplendi: ilk-isim eslesmesi duser
+    assert out.loc["Pedro|1997|Flamengo", "Match_Method"] == "exact"
+    assert "Pedro Perotti|1997|Chapecoense" not in out.index
