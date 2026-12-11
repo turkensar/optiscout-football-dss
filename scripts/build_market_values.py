@@ -14,9 +14,13 @@ Varsayilan olarak ana veri dosyasi + `data/leagues/` klasorundeki tum ek lig dos
 Eslestirme adimlari (her FBref satiri icin, ayni dogum yilindaki adaylar arasinda):
     1. exact   : normalize edilmis tam isim ayni
     2. tokens  : bir ismin tum kelimeleri digerinin icinde (ör. "Vinicius Junior" <-> "Vinicius Jose Paixao de Oliveira Junior")
+       tokens_first: tek kelimelik isim digerinin ILK kelimesi (ör. "Rayan" <-> "Rayan Kwedi Mandengue").
+       Bu yalnizca ortak bir ilk isimdir; kulup tutmuyorsa uyruk da tutmalidir.
     3. surname : soyad ayni, ilk ismin ilk 3 harfi ayni (ör. "Alex Grimaldo" <-> "Alejandro Grimaldo")
     4. fuzzy   : difflib benzerligi >= 0.85
 Birden fazla aday kalirsa kulup adi benzerligi ile secilir; yine belirsizse eslestirilmez.
+Ayni Transfermarkt kaydini birden fazla FBref oyuncusu sahiplenirse yalnizca isim eslesmesi en
+guclu olan(lar) tutulur (ör. "Pedro" kaydi Flamengo'daki "Pedro"ya aittir, "Pedro Perotti"ye degil).
 """
 
 import argparse
@@ -66,6 +70,9 @@ def name_score(fb: str, tm: str) -> tuple:
         return "exact", 1.0
     fb_t, tm_t = set(fb.split()), set(tm.split())
     if fb_t and tm_t and (fb_t <= tm_t or tm_t <= fb_t):
+        short, long_ = (fb.split(), tm.split()) if len(fb_t) <= len(tm_t) else (tm.split(), fb.split())
+        if len(short) == 1 and len(long_) > 1 and short[0] == long_[0]:
+            return "tokens_first", 0.94  # yalnizca ilk isim ortak: kulup teyidi gerekir
         return "tokens", 0.95
     fb_l, tm_l = fb.split(), tm.split()
     if (len(fb_l) > 1 and len(tm_l) > 1 and fb_l[-1] == tm_l[-1]
@@ -130,14 +137,16 @@ def load_transfermarkt(path: str) -> pd.DataFrame:
 def load_fbref(paths) -> pd.DataFrame:
     if isinstance(paths, str):
         paths = [paths]
-    fb = pd.concat([pd.read_csv(p, usecols=["Player", "Squad", "Born", "Age", "Pos"]) for p in paths],
-                   ignore_index=True)
+    cols = ["Player", "Squad", "Born", "Age", "Pos", "Nation"]
+    fb = pd.concat([pd.read_csv(p, usecols=lambda c: c in cols) for p in paths], ignore_index=True)
     fb["Player"] = fb["Player"].fillna("").astype(str).str.strip()
     fb["Squad"] = fb["Squad"].fillna("").astype(str).str.strip()
     fb["Born"] = pd.to_numeric(fb["Born"], errors="coerce")
     fb = fb[fb["Born"].notna()].copy()
     fb["Born"] = fb["Born"].astype(int)
     fb["Pos"] = fb["Pos"].fillna("").astype(str)
+    # "br BRA" -> "BRA"
+    fb["Nation"] = fb["Nation"].fillna("").astype(str).str.split().str[-1].fillna("") if "Nation" in fb else ""
     fb["norm_name"] = fb["Player"].map(normalize)
     # data_processor.py ile ayni anahtar
     fb["Row_Key"] = fb["Player"] + "|" + fb["Born"].astype(str) + "|" + fb["Squad"]
@@ -149,6 +158,8 @@ def match(fb: pd.DataFrame, tm: pd.DataFrame) -> pd.DataFrame:
         tm = tm.assign(value_ok=tm["market_value_in_eur"].notna())
     if "Pos" not in fb.columns:
         fb = fb.assign(Pos="")
+    if "Nation" not in fb.columns:
+        fb = fb.assign(Nation="")
     by_year = {year: grp for year, grp in tm.groupby("birth_year")}
     out = []
     for row in fb.itertuples(index=False):
@@ -195,8 +206,26 @@ def match(fb: pd.DataFrame, tm: pd.DataFrame) -> pd.DataFrame:
             "TM_Height_cm": getattr(c, "height_in_cm", None),
             "Market_Value_EUR": int(c.market_value_in_eur) if c.value_ok else None,
             "Match_Method": method if c.value_ok else f"{method}_position_only",
+            "_score": score,
+            "_needs_nation": method == "tokens_first" and club_sim < 0.5,
+            "_nation": row.Nation,
+            "_tm_country": getattr(c, "country_of_citizenship", None),
         })
-    return pd.DataFrame(out)
+    res = pd.DataFrame(out)
+    if res.empty:
+        return res
+    # 1) Yalnizca ilk isim ortak ve kulup farkli: uyruk da tutmali. FBref uyruk kodu (BRA) ile
+    #    Transfermarkt ulke adi (Brazil) eslemesi, birebir isim eslesmelerinden ogrenilir.
+    exact = res[res["Match_Method"].str.startswith("exact") & res["_tm_country"].notna() & (res["_nation"] != "")]
+    nation_map = exact.groupby("_nation")["_tm_country"].agg(lambda s: s.mode().iloc[0]).to_dict()
+    nat_ok = [nation_map.get(n) is not None and nation_map.get(n) == t
+              for n, t in zip(res["_nation"], res["_tm_country"])]
+    res = res[~res["_needs_nation"] | pd.Series(nat_ok, index=res.index)]
+    # 2) Ayni Transfermarkt kaydi birden fazla FBref oyuncusunda: en guclu isim eslesmesi kalir
+    #    (ayni oyuncunun iki kulup satiri esit skorlu oldugu icin ikisi de kalir)
+    best = res.groupby("TM_Player_ID")["_score"].transform("max")
+    res = res[res["_score"] >= best - 1e-9]
+    return res.drop(columns=["_score", "_needs_nation", "_nation", "_tm_country"]).reset_index(drop=True)
 
 
 def main(argv=None) -> int:
