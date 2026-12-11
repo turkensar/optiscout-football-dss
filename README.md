@@ -196,6 +196,15 @@ Bedel ayrıca oyuncunun **takımındaki rolüne** göre ayarlanır, çünkü bir
 
 Sözleşmesi biten oyuncuya rol primi uygulanmaz (kulübün pazarlık gücü yoktur).
 
+**Veri tarihinden sonra kulüp değiştirenler.** FBref'teki kulüp ile Transfermarkt'taki kulüp farklıysa oyuncu anlık görüntüden sonra transfer olmuştur ve kayıtlı sözleşme eski kulübe aittir. Bu oyuncularda sözleşme tarihi kullanılmaz, indirim uygulanmaz ("Yaz transferi – sözleşme bilgisi güncel değil") ve bedel en az piyasa değerinin 1.2 katıdır (`FEE_FACTOR_RECENT_MOVE`; kilit oyuncuda ×1.4). Gerekçe: yeni imza atmış bir oyuncunun kulübü onu hemen satmak zorunda değildir ve az önce ödediği bedelin üstünü ister. 1.2 bir varsayımdır. Kulüp adları sadeleştirilerek karşılaştırılır; adı hiç benzemeyen kulüpler için kadronun çoğunluğunda görülen Transfermarkt adı da aynı kulüp sayılır. Yükselen takımlarda Transfermarkt kulübü yıllar öncesinin kaydı olabilir: bu oyuncular da "yaz transferi" görünür, yani 1.2 çarpanı bazılarında bedeli olduğundan yüksek gösterebilir.
+
+**Elle düzeltme.** Bilinen transfer ve uzatmalar `data/contract_overrides.csv` dosyasına yazılır; bu değerler Transfermarkt verisini ve yukarıdaki kuralı ezer. Boş bırakılan alan değiştirilmez.
+
+```csv
+Player,Squad,Contract_Expiry,Market_Value_EUR,Note
+Lassine Sinayoko,Paris FC,2029-06-30,8000000,"Auxerre'den Temmuz 2026, ~8M€"
+```
+
 Kenar çubuğundaki "Gerçekçi transfer bedeli" seçeneğiyle açılıp kapatılabilir; açıkken bütçe kısıtı, transfer planı, satış gelirleri ve fırsat listesi bu tahmini bedeli kullanır.
 
 **Etkisi en çok küçük bütçelerde görülür** (4-3-3, kulüp başına en fazla 2, yaş ortalaması ≤ 26,5, yalnızca form):
