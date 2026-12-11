@@ -112,7 +112,7 @@ COLUMN_LABELS = {
     "Similarity_Score": "Benzerlik", "Style_Score": "Stil", "Level_Score": "Seviye", "Market_Value_M": "Piyasa Değeri",
     "Role_Fit": "Rol Uyumu", "Improvement": "Kazanç",
     "Pred_Value_M": "Tahmini Değer", "Value_Ratio": "Fırsat Katsayısı",
-    "Contract_Label": "Sözleşme", "Sale_Value_M": "Satış Geliri", "Importance_Label": "Takımdaki Rolü",
+    "Contract_Label": "Sözleşme", "Contract_Source": "Sözleşme Kaynağı", "Sale_Value_M": "Satış Geliri", "Importance_Label": "Takımdaki Rolü",
     "Decision_Score": "Karar Skoru", "Reputation_Score": "Kalıcı Kalite", "Coach_Score": "Hoca Tercihi", "Impact_Score": "Takıma Etki", "Contract_Expiry": "Sözleşme Bitişi", "Est_Fee_M": "Tahmini Bedel",
     "Attacking_Score": "Hücum", "Creativity_Score": "Yaratıcılık", "Defensive_Score": "Savunma",
     "Goalkeeping_Score": "Kalecilik", "Discipline_Score": "Disiplin", "Saves_p90": "Kurtarış/90",
@@ -140,6 +140,8 @@ def show_table(frame, **kwargs):
         t["Score_Group"] = t["Score_Group"].map(lambda g: ROLE_GROUP_LABELS.get(g, g))
     if "TM_Sub_Position" in t.columns:
         t["TM_Sub_Position"] = t["TM_Sub_Position"].map(lambda v: SUB_POSITION_TR.get(v, v) if isinstance(v, str) else "—")
+    if "Contract_Source" in t.columns:
+        t["Contract_Source"] = t["Contract_Source"].replace("Yaz transferi", "⚠️ Yaz transferi")
     if "Age" in t.columns:
         t["Age"] = t["Age"].round(0).astype("Int64")
     t = t.rename(columns=COLUMN_LABELS)
@@ -318,6 +320,11 @@ if _versions:
             "bedel ve transfer önerilerini buna göre yorumlayın."
         )
 if has_values:
+    _moved = df[df["Moved_Since_Snapshot"] & (df["Contract_Status"] == "moved")
+                & df["Market_Value_EUR"].notna()]["Player_ID"].nunique()
+    if _moved:
+        st.sidebar.info(f"⚠️ Transfermarkt verisinden sonra kulüp değiştiren {_moved} oyuncunun "
+                        "sözleşme indirimi kapatıldı.")
     matched_share = df["Market_Value_EUR"].notna().mean() * 100
     st.sidebar.caption(f"Transfermarkt piyasa değeri eşleşmesi: %{matched_share:.0f}")
     use_contracts = st.sidebar.checkbox(
@@ -325,7 +332,8 @@ if has_values:
         value=True,
         help="Açıkken maliyet olarak piyasa değeri yerine tahmini bedel kullanılır. "
              "Sözleşme: 2027 yazında bitiyorsa değerin %15'i, son yılındaysa %60'ı. "
-             "Takımdaki rol: kilit oyuncu (dakikaların ≥ %65'i) ×1.4, kenarda kalan (< %40) ×0.75.",
+             "Takımdaki rol: kilit oyuncu (dakikaların ≥ %65'i) ×1.4, kenarda kalan (< %40) ×0.75. "
+             "Veri tarihinden sonra kulüp değiştirdiyse indirim yok, en az ×1.2.",
     )
     form_pct = st.sidebar.slider(
         "⚖️ Güncel form ağırlığı (%)", 0, 100, 70, 5,
@@ -700,7 +708,8 @@ with tab3:
         with col_xi_table:
             show_table(
                 xi_df[["Assigned_Role", "Player", "Squad", "OptiScout_Score"]
-                      + ([cost_m_col] + (["Contract_Label"] if use_contracts else []) if has_values else [])],
+                      + ([cost_m_col] + (["Contract_Label", "Contract_Source"] if use_contracts else [])
+                         if has_values else [])],
                 hide_index=True,
                 height=(len(xi_df) + 1) * 35 + 3,
             )
@@ -957,7 +966,7 @@ with tab4:
                 else:
                     show_table(
                         plan["signings"][["Assigned_Role", "Player", "Squad"]
-                                         + (["Importance_Label", "Contract_Label", "Est_Fee_M"] if use_contracts else ["Market_Value_M"])
+                                         + (["Importance_Label", "Contract_Label", "Contract_Source", "Est_Fee_M"] if use_contracts else ["Market_Value_M"])
                                          + ["Effective_Score"]],
                         hide_index=True,
                     )
@@ -984,7 +993,7 @@ with tab4:
                     else:
                         show_table(
                             cand[["Player", "Squad", "League", "Age", "TM_Sub_Position", "Market_Value_M"]
-                                 + (["Contract_Label", "Est_Fee_M"] if use_contracts else [])
+                                 + (["Contract_Label", "Contract_Source", "Est_Fee_M"] if use_contracts else [])
                                  + ["Effective_Score", "Improvement"]],
                             hide_index=True,
                         )
@@ -994,7 +1003,8 @@ with tab4:
                 + ("Satış kararlarında model yalnızca ilk 11'in gücüne bakar; kadro derinliği ve oyuncunun "
                    "varlık değeri hesaba katılmaz, bu yüzden satış sayısını sınırlı tutun. " if allow_sales else "")
                 + "Maliyet olarak "
-                + ("sözleşme durumuna göre tahmini bedel (2027 yazında bedelsiz: değerin %15'i, son yılı: %60'ı) "
+                + ("sözleşme durumuna göre tahmini bedel (2027 yazında bedelsiz: değerin %15'i, son yılı: %60'ı, "
+                   "veri tarihinden sonra kulüp değiştiren: en az ×1.2) "
                    if use_contracts else "Transfermarkt piyasa değeri ")
                 + "kullanılır; gerçek bonservis bedeli farklı olabilir."
             )
@@ -1069,7 +1079,8 @@ with tab5:
             st.write("Bu filtrelerle fırsat oyuncu bulunamadı.")
         else:
             show_table(opp[["Player", "Squad", "Score_Group", "Age", "OptiScout_Score",
-                            "Market_Value_M", "Pred_Value_M", "Value_Ratio", "Contract_Label", "Est_Fee_M"]])
+                            "Market_Value_M", "Pred_Value_M", "Value_Ratio", "Contract_Label",
+                            "Contract_Source", "Est_Fee_M"]])
 
         ch1, ch2 = st.columns([3, 2])
         with ch1:
