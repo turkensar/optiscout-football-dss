@@ -15,12 +15,10 @@ from scripts.add_league import (ID_COL, OUTPUT_COLUMNS, build_league,  # noqa: E
 
 SUPER_LIG_SRC = os.path.join(ROOT, "data", "super_lig")
 # Ham FBref tablolari olan ek ligler: (klasor, Comp degeri)
-RAW_LEAGUES = [(d, c) for d, c in [
-    ("super_lig", "tr Süper Lig"),
-    ("primeira_liga", "pt Primeira Liga"),
-    ("eredivisie", "nl Eredivisie"),
-    ("belgian_pro_league", "be Belgian Pro League"),
-] if os.path.isdir(os.path.join(ROOT, "data", d))]
+sys.path.insert(0, ROOT)
+from scripts.update_leagues import LEAGUES as _ALL_LEAGUES  # noqa: E402  (yerlesik + sonradan eklenen)
+RAW_LEAGUES = [(d, comp) for d, (_, _, comp) in sorted(_ALL_LEAGUES.items())
+               if os.path.isdir(os.path.join(ROOT, "data", d))]
 LEAGUES_DIR = os.path.join(ROOT, "data", "leagues")
 NO_LEAGUES = os.path.join(ROOT, "data", "__no_extra_leagues__")
 
@@ -62,7 +60,7 @@ def test_split_positions(raw, expected):
 def test_build_league_matches_main_format(folder, comp):
     out = build_league(os.path.join(ROOT, "data", folder), comp)
     assert list(out.columns) == OUTPUT_COLUMNS + [ID_COL]
-    assert len(out) > 300
+    assert len(out) > 150  # kucuk liglerde (10-12 takim) ~200-300 oyuncu
     assert out[ID_COL].notna().all()
     assert (out["Comp"] == comp).all()
     # Yas "22-149" bicimi tam yila cevrilmis olmali
@@ -75,7 +73,8 @@ def test_build_league_matches_main_format(folder, comp):
     assert pos.str.fullmatch(r"(GK|DF|MF|FW)(,(GK|DF|MF|FW))?").all()
     # Kalecilerin kaleci verisi, herkesin oynama suresi verisi var
     gk = out["Pos"].str.startswith("GK", na=False)  # mevkisi bos oyuncular kaleci sayilmaz
-    assert out.loc[gk, "Saves"].notna().all()
+    # Kaleci tablosu: birkac dakikalik kaleciler FBref'te bazen eksik
+    assert out.loc[gk & (out["Min"] >= 90), "Saves"].notna().all()
     assert out["Min%"].notna().all()
 
 

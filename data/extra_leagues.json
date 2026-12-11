@@ -1,0 +1,67 @@
+{
+  "austrian_bundesliga": [
+    56,
+    "Austrian-Bundesliga",
+    "at Austrian Bundesliga"
+  ],
+  "brasileirao": [
+    24,
+    "Serie-A",
+    "br Brasileirão"
+  ],
+  "championship": [
+    10,
+    "Championship",
+    "eng Championship"
+  ],
+  "croatian_football_league": [
+    63,
+    "Croatian-Football-League",
+    "hr Croatian Football League"
+  ],
+  "czech_first_league": [
+    66,
+    "Czech-First-League",
+    "cz Czech First League"
+  ],
+  "danish_superliga": [
+    50,
+    "Danish-Superliga",
+    "dk Danish Superliga"
+  ],
+  "ekstraklasa": [
+    36,
+    "Ekstraklasa",
+    "pl Ekstraklasa"
+  ],
+  "liga_profesional_argentina": [
+    21,
+    "Liga-Profesional-Argentina",
+    "ar Liga Profesional Argentina"
+  ],
+  "mls": [
+    22,
+    "Major-League-Soccer",
+    "us MLS"
+  ],
+  "scottish_premiership": [
+    40,
+    "Scottish-Premiership",
+    "sct Scottish Premiership"
+  ],
+  "serbian_superliga": [
+    54,
+    "Serbian-SuperLiga",
+    "rs Serbian SuperLiga"
+  ],
+  "super_league_greece": [
+    27,
+    "Super-League-Greece",
+    "gr Super League Greece"
+  ],
+  "swiss_super_league": [
+    57,
+    "Swiss-Super-League",
+    "ch Swiss Super League"
+  ]
+}

@@ -1,3 +1,5 @@
+import json
+import os
 import numpy as np
 import pandas as pd
 import plotly.express as px
@@ -298,6 +300,11 @@ if _versions:
     _lg_dates = _versions.get("leagues", {})
     if not _lg_dates and _versions.get("leagues_updated"):  # eski bicim
         _lg_dates = {k: _versions["leagues_updated"] for k in _league_names}
+    _reg_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "extra_leagues.json")
+    if os.path.exists(_reg_path):  # update_leagues.py'nin sonradan tanıdığı ligler
+        with open(_reg_path, encoding="utf-8") as _fh:
+            for _k, (_id, _slug, _comp) in json.load(_fh).items():
+                _league_names.setdefault(_k, _comp.split(" ", 1)[-1])
     st.sidebar.caption(
         "Son güncelleme: Big-5 " + _versions.get("big5_updated", "—")
         + "".join(f" · {name} {_lg_dates[k]}" for k, name in _league_names.items() if k in _lg_dates)

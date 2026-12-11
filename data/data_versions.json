@@ -1,10 +1,23 @@
 {
   "big5_updated": "2026-12-07",
   "leagues": {
-    "belgian_pro_league": "2026-11-17",
-    "eredivisie": "2026-11-17",
-    "primeira_liga": "2026-11-17",
-    "super_lig": "2026-12-01"
+    "austrian_bundesliga": "2026-12-11",
+    "belgian_pro_league": "2026-12-11",
+    "brasileirao": "2026-12-11",
+    "championship": "2026-12-11",
+    "croatian_football_league": "2026-12-11",
+    "czech_first_league": "2026-12-11",
+    "danish_superliga": "2026-12-11",
+    "ekstraklasa": "2026-12-11",
+    "eredivisie": "2026-12-11",
+    "liga_profesional_argentina": "2026-12-11",
+    "mls": "2026-12-11",
+    "primeira_liga": "2026-12-11",
+    "scottish_premiership": "2026-12-11",
+    "serbian_superliga": "2026-12-11",
+    "super_league_greece": "2026-12-11",
+    "super_lig": "2026-12-11",
+    "swiss_super_league": "2026-12-11"
   },
   "transfermarkt_sha256": "b94216cf2ff8777b5eddd4fd91402c19e757b366fbdeb4f4437580c302ff2d66",
   "transfermarkt_snapshot": "2026-07-06"

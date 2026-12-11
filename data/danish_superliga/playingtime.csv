@@ -1,0 +1,377 @@
+,,,,,,,Playing Time,Playing Time,Playing Time,Playing Time,Playing Time,Starts,Starts,Starts,Subs,Subs,Subs,Team Success,Team Success,Team Success,Team Success,Team Success,Team Success,,-additional
+Rk,Player,Nation,Pos,Squad,Age,Born,MP,Min,Mn/MP,Min%,90s,Starts,Mn/Start,Compl,Subs,Mn/Sub,unSub,PPM,onG,onGA,+/-,+/-90,On-Off,Matches,-9999
+1,Jonas Abbew,dk DEN,DF,AGF,24-235,2002,1,15,15,1.0,0.2,0,,0,1,15,0,1.00,1,0,+1,+6.00,+5.94,Matches,c93f728c
+2,Malik Abubakari,gh GHA,FW,Lyngby,26-215,2000,1,10,10,0.7,0.1,0,,0,1,10,2,0.00,0,0,0,0.00,+0.77,Matches,47aaf574
+3,Stephen Acquah,gh GHA,DF,Nordsjælland,20-224,2006,10,564,56,36.9,6.3,5,90,4,5,23,6,1.80,10,7,+3,+0.48,-0.36,Matches,f69b2556
+4,Osman Addo,so SOM,FW,Viborg,22-255,2004,0,,,,,0,,0,0,,6,,,,,,,Matches,6f742762
+5,Ibrahim Adel,eg EGY,FW,Nordsjælland,25-232,2001,17,1053,62,68.8,11.7,12,72,2,5,38,0,1.59,22,9,+13,+1.11,+1.30,Matches,4869216e
+6,Alexander Ahl-Holmström,se SWE,FW,Odense,27-251,1999,10,428,43,28.0,4.8,4,66,1,6,27,0,1.60,6,6,0,0.00,+0.08,Matches,276735dd
+7,Rúnar Alex Rúnarsson,is ISL,GK,FC Copenhagen,31-296,1995,5,380,76,24.8,4.2,3,90,3,2,55,12,1.00,3,11,-8,-1.89,-3.46,Matches,8fa8f8d2
+8,Cornelius Allen,dk DEN,DF,Lyngby,23-141,2003,9,234,26,15.3,2.6,1,90,1,8,18,8,0.78,3,7,-4,-1.54,-0.91,Matches,bbd994dd
+9,Ruben Alte,no NOR,MF,Viborg,26-286,2000,11,243,22,15.9,2.7,1,62,0,10,18,0,1.82,3,2,+1,+0.37,-0.47,Matches,c1b0406f
+10,Jacob Ambæk,dk DEN,FW,Brøndby,18-258,2008,13,602,46,39.3,6.7,6,66,0,7,30,0,1.62,12,10,+2,+0.30,+0.49,Matches,d050a3a4
+11,Prince Amoako,gh GHA,FW,Nordsjælland,19-295,2007,13,648,50,42.4,7.2,7,70,2,6,26,3,1.54,6,7,-1,-0.14,-1.47,Matches,326320ca
+12,Adam Amrani,dk DEN,DF,Odense,18-063,2008,0,,,,,0,,0,0,,3,,,,,,,Matches,aadd2f47
+13,Jacob Andersen,dk DEN,"MF,DF",AGF,22-319,2004,16,903,56,59.0,10.0,10,75,3,6,26,0,1.31,15,16,-1,-0.10,-0.53,Matches,624eda5c
+14,Magnus Andersen,dk DEN,"DF,MF",Odense,20-252,2006,16,1091,68,71.3,12.1,12,84,7,4,20,0,1.44,19,15,+4,+0.33,+1.36,Matches,218d8e45
+15,Max Andersen,dk DEN,MF,Randers,20-295,2006,0,,,,,0,,0,0,,2,,,,,,,Matches,a96b081a
+16,Markus Andersen Walker,dk DEN,"MF,DF",Nordsjælland,20-018,2006,6,302,50,19.7,3.4,4,74,2,2,3,10,1.50,9,2,+7,+2.09,+1.72,Matches,8ecf89df
+17,Markus Anderson,us USA,FW,Lyngby,23-000,2003,6,110,18,7.2,1.2,0,,0,6,18,1,0.83,3,2,+1,+0.82,+1.71,Matches,c76e16c1
+18,Mikael Anderson,is ISL,"MF,FW",AGF,28-163,1998,10,604,60,39.5,6.7,7,78,4,3,18,2,1.10,11,12,-1,-0.15,-0.44,Matches,0a721e85
+19,Valdemar Andreasen,dk DEN,MF,Midtjylland,21-320,2005,4,197,49,12.9,2.2,3,53,0,1,37,0,2.50,4,2,+2,+0.91,-0.03,Matches,4f9f721c
+20,Aske Andresen,dk DEN,GK,Silkeborg,21-152,2005,17,1530,90,100.0,17.0,17,90,17,0,,0,0.88,20,33,-13,-0.76,,Matches,486710d5
+21,Peter Ankersen,dk DEN,"DF,MF",Nordsjælland,36-080,1990,13,1007,77,65.8,11.2,12,83,7,1,6,4,1.62,22,15,+7,+0.63,-0.23,Matches,df525574
+22,Daniel Anyembe,ke KEN,DF,Viborg,28-142,1998,10,361,36,23.6,4.0,3,90,3,7,13,5,1.80,8,3,+5,+1.25,+0.63,Matches,c7e3b9e9
+23,Kristian Arnstad,no NOR,MF,AGF,23-095,2003,16,1377,86,90.0,15.3,15,90,15,1,27,0,1.19,23,22,+1,+0.07,-0.52,Matches,45bdedc8
+24,Jann-Fiete Arp,de GER,"MF,FW",Odense,26-339,2000,14,863,62,56.4,9.6,12,67,1,2,31,1,1.50,12,11,+1,+0.10,+0.37,Matches,c21fb312
+25,Albert Ates,dk DEN,DF,Randers,18-186,2008,1,10,10,0.7,0.1,0,,0,1,10,0,1.00,0,1,-1,-9.00,-8.35,Matches,751f7e31
+26,Abdou Aziz Ndiaye,sn SEN,DF,Midtjylland,21-023,2005,3,72,24,4.7,0.8,0,,0,3,24,6,1.67,3,1,+2,+2.50,+1.64,Matches,e8b65411
+27,Younes Bakiz,dk DEN,"FW,MF",Silkeborg,27-309,1999,5,133,27,8.7,1.5,0,,0,5,27,2,0.80,0,2,-2,-1.35,-0.64,Matches,48ab6342
+28,Nordin Bakker,nl NED,GK,Midtjylland,29-041,1997,4,360,90,23.5,4.0,4,90,4,0,,10,3.00,10,6,+4,+1.00,+0.08,Matches,12f664ca
+29,John Batigi,gh GHA,MF,Horsens,20-170,2006,6,145,24,9.5,1.6,1,45,0,5,20,5,1.50,4,2,+2,+1.24,+1.31,Matches,ee3abecc
+30,Berkant Bayrak,,GK,SønderjyskE,20-000,2006,0,,,,,0,,0,0,,3,,,,,,,Matches,d8920fa3
+31,Gavin Beavers,us USA,GK,Brøndby,21-226,2005,0,,,,,0,,0,0,,1,,,,,,,Matches,fc2d3741
+32,Mads Bech Sørensen,dk DEN,DF,Midtjylland,27-338,1999,13,1125,87,73.5,12.5,13,87,12,0,,0,2.38,24,14,+10,+0.80,-0.53,Matches,30db8574
+33,Tobias Bech,dk DEN,MF,AGF,24-295,2002,17,1154,68,75.4,12.8,13,81,6,4,24,0,1.29,19,15,+4,+0.31,+0.79,Matches,eb6f92e8
+34,Asker Beck,dk DEN,MF,Viborg,23-157,2003,17,1369,81,89.5,15.2,16,84,10,1,30,0,1.94,26,13,+13,+0.85,+0.85,Matches,b2707d24
+35,Felix Beijmo,se SWE,DF,FC Copenhagen,28-314,1998,17,1501,88,98.1,16.7,17,88,16,0,,0,2.00,31,19,+12,+0.72,+0.72,Matches,71115017
+36,Sofus Berger Brix,dk DEN,MF,Silkeborg,23-192,2003,11,131,12,8.6,1.5,0,,0,11,12,6,1.18,1,2,-1,-0.69,+0.08,Matches,c6e9b36b
+37,Harvey Berthel Askou,dk DEN,DF,Odense,20-198,2006,16,1309,82,85.6,14.5,15,86,12,1,19,0,1.50,20,19,+1,+0.07,+0.88,Matches,c84cfbdc
+38,Hjalte Bidstrup,dk DEN,DF,Viborg,20-299,2006,14,851,61,55.6,9.5,11,73,0,3,17,2,1.93,15,11,+4,+0.42,-0.77,Matches,2f15cb71
+39,Philip Billing,dk DEN,MF,Midtjylland,30-183,1996,17,1459,86,95.4,16.2,17,86,13,0,,0,2.29,34,17,+17,+1.05,+2.32,Matches,d328a254
+40,Kingsley Bimpong,gh GHA,"MF,FW",Horsens,19-108,2007,9,588,65,38.4,6.5,7,74,1,2,35,0,1.11,12,11,+1,+0.15,+0.15,Matches,755a1d3c
+41,Luis Binks,sct SCO,DF,Brøndby,25-100,2001,11,963,88,62.9,10.7,11,88,10,0,,0,1.73,17,14,+3,+0.28,+0.76,Matches,36e88fbc
+42,John Björkengren,se SWE,"MF,DF",Randers,28-002,1998,9,599,67,39.2,6.7,6,79,4,3,41,0,1.56,8,6,+2,+0.30,+1.65,Matches,c49c81bb
+43,James Bogere,ug UGA,FW,AGF,18-312,2008,16,625,39,40.8,6.9,7,67,1,9,17,1,1.31,9,10,-1,-0.14,-0.44,Matches,7e52dc95
+44,David Boison Frimpong,gh GHA,MF,SønderjyskE,19-209,2007,4,233,58,15.2,2.6,2,65,0,2,52,1,0.25,0,4,-4,-1.55,-0.64,Matches,872b808e
+45,Jakob Bonde,dk DEN,"MF,FW",Odense,32-347,1993,6,323,54,21.1,3.6,4,74,2,2,13,0,0.83,2,4,-2,-0.56,-0.63,Matches,0effaa3b
+46,Jakob Bonde,dk DEN,"DF,MF",Horsens,32-347,1993,10,756,76,49.4,8.4,8,90,8,2,18,1,1.30,17,12,+5,+0.60,+1.06,Matches,0effaa3b
+47,Rode Bonde,dk DEN,DF,Randers,17-213,2009,0,,,,,0,,0,0,,1,,,,,,,Matches,ad44e715
+48,Lucas Borg,dk DEN,MF,Silkeborg,17-219,2009,0,,,,,0,,0,0,,1,,,,,,,Matches,94f72662
+49,Bilal Brahimi,fr FRA,FW,Viborg,26-258,2000,5,159,32,10.4,1.8,1,56,0,4,26,1,2.00,1,1,0,0.00,-0.85,Matches,ff2ae8b5
+50,Frederik Brandhof,dk DEN,MF,Horsens,30-159,1996,1,12,12,0.8,0.1,0,,0,1,12,3,1.00,0,0,0,0.00,-0.06,Matches,c2af37df
+51,Pedro Bravo,co COL,MF,Midtjylland,22-015,2004,16,1252,78,81.8,13.9,16,78,11,0,,0,2.25,25,15,+10,+0.72,-1.22,Matches,860ea3c0
+52,Tobias Breum-Harild,dk DEN,GK,FC Copenhagen,19-047,2007,0,,,,,0,,0,0,,3,,,,,,,Matches,dcdcd67f
+53,Mark Brink,dk DEN,MF,Nordsjælland,28-271,1998,15,901,60,58.9,10.0,11,75,1,4,19,2,1.53,14,12,+2,+0.20,-1.23,Matches,ae149bdb
+54,Andreas Bruus,dk DEN,"DF,FW",Horsens,27-329,1999,1,22,22,1.4,0.2,0,,0,1,22,4,0.00,0,1,-1,-4.09,-4.21,Matches,b088d5d3
+55,Filip Bundgaard,dk DEN,"MF,FW",Brøndby,22-161,2004,16,796,50,52.0,8.8,9,68,0,7,26,1,1.31,9,14,-5,-0.57,-1.18,Matches,ab42610c
+56,Marcus Bundgaard,dk DEN,GK,SønderjyskE,25-128,2001,9,810,90,52.9,9.0,9,90,9,0,,0,0.33,8,16,-8,-0.89,+0.24,Matches,3fff0d98
+57,Oliver Bundgaard,dk DEN,DF,Viborg,25-179,2001,17,1507,89,98.5,16.7,17,89,16,0,,0,1.94,28,14,+14,+0.84,+4.75,Matches,46a51ca7
+58,Jakob Busk,dk DEN,GK,Nordsjælland,33-090,1993,0,,,,,0,,0,0,,7,,,,,,,Matches,bb13d261
+59,Oskar Buur,dk DEN,DF,Lyngby,28-255,1998,16,1301,81,85.0,14.5,16,81,8,0,,0,0.69,19,28,-9,-0.62,+0.95,Matches,aa6f2f2c
+60,Kristian Bøgild,dk DEN,MF,Silkeborg,16-317,2010,9,251,28,16.4,2.8,1,45,0,8,26,1,0.78,4,6,-2,-0.72,+0.06,Matches,111ddb47
+61,Asbjørn Bøndergaard,dk DEN,FW,Lyngby,22-220,2004,6,218,36,14.2,2.4,3,58,0,3,14,0,0.50,2,6,-4,-1.65,-1.03,Matches,6fd9669b
+62,Warren Caddy,mg MAD,"FW,MF",Randers,29-246,1997,4,32,8,2.1,0.4,0,,0,4,8,5,0.25,0,1,-1,-2.81,-2.15,Matches,7e28a811
+63,Luka Callo,dk DEN,DF,AGF,20-215,2006,6,314,52,20.5,3.5,2,90,2,4,34,7,0.50,5,8,-3,-0.86,-1.23,Matches,6a673e4c
+64,Amady Camara,ml MLI,"MF,FW",Randers,21-197,2005,9,230,26,15.0,2.6,2,57,0,7,17,1,0.33,2,8,-6,-2.35,-1.93,Matches,71657c92
+65,Mouhammade Camara,ml MLI,DF,AGF,19-258,2007,5,304,61,19.9,3.4,4,76,1,1,1,1,0.40,4,7,-3,-0.89,-1.26,Matches,78b23a7e
+66,Maher Carrizo,ar ARG,MF,FC Copenhagen,20-295,2006,4,96,24,6.3,1.1,0,,0,4,24,7,2.50,3,0,+3,+2.81,+2.25,Matches,9ce60d15
+67,Rasmus Carstensen,dk DEN,MF,AGF,26-031,2000,13,534,41,34.9,5.9,6,63,0,7,22,3,1.38,9,7,+2,+0.34,+0.34,Matches,64d7f629
+68,Denil Castillo,ec ECU,MF,Midtjylland,22-262,2004,12,599,50,39.2,6.7,6,62,2,6,38,1,2.17,9,6,+3,+0.45,-0.81,Matches,97975540
+69,Ismaila Ceesay,gm GAM,FW,Horsens,26-072,2000,1,10,10,0.7,0.1,0,,0,1,10,2,0.00,0,0,0,0.00,-0.06,Matches,f145dc55
+70,Mohamed Cherif Haidara,gn GUI,MF,SønderjyskE,20-279,2006,17,1429,84,93.4,15.9,17,84,10,0,,0,0.59,21,36,-15,-0.94,+0.84,Matches,94890419
+71,Edward Chilufya,zm ZAM,"FW,MF",Midtjylland,27-085,1999,1,10,10,0.7,0.1,0,,0,1,10,1,3.00,0,0,0,0.00,-0.95,Matches,b7b27de0
+72,Jacob Christensen,dk DEN,MF,SønderjyskE,25-169,2001,10,457,46,29.9,5.1,4,84,2,6,21,2,0.70,7,16,-9,-1.77,-1.10,Matches,324ff0da
+73,Mads Christiansen,no NOR,GK,AGF,26-051,2000,7,630,90,41.2,7.0,7,90,7,0,,10,0.57,9,14,-5,-0.71,-1.41,Matches,0c872cdf
+74,William Clem,dk DEN,MF,FC Copenhagen,22-174,2004,17,1243,73,81.2,13.8,14,82,8,3,34,0,2.00,25,12,+13,+0.94,+1.25,Matches,b9beb6c5
+75,Simon Colyn,ca CAN,"MF,FW",Lyngby,24-263,2002,15,1232,82,80.5,13.7,15,82,5,0,,0,0.80,18,25,-7,-0.51,+1.30,Matches,5a3b5a26
+76,Andreas Cornelius,dk DEN,FW,FC Copenhagen,33-270,1993,12,812,68,53.1,9.0,11,72,4,1,19,1,2.00,18,11,+7,+0.78,+0.15,Matches,c693347d
+77,Lasso Coulibaly,ci CIV,FW,Viborg,24-053,2002,7,229,33,15.0,2.5,1,58,0,6,29,1,2.43,5,2,+3,+1.18,+0.49,Matches,78310540
+78,Viktor Dadason,is ISL,FW,FC Copenhagen,18-164,2008,13,491,38,32.1,5.5,4,70,0,9,23,2,1.85,7,5,+2,+0.37,-0.50,Matches,4492d09f
+79,Robin Dahl Østrøm,no NOR,DF,Silkeborg,24-124,2002,17,1530,90,100.0,17.0,17,90,17,0,,0,0.88,20,33,-13,-0.76,,Matches,4ab66aa2
+80,Frederik Damkjer,dk DEN,"MF,DF",Viborg,,,6,209,35,13.7,2.3,2,90,2,4,7,11,2.50,7,2,+5,+2.15,+1.61,Matches,597bb3ee
+81,Wessel Dammers,nl NED,DF,Randers,31-285,1995,6,460,77,30.1,5.1,6,77,5,0,,0,1.17,3,7,-4,-0.78,-0.11,Matches,4ded7677
+82,Osaze De Rosario,gy GUY,FW,SønderjyskE,25-145,2001,11,955,87,62.4,10.6,11,87,7,0,,0,0.82,15,24,-9,-0.85,+0.40,Matches,1b09202f
+83,Matej Delač,hr CRO,GK,Horsens,34-113,1992,17,1530,90,100.0,17.0,17,90,17,0,,0,1.18,28,27,+1,+0.06,,Matches,922fae09
+84,Thomas Delaney,dk DEN,MF,FC Copenhagen,35-099,1991,15,604,40,39.5,6.7,5,71,1,10,25,1,2.00,12,10,+2,+0.30,-0.67,Matches,fe641c1a
+85,Emmanuel Dennis,ng NGA,"FW,MF",Brøndby,29-026,1997,2,52,26,3.4,0.6,0,,0,2,26,1,0.50,1,0,+1,+1.73,+1.79,Matches,2c44a35d
+86,Ousmane Diao,sn SEN,DF,Midtjylland,22-186,2004,8,594,74,38.8,6.6,8,74,5,0,,0,2.50,15,8,+7,+1.06,+0.20,Matches,90a55977
+87,Valassina Diomandé,se SWE,DF,Horsens,19-053,2007,0,,,,,0,,0,0,,2,,,,,,,Matches,2417e1cb
+88,Marko Divkovic,hr CRO,DF,Brøndby,27-183,1999,14,1099,79,71.8,12.2,11,90,11,3,36,0,1.07,18,21,-3,-0.25,-0.87,Matches,807cb743
+89,Almara Djabi,gw GNB,MF,Midtjylland,20-074,2006,0,,,,,0,,0,0,,2,,,,,,,Matches,5b4a7282
+90,Beni Dje Bi Dje,ci CIV,"MF,DF",Midtjylland,21-212,2005,9,378,42,24.7,4.2,2,76,0,7,32,5,2.33,12,4,+8,+1.90,+1.28,Matches,89902724
+91,Franculino Djú,gw GNB,FW,Midtjylland,22-166,2004,4,266,67,17.4,3.0,4,67,0,0,,2,2.00,5,4,+1,+0.34,-0.73,Matches,5bd13551
+92,Seniko Doua,ci CIV,DF,Horsens,25-040,2001,3,38,13,2.5,0.4,0,,0,3,13,13,1.33,2,0,+2,+4.74,+4.80,Matches,35c2a241
+93,Ebube Duru,ng NGA,"DF,MF",SønderjyskE,27-133,1999,9,745,83,48.7,8.3,9,83,7,0,,0,0.56,9,19,-10,-1.21,-0.41,Matches,7dea461b
+94,Nikolas Dyhr,dk DEN,DF,Randers,25-176,2001,17,1261,74,82.4,14.0,14,85,9,3,26,0,0.94,14,27,-13,-0.93,-1.26,Matches,0b243559
+95,Cyril Edudzi,gh GHA,"MF,FW",Randers,20-330,2006,5,180,36,11.8,2.0,2,63,0,3,18,8,0.80,1,6,-5,-2.50,-2.03,Matches,0888d716
+96,Kelvin Ehibhatiomhan,eng ENG,FW,Horsens,23-232,2003,15,1059,71,69.2,11.8,11,85,7,4,31,0,1.20,20,19,+1,+0.08,+0.08,Matches,786ee995
+97,Max Ejdum,dk DEN,MF,Brøndby,22-057,2004,17,1397,82,91.3,15.5,17,82,10,0,,0,1.41,24,20,+4,+0.26,+2.96,Matches,69f0af79
+98,Ovie Ejeheri,eng ENG,GK,Midtjylland,23-232,2003,1,90,90,5.9,1.0,1,90,1,0,,7,1.00,2,2,0,0.00,-1.00,Matches,5c407847
+99,Mohamed Elyounoussi,no NOR,MF,FC Copenhagen,32-129,1994,16,1401,88,91.6,15.6,16,88,12,0,,1,1.94,26,18,+8,+0.51,-2.28,Matches,68dc0dac
+100,Julius Emefile,dk DEN,MF,Midtjylland,19-253,2007,14,453,32,29.6,5.0,1,45,0,13,31,1,2.29,13,3,+10,+1.99,+1.49,Matches,e69eedb1
+101,Mads Emil Madsen,dk DEN,MF,FC Copenhagen,28-331,1998,13,840,65,54.9,9.3,11,73,4,2,21,0,2.08,18,12,+6,+0.64,-0.14,Matches,9ff78253
+102,Sefer Emini,mk MKD,MF,SønderjyskE,26-149,2000,13,879,68,57.5,9.8,10,77,4,3,37,1,0.54,11,19,-8,-0.82,+0.43,Matches,b6a30a16
+103,Frederik Emmery,dk DEN,MF,AGF,19-351,2006,17,1265,74,82.7,14.1,16,76,6,1,45,0,1.29,20,18,+2,+0.14,+0.14,Matches,d6c4f217
+104,Carljohan Eriksson,fi FIN,GK,Nordsjælland,31-230,1995,0,,,,,0,,0,0,,8,,,,,,,Matches,058b630f
+105,Martin Erlić,hr CRO,DF,Midtjylland,28-321,1998,6,446,74,29.2,5.0,5,83,3,1,31,2,2.33,10,6,+4,+0.81,-0.19,Matches,0fee6bda
+106,Marcus Eskildsen,dk DEN,GK,Odense,19-008,2007,0,,,,,0,,0,0,,3,,,,,,,Matches,8355ef01
+107,Friday Etim,ng NGA,FW,Midtjylland,24-204,2002,17,1113,65,72.7,12.4,13,76,2,4,32,0,2.29,26,12,+14,+1.13,+0.70,Matches,28eedd20
+108,Rasmus Falk,dk DEN,MF,Odense,34-330,1992,15,1100,73,71.9,12.2,12,84,7,3,32,1,1.40,16,17,-1,-0.08,-0.08,Matches,762179d9
+109,Ousseynou Fall Seck,sn SEN,MF,Randers,19-172,2007,1,11,11,0.7,0.1,0,,0,1,11,3,1.00,0,0,0,0.00,+0.71,Matches,0af773bd
+110,Oskar Fenger,dk DEN,FW,Brøndby,18-279,2008,11,448,41,29.3,5.0,6,52,0,5,27,4,1.73,9,9,0,0.00,0.00,Matches,d15302ab
+111,Mikkel Fischer,dk DEN,DF,Lyngby,22-263,2004,17,1485,87,97.1,16.5,16,90,16,1,45,0,0.71,22,32,-10,-0.61,+5.39,Matches,d46b0268
+112,Nicolai Flø,dk DEN,GK,SønderjyskE,31-077,1995,2,180,90,11.8,2.0,2,90,2,0,,10,0.00,1,6,-5,-2.50,-1.70,Matches,ef0ea1ab
+113,Gustav Fraulo,dk DEN,MF,Lyngby,21-232,2005,17,1461,86,95.5,16.2,17,86,10,0,,0,0.71,21,31,-10,-0.62,+3.30,Matches,fb7a1948
+114,Mads Freundlich,dk DEN,"MF,DF",Silkeborg,23-261,2003,6,252,42,16.5,2.8,2,70,0,4,28,1,1.33,6,5,+1,+0.36,+1.34,Matches,0403fa51
+115,Daníel Freyr Kristjánsson,is ISL,MF,Lyngby,21-103,2005,11,240,22,15.7,2.7,1,56,0,10,18,5,0.91,5,9,-4,-1.50,-0.87,Matches,08dd9eb7
+116,Vitus Friis,dk DEN,MF,Odense,19-255,2007,0,,,,,0,,0,0,,7,,,,,,,Matches,f9898f26
+117,Mads Frøkjær-Jensen,dk DEN,MF,Brøndby,27-135,1999,17,1446,85,94.5,16.1,17,85,10,0,,0,1.41,25,24,+1,+0.06,+1.13,Matches,108e44ca
+118,Sho Fukuda,jp JPN,"MF,FW",Brøndby,25-263,2001,12,387,32,25.3,4.3,3,67,0,9,21,3,1.33,7,7,0,0.00,0.00,Matches,f398ea59
+119,Adam Gabriel,cz CZE,DF,Midtjylland,25-197,2001,2,14,7,0.9,0.2,0,,0,2,7,2,3.00,0,0,0,0.00,-0.95,Matches,1881d66b
+120,Christian Gammelgaard,dk DEN,"MF,FW",Odense,23-276,2003,13,665,51,43.5,7.4,8,69,2,5,22,0,1.62,10,15,-5,-0.68,-1.09,Matches,67c22de2
+121,Noah Ganaus,de GER,FW,Odense,25-326,2001,17,1327,78,86.7,14.7,15,84,9,2,37,0,1.41,21,18,+3,+0.20,+1.98,Matches,002fe23e
+122,Pedro Ganchas,pt POR,DF,Silkeborg,26-194,2000,8,419,52,27.4,4.7,4,86,3,4,19,4,1.00,3,12,-9,-1.93,-1.61,Matches,fe743953
+123,Munashe Garan'anga,zw ZIM,DF,FC Copenhagen,25-327,2001,1,28,28,1.8,0.3,0,,0,1,28,1,3.00,1,0,+1,+3.21,+2.56,Matches,d27a449b
+124,Munashe Garan'anga,zw ZIM,DF,Lyngby,25-327,2001,8,636,80,41.6,7.1,8,80,7,0,,0,0.88,8,14,-6,-0.85,-0.14,Matches,d27a449b
+125,Maël de Gevigney,fr FRA,DF,Silkeborg,27-081,1999,8,308,39,20.1,3.4,3,60,0,5,26,2,0.63,2,11,-9,-2.63,-2.34,Matches,4b542354
+126,Giulio,br BRA,FW,Viborg,21-215,2005,5,65,13,4.2,0.7,0,,0,5,13,5,1.40,1,1,0,0.00,-0.80,Matches,854e6def
+127,Mikel Gogorza,dk DEN,FW,Midtjylland,20-075,2006,2,48,24,3.1,0.5,0,,0,2,24,0,2.00,0,0,0,0.00,-0.97,Matches,3cdc84e9
+128,James Gomez,gm GAM,DF,Odense,25-027,2001,12,810,68,52.9,9.0,9,88,7,3,5,0,1.17,6,13,-7,-0.78,-1.53,Matches,c4a5b4f6
+129,Zander Grantzau,dk DEN,DF,AGF,18-018,2008,0,,,,,0,,0,0,,1,,,,,,,Matches,0f631910
+130,Mathias Greve,dk DEN,MF,Randers,31-303,1995,17,1415,83,92.5,15.7,16,86,13,1,35,0,0.94,16,27,-11,-0.70,+0.08,Matches,98ca4feb
+131,Jay-Roy Grot,sr SUR,FW,Odense,28-273,1998,4,79,20,5.2,0.9,0,,0,4,20,0,1.25,0,2,-2,-2.28,-2.34,Matches,9a8241af
+132,Jeppe Grønning,dk DEN,MF,Viborg,35-201,1991,16,1395,87,91.2,15.5,16,87,14,0,,0,1.88,23,14,+9,+0.58,-2.09,Matches,b289970e
+133,Cho Gue-sung,kr KOR,"FW,MF",Midtjylland,28-320,1998,15,816,54,53.3,9.1,9,71,3,6,30,2,2.33,22,8,+14,+1.54,+1.29,Matches,ccfa8e5e
+134,Victor Gustafsen,dk DEN,DF,Nordsjælland,19-027,2007,0,,,,,0,,0,0,,3,,,,,,,Matches,b4f960c6
+135,Frederik Gytkjær,dk DEN,FW,Lyngby,33-270,1993,16,685,43,44.8,7.6,7,75,1,9,17,1,0.56,9,22,-13,-1.71,-1.71,Matches,ec04e498
+136,Rami Al Hajj,se SWE,"FW,MF",Silkeborg,25-085,2001,15,771,51,50.4,8.6,9,70,1,6,24,2,0.73,11,13,-2,-0.23,+1.07,Matches,ee21e7b3
+137,Teodor Haltvik,no NOR,MF,SønderjyskE,26-246,2000,6,156,26,10.2,1.7,1,58,0,5,20,6,0.67,1,2,-1,-0.58,+0.47,Matches,8c494879
+138,Andreas Hansen,dk DEN,GK,Nordsjælland,31-122,1995,17,1530,90,100.0,17.0,17,90,17,0,,0,1.59,32,20,+12,+0.71,,Matches,5a98a7bd
+139,Jesper Hansen,dk DEN,GK,AGF,41-255,1985,10,900,90,58.8,10.0,10,90,10,0,,7,1.80,17,10,+7,+0.70,+1.41,Matches,a3b952f8
+140,Malthe Hansen,dk DEN,FW,Silkeborg,19-020,2007,5,104,21,6.8,1.2,1,61,0,4,11,7,1.20,2,2,0,0.00,+0.82,Matches,6bb6a700
+141,Martin Hansen,dk DEN,GK,Odense,36-179,1990,1,90,90,5.9,1.0,1,90,1,0,,14,1.50,2,2,0,0.00,+0.06,Matches,aaea3903
+142,Sabil Hansen,dk DEN,DF,Randers,21-027,2005,15,1117,74,73.0,12.4,14,77,7,1,38,0,0.93,11,24,-13,-1.05,-1.27,Matches,21468d1a
+143,Dorian Hanza,gq EQG,FW,Viborg,25-213,2001,17,1389,82,90.8,15.4,17,82,3,0,,0,1.94,27,13,+14,+0.91,+1.55,Matches,4fd4354c
+144,Henrik Haraldsen,no NOR,DF,FC Copenhagen,18-122,2008,0,,,,,0,,0,0,,1,,,,,,,Matches,316bb5fb
+145,Oskar Haugstrup,dk DEN,MF,AGF,,,1,45,45,2.9,0.5,1,45,0,0,,2,1.00,1,0,+1,+2.00,+1.94,Matches,0d1fcea5
+146,Sebastian Hausner,dk DEN,DF,Horsens,26-244,2000,1,7,7,0.5,0.1,0,,0,1,7,3,0.00,0,0,0,0.00,-0.06,Matches,5ba8a86b
+147,Mathias Hebo,dk DEN,MF,Lyngby,31-131,1995,10,218,22,14.2,2.4,1,83,0,9,15,6,1.10,4,9,-5,-2.06,-1.52,Matches,b246fcc0
+148,Davíð Helgi Aronsson,is ISL,DF,Lyngby,19-249,2007,13,940,72,61.4,10.4,9,90,9,4,33,4,0.69,15,25,-10,-0.96,-0.50,Matches,51d0bb50
+149,Axel Henriksson,se SWE,MF,Randers,24-239,2002,8,409,51,26.7,4.5,4,74,1,4,29,0,0.63,3,9,-6,-1.32,-0.84,Matches,aec890b7
+150,Adam Herdonsson,se SWE,MF,Horsens,22-248,2004,16,985,62,64.4,10.9,11,79,6,5,23,0,1.25,17,18,-1,-0.09,-0.42,Matches,7e1901c6
+151,Malte Heyde,dk DEN,MF,Nordsjælland,19-296,2007,9,149,17,9.7,1.7,0,,0,9,17,6,1.22,5,2,+3,+1.81,+1.23,Matches,4c195e12
+152,Elias Hjort-Pedersen,dk DEN,MF,SønderjyskE,,,1,17,17,1.1,0.2,0,,0,1,17,3,0.00,0,0,0,0.00,+1.01,Matches,84b5c4e5
+153,Mees Hoedemakers,nl NED,MF,Viborg,28-296,1998,1,11,11,0.7,0.1,0,,0,1,11,0,3.00,0,0,0,0.00,-0.77,Matches,0914806a
+154,Anders Hoeg,dk DEN,MF,SønderjyskE,20-259,2006,12,615,51,40.2,6.8,8,68,0,4,19,0,0.83,10,13,-3,-0.44,+0.94,Matches,305f472b
+155,Anders Hoff,dk DEN,GK,Horsens,23-098,2003,0,,,,,0,,0,0,,15,,,,,,,Matches,2e248f0f
+156,Bastian Holm,dk DEN,GK,Silkeborg,21-301,2005,0,,,,,0,,0,0,,8,,,,,,,Matches,1dd7d519
+157,Nikolai Hopland,no NOR,DF,Randers,22-140,2004,10,899,90,58.8,10.0,10,90,9,0,,0,0.90,10,17,-7,-0.70,+0.01,Matches,72a1ac35
+158,Matthew Hoppe,us USA,FW,SønderjyskE,25-273,2001,11,337,31,22.0,3.7,4,64,1,7,11,6,0.55,2,6,-4,-1.07,-0.09,Matches,1bc432b7
+159,Charly Horneman,dk DEN,FW,Viborg,22-265,2004,17,1264,74,82.6,14.0,17,74,2,0,,0,1.94,24,12,+12,+0.85,+0.52,Matches,3dbccf93
+160,Arttu Hoskonen,fi FIN,DF,Lyngby,29-239,1997,2,67,34,4.4,0.7,1,63,0,1,4,1,1.50,1,2,-1,-1.34,-0.61,Matches,d5efd527
+161,Rodrigo Huescas,mx MEX,MF,FC Copenhagen,23-084,2003,5,355,71,23.2,3.9,4,83,3,1,24,2,1.60,3,6,-3,-0.76,-1.91,Matches,9e02eca8
+162,Muhamet Hyseni,xk KVX,FW,Horsens,25-308,2001,0,,,,,0,,0,0,,1,,,,,,,Matches,ca40628d
+163,Olti Hyseni,dk DEN,MF,SønderjyskE,19-147,2007,1,67,67,4.4,0.7,1,67,0,0,,0,0.00,2,3,-1,-1.34,-0.36,Matches,0b81318e
+164,Olti Hyseni,dk DEN,MF,Brøndby,19-147,2007,14,781,56,51.0,8.7,9,69,1,5,31,0,1.50,15,15,0,0.00,0.00,Matches,0b81318e
+165,Hong Hyunseok,kr KOR,MF,Midtjylland,27-178,1999,3,82,27,5.4,0.9,0,,0,3,27,5,3.00,2,1,+1,+1.10,+0.17,Matches,9a234cc9
+166,Daniel Høegh,dk DEN,DF,Randers,35-339,1991,14,1194,85,78.0,13.3,14,85,13,0,,0,0.86,13,21,-8,-0.60,+0.47,Matches,01204d46
+167,Oliver Højer,dk DEN,MF,Lyngby,19-321,2007,13,560,43,36.6,6.2,6,59,0,7,29,4,0.85,10,9,+1,+0.16,+1.46,Matches,cdc35589
+168,Hector Høyrup,dk DEN,MF,Randers,17-257,2009,9,129,14,8.4,1.4,0,,0,9,14,6,0.89,2,3,-1,-0.70,+0.01,Matches,072fc596
+169,Frederik Ibsen,dk DEN,,Silkeborg,17-284,2009,0,,,,,0,,0,0,,1,,,,,,,Matches,35c8f8ec
+170,Frederik Ibsen,dk DEN,DF,Brøndby,27-033,1999,12,901,75,58.9,10.0,10,89,9,2,4,2,1.42,15,16,-1,-0.10,-0.24,Matches,95827107
+171,Stanley Iheanacho,ng NGA,FW,Midtjylland,21-207,2005,13,606,47,39.6,6.7,8,57,0,5,29,4,2.38,11,9,+2,+0.30,-1.07,Matches,982739f2
+172,Brynjar Ingi Bjarnason,is ISL,DF,SønderjyskE,27-005,1999,9,461,51,30.1,5.1,5,73,2,4,24,3,0.56,7,15,-8,-1.56,-0.80,Matches,0434c1d5
+173,Paul Izzo,au AUS,GK,Randers,31-339,1995,11,910,83,59.5,10.1,9,90,9,2,50,1,0.91,12,20,-8,-0.79,-0.21,Matches,f3c4d6ac
+174,Jens Jakob Thomasen,dk DEN,MF,Lyngby,30-169,1996,14,743,53,48.6,8.3,9,69,1,5,24,2,0.50,10,19,-9,-1.09,-0.63,Matches,0746dbd1
+175,Sami Jalal,dk DEN,"FW,MF",Viborg,22-125,2004,16,1153,72,75.4,12.8,14,78,2,2,33,0,2.06,24,11,+13,+1.01,+1.01,Matches,a79a4150
+176,Justin Janssen,dk DEN,MF,Nordsjælland,20-139,2006,17,1364,80,89.2,15.2,15,87,14,2,30,0,1.59,30,18,+12,+0.79,+0.79,Matches,59f6d79e
+177,Magnus Jensen,dk DEN,DF,Midtjylland,30-045,1996,9,565,63,36.9,6.3,7,73,5,2,27,0,1.89,11,5,+6,+0.96,+0.02,Matches,39e97369
+178,Magnus Jensen,dk DEN,DF,SønderjyskE,30-045,1996,2,180,90,11.8,2.0,2,90,2,0,,0,0.00,2,4,-2,-1.00,0.00,Matches,39e97369
+179,Mathias Jensen,dk DEN,MF,Brøndby,21-241,2005,2,71,36,4.6,0.8,0,,0,2,36,2,2.00,0,3,-3,-3.80,-3.99,Matches,641eb093
+180,Victor Jensen,dk DEN,"MF,DF",Midtjylland,23-069,2003,11,752,68,49.2,8.4,10,73,5,1,24,0,2.27,15,11,+4,+0.48,-0.91,Matches,706a337d
+181,Sofus Johannesen,dk DEN,MF,Midtjylland,19-221,2007,14,703,50,45.9,7.8,5,71,2,9,39,3,2.29,16,11,+5,+0.64,-0.56,Matches,26c91311
+182,Oliver Jones,au AUS,DF,Randers,23-308,2003,6,276,46,18.0,3.1,1,90,1,5,37,9,2.00,3,2,+1,+0.33,+1.26,Matches,e44f6087
+183,Melker Jonsson,se SWE,DF,Silkeborg,24-154,2002,1,19,19,1.2,0.2,0,,0,1,19,7,0.00,0,1,-1,-4.74,-4.02,Matches,00ac1b19
+184,Kasper Junker,dk DEN,FW,Randers,32-281,1994,16,672,42,43.9,7.5,7,61,0,9,28,1,1.00,8,14,-6,-0.80,-0.17,Matches,3adfe068
+185,Adrian Justinussen,fo FRO,"MF,FW",Horsens,28-143,1998,15,758,51,49.5,8.4,8,80,3,7,17,2,1.07,8,17,-9,-1.07,-2.23,Matches,298e5041
+186,Nikolaj Juul-Sandberg,dk DEN,MF,Odense,20-234,2006,12,442,37,28.9,4.9,4,70,1,8,21,5,1.58,7,9,-2,-0.41,-0.49,Matches,ac8888ec
+187,Jens Jønsson,dk DEN,MF,AGF,33-335,1993,5,141,28,9.2,1.6,1,90,1,4,13,9,1.60,3,3,0,0.00,-0.13,Matches,53520a67
+188,Christian Jørgensen,dk DEN,MF,Horsens,18-138,2008,1,8,8,0.5,0.1,0,,0,1,8,3,3.00,1,0,+1,+11.25,+11.25,Matches,651319c9
+189,Mikkel Jørgensen,dk DEN,DF,Lyngby,18-083,2008,0,,,,,0,,0,0,,1,,,,,,,Matches,8cbd87de
+190,Sebastian Jørgensen,dk DEN,"MF,FW",AGF,26-186,2000,13,638,49,41.7,7.1,6,85,5,7,18,4,1.23,9,15,-6,-0.85,-1.65,Matches,d796974b
+191,Thomas Jørgensen,dk DEN,MF,Viborg,21-072,2005,4,323,81,21.1,3.6,4,81,1,0,,0,1.75,3,2,+1,+0.28,-0.62,Matches,e25ef30a
+192,Mathias Kaarsbo,dk DEN,MF,Lyngby,20-301,2006,0,,,,,0,,0,0,,2,,,,,,,Matches,783dd11a
+193,Eric Kahl,se SWE,DF,AGF,25-075,2001,16,1078,67,70.5,12.0,10,85,8,6,38,0,1.31,18,15,+3,+0.25,+0.45,Matches,e44381c2
+194,Philip Keller,dk DEN,MF,Viborg,18-323,2008,14,246,18,16.1,2.7,0,,0,14,18,3,2.07,5,2,+3,+1.10,+0.40,Matches,86e93c28
+195,Topi Keskinen,fi FIN,"MF,FW",Odense,23-279,2003,17,1285,76,84.0,14.3,14,84,6,3,35,0,1.41,19,19,0,0.00,+0.37,Matches,986a32ad
+196,Omran Khattar,dk DEN,FW,SønderjyskE,17-253,2009,0,,,,,0,,0,0,,2,,,,,,,Matches,fab9434f
+197,Kasper Kiilerich,dk DEN,GK,Viborg,21-019,2005,17,1530,90,100.0,17.0,17,90,17,0,,0,1.94,28,15,+13,+0.76,,Matches,a110416a
+198,William Kirk,dk DEN,MF,Silkeborg,19-332,2007,17,1059,62,69.2,11.8,14,68,2,3,37,0,0.88,15,22,-7,-0.59,+0.55,Matches,8d69f5f7
+199,Kristian Kirkegaard,dk DEN,MF,Silkeborg,29-070,1997,9,442,49,28.9,4.9,6,61,0,3,25,0,0.67,4,15,-11,-2.24,-2.07,Matches,352d6e10
+200,Kristian Kirkegaard,dk DEN,MF,Horsens,29-070,1997,6,336,56,22.0,3.7,5,67,0,1,3,0,1.17,4,6,-2,-0.54,-0.76,Matches,352d6e10
+201,Lukas Kirkegaard,dk DEN,DF,Viborg,21-206,2005,17,1528,90,99.9,17.0,17,90,16,0,,0,1.94,28,15,+13,+0.77,+0.77,Matches,618a509d
+202,Tobias Klysner,dk DEN,DF,SønderjyskE,25-161,2001,5,167,33,10.9,1.9,1,65,0,4,26,2,0.40,2,3,-1,-0.54,+0.52,Matches,d18abeca
+203,Magnus Knudsen,no NOR,MF,AGF,25-179,2001,16,1272,80,83.1,14.1,14,88,9,2,22,0,1.38,21,19,+2,+0.14,+0.14,Matches,a48fb0c7
+204,Diego Kochen,us USA,GK,Lyngby,20-267,2006,16,1440,90,94.1,16.0,16,90,16,0,,1,0.75,21,33,-12,-0.75,+0.25,Matches,497144d6
+205,Mats Köhlert,de GER,DF,Brøndby,28-223,1998,9,521,58,34.1,5.8,7,70,3,2,15,3,1.67,9,7,+2,+0.35,+0.52,Matches,3015d86e
+206,Julius Körkkö,fi FIN,FW,Horsens,20-161,2006,10,264,26,17.3,2.9,2,76,0,8,14,4,0.90,7,2,+5,+1.70,+1.99,Matches,3d93d5b5
+207,Dominik Kotarski,hr CRO,GK,FC Copenhagen,26-304,2000,3,233,78,15.2,2.6,3,78,2,0,,0,3.00,9,3,+6,+2.32,+1.90,Matches,b298716e
+208,Alex Král,cz CZE,MF,FC Copenhagen,28-206,1998,17,1050,62,68.6,11.7,12,78,6,5,23,0,2.00,20,13,+7,+0.60,-0.34,Matches,e717705a
+209,Pachanga Kristensen,dk DEN,DF,SønderjyskE,20-004,2006,12,802,67,52.4,8.9,9,80,6,3,26,1,0.58,10,18,-8,-0.90,+0.21,Matches,873d775b
+210,Rasmus Kristensen,dk DEN,"DF,MF",Midtjylland,29-153,1997,16,1369,86,89.5,15.2,15,88,14,1,45,0,2.25,29,15,+14,+0.92,-0.20,Matches,39769cff
+211,Adam Kristoffersen,dk DEN,FW,Viborg,18-150,2008,16,156,10,10.2,1.7,0,,0,16,10,0,2.00,1,2,-1,-0.58,-1.49,Matches,a91f5db9
+212,Mikkel Kupijbida,dk DEN,DF,Horsens,18-307,2008,14,1204,86,78.7,13.4,14,86,10,0,,3,1.21,19,21,-2,-0.15,-0.98,Matches,596b88f3
+213,Srđan Kuzmić,si SVN,DF,Viborg,22-329,2004,6,484,81,31.6,5.4,6,81,2,0,,0,2.17,10,4,+6,+1.12,+0.51,Matches,bac99ae7
+214,Juho Lähteenmäki,fi FIN,MF,Nordsjælland,20-179,2006,17,1239,73,81.0,13.8,14,83,8,3,28,0,1.59,25,16,+9,+0.65,-0.27,Matches,99506022
+215,Mamadou Lamine Sadio,sn SEN,FW,Nordsjælland,18-352,2007,10,368,37,24.1,4.1,4,63,0,6,19,7,1.50,10,3,+7,+1.71,+1.32,Matches,dd644b15
+216,Lukas Larsen,dk DEN,DF,Brøndby,20-275,2006,0,,,,,0,,0,0,,3,,,,,,,Matches,c4b4f987
+217,Mads Larsen,dk DEN,MF,Silkeborg,25-082,2001,17,1503,88,98.2,16.7,17,88,12,0,,0,0.88,20,31,-11,-0.66,+6.01,Matches,66f5fb80
+218,Mads Larsen,dk DEN,MF,Lyngby,18-214,2008,0,,,,,0,,0,0,,1,,,,,,,Matches,5c6097d3
+219,Jordan Larsson,se SWE,MF,FC Copenhagen,29-174,1997,1,68,68,4.4,0.8,1,68,0,0,,0,3.00,3,1,+2,+2.65,+2.03,Matches,72984eee
+220,Noah Lassen,dk DEN,MF,Odense,19-332,2007,0,,,,,0,,0,0,,6,,,,,,,Matches,dbc4e520
+221,Frederik Lauenborg,dk DEN,MF,Randers,29-207,1997,3,160,53,10.5,1.8,1,90,1,2,35,1,1.00,1,5,-4,-2.25,-1.72,Matches,5cc9caa1
+222,Lasse Legolas,dk DEN,FW,Odense,19-306,2007,3,42,14,2.7,0.5,0,,0,3,14,8,0.33,0,0,0,0.00,+0.06,Matches,b62f5778
+223,Daníel Leó Grétarsson,is ISL,DF,SønderjyskE,31-070,1995,5,351,70,22.9,3.9,4,77,2,1,45,0,0.00,5,8,-3,-0.77,+0.30,Matches,d16013d7
+224,Daníel Leó Grétarsson,is ISL,DF,AGF,31-070,1995,7,556,79,36.3,6.2,7,79,4,0,,2,1.71,11,8,+3,+0.49,+0.58,Matches,d16013d7
+225,Alexander Lind,dk DEN,FW,Nordsjælland,24-168,2002,15,1033,69,67.5,11.5,13,76,8,2,23,0,1.53,27,17,+10,+0.87,+0.51,Matches,a67c0e3a
+226,Gift Links,za RSA,MF,AGF,28-070,1998,8,402,50,26.3,4.5,3,89,2,5,27,0,1.50,7,7,0,0.00,-0.16,Matches,fbfa9358
+227,Lucas Lissens,be BEL,DF,Randers,25-139,2001,2,119,60,7.8,1.3,2,60,0,0,,0,0.50,1,1,0,0.00,+0.77,Matches,f540ae7d
+228,Marcos López,pe PER,"DF,MF",FC Copenhagen,27-021,1999,12,740,62,48.4,8.2,8,83,4,4,20,2,1.92,15,10,+5,+0.61,-0.19,Matches,9b3ab988
+229,Lucas Lund Pedersen,dk DEN,GK,Viborg,26-267,2000,0,,,,,0,,0,0,,17,,,,,,,Matches,20087b70
+230,Valgeir Lunddal,is ISL,DF,Viborg,25-078,2001,6,107,18,7.0,1.2,0,,0,6,18,1,1.83,1,1,0,0.00,-0.82,Matches,3945764e
+231,Karlo Lusavec,hr CRO,MF,Horsens,23-042,2003,17,1261,74,82.4,14.0,15,81,6,2,20,0,1.18,24,23,+1,+0.07,+0.07,Matches,d836bb6b
+232,Alexander Lyng,dk DEN,MF,SønderjyskE,22-015,2004,2,100,50,6.5,1.1,1,68,0,1,32,1,0.00,0,1,-1,-0.90,+0.11,Matches,4722115c
+233,Julius Madsen,dk DEN,MF,Horsens,23-132,2003,16,1332,83,87.1,14.8,15,87,9,1,24,0,1.19,22,22,0,0.00,-0.45,Matches,ead6875f
+234,Elies Mahmoud,fr FRA,MF,Randers,25-304,2001,16,1231,77,80.5,13.7,15,80,6,1,29,1,0.94,14,21,-7,-0.51,+0.99,Matches,2cdfae9b
+235,Noah Manata,dk DEN,MF,Odense,17-288,2009,0,,,,,0,,0,0,,2,,,,,,,Matches,46b8b897
+236,Anton Mandrup,dk DEN,DF,Horsens,18-300,2008,0,,,,,0,,0,0,,3,,,,,,,Matches,f81abc3e
+237,Oscar Mandrup,dk DEN,FW,Horsens,18-300,2008,1,1,1,0.1,0.0,0,,0,1,1,1,1.00,0,0,0,0.00,-0.06,Matches,b21f09a6
+238,Ákos Markgráf,hu HUN,DF,FC Copenhagen,21-164,2005,12,1041,87,68.0,11.6,12,87,9,0,,3,1.83,18,6,+12,+1.04,+1.04,Matches,3965e605
+239,Noah Markmann,dk DEN,DF,Nordsjælland,19-290,2007,14,1188,85,77.6,13.2,14,85,12,0,,2,1.57,27,17,+10,+0.76,+0.23,Matches,69c771be
+240,Jens Martin Gammelby,dk DEN,MF,Silkeborg,31-309,1995,17,1489,88,97.3,16.5,17,88,15,0,,0,0.88,20,32,-12,-0.73,+1.47,Matches,b648463f
+241,Ole Martin Kolskogen,no NOR,DF,Horsens,25-325,2001,9,753,84,49.2,8.4,9,84,6,0,,1,1.22,13,15,-2,-0.24,-0.59,Matches,7c289e31
+242,David Martínez,ve VEN,MF,Midtjylland,20-307,2006,3,126,42,8.2,1.4,3,42,0,0,,3,2.33,4,0,+4,+2.86,+2.09,Matches,52fe0ad4
+243,Thapelo Maseko,za RSA,"MF,FW",FC Copenhagen,23-030,2003,8,271,34,17.7,3.0,3,70,0,5,12,2,1.50,7,1,+6,+1.99,+1.56,Matches,498d45f7
+244,Andreas Maxsø,dk DEN,DF,Midtjylland,32-268,1994,8,720,90,47.1,8.0,8,90,8,0,,0,2.50,17,9,+8,+1.00,+0.11,Matches,52fdf512
+245,Callum McCowatt,nz NZL,MF,AGF,27-225,1999,11,659,60,43.1,7.3,8,72,0,3,27,0,1.73,11,9,+2,+0.27,+0.27,Matches,3fc42049
+246,Callum McCowatt,nz NZL,"MF,FW",Silkeborg,27-225,1999,5,419,84,27.4,4.7,5,84,3,0,,0,0.80,4,7,-3,-0.64,+0.17,Matches,3fc42049
+247,Marcus McCoy,dk DEN,"DF,MF",Odense,21-109,2005,17,1450,85,94.8,16.1,17,85,14,0,,0,1.41,20,23,-3,-0.19,-2.44,Matches,c563e6bd
+248,Birger Meling,no NOR,"DF,MF",FC Copenhagen,31-359,1994,15,901,60,58.9,10.0,10,82,6,5,16,2,1.87,19,12,+7,+0.70,-0.02,Matches,70c52749
+249,Thomas Mikkelsen,dk DEN,GK,Silkeborg,43-106,1983,0,,,,,0,,0,0,,11,,,,,,,Matches,d0d98611
+250,Ivan Miličević,ba BIH,DF,Horsens,28-148,1998,16,742,46,48.5,8.2,7,88,4,9,14,1,1.25,18,13,+5,+0.61,+1.06,Matches,1415941d
+251,Roald Mitchell,tt TRI,MF,Viborg,23-332,2003,2,15,8,1.0,0.2,0,,0,2,8,0,0.50,0,0,0,0.00,-0.77,Matches,193b60a6
+252,Emil Monrad,dk DEN,DF,Viborg,18-250,2008,1,1,1,0.1,0.0,0,,0,1,1,8,3.00,0,0,0,0.00,-0.77,Matches,15b0ab9f
+253,Abdul Moro,gh GHA,MF,Horsens,,,14,728,52,47.6,8.1,8,72,0,6,25,1,1.21,11,12,-1,-0.12,-0.35,Matches,659ba62a
+254,Patrick Mortensen,dk DEN,FW,Brøndby,37-151,1989,12,433,36,28.3,4.8,3,63,0,9,27,5,1.00,5,5,0,0.00,0.00,Matches,f95cb908
+255,Youssoufa Moukoko,de GER,"MF,FW",FC Copenhagen,22-021,2004,2,179,90,11.7,2.0,2,90,1,0,,2,3.00,6,3,+3,+1.51,+0.91,Matches,6ce43701
+256,Noah Munkholm,dk DEN,,Silkeborg,,,0,,,,,0,,0,0,,1,,,,,,,Matches,4e3b15ef
+257,Alexander Munksgaard,dk DEN,"DF,MF",SønderjyskE,28-363,1997,13,1150,88,75.2,12.8,13,88,10,0,,0,0.69,17,31,-14,-1.10,-0.39,Matches,5155fe21
+258,Viljar Myhra,no NOR,GK,Odense,30-143,1996,16,1440,90,94.1,16.0,16,90,16,0,,0,1.50,22,22,0,0.00,+1.00,Matches,7e83921b
+259,Kenay Myrie,cr CRC,DF,FC Copenhagen,20-096,2006,0,,,,,0,,0,0,,4,,,,,,,Matches,3dffa7f1
+260,Tobias Mølgaard,dk DEN,DF,AGF,30-142,1996,10,791,79,51.7,8.8,9,87,8,1,11,5,1.60,15,11,+4,+0.46,+0.70,Matches,3935715a
+261,William Møller,dk DEN,DF,Silkeborg,18-336,2008,9,703,78,45.9,7.8,9,78,3,0,,0,1.11,12,10,+2,+0.26,+1.89,Matches,9ff8f3cf
+262,Marvin Nasnas,dk DEN,MF,FC Copenhagen,16-358,2009,8,134,17,8.8,1.5,0,,0,8,17,3,2.63,4,0,+4,+2.69,+2.17,Matches,b986b1df
+263,Nemanja Nedić,me MNE,MF,Lyngby,31-249,1995,1,1,1,0.1,0.0,0,,0,1,1,3,0.00,0,0,0,0.00,+0.77,Matches,890ecea5
+264,Victor Nelsson,dk DEN,DF,Nordsjælland,28-058,1998,9,799,89,52.2,8.9,9,89,8,0,,1,1.44,20,12,+8,+0.90,+0.41,Matches,e53b5534
+265,Hunor Németh,hu HUN,MF,FC Copenhagen,19-270,2007,1,12,12,0.8,0.1,0,,0,1,12,8,3.00,0,0,0,0.00,-0.71,Matches,fae98ed9
+266,Levy Nene,gh GHA,FW,Nordsjælland,20-269,2006,1,63,63,4.1,0.7,1,63,0,0,,2,3.00,2,0,+2,+2.86,+2.24,Matches,a60a2500
+267,Sanders Ngabo,dk DEN,MF,Lyngby,22-160,2004,4,52,13,3.4,0.6,0,,0,4,13,6,0.00,2,0,+2,+3.46,+4.37,Matches,9feff7fc
+268,Julius Nielsen,dk DEN,MF,Silkeborg,20-229,2006,14,368,26,24.1,4.1,3,75,2,11,13,3,0.93,5,12,-7,-1.71,-1.25,Matches,8136d6b0
+269,Mads Nielsen,dk DEN,MF,Randers,19-154,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,e2d54f70
+270,Jona Niemiec,de GER,FW,Odense,25-083,2001,2,104,52,6.8,1.2,1,73,0,1,31,0,1.50,1,1,0,0.00,+0.06,Matches,a63f271a
+271,Mert Nijmeijer,nl NED,GK,Randers,23-049,2003,0,,,,,0,,0,0,,6,,,,,,,Matches,cc697369
+272,Runar Norheim,no NOR,MF,Nordsjælland,21-300,2005,17,1328,78,86.8,14.8,14,89,13,3,28,0,1.59,27,20,+7,+0.47,-1.75,Matches,f20b5af8
+273,Mustapha Nyassi,gm GAM,DF,FC Copenhagen,19-022,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,3422183b
+274,Gustav Nørøxe,dk DEN,DF,Randers,18-252,2008,0,,,,,0,,0,0,,2,,,,,,,Matches,73194fd2
+275,Andreas Oggesen,dk DEN,"MF,DF",SønderjyskE,32-268,1994,13,374,29,24.4,4.2,3,58,0,10,20,3,0.69,5,12,-7,-1.68,-0.91,Matches,c6940c2e
+276,Joseph Okuaghare,ng NGA,MF,Midtjylland,18-153,2008,1,5,5,0.3,0.1,0,,0,1,5,1,3.00,0,1,-1,-18.00,-19.00,Matches,f1c3fd7f
+277,Mathias Olesen,lu LUX,MF,SønderjyskE,25-265,2001,10,606,61,39.6,6.7,9,66,3,1,10,0,0.50,9,16,-7,-1.04,-0.07,Matches,86adbcc7
+278,Tómas Óli Kristjánsson,is ISL,FW,AGF,18-287,2008,2,9,5,0.6,0.1,0,,0,2,5,2,0.50,0,0,0,0.00,-0.12,Matches,153f8c90
+279,Christopher Olivier,at AUT,"DF,MF",Brøndby,20-314,2006,10,439,44,28.7,4.9,5,66,0,5,22,4,1.10,2,9,-7,-1.44,-2.01,Matches,c88d2eb9
+280,Gunnar Olsen,is ISL,MF,FC Copenhagen,18-271,2008,0,,,,,0,,0,0,,7,,,,,,,Matches,0f19fbd9
+281,Johannes Örn,se SWE,DF,Randers,22-229,2004,4,157,39,10.3,1.7,1,80,0,3,26,1,1.25,3,2,+1,+0.57,+1.43,Matches,6a2bbc14
+282,Darío Osorio,cl CHI,MF,Midtjylland,22-321,2004,5,450,90,29.4,5.0,5,90,5,0,,0,2.20,8,5,+3,+0.60,-0.48,Matches,2e1e3952
+283,Ismahila Ouédraogo,bf BFA,MF,Odense,27-016,1999,15,1181,79,77.2,13.1,14,82,8,1,29,1,1.33,17,17,0,0.00,+0.26,Matches,ad9765ef
+284,Yamirou Ouorou,bj BEN,MF,Horsens,20-182,2006,17,1003,59,65.6,11.1,13,71,2,4,20,0,1.18,18,18,0,0.00,-0.17,Matches,f6ef67dd
+285,Victor Pálsson,is ISL,DF,Horsens,35-225,1991,17,1480,87,96.7,16.4,17,87,13,0,,0,1.18,26,26,0,0.00,-1.80,Matches,831cf3ac
+286,Julian Pauli,de GER,DF,Odense,21-146,2005,9,607,67,39.7,6.7,8,74,4,1,13,2,1.67,9,8,+1,+0.15,+0.34,Matches,bb4d88d8
+287,Anders Pedersen,dk DEN,"MF,FW",SønderjyskE,,,10,469,47,30.7,5.2,5,59,0,5,35,2,0.80,6,9,-3,-0.58,+0.61,Matches,ae87254f
+288,Laurits Pedersen,dk DEN,MF,Randers,20-320,2006,14,1117,80,73.0,12.4,14,80,12,0,,0,1.14,14,16,-2,-0.16,+2.02,Matches,c2704d87
+289,Raphael Pedersen,dk DEN,DF,Brøndby,17-255,2009,7,317,45,20.7,3.5,3,87,2,4,14,9,1.43,5,7,-2,-0.57,-0.72,Matches,296d8cf5
+290,Patrick Pentz,at AUT,GK,Brøndby,29-343,1997,16,1440,90,94.1,16.0,16,90,16,0,,0,1.44,25,25,0,0.00,0.00,Matches,0810b6df
+291,Gabriel Pereira,br BRA,DF,FC Copenhagen,26-218,2000,5,364,73,23.8,4.0,5,73,2,0,,2,2.40,11,8,+3,+0.74,+0.05,Matches,94ff9075
+292,Andreas Poulsen,dk DEN,DF,Silkeborg,27-059,1999,5,192,38,12.5,2.1,1,90,1,4,26,6,0.60,0,5,-5,-2.34,-1.81,Matches,208b9c87
+293,Alexander Priesborg Madsen,dk DEN,DF,Silkeborg,21-257,2005,16,1395,87,91.2,15.5,15,90,15,1,45,0,0.94,18,29,-11,-0.71,+0.62,Matches,ee7c1bad
+294,Lirim Qamili,mk MKD,FW,SønderjyskE,28-190,1998,5,161,32,10.5,1.8,1,57,0,4,26,4,0.40,2,7,-5,-2.80,-2.01,Matches,e4139dc0
+295,Amin Raafat,iq IRQ,FW,Randers,22-359,2003,1,5,5,0.3,0.1,0,,0,1,5,3,0.00,0,0,0,0.00,+0.71,Matches,f7e70950
+296,Elías Rafn Ólafsson,is ISL,GK,Midtjylland,26-275,2000,12,1080,90,70.6,12.0,12,90,12,0,,0,2.17,22,10,+12,+1.00,+0.20,Matches,99047b00
+297,Mileta Rajovic,dk DEN,"FW,MF",Midtjylland,27-147,1999,9,314,35,20.5,3.5,3,78,1,6,14,2,2.11,7,5,+2,+0.57,-0.46,Matches,229da5b2
+298,Mikkel Rakneberg,no NOR,DF,Odense,24-286,2002,5,84,17,5.5,0.9,1,40,0,4,11,6,2.40,2,4,-2,-2.14,-2.21,Matches,a2af6be9
+299,Diant Ramaj,de GER,GK,FC Copenhagen,25-083,2001,11,917,83,59.9,10.2,11,83,10,0,,0,2.09,19,5,+14,+1.37,+1.67,Matches,b90c4a43
+300,Hjalte Rasmussen,dk DEN,FW,Nordsjælland,19-057,2007,17,815,48,53.3,9.1,8,69,1,9,29,0,1.59,18,13,+5,+0.55,-0.33,Matches,71afbbbf
+301,Lucas Riisgaard,dk DEN,MF,Silkeborg,22-260,2004,17,1210,71,79.1,13.4,14,79,2,3,35,0,0.88,17,23,-6,-0.45,+1.52,Matches,0a4aa642
+302,Robert,br BRA,MF,FC Copenhagen,21-242,2005,16,1138,71,74.4,12.6,15,73,1,1,45,0,1.94,22,14,+8,+0.63,-0.29,Matches,6825ea4c
+303,Oliver Rose-Villadsen,dk DEN,DF,Brøndby,25-025,2001,17,1049,62,68.6,11.7,12,77,4,5,24,0,1.41,24,16,+8,+0.69,+2.18,Matches,cc8165ec
+304,Colin Rosler,no NOR,DF,AGF,26-233,2000,10,759,76,49.6,8.4,9,84,5,1,3,3,1.20,12,11,+1,+0.12,0.00,Matches,a6d339fa
+305,Oliver Ross,dk DEN,"FW,MF",Silkeborg,22-062,2004,17,1139,67,74.4,12.7,16,69,1,1,29,0,0.88,17,26,-9,-0.71,+0.21,Matches,9d4303f7
+306,Albert Rrahmani,xk KVX,MF,SønderjyskE,19-275,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,bb2429ad
+307,Jamil El-Rrami,dk DEN,FW,Lyngby,17-234,2009,0,,,,,0,,0,0,,1,,,,,,,Matches,6e0c1ab5
+308,Villads Rutkjær,dk DEN,DF,Nordsjælland,18-068,2008,0,,,,,0,,0,0,,2,,,,,,,Matches,62ff98b5
+309,Nicklas Røjkjær,dk DEN,MF,Nordsjælland,28-140,1998,14,782,56,51.1,8.7,8,80,3,6,24,0,1.64,18,10,+8,+0.92,+0.44,Matches,0d938ef6
+310,Alagie Saine,gm GAM,DF,Horsens,23-325,2003,16,1376,86,89.9,15.3,15,90,15,1,26,0,1.25,26,26,0,0.00,-0.58,Matches,659bac5d
+311,Tobias Salquist,dk DEN,DF,Nordsjælland,31-207,1995,12,929,77,60.7,10.3,11,81,8,1,35,0,1.67,16,8,+8,+0.78,+0.18,Matches,4467ad95
+312,Lauge Sandgrav,dk DEN,MF,Lyngby,22-086,2004,17,1399,82,91.4,15.5,16,86,14,1,27,0,0.71,21,32,-11,-0.71,+0.67,Matches,40c69144
+313,Mohamed Sankoh,nl NED,FW,Randers,23-056,2003,16,905,57,59.2,10.1,11,69,0,5,30,0,1.00,10,15,-5,-0.50,+0.51,Matches,be625686
+314,Fallou Sene,sn SEN,FW,Horsens,22-112,2004,5,23,5,1.5,0.3,0,,0,5,5,3,0.80,2,0,+2,+7.83,+7.89,Matches,75d2b3b9
+315,Hamuza Sengooba,ug UGA,DF,AGF,18-312,2008,0,,,,,0,,0,0,,1,,,,,,,Matches,f51653ab
+316,Janni Serra,de GER,FW,AGF,28-273,1998,9,486,54,31.8,5.4,5,69,0,4,35,0,0.78,10,3,+7,+1.30,+1.73,Matches,40b58bfc
+317,Zidan Sertdemir,dk DEN,MF,Lyngby,21-310,2005,6,438,73,28.6,4.9,5,86,2,1,7,3,0.67,5,8,-3,-0.62,+0.21,Matches,eec1f7f4
+318,Ismaïl Seydi,fr FRA,MF,SønderjyskE,25-149,2001,15,979,65,64.0,10.9,11,78,3,4,30,1,0.60,14,24,-10,-0.92,+0.22,Matches,03ec999e
+319,Nick Shinton,be BEL,GK,SønderjyskE,25-215,2001,6,540,90,35.3,6.0,6,90,6,0,,4,1.17,12,16,-4,-0.67,+0.52,Matches,321abba9
+320,Alexander Simmelhack,dk DEN,FW,Silkeborg,21-030,2005,4,63,16,4.1,0.7,0,,0,4,16,1,0.25,0,2,-2,-2.86,-2.18,Matches,7cbd9f32
+321,Martin Sjølstad,no NOR,"MF,DF",Randers,26-155,2000,17,932,55,60.9,10.4,11,67,1,6,32,0,0.94,13,20,-7,-0.68,+0.08,Matches,2ee68d80
+322,Bartosz Slisz,pl POL,MF,Brøndby,27-257,1999,16,1432,90,93.6,15.9,16,90,14,0,,0,1.50,26,25,+1,+0.06,+0.98,Matches,7ee64741
+323,Dennis Smarsch,de GER,GK,Horsens,27-331,1999,0,,,,,0,,0,0,,2,,,,,,,Matches,45f6f52b
+324,Markus Solbakken,no NOR,MF,AGF,26-139,2000,9,468,52,30.6,5.2,6,68,1,3,19,4,1.33,8,7,+1,+0.19,+0.11,Matches,fe0f9f6a
+325,Ola Solbakken,no NOR,FW,Nordsjælland,28-095,1998,2,40,20,2.6,0.4,0,,0,2,20,5,0.50,0,1,-1,-2.25,-3.04,Matches,78f13530
+326,Felix Sommer,dk DEN,MF,Randers,17-200,2009,6,159,27,10.4,1.8,1,45,0,5,23,5,0.50,1,5,-4,-2.26,-1.74,Matches,beca984d
+327,William Sonne Schmidt,dk DEN,GK,Brøndby,19-243,2007,1,90,90,5.9,1.0,1,90,1,0,,16,1.00,1,1,0,0.00,0.00,Matches,79fb5336
+328,Maxime Soulas,fr FRA,DF,SønderjyskE,27-236,1999,17,1530,90,100.0,17.0,17,90,17,0,,0,0.59,21,38,-17,-1.00,,Matches,49a26a39
+329,William Steindorsson,dk DEN,MF,Lyngby,21-234,2005,6,112,19,7.3,1.2,0,,0,6,19,8,0.67,1,1,0,0.00,+0.83,Matches,6a5705d1
+330,David Stojanović,dk DEN,DF,Silkeborg,16-345,2009,0,,,,,0,,0,0,,1,,,,,,,Matches,5e885f37
+331,Christian Storch,dk DEN,DF,AGF,18-047,2008,1,64,64,4.2,0.7,1,64,0,0,,2,1.00,1,0,+1,+1.41,+1.34,Matches,a88f6dd8
+332,Jannich Storch,dk DEN,GK,Randers,33-213,1993,8,620,78,40.5,6.9,8,78,6,0,,8,1.13,5,9,-4,-0.58,+0.21,Matches,4975812c
+333,Simon Stüker,dk DEN,DF,Silkeborg,19-232,2007,0,,,,,0,,0,0,,4,,,,,,,Matches,ebc5c0d2
+334,Simon Stüker,dk DEN,DF,Randers,19-232,2007,5,156,31,10.2,1.7,1,66,0,4,23,5,0.60,4,6,-2,-1.15,-0.50,Matches,ebc5c0d2
+335,Junnosuke Suzuki,jp JPN,"DF,MF",FC Copenhagen,23-152,2003,14,757,54,49.5,8.4,7,90,7,7,18,2,2.36,19,6,+13,+1.55,+1.66,Matches,77428b1e
+336,Andreas Søndenbroe,dk DEN,GK,Nordsjælland,18-270,2008,0,,,,,0,,0,0,,2,,,,,,,Matches,672ba2cc
+337,Andreas Søndergaard,dk DEN,DF,Viborg,,,0,,,,,0,,0,0,,4,,,,,,,Matches,bd6cb6ce
+338,Mads Søndergaard,dk DEN,MF,Viborg,23-350,2002,16,1060,66,69.3,11.8,14,72,1,2,28,0,1.88,23,15,+8,+0.68,-0.28,Matches,ee6cff70
+339,Adam Sørensen,dk DEN,"MF,DF",Odense,26-030,2000,11,455,41,29.7,5.1,4,65,1,7,28,6,1.18,6,5,+1,+0.20,+0.37,Matches,c4a0545c
+340,Asger Sørensen,dk DEN,DF,FC Copenhagen,30-189,1996,12,992,83,64.8,11.0,11,87,10,1,30,0,1.92,17,12,+5,+0.45,-0.72,Matches,6d445ffc
+341,Bubacarr Tambedou,gm GAM,MF,SønderjyskE,24-250,2002,8,176,22,11.5,2.0,1,71,0,7,15,4,0.50,3,5,-2,-1.02,-0.03,Matches,1f6cdb3d
+342,Anssi Tapio Suhonen,fi FIN,FW,Odense,25-331,2001,6,124,21,8.1,1.4,1,45,0,5,16,3,1.83,2,4,-2,-1.45,-1.52,Matches,6499d50a
+343,Jimi Tauriainen,eng ENG,MF,Horsens,22-278,2004,13,409,31,26.7,4.5,4,62,0,9,18,0,1.15,9,6,+3,+0.66,+0.82,Matches,cac9e583
+344,Stefen Tchamche,dk DEN,FW,AGF,20-337,2006,12,414,35,27.1,4.6,4,73,1,8,15,3,1.58,11,11,0,0.00,-0.16,Matches,500c7e15
+345,Mike Themsen,dk DEN,MF,Randers,20-285,2006,17,1376,81,89.9,15.3,17,81,8,0,,0,0.94,15,25,-10,-0.65,+0.51,Matches,1c23ceab
+346,Peter Therkildsen,dk DEN,DF,Odense,28-181,1998,6,287,48,18.8,3.2,3,76,0,3,19,3,0.83,3,3,0,0.00,+0.07,Matches,36f9e534
+347,Frederik Tingager,dk DEN,DF,AGF,33-292,1993,7,423,60,27.6,4.7,6,69,4,1,7,0,1.43,6,6,0,0.00,-0.16,Matches,41a6985e
+348,Musa Toure,au AUS,FW,Randers,21-029,2005,1,7,7,0.5,0.1,0,,0,1,7,2,0.00,0,0,0,0.00,+0.71,Matches,a4e57cf8
+349,Matej Tuka,se SWE,DF,Nordsjælland,19-207,2007,0,,,,,0,,0,0,,6,,,,,,,Matches,07a24d68
+350,Renzo Tytens,be BEL,DF,Lyngby,21-171,2005,17,1368,80,89.4,15.2,17,80,8,0,,0,0.71,17,29,-12,-0.79,-0.23,Matches,3302f3b4
+351,Mark Ugboh,ng NGA,GK,Midtjylland,22-342,2004,0,,,,,0,,0,0,,1,,,,,,,Matches,54e59c58
+352,Mikael Uhre,dk DEN,FW,Midtjylland,32-072,1994,2,24,12,1.6,0.3,0,,0,2,12,9,2.00,1,1,0,0.00,-0.96,Matches,be84c466
+353,Fredrik Ulvestad,no NOR,MF,Odense,34-177,1992,9,723,80,47.3,8.0,8,88,7,1,23,0,1.78,15,9,+6,+0.75,+1.53,Matches,8f160d73
+354,Jordi Vanlerberghe,be BEL,DF,Brøndby,30-167,1996,11,892,81,58.3,9.9,10,87,6,1,27,2,1.36,14,16,-2,-0.20,-0.48,Matches,efd86e0c
+355,Stefan Velkov,bg BUL,DF,SønderjyskE,29-364,1996,9,671,75,43.9,7.5,8,78,6,1,45,0,0.56,10,15,-5,-0.67,+0.59,Matches,84ed4166
+356,Frederik Vestergaard,dk DEN,MF,Midtjylland,17-215,2009,0,,,,,0,,0,0,,1,,,,,,,Matches,352509be
+357,Geovanni Vianney Ndjee,cm CMR,"MF,FW",FC Copenhagen,19-077,2007,8,250,31,16.3,2.8,2,68,1,6,19,8,2.00,5,6,-1,-0.36,-1.27,Matches,5dd59470
+358,Peter Villum Berthelsen,dk DEN,FW,Nordsjælland,20-241,2006,14,548,39,35.8,6.1,6,60,1,8,24,3,1.64,10,10,0,0.00,-1.10,Matches,bf752139
+359,Rasmus Vinderslev,dk DEN,MF,SønderjyskE,29-121,1997,8,647,81,42.3,7.2,7,84,5,1,56,1,0.75,11,17,-6,-0.83,+0.29,Matches,4429b651
+360,Gustav Wagner,dk DEN,DF,SønderjyskE,21-215,2005,3,120,40,7.8,1.3,1,90,1,2,15,9,0.33,0,2,-2,-1.50,-0.54,Matches,3b2aaf6f
+361,Daniel Wass,dk DEN,"DF,MF",Brøndby,37-194,1989,10,99,10,6.5,1.1,0,,0,10,10,7,1.30,2,3,-1,-0.91,-0.97,Matches,d83bbc54
+362,Kjell-Arik Wätjen,de GER,MF,Midtjylland,20-298,2006,12,661,55,43.2,7.3,9,65,1,3,26,3,2.50,16,6,+10,+1.36,+0.74,Matches,0e006cae
+363,Villads Westh,dk DEN,MF,Silkeborg,22-230,2004,15,1212,81,79.2,13.5,15,81,9,0,,0,0.93,18,22,-4,-0.30,+2.25,Matches,19ae12d0
+364,Dalton Wilkins,nz NZL,MF,SønderjyskE,27-240,1999,7,219,31,14.3,2.4,3,42,0,4,23,2,1.14,5,5,0,0.00,+1.17,Matches,bab00c69
+365,Casper Winther,dk DEN,MF,Lyngby,23-303,2003,6,540,90,35.3,6.0,6,90,6,0,,0,0.50,7,11,-4,-0.67,+0.15,Matches,5bb64115
+366,Casper Winther,dk DEN,MF,Brøndby,23-303,2003,6,141,24,9.2,1.6,1,90,1,5,10,5,1.67,1,4,-3,-1.91,-2.11,Matches,5bb64115
+367,Simon Wæver,dk DEN,MF,SønderjyskE,30-324,1996,2,148,74,9.7,1.6,2,74,1,0,,0,0.00,2,3,-1,-0.61,+0.43,Matches,b46f65f8
+368,Caleb Yirenkyi,gh GHA,DF,Nordsjælland,20-330,2006,2,180,90,11.8,2.0,2,90,2,0,,0,2.00,2,1,+1,+0.50,-0.23,Matches,d40ce7b0
+369,Marcus Younis,au AUS,MF,Brøndby,21-161,2005,16,1032,65,67.5,11.5,14,68,3,2,37,0,1.50,20,15,+5,+0.44,+1.34,Matches,41c03c79
+370,Ulrik Yttergård Jenssen,no NOR,DF,Odense,30-147,1996,14,520,37,34.0,5.8,4,78,1,10,21,2,1.43,7,8,-1,-0.17,-0.17,Matches,0c97d846
+371,Žan Zaletel,si SVN,DF,Viborg,27-086,1999,14,1175,84,76.8,13.1,13,90,13,1,5,0,1.71,17,10,+7,+0.54,-0.98,Matches,d1375c2e
+372,Enis Zeqiri,dk DEN,MF,SønderjyskE,,,1,10,10,0.7,0.1,0,,0,1,10,0,0.00,0,1,-1,-9.00,-8.05,Matches,e7f364d4
+373,Jonathan Ægidius,dk DEN,GK,Lyngby,24-233,2002,1,90,90,5.9,1.0,1,90,1,0,,15,0.00,1,2,-1,-1.00,-0.25,Matches,ce9fd396
+374,Mikkel Øxenberg,dk DEN,MF,Silkeborg,19-320,2007,5,77,15,5.0,0.9,1,45,0,4,8,2,0.60,0,2,-2,-2.34,-1.66,Matches,e15ed794
+375,Ísak Þorvaldsson,is ISL,FW,Lyngby,25-224,2001,16,1228,77,80.3,13.6,16,77,4,0,,0,0.75,17,27,-10,-0.73,+0.16,Matches,6ef3f0ae

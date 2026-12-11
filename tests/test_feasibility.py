@@ -86,7 +86,10 @@ def test_realism_can_be_turned_off(opt):
 
 def test_realism_reduces_repeated_recommendations(opt):
     counts = opt.df["Squad"].value_counts()
-    clubs = [c for c in counts.index if counts[c] >= 13][:20]
+    # Kadro degeri bilinen kulupler: piyasa degeri henuz eslenmemis ek liglerde gercekcilik
+    # filtresi uygulanamaz, bu yuzden ornege alinmaz
+    valued = opt.df.groupby("Squad")["Club_Value_EUR"].first().dropna().index
+    clubs = [c for c in counts.index if counts[c] >= 13 and c in valued][:20]
     def most_common(realistic):
         seen = {}
         for c in clubs:

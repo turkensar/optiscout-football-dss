@@ -1,0 +1,75 @@
+,,,,,,,Playing Time,Playing Time,Playing Time,Playing Time,Performance,Performance,Performance,Performance,Performance,Performance,Performance,Performance,Performance,Performance,Penalty Kicks,Penalty Kicks,Penalty Kicks,Penalty Kicks,Penalty Kicks,,-additional
+Rk,Player,Nation,Pos,Squad,Age,Born,MP,Starts,Min,90s,GA,GA90,SoTA,Saves,Save%,W,D,L,CS,CS%,PKatt,PKA,PKsv,PKm,Save%,Matches,-9999
+1,Lucas Acosta,ar ARG,GK,Aldosivi,31-274,1995,11,11,990,11.0,17,1.55,58,41,70.7,3,1,7,3,27.3,4,4,0,0,0.0,Matches,50f7c408
+2,Alan Aguerre,ar ARG,GK,C. Córdoba–SdE,36-110,1990,30,30,2567,28.5,42,1.47,146,104,71.2,5,9,16,7,23.3,4,3,1,0,25.0,Matches,ca6050cb
+3,Iván Arboleda,co COL,GK,Sarmiento–J,30-234,1996,2,2,180,2.0,6,3.00,13,7,53.8,0,0,2,0,0.0,1,1,0,0,0.0,Matches,f8cfae1f
+4,Ignacio Arce,ar ARG,GK,Dep. Riestra,34-247,1992,30,30,2700,30.0,27,0.90,120,93,77.5,3,14,13,10,33.3,3,3,0,0,0.0,Matches,707fcc63
+5,Gabriel Arias,cl CHI,GK,Newell's,39-089,1987,7,7,612,6.8,13,1.91,33,20,60.6,0,2,5,0,0.0,1,1,0,0,0.0,Matches,9f9cbfca
+6,Franco Armani,ar ARG,GK,River Plate,40-056,1986,1,1,45,0.5,1,2.00,3,2,66.7,0,0,1,0,0.0,0,0,0,0,,Matches,b3e42951
+7,Marino Arzamendia,py PAR,GK,Dep. Riestra,28-326,1998,2,2,180,2.0,4,2.00,8,4,50.0,0,0,2,0,0.0,1,1,0,0,0.0,Matches,b6af7357
+8,Thyago Ayala,ar ARG,GK,Sarmiento–J,25-095,2001,14,14,1260,14.0,18,1.29,70,52,74.3,6,3,5,3,21.4,4,2,1,1,33.3,Matches,0f200ce4
+9,Renzo Bacchia,uy URU,GK,Estudiantes–RC,27-322,1999,5,5,450,5.0,9,1.80,22,13,59.1,0,1,4,1,20.0,2,1,0,1,0.0,Matches,8ccc2401
+10,Williams Barlasina,ar ARG,GK,Newell's,28-165,1998,5,4,378,4.2,9,2.14,26,17,65.4,1,1,2,1,25.0,1,1,0,0,0.0,Matches,bea9b02f
+11,Santiago Beltrán,ar ARG,GK,River Plate,22-068,2004,32,31,2835,31.5,25,0.79,92,67,72.8,17,4,10,12,38.7,2,2,0,0,0.0,Matches,83340875
+12,Nicolás Bolcato,ar ARG,GK,Ind. Rivadavia,22-219,2004,30,29,2687,29.9,35,1.17,120,85,70.8,15,8,6,7,24.1,3,3,0,0,0.0,Matches,4ada7df5
+13,Matías Borgogno,ar ARG,GK,Defensa,28-112,1998,16,16,1440,16.0,15,0.94,78,63,80.8,8,4,4,4,25.0,2,2,0,0,0.0,Matches,0bad403e
+14,Matías Borgogno,ar ARG,GK,Platense,28-112,1998,16,16,1440,16.0,15,0.94,65,50,76.9,3,7,6,6,37.5,1,1,0,0,0.0,Matches,0bad403e
+15,Leandro Brey,ar ARG,GK,Boca Juniors,24-081,2002,7,6,549,6.1,2,0.33,12,10,83.3,6,0,0,5,83.3,0,0,0,0,,Matches,0827937d
+16,Jorge Broun,ar ARG,GK,Rosario Central,40-199,1986,4,4,360,4.0,5,1.25,18,13,72.2,1,2,1,1,25.0,1,1,0,0,0.0,Matches,6503ae16
+17,Lucas Bruera,ar ARG,GK,Estudiantes–RC,29-053,1997,9,9,810,9.0,11,1.22,36,25,69.4,1,3,5,3,33.3,3,3,0,0,0.0,Matches,5c8a8a64
+18,Javier Burrai,ec ECU,GK,Sarmiento–J,36-063,1990,16,16,1440,16.0,20,1.25,88,68,77.3,6,1,9,5,31.3,1,1,0,0,0.0,Matches,24bfa4d8
+19,Máximo Cabrera,ar ARG,GK,Gimnasia–LP,20-106,2006,1,1,90,1.0,1,1.00,2,1,50.0,0,0,1,0,0.0,0,0,0,0,,Matches,777077ec
+20,Facundo Cambeses,ar ARG,GK,Racing Club,29-246,1997,32,32,2835,31.5,39,1.24,119,79,67.2,9,9,14,7,21.9,5,1,4,0,80.0,Matches,0a7c2b06
+21,Thiago Cardozo,uy URU,GK,Belgrano,30-133,1996,29,29,2610,29.0,27,0.93,116,89,76.7,10,10,9,12,41.4,5,3,2,0,40.0,Matches,d99c8e00
+22,Harlen Castillo,co COL,GK,Gimnasia–LP,33-116,1993,4,4,360,4.0,3,0.75,15,12,80.0,4,0,0,1,25.0,1,1,0,0,0.0,Matches,d7a3b09f
+23,Ignacio Chicco,ar ARG,GK,Aldosivi,30-164,1996,6,6,540,6.0,10,1.67,26,16,61.5,0,2,4,0,0.0,0,0,0,0,,Matches,3723f64a
+24,Brayan Cortés,cl CHI,GK,Arg Juniors,31-275,1995,31,31,2790,31.0,26,0.84,96,69,72.9,16,9,6,13,41.9,3,3,0,0,0.0,Matches,51079959
+25,Juan Cozzani,ar ARG,GK,Platense,28-063,1998,15,15,1350,15.0,19,1.27,66,47,71.2,4,5,6,3,20.0,1,1,0,0,0.0,Matches,fe1e4971
+26,Álvaro David Montero,co COL,GK,Vélez Sarsfield,31-257,1995,16,16,1440,16.0,12,0.75,77,65,84.4,7,7,2,7,43.8,0,0,0,0,,Matches,2e3dbaa5
+27,Álvaro David Montero,co COL,GK,Boca Juniors,31-257,1995,14,14,1260,14.0,13,0.93,47,34,72.3,7,6,1,6,42.9,1,1,0,0,0.0,Matches,2e3dbaa5
+28,José Devecchi,ar ARG,GK,CA San Lorenzo,31-155,1995,15,14,1288,14.3,15,1.05,55,40,72.7,4,5,5,5,35.7,1,1,0,0,0.0,Matches,5d448a04
+29,Juan Espínola,py PAR,GK,Barracas Central,32-039,1994,8,7,619,6.9,8,1.16,27,19,70.4,3,3,1,2,28.6,0,0,0,0,,Matches,93649708
+30,Cristopher Fiermarin,uy URU,GK,Defensa,28-344,1998,16,16,1440,16.0,21,1.31,61,40,65.6,4,7,5,5,31.3,3,2,1,0,33.3,Matches,9a910a78
+31,Hernán Galíndez,ec ECU,GK,Huracán,39-256,1987,30,30,2700,30.0,29,0.97,105,76,72.4,10,10,10,11,36.7,6,3,2,1,40.0,Matches,89c136f6
+32,Orlando Gill,py PAR,GK,CA San Lorenzo,26-183,2000,18,18,1591,17.7,15,0.85,86,70,82.6,6,6,6,10,55.6,1,1,0,0,0.0,Matches,0d425331
+33,Emmanuel Gómez,ar ARG,GK,Ind. Rivadavia,25-088,2001,2,2,180,2.0,3,1.50,7,4,57.1,0,1,1,0,0.0,0,0,0,0,,Matches,18908e5b
+34,Francisco Gualtieri,ar ARG,GK,Estudiantes–RC,23-269,2003,1,1,90,1.0,2,2.00,5,3,60.0,0,0,1,0,0.0,0,0,0,0,,Matches,015fddcb
+35,Guido Herrera,ar ARG,GK,Talleres–C,34-285,1992,16,16,1440,16.0,13,0.81,59,46,78.0,7,5,4,6,37.5,1,1,0,0,0.0,Matches,4b9b1f3a
+36,Lautaro Herrera,ar ARG,GK,Estudiantes–RC,,,5,5,450,5.0,8,1.60,31,23,74.2,1,0,4,0,0.0,0,0,0,0,,Matches,1092b055
+37,Fabricio Iacovich,ar ARG,GK,Estudiantes–LP,24-316,2002,11,10,945,10.5,10,0.95,42,32,76.2,4,2,4,3,30.0,2,1,1,0,50.0,Matches,bf6410b8
+38,Marcos Ignacio Ledesma,ar ARG,GK,Instituto,30-087,1996,16,16,1440,16.0,15,0.94,48,33,68.8,10,4,2,7,43.8,0,0,0,0,,Matches,97232163
+39,Luis Ingolotti,ar ARG,GK,Atlé Tucumán,26-331,2000,32,32,2880,32.0,37,1.16,113,76,67.3,7,11,14,12,37.5,5,4,1,0,20.0,Matches,e5b1d1e6
+40,Nelson Insfrán,ar ARG,GK,Gimnasia–LP,31-201,1995,26,26,2277,25.3,31,1.23,103,72,69.9,13,6,7,7,26.9,1,1,0,0,0.0,Matches,6a72010c
+41,Juan Insúa,ar ARG,GK,Barracas Central,21-341,2005,1,0,22,0.2,0,0.00,1,1,100.0,0,0,0,1,,0,0,0,0,,Matches,2b1afba8
+42,Julián Kadijevic,ar ARG,GK,Gimnasia–LP,22-318,2004,2,1,153,1.7,4,2.35,9,5,55.6,0,0,1,0,0.0,0,0,0,0,,Matches,fab2776f
+43,Agustín Lastra,ar ARG,GK,Estudiantes–RC,25-343,2001,12,12,1080,12.0,17,1.42,47,30,63.8,1,1,10,2,16.7,3,3,0,0,0.0,Matches,36fef392
+44,Jeremías Ledesma,ar ARG,GK,Rosario Central,33-301,1993,26,26,2340,26.0,23,0.88,94,71,75.5,15,6,5,9,34.6,1,1,0,0,0.0,Matches,6c4776b1
+45,Nahuel Losada,ar ARG,GK,Lanús,33-238,1993,30,30,2700,30.0,26,0.87,119,93,78.2,13,9,8,13,43.3,3,3,0,0,0.0,Matches,f07d5b4d
+46,Ramiro Macagno,ar ARG,GK,Ind. Rivadavia,29-268,1997,1,1,13,0.1,1,6.92,1,0,0.0,1,0,0,0,0.0,0,0,0,0,,Matches,64293bed
+47,Matías Mansilla,ar ARG,GK,Unión,30-299,1996,32,32,2880,32.0,44,1.37,142,98,69.0,11,9,12,6,18.8,3,3,0,0,0.0,Matches,30c0c914
+48,Agustín Marchesín,ar ARG,GK,Boca Juniors,38-270,1988,12,12,1071,11.9,8,0.67,34,26,76.5,4,6,2,6,50.0,0,0,0,0,,Matches,853b7c48
+49,Tomás Marchiori,ar ARG,GK,Vélez Sarsfield,31-174,1995,16,16,1440,16.0,17,1.06,67,49,74.6,7,7,2,5,31.3,3,1,1,1,50.0,Matches,1c00ff13
+50,Diego Matías Rodríguez,ar ARG,GK,Banfield,37-169,1989,10,10,900,10.0,18,1.80,50,32,64.0,1,5,4,0,0.0,3,2,1,0,33.3,Matches,19f4d2c0
+51,Santiago Mele,uy URU,GK,Independiente,29-096,1997,3,3,270,3.0,3,1.00,16,13,81.3,1,1,1,0,0.0,0,0,0,0,,Matches,62849d22
+52,Sebastián Meza,ar ARG,GK,Huracán,26-272,2000,2,2,180,2.0,0,0.00,5,5,100.0,1,1,0,2,100.0,0,0,0,0,,Matches,a3f3cf7a
+53,Marcelo Miño,ar ARG,GK,Barracas Central,29-112,1997,25,25,2239,24.9,20,0.80,110,90,81.8,9,8,8,9,36.0,0,0,0,0,,Matches,3372ab71
+54,Lautaro Morales,ar ARG,GK,Tigre,26-360,1999,1,1,90,1.0,0,0.00,3,3,100.0,0,1,0,1,100.0,0,0,0,0,,Matches,119a4577
+55,Fernando Muslera,uy URU,GK,Estudiantes–LP,40-178,1986,22,22,1935,21.5,19,0.88,72,52,73.6,9,6,7,10,45.5,2,1,1,0,50.0,Matches,a2abe631
+56,Franco Petroli,ar ARG,GK,Lanús,28-183,1998,2,2,180,2.0,1,0.50,8,7,87.5,0,2,0,1,50.0,0,0,0,0,,Matches,3836b6f6
+57,Lautaro Petruchi,ar ARG,GK,Gimnasia–M,28-101,1998,2,2,180,2.0,2,1.00,8,6,75.0,0,2,0,0,0.0,0,0,0,0,,Matches,95dc5e14
+58,Josue Reinatti,ar ARG,GK,Newell's,23-192,2003,21,21,1890,21.0,18,0.86,81,63,77.8,7,11,3,7,33.3,1,1,0,0,0.0,Matches,70ce8fa7
+59,Rodrigo Rey,ar ARG,GK,Independiente,35-278,1991,29,29,2610,29.0,33,1.14,100,66,67.0,11,10,8,9,31.0,5,3,1,1,25.0,Matches,6436748b
+60,César Rigamonti,ar ARG,GK,Gimnasia–M,39-248,1987,30,30,2700,30.0,37,1.23,140,103,73.6,11,6,13,9,30.0,4,2,2,0,50.0,Matches,63288d13
+61,Manuel Roffo,ar ARG,GK,Instituto,26-251,2000,16,16,1440,16.0,17,1.06,54,37,68.5,6,3,7,4,25.0,0,0,0,0,,Matches,b50e5848
+62,Facundo Sanguinetti,ar ARG,GK,Banfield,25-285,2001,20,20,1800,20.0,24,1.20,106,82,77.4,6,4,10,5,25.0,2,2,0,0,0.0,Matches,2047a087
+63,Gino Santilli,ar ARG,GK,Banfield,25-046,2001,2,2,180,2.0,2,1.00,8,6,75.0,1,0,1,1,50.0,0,0,0,0,,Matches,1b7824ba
+64,Gonzalo Siri Payer,ar ARG,GK,Arg Juniors,23-106,2003,1,1,90,1.0,1,1.00,3,2,66.7,1,0,0,0,0.0,1,0,1,0,100.0,Matches,698bbd9a
+65,Tomás Sultani,ar ARG,GK,Tigre,28-172,1998,1,1,90,1.0,2,2.00,5,3,60.0,0,0,1,0,0.0,0,0,0,0,,Matches,3db19a37
+66,Nicolás Sumavil,ar ARG,GK,Platense,27-021,1999,1,1,90,1.0,1,1.00,6,5,83.3,1,0,0,0,0.0,1,1,0,0,0.0,Matches,9bb92a85
+67,Matías Tagliamonte,ar ARG,GK,Racing Club,28-295,1998,1,0,45,0.5,0,0.00,0,0,,0,0,0,0,,0,0,0,0,,Matches,bafc3bbe
+68,Ezequiel Unsain,ar ARG,GK,Talleres–C,31-277,1995,16,16,1440,16.0,23,1.44,84,61,72.6,3,4,9,4,25.0,4,3,1,0,25.0,Matches,036f15cf
+69,Javier Vallejos,ar ARG,GK,C. Córdoba–SdE,23-342,2003,4,2,313,3.5,5,1.44,15,10,66.7,1,0,1,1,50.0,0,0,0,0,,Matches,8a28ed4b
+70,Manuel Vicentini,ar ARG,GK,Belgrano,36-236,1990,3,3,270,3.0,1,0.33,13,12,92.3,3,0,0,2,66.7,0,0,0,0,,Matches,a949c8a0
+71,Axel Werner,ar ARG,GK,Rosario Central,30-286,1996,2,2,180,2.0,0,0.00,8,8,100.0,2,0,0,2,100.0,0,0,0,0,,Matches,c0b1a6da
+72,Axel Werner,ar ARG,GK,Aldosivi,30-286,1996,15,15,1350,15.0,18,1.20,59,41,69.5,0,7,8,4,26.7,3,2,1,0,33.3,Matches,c0b1a6da
+73,Felipe Zenobio,ar ARG,GK,Tigre,26-203,2000,30,30,2700,30.0,29,0.97,99,70,70.7,9,11,10,9,30.0,6,4,2,0,33.3,Matches,21faad0e

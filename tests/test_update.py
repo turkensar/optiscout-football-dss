@@ -90,7 +90,8 @@ def test_committed_light_file_matches_versions_file():
         versions = json.load(fh)
     for key in ("big5_updated", "transfermarkt_snapshot"):
         pd.Timestamp(versions[key])  # gecerli tarih
-    assert set(versions["leagues"]) == {"super_lig", "primeira_liga", "eredivisie", "belgian_pro_league"}
+    from scripts.update_leagues import LEAGUES
+    assert set(versions["leagues"]) <= set(LEAGUES)  # yalnizca bilinen ligler
     for d in versions["leagues"].values():
         pd.Timestamp(d)
 
@@ -102,6 +103,37 @@ def test_saved_page_detection():
             '</head><body>' + FBREF_HTML + '</body></html>')
     assert detect_saved_page(html) == ("super_lig", "stats")
     assert detect_saved_page(FBREF_HTML) is None  # canonical yoksa taninmaz
+
+
+def test_new_league_is_registered_from_saved_page(monkeypatch):
+    pytest.importorskip("bs4")
+    import scripts.update_leagues as ul
+    monkeypatch.setattr(ul, "LEAGUES", dict(ul.BUILTIN_LEAGUES))
+    page = ('<html><head><link rel="canonical" href="https://fbref.com/en/comps/10/stats/Championship-Stats">'
+            '</head><body><a href="/en/country/AUT/Austria-Football">Austria Leagues</a>'  # ust menu
+            '<p><strong>Governing Country</strong>: <a href="https://fbref.com/en/country/ENG/England-Football">'
+            'England</a> <span class="f-i f-gb-eng" style="">eng</span></p>' + FBREF_HTML + '</body></html>')
+    assert ul.detect_saved_page(page) is None  # kayit istenmezse taninmaz
+    assert ul.detect_saved_page(page, register=True) == ("championship", "stats")
+    assert ul.LEAGUES["championship"] == (10, "Championship", "eng Championship")
+    assert ul.page_url(10, "Championship", "stats") == "https://fbref.com/en/comps/10/stats/Championship-Stats"
+    # Big-5 adiyla cakisan lig ayristirilir
+    br = (page.replace("comps/10/stats/Championship", "comps/24/stats/Serie-A")
+          .replace("country/ENG", "country/BRA").replace(">eng<", ">br<"))
+    assert ul.detect_saved_page(br, register=True) == ("brasileirao", "stats")
+    folder, entry = ul.new_league_entry(99, "Serie-A", "XYZ")
+    assert entry[2] == "xyz Serie A (XYZ)" and folder == "serie_a_xyz"
+
+
+def test_pages_saved_at_different_times_are_flagged(monkeypatch):
+    import scripts.update_leagues as ul
+    day = 24 * 3600
+    times = {("super_lig", n): 10 * day for n in ul.PAGES}
+    times[("super_lig", "playingtime")] = 0  # haftalar once kaydedilmis
+    monkeypatch.setattr(ul, "SAVED_MTIMES", times)
+    assert ul.stale_pages("super_lig") == ["playingtime"]
+    times[("super_lig", "playingtime")] = 10 * day - 3600  # ayni oturum
+    assert ul.stale_pages("super_lig") == []
 
 
 def test_stale_source_warning(capsys):
@@ -126,7 +158,8 @@ def test_mhtml_saved_page_is_read_as_utf8(tmp_path):
              "------B\r\nContent-Type: text/html\r\nContent-Transfer-Encoding: quoted-printable\r\n"
              "Content-Location: https://fbref.com/en/comps/26/stats/Super-Lig-Stats\r\n\r\n"
              + body.replace("\n", "\r\n") + "\r\n------B--\r\n")
-    (tmp_path / "Süper Lig Player Stats _ FBref.com.mhtml").write_text(mhtml, encoding="ascii")
+    # write_bytes: Windows'ta write_text "\n"i "\r\n"ye cevirip satir sonlarini bozar
+    (tmp_path / "Süper Lig Player Stats _ FBref.com.mhtml").write_bytes(mhtml.encode("ascii"))
     found = index_saved_pages(str(tmp_path))
     assert list(found) == [("super_lig", "stats")]
     text = table_html_to_csv(found[("super_lig", "stats")], "stats_standard")
