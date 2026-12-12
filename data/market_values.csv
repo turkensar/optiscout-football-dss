@@ -57,7 +57,7 @@ Omar Alderete|1996|Sunderland,Omar Alderete,Sunderland,353032,Omar Alderete,Sund
 Alexandre Alemão|1998|Rayo Vallecano,Alexandre Alemão,Rayo Vallecano,560417,Alemão,CF Pachuca,Centre-Forward,2030-06-30 00:00:00,right,182.0,4000000.0,tokens
 Carles Aleñá|1998|Alavés,Carles Aleñá,Alavés,284854,Carles Aleñá,Deportivo Alavés,Central Midfield,2029-06-30 00:00:00,left,180.0,3000000.0,exact
 Trent Alexander-Arnold|1998|Real Madrid,Trent Alexander-Arnold,Real Madrid,314353,Trent Alexander-Arnold,Real Madrid,Right-Back,2031-06-30 00:00:00,right,180.0,60000000.0,exact
-Alfon|1999|Sevilla,Alfon,Sevilla,357628,Alfon González,Villarreal CF,Left Winger,2028-06-30 00:00:00,,172.0,3000000.0,tokens
+Alfon|1999|Sevilla,Alfon,Sevilla,357628,Alfon González,Villarreal CF,Left Winger,2028-06-30 00:00:00,,172.0,3000000.0,tokens_first
 Mohamed Ali Cho|2004|Nice,Mohamed Ali Cho,Nice,670847,Mohamed-Ali Cho,OGC Nice,Right Winger,2028-06-30 00:00:00,left,182.0,15000000.0,exact
 Mohamed Ali Cho|2004|Hull City,Mohamed Ali Cho,Hull City,670847,Mohamed-Ali Cho,OGC Nice,Right Winger,2028-06-30 00:00:00,left,182.0,15000000.0,exact
 Alisson|1992|Liverpool,Alisson,Liverpool,105470,Alisson,Liverpool FC,Goalkeeper,2027-06-30 00:00:00,right,193.0,15000000.0,exact
@@ -115,7 +115,7 @@ Fisnik Asllani|2002|Hoffenheim,Fisnik Asllani,Hoffenheim,524290,Fisnik Asllani,T
 Jonathan Asp Jensen|2006|Dep. A Coruña,Jonathan Asp Jensen,Dep. A Coruña,856274,Jonathan Asp Jensen,Grasshopper Club Zurich,Attacking Midfield,2028-06-30 00:00:00,right,182.0,4000000.0,exact
 Iago Aspas|1987|Celta Vigo,Iago Aspas,Celta Vigo,72047,Iago Aspas,Celta de Vigo,Centre-Forward,2027-06-30 00:00:00,left,176.0,1600000.0,exact
 Lorenz Assignon|2000|Stuttgart,Lorenz Assignon,Stuttgart,711969,Lorenz Assignon,VfB Stuttgart,Right-Back,2029-06-30 00:00:00,right,181.0,9000000.0,exact
-Otavio Ataide|2002|Paris FC,Otavio Ataide,Paris FC,818495,Otávio,Paris FC,Centre-Back,2030-06-30 00:00:00,left,188.0,10000000.0,tokens
+Otavio Ataide|2002|Paris FC,Otavio Ataide,Paris FC,818495,Otávio,Paris FC,Centre-Back,2030-06-30 00:00:00,left,188.0,10000000.0,tokens_first
 Zachary Athekame|2004|Lyon,Zachary Athekame,Lyon,990637,Zachary Athekame,AC Milan,Right-Back,2030-06-30 00:00:00,right,181.0,15000000.0,exact
 Arthur Atta|2003|Fiorentina,Arthur Atta,Fiorentina,855308,Arthur Atta,Udinese Calcio,Central Midfield,2029-06-30 00:00:00,right,189.0,25000000.0,exact
 Noah Atubolu|2002|Frankfurt,Noah Atubolu,Frankfurt,526845,Noah Atubolu,SC Freiburg,Goalkeeper,2027-06-30 00:00:00,right,190.0,25000000.0,exact
@@ -281,7 +281,7 @@ Brian Brobbey|2002|Sunderland,Brian Brobbey,Sunderland,473169,Brian Brobbey,Sund
 David Brooks|1997|Bournemouth,David Brooks,Bournemouth,277033,David Brooks,AFC Bournemouth,Right Winger,2029-06-30 00:00:00,left,173.0,12000000.0,exact
 Nathaniel Brown|2003|Bayern Munich,Nathaniel Brown,Bayern Munich,691892,Nathaniel Brown,Eintracht Frankfurt,Left-Back,2031-06-30 00:00:00,left,176.0,40000000.0,exact
 Paris Brunner|2006|Monaco,Paris Brunner,Monaco,918414,Paris Brunner,AS Monaco,Centre-Forward,2028-06-30 00:00:00,right,186.0,1500000.0,exact
-Kaiki Bruno|2003|Como,Kaiki Bruno,Como,879217,Kaiki,Cruzeiro Esporte Clube,Left-Back,2027-12-31 00:00:00,left,172.0,14000000.0,tokens
+Kaiki Bruno|2003|Como,Kaiki Bruno,Como,879217,Kaiki,Cruzeiro Esporte Clube,Left-Back,2027-12-31 00:00:00,left,172.0,14000000.0,tokens_first
 Lucas Buadés|1997|Le Mans,Lucas Buadés,Le Mans,531960,Lucas Buades,Nîmes Olympique,Right Midfield,,right,181.0,,exact_position_only
 Tajon Buchanan|1999|Villarreal,Tajon Buchanan,Villarreal,638793,Tajon Buchanan,Villarreal CF,Right Winger,2030-06-30 00:00:00,right,183.0,12000000.0,exact
 Ante Budimir|1991|Osasuna,Ante Budimir,Osasuna,46413,Ante Budimir,CA Osasuna,Centre-Forward,2027-06-30 00:00:00,left,190.0,2800000.0,exact
@@ -368,8 +368,8 @@ Timothy Chandler|1990|Frankfurt,Timothy Chandler,Frankfurt,49723,Timothy Chandle
 Shea Charles|2003|Fulham,Shea Charles,Fulham,747951,Shea Charles,Southampton FC,Defensive Midfield,2027-06-30 00:00:00,right,189.0,15000000.0,exact
 Pep Chavarría|1998|Chelsea,Pep Chavarría,Chelsea,596122,Pep Chavarría,Rayo Vallecano,Left-Back,2030-06-30 00:00:00,left,174.0,10000000.0,exact
 Jhoanner Chávez|2002|Lens,Jhoanner Chávez,Lens,713787,Jhoanner Chávez,AC Sparta Prague,Left-Back,2028-06-30 00:00:00,left,182.0,2200000.0,exact
-Chema|2005|Stuttgart,Chema,Stuttgart,948279,Chema Andrés,VfB Stuttgart,Defensive Midfield,2030-06-30 00:00:00,right,190.0,20000000.0,tokens
-Chema|2005|Brighton,Chema,Brighton,948279,Chema Andrés,VfB Stuttgart,Defensive Midfield,2030-06-30 00:00:00,right,190.0,20000000.0,tokens
+Chema|2005|Stuttgart,Chema,Stuttgart,948279,Chema Andrés,VfB Stuttgart,Defensive Midfield,2030-06-30 00:00:00,right,190.0,20000000.0,tokens_first
+Chema|2005|Brighton,Chema,Brighton,948279,Chema Andrés,VfB Stuttgart,Defensive Midfield,2030-06-30 00:00:00,right,190.0,20000000.0,tokens_first
 Samir Chergui|1999|Paris FC,Samir Chergui,Paris FC,668167,Samir Chergui,Paris FC,Centre-Back,,right,185.0,3000000.0,exact
 Sidiki Cherif|2006|Coventry City,Sidiki Cherif,Coventry City,986288,Sidiki Chérif,Angers SCO,Centre-Forward,2030-06-30 00:00:00,right,188.0,18000000.0,exact
 Rayan Cherki|2003|Manchester City,Rayan Cherki,Manchester City,607223,Rayan Cherki,Manchester City,Attacking Midfield,2030-06-30 00:00:00,both,177.0,90000000.0,exact
@@ -436,7 +436,7 @@ Bryan Cristante|1995|Roma,Bryan Cristante,Roma,199248,Bryan Cristante,Associazio
 Matt Crooks|1994|Hull City,Matt Crooks,Hull City,169416,Matt Crooks,Rangers FC,Attacking Midfield,,right,191.0,,exact_position_only
 Juan Cruz|2000|Málaga,Juan Cruz,Málaga,585700,Juan Cruz,CD Leganés,Left Winger,2029-06-30 00:00:00,left,180.0,3000000.0,exact
 Pau Cubarsí|2007|Barcelona,Pau Cubarsí,Barcelona,962110,Pau Cubarsí,FC Barcelona,Centre-Back,2029-06-30 00:00:00,right,184.0,80000000.0,exact
-Cucho|1999|Real Betis,Cucho,Real Betis,459463,Cucho Hernández,Real Betis Balompié,Centre-Forward,2030-06-30 00:00:00,right,176.0,18000000.0,tokens
+Cucho|1999|Real Betis,Cucho,Real Betis,459463,Cucho Hernández,Real Betis Balompié,Centre-Forward,2030-06-30 00:00:00,right,176.0,18000000.0,tokens_first
 Marc Cucurella|1998|Real Madrid,Marc Cucurella,Real Madrid,284857,Marc Cucurella,Chelsea FC,Left-Back,2032-06-30 00:00:00,left,173.0,50000000.0,exact
 Jorge Cuenca|1999|Fulham,Jorge Cuenca,Fulham,494880,Jorge Cuenca,Fulham FC,Centre-Back,2028-06-30 00:00:00,left,190.0,8000000.0,exact
 Matheus Cunha|1999|Manchester Utd,Matheus Cunha,Manchester Utd,517894,Matheus Cunha,Manchester United,Centre-Forward,2030-06-30 00:00:00,right,183.0,75000000.0,exact
@@ -604,7 +604,6 @@ Julio Enciso|2004|Ipswich Town,Julio Enciso,Ipswich Town,660867,Julio Enciso,RC 
 Endrick|2006|Real Madrid,Endrick,Real Madrid,971570,Endrick,Real Madrid,Centre-Forward,2030-06-30 00:00:00,left,172.0,40000000.0,exact
 Jay Enem|2003|Bologna,Jay Enem,Bologna,678035,Jay Enem,OFK Beograd,Centre-Forward,2029-06-30 00:00:00,right,195.0,4500000.0,exact
 Yannik Engelhardt|2001|Freiburg,Yannik Engelhardt,Freiburg,405670,Yannik Engelhardt,Borussia Mönchengladbach,Defensive Midfield,2027-06-30 00:00:00,right,184.0,7000000.0,exact
-Ramón Enríquez|2001|Málaga,Ramón Enríquez,Málaga,663578,Ramon,Esporte Clube Vitória,Left-Back,2026-12-31 00:00:00,left,179.0,2000000.0,tokens
 Xavi Espart|2007|Barcelona,Xavi Espart,Barcelona,1018912,Xavi Espart,FC Barcelona,Right-Back,2028-06-30 00:00:00,right,175.0,5000000.0,exact
 Carlos Espí|2005|Real Madrid,Carlos Espí,Real Madrid,1063338,Carlos Espí,Levante UD,Centre-Forward,2028-06-30 00:00:00,right,194.0,20000000.0,exact
 Sebastiano Esposito|2002|Sassuolo,Sebastiano Esposito,Sassuolo,538918,Sebastiano Esposito,Cagliari Calcio,Second Striker,2030-06-30 00:00:00,right,183.0,15000000.0,exact
@@ -929,7 +928,7 @@ Alex Iwobi|1996|Fulham,Alex Iwobi,Fulham,242631,Alex Iwobi,Fulham FC,Left Winger
 Nicolas Jackson|2001|Aston Villa,Nicolas Jackson,Aston Villa,776890,Nicolas Jackson,Bayern Munich,Centre-Forward,2033-06-30 00:00:00,right,187.0,40000000.0,exact
 Jérémy Jacquet|2005|Liverpool,Jérémy Jacquet,Liverpool,1004301,Jérémy Jacquet,Stade Rennais FC,Centre-Back,2031-06-30 00:00:00,right,190.0,55000000.0,exact
 Lee Jae-sung|1992|Mainz 05,Lee Jae-sung,Mainz 05,314398,Jae-sung Lee,1.FSV Mainz 05,Attacking Midfield,,left,180.0,2000000.0,tokens
-Jair|2005|Nottingham,Jair,Nottingham,984096,Jair Cunha,Nottingham Forest,Centre-Back,2030-06-30 00:00:00,both,198.0,15000000.0,tokens
+Jair|2005|Nottingham,Jair,Nottingham,984096,Jair Cunha,Nottingham Forest,Centre-Back,2030-06-30 00:00:00,both,198.0,15000000.0,tokens_first
 Karl Jakob Hein|2002|Werder Bremen,Karl Jakob Hein,Werder Bremen,493513,Karl Hein,SV Werder Bremen,Goalkeeper,,right,193.0,3000000.0,tokens
 Daniel James|1997|Leeds United,Daniel James,Leeds United,319301,Daniel James,Leeds United,Right Winger,2029-06-30 00:00:00,right,171.0,10000000.0,exact
 Reece James|1999|Chelsea,Reece James,Chelsea,472423,Reece James,Chelsea FC,Right-Back,2032-06-30 00:00:00,right,180.0,60000000.0,exact
@@ -952,7 +951,7 @@ Juan Jesus|1991|Venezia,Juan Jesus,Venezia,121985,Juan Jesus,SSC Napoli,Centre-B
 Álex Jiménez|2005|Fiorentina,Álex Jiménez,Fiorentina,741257,Álex Jiménez,AC Milan,Right-Back,,right,177.0,22000000.0,exact
 João Pedro|2001|Chelsea,João Pedro,Chelsea,626724,João Pedro,Chelsea FC,Centre-Forward,2033-06-30 00:00:00,right,186.0,80000000.0,exact
 Joelinton|1996|Newcastle,Joelinton,Newcastle,333241,Joelinton,Newcastle United,Central Midfield,2028-06-30 00:00:00,right,186.0,25000000.0,exact
-Jofre|2001|Espanyol,Jofre,Espanyol,628498,Jofre Carreras,RCD Espanyol Barcelona,Right Winger,2029-06-30 00:00:00,right,175.0,3000000.0,tokens
+Jofre|2001|Espanyol,Jofre,Espanyol,628498,Jofre Carreras,RCD Espanyol Barcelona,Right Winger,2029-06-30 00:00:00,right,175.0,3000000.0,tokens_first
 Ísak Jóhannesson|2003|Köln,Ísak Jóhannesson,Köln,579565,Ísak Jóhannesson,1.FC Köln,Central Midfield,2030-06-30 00:00:00,left,184.0,8000000.0,exact
 Brennan Johnson|2001|Everton,Brennan Johnson,Everton,470607,Brennan Johnson,Tottenham Hotspur,Right Winger,2030-06-30 00:00:00,right,186.0,30000000.0,exact
 Curtis Jones|2001|Inter,Curtis Jones,Inter,433188,Curtis Jones,Liverpool FC,Central Midfield,2027-06-30 00:00:00,right,185.0,35000000.0,exact
@@ -1074,7 +1073,6 @@ Dejan Kulusevski|2000|Tottenham,Dejan Kulusevski,Tottenham,431755,Dejan Kulusevs
 Hasan Kuruçay|1997|Schalke 04,Hasan Kuruçay,Schalke 04,292812,Hasan Kuruçay,Oud-Heverlee Leuven,Centre-Back,2027-06-30 00:00:00,right,188.0,800000.0,exact
 Khvicha Kvaratskhelia|2001|Paris SG,Khvicha Kvaratskhelia,Paris SG,502670,Khvicha Kvaratskhelia,Paris Saint-Germain,Left Winger,2029-06-30 00:00:00,both,183.0,140000000.0,exact
 Giorgi Kvernadze|2003|Frosinone,Giorgi Kvernadze,Frosinone,412758,Giorgi Kvernadze,Frosinone Calcio,Left Winger,2028-06-30 00:00:00,right,188.0,4000000.0,exact
-Rayan Kwedi Mandengue|2006|Auxerre,Rayan Kwedi Mandengue,Auxerre,1012564,Rayan,AFC Bournemouth,Right Winger,2031-06-30 00:00:00,left,187.0,60000000.0,tokens
 Rémy Labeau Lascary|2003|Auxerre,Rémy Labeau Lascary,Auxerre,917778,Rémy Labeau Lascary,Stade Brestois 29,Centre-Forward,2028-06-30 00:00:00,right,184.0,4000000.0,exact
 Shea Lacey|2007|Manchester Utd,Shea Lacey,Manchester Utd,926309,Shea Lacey,Manchester United,Right Winger,,left,167.0,,exact_position_only
 Maxence Lacroix|2000|Chelsea,Maxence Lacroix,Chelsea,434224,Maxence Lacroix,Crystal Palace,Centre-Back,2029-06-30 00:00:00,right,190.0,50000000.0,exact
@@ -1157,7 +1155,7 @@ Pol Lozano|1999|Espanyol,Pol Lozano,Espanyol,412045,Pol Lozano,RCD Espanyol Barc
 Lorenzo Lucca|2000|Napoli,Lorenzo Lucca,Napoli,572265,Lorenzo Lucca,SSC Napoli,Centre-Forward,2030-06-30 00:00:00,right,201.0,20000000.0,exact
 Lorenzo Lucchesi|2003|Monza,Lorenzo Lucchesi,Monza,567454,Lorenzo Lucchesi,Venezia FC,Centre-Back,,left,190.0,,exact_position_only
 Jhon Lucumí|1998|Juventus,Jhon Lucumí,Juventus,413565,Jhon Lucumí,Bologna Football Club 1909,Centre-Back,2027-06-30 00:00:00,left,187.0,22000000.0,exact
-Florentino Luís|1999|Ipswich Town,Florentino Luís,Ipswich Town,357162,Florentino,Burnley FC,Defensive Midfield,,right,184.0,16000000.0,tokens
+Florentino Luís|1999|Ipswich Town,Florentino Luís,Ipswich Town,357162,Florentino,Burnley FC,Defensive Midfield,,right,184.0,16000000.0,tokens_first
 José Luis Gayà|1995|Valencia,José Luis Gayà,Valencia,221322,José Gayà,Valencia CF,Left-Back,2027-06-30 00:00:00,left,172.0,4000000.0,tokens
 Douglas Luiz|1998|Juventus,Douglas Luiz,Juventus,447661,Douglas Luiz,Nottingham Forest,Central Midfield,2029-06-30 00:00:00,right,177.0,18000000.0,exact
 Castello Lukeba|2002|RB Leipzig,Castello Lukeba,RB Leipzig,618472,Castello Lukeba,RB Leipzig,Centre-Back,2029-06-30 00:00:00,left,184.0,50000000.0,exact
@@ -1178,7 +1176,7 @@ Noni Madueke|2002|Arsenal,Noni Madueke,Arsenal,503987,Noni Madueke,Arsenal FC,Ri
 Daizen Maeda|1997|Ipswich Town,Daizen Maeda,Ipswich Town,420931,Daizen Maeda,Celtic FC,Left Winger,2027-06-30 00:00:00,right,173.0,13000000.0,exact
 Pablo Maffeo|1997|Valencia,Pablo Maffeo,Valencia,251876,Pablo Maffeo,RCD Mallorca,Right-Back,2029-06-30 00:00:00,right,172.0,3000000.0,exact
 Louis Mafouta|1994|Le Mans,Louis Mafouta,Le Mans,461790,Louis Mafouta,FC Metz,Centre-Forward,,,181.0,,exact_position_only
-Gabriel Magalhães|1997|Arsenal,Gabriel Magalhães,Arsenal,435338,Gabriel,Arsenal FC,Centre-Back,2029-06-30 00:00:00,left,190.0,75000000.0,tokens
+Gabriel Magalhães|1997|Arsenal,Gabriel Magalhães,Arsenal,435338,Gabriel,Arsenal FC,Centre-Back,2029-06-30 00:00:00,left,190.0,75000000.0,tokens_first
 Hugo Magnetti|1998|Brest,Hugo Magnetti,Brest,474662,Hugo Magnetti,Stade Brestois 29,Central Midfield,2027-06-30 00:00:00,right,180.0,6000000.0,exact
 Harry Maguire|1993|Manchester Utd,Harry Maguire,Manchester Utd,177907,Harry Maguire,Manchester United,Centre-Back,2027-06-30 00:00:00,right,194.0,8000000.0,exact
 Mike Maignan|1995|Milan,Mike Maignan,Milan,182906,Mike Maignan,AC Milan,Goalkeeper,2031-06-30 00:00:00,right,191.0,20000000.0,exact
@@ -1213,7 +1211,7 @@ Alex Marchal|2007|Real Sociedad,Alex Marchal,Real Sociedad,1201530,Alex Marchal,
 Vincent Marchetti|1997|Paris FC,Vincent Marchetti,Paris FC,374040,Vincent Marchetti,Paris FC,Central Midfield,2027-06-30 00:00:00,left,178.0,1500000.0,exact
 José María Giménez|1995|Dep. A Coruña,José María Giménez,Dep. A Coruña,250845,José María Giménez,Atlético de Madrid,Centre-Back,2028-06-30 00:00:00,right,186.0,9000000.0,exact
 José María Giménez|1995|Atlético Madrid,José María Giménez,Atlético Madrid,250845,José María Giménez,Atlético de Madrid,Centre-Back,2028-06-30 00:00:00,right,186.0,9000000.0,exact
-Mariano|1993|Alavés,Mariano,Alavés,225020,Mariano Díaz,Deportivo Alavés,Centre-Forward,2027-06-30 00:00:00,right,180.0,300000.0,tokens
+Mariano|1993|Alavés,Mariano,Alavés,225020,Mariano Díaz,Deportivo Alavés,Centre-Forward,2027-06-30 00:00:00,right,180.0,300000.0,tokens_first
 Luca Marianucci|2004|Napoli,Luca Marianucci,Napoli,814446,Luca Marianucci,SSC Napoli,Centre-Back,2030-06-30 00:00:00,right,186.0,7000000.0,exact
 Pablo Marín|2003|Real Sociedad,Pablo Marín,Real Sociedad,907813,Pablo Marín,Real Sociedad,Attacking Midfield,2029-06-30 00:00:00,right,178.0,7000000.0,exact
 Rafa Marín|2002|Napoli,Rafa Marín,Napoli,662261,Rafa Marín,Villarreal CF,Centre-Back,2029-06-30 00:00:00,right,191.0,12000000.0,exact
@@ -1528,7 +1526,7 @@ Exequiel Palacios|1998|Ipswich Town,Exequiel Palacios,Ipswich Town,401578,Exequi
 Marco Palestra|2005|Chelsea,Marco Palestra,Chelsea,895937,Marco Palestra,Cagliari Calcio,Right-Back,2033-06-30 00:00:00,both,186.0,35000000.0,exact
 Matteo Palma|2008|Udinese,Matteo Palma,Udinese,1058354,Matteo Palma,Udinese Calcio,Centre-Back,2028-06-30 00:00:00,right,195.0,5000000.0,exact
 Cole Palmer|2002|Chelsea,Cole Palmer,Chelsea,568177,Cole Palmer,Chelsea FC,Attacking Midfield,2033-06-30 00:00:00,left,185.0,100000000.0,exact
-Emerson Palmieri|1994|Marseille,Emerson Palmieri,Marseille,181778,Emerson,Olympique Marseille,Left-Back,2027-06-30 00:00:00,left,176.0,9000000.0,tokens
+Emerson Palmieri|1994|Marseille,Emerson Palmieri,Marseille,181778,Emerson,Olympique Marseille,Left-Back,2027-06-30 00:00:00,left,176.0,9000000.0,tokens_first
 Lorenzo Palmisani|2004|Frosinone,Lorenzo Palmisani,Frosinone,705355,Lorenzo Palmisani,Frosinone Calcio,Goalkeeper,2025-06-30 00:00:00,right,,200000.0,exact
 Matteo Papaccioli|2008|Como,Matteo Papaccioli,Como,1211326,Matteo Papaccioli,Como 1907,Central Midfield,,left,175.0,,exact_position_only
 Aitor Paredes|2000|Athletic Club,Aitor Paredes,Athletic Club,591916,Aitor Paredes,Athletic Bilbao,Centre-Back,2029-06-30 00:00:00,right,185.0,7500000.0,exact
@@ -1554,8 +1552,8 @@ Timothee Pembele|2002|Le Havre,Timothee Pembele,Le Havre,538998,Timothée Pembé
 Faris Pemi Moumbagna|2000|Marseille,Faris Pemi Moumbagna,Marseille,599663,Faris Moumbagna,US Cremonese,Centre-Forward,2028-06-30 00:00:00,left,185.0,3500000.0,tokens
 Mike Penders|2005|Chelsea,Mike Penders,Chelsea,834397,Mike Penders,RC Strasbourg Alsace,Goalkeeper,2032-06-30 00:00:00,left,200.0,25000000.0,exact
 Nicolas Pépé|1995|Villarreal,Nicolas Pépé,Villarreal,343052,Nicolas Pépé,Villarreal CF,Right Winger,2028-06-30 00:00:00,left,183.0,6000000.0,exact
-Peque|2002|Sevilla,Peque,Sevilla,639733,Peque Fernández,Sevilla FC,Second Striker,2028-06-30 00:00:00,right,172.0,3000000.0,tokens
-Everton Pereira|2007|Nice,Everton Pereira,Nice,1191473,Everton,OGC Nice,Defensive Midfield,2029-06-30 00:00:00,,181.0,2000000.0,tokens
+Peque|2002|Sevilla,Peque,Sevilla,639733,Peque Fernández,Sevilla FC,Second Striker,2028-06-30 00:00:00,right,172.0,3000000.0,tokens_first
+Everton Pereira|2007|Nice,Everton Pereira,Nice,1191473,Everton,OGC Nice,Defensive Midfield,2029-06-30 00:00:00,,181.0,2000000.0,tokens_first
 Ángel Pérez|2002|Alavés,Ángel Pérez,Alavés,1124136,Ángel Pérez,Deportivo Alavés,Right Winger,2030-06-30 00:00:00,right,183.0,3000000.0,exact
 Ayoze Pérez|1993|Villarreal,Ayoze Pérez,Villarreal,246968,Ayoze Pérez,Villarreal CF,Centre-Forward,2028-06-30 00:00:00,right,178.0,5000000.0,exact
 Francisco Perez|2002|Rayo Vallecano,Francisco Perez,Rayo Vallecano,622988,Fran Pérez,Rayo Vallecano,Right Winger,2029-06-30 00:00:00,right,176.0,2500000.0,surname
@@ -1629,7 +1627,7 @@ Marcus Rashford|1997|Manchester Utd,Marcus Rashford,Manchester Utd,258923,Marcus
 Giacomo Raspadori|2000|Atalanta,Giacomo Raspadori,Atalanta,405885,Giacomo Raspadori,Atalanta BC,Second Striker,2030-06-30 00:00:00,right,172.0,22000000.0,exact
 Andrei Ratiu|1998|Rayo Vallecano,Andrei Ratiu,Rayo Vallecano,527966,Andrei Rațiu,Rayo Vallecano,Right-Back,2030-06-30 00:00:00,right,183.0,18000000.0,exact
 Petar Ratkov|2003|Levante,Petar Ratkov,Levante,846254,Petar Ratkov,Società Sportiva Lazio S.p.A.,Centre-Forward,2030-06-30 00:00:00,right,193.0,9000000.0,exact
-Raúl|2000|Osasuna,Raúl,Osasuna,631002,Raúl García,CA Osasuna,Centre-Forward,2031-06-30 00:00:00,right,192.0,3000000.0,tokens
+Raúl|2000|Osasuna,Raúl,Osasuna,631002,Raúl García,CA Osasuna,Centre-Forward,2031-06-30 00:00:00,right,192.0,3000000.0,tokens_first
 David Raum|1998|RB Leipzig,David Raum,RB Leipzig,318204,David Raum,RB Leipzig,Left-Back,2027-06-30 00:00:00,left,181.0,25000000.0,exact
 David Raya|1995|Arsenal,David Raya,Arsenal,262749,David Raya,Arsenal FC,Goalkeeper,2028-06-30 00:00:00,right,186.0,30000000.0,exact
 Rayan|2006|Bournemouth,Rayan,Bournemouth,1012564,Rayan,AFC Bournemouth,Right Winger,2031-06-30 00:00:00,left,187.0,60000000.0,exact
@@ -1650,7 +1648,7 @@ Roy Revivo|2003|Elche,Roy Revivo,Elche,919538,Roy Revivo,,Left-Back,2027-06-30 0
 Oriol Rey|1998|Levante,Oriol Rey,Levante,293388,Oriol Rey,Levante UD,Defensive Midfield,2027-06-30 00:00:00,left,177.0,1800000.0,exact
 Bryan Reynolds|2001|Rennes,Bryan Reynolds,Rennes,475208,Bryan Reynolds,KVC Westerlo,Right-Back,2030-06-30 00:00:00,right,189.0,3500000.0,exact
 Chadi Riad|2003|Crystal Palace,Chadi Riad,Crystal Palace,689637,Chadi Riad,Crystal Palace,Centre-Back,2029-06-30 00:00:00,left,186.0,15000000.0,exact
-Alexsandro Ribeiro|1999|Lille,Alexsandro Ribeiro,Lille,648020,Alexsandro,LOSC Lille,Centre-Back,2028-06-30 00:00:00,both,191.0,15000000.0,tokens
+Alexsandro Ribeiro|1999|Lille,Alexsandro Ribeiro,Lille,648020,Alexsandro,LOSC Lille,Centre-Back,2028-06-30 00:00:00,both,191.0,15000000.0,tokens_first
 Rodrigo Ribeiro|2005|Augsburg,Rodrigo Ribeiro,Augsburg,726701,Rodrigo Ribeiro,Sporting CP,Centre-Forward,2031-06-30 00:00:00,right,186.0,4000000.0,exact
 Samuele Ricci|2001|Como,Samuele Ricci,Como,467992,Samuele Ricci,AC Milan,Defensive Midfield,2029-06-30 00:00:00,right,181.0,22000000.0,exact
 Declan Rice|1999|Arsenal,Declan Rice,Arsenal,357662,Declan Rice,Arsenal FC,Central Midfield,2028-06-30 00:00:00,right,188.0,120000000.0,exact
@@ -1811,7 +1809,7 @@ Vincent Sierro|1995|Parma,Vincent Sierro,Parma,280387,Vincent Sierro,Al-Shabab C
 Niko Sigur|2003|Toulouse,Niko Sigur,Toulouse,1045375,Niko Sigur,HNK Hajduk Split,Defensive Midfield,2028-05-31 00:00:00,right,178.0,4000000.0,exact
 António Silva|2003|Bournemouth,António Silva,Bournemouth,650568,António Silva,SL Benfica,Centre-Back,2027-06-30 00:00:00,right,187.0,25000000.0,exact
 Bernardo Silva|1994|Real Madrid,Bernardo Silva,Real Madrid,241641,Bernardo Silva,Manchester City,Attacking Midfield,2028-06-30 00:00:00,left,173.0,22000000.0,exact
-Éderson Silva|1999|Atalanta,Éderson Silva,Atalanta,607854,Éderson,Atalanta BC,Central Midfield,2027-06-30 00:00:00,right,183.0,45000000.0,tokens
+Éderson Silva|1999|Atalanta,Éderson Silva,Atalanta,607854,Éderson,Atalanta BC,Central Midfield,2027-06-30 00:00:00,right,183.0,45000000.0,tokens_first
 Fábio Silva|2002|Dortmund,Fábio Silva,Dortmund,505653,Fábio Silva,Borussia Dortmund,Centre-Forward,2030-06-30 00:00:00,right,185.0,22000000.0,exact
 Abdallah Sima|2001|Lens,Abdallah Sima,Lens,776798,Abdallah Sima,RC Lens,Left Winger,2029-06-30 00:00:00,right,188.0,5000000.0,exact
 Usman Simbakoli|2001|Angers,Usman Simbakoli,Angers,766839,Usman Simbakoli,LOSC Lille,Centre-Forward,,,184.0,,exact_position_only
@@ -2053,7 +2051,7 @@ Luca Williams Barnett|2008|Tottenham,Luca Williams Barnett,Tottenham,1108475,Luc
 Iñaki Williams|1994|Athletic Club,Iñaki Williams,Athletic Club,255508,Iñaki Williams,Athletic Bilbao,Right Winger,2028-06-30 00:00:00,right,186.0,8000000.0,exact
 Neco Williams|2001|Nottingham,Neco Williams,Nottingham,503680,Neco Williams,Nottingham Forest,Left-Back,2029-06-30 00:00:00,right,183.0,28000000.0,exact
 Nico Williams|2002|Athletic Club,Nico Williams,Athletic Club,709187,Nico Williams,Athletic Bilbao,Left Winger,2035-06-30 00:00:00,right,181.0,40000000.0,exact
-Estêvão Willian|2007|Chelsea,Estêvão Willian,Chelsea,1056993,Estêvão,Chelsea FC,Right Winger,2033-06-30 00:00:00,left,178.0,80000000.0,tokens
+Estêvão Willian|2007|Chelsea,Estêvão Willian,Chelsea,1056993,Estêvão,Chelsea FC,Right Winger,2033-06-30 00:00:00,left,178.0,80000000.0,tokens_first
 Joe Willock|1999|Newcastle,Joe Willock,Newcastle,340329,Joe Willock,Newcastle United,Central Midfield,2027-06-30 00:00:00,right,186.0,14000000.0,exact
 Callum Wilson|1992|Brentford,Callum Wilson,Brentford,123682,Callum Wilson,West Ham United,Centre-Forward,2027-06-30 00:00:00,right,180.0,4000000.0,exact
 Harry Wilson|1997|Leeds United,Harry Wilson,Leeds United,279455,Harry Wilson,Fulham FC,Right Winger,2030-06-30 00:00:00,left,173.0,25000000.0,exact
@@ -2762,7 +2760,6 @@ Júnior Alonso|1993|Atlético Mineiro,Júnior Alonso,Atlético Mineiro,273000,J�
 Dyogo Alves|2004|Flamengo,Dyogo Alves,Flamengo,1082543,Dyogo Alves,Clube de Regatas do Flamengo,Goalkeeper,2026-12-31 00:00:00,right,188.0,400000.0,exact
 Francis Amuzu|1999|Grêmio,Francis Amuzu,Grêmio,423604,Francis Amuzu,Grêmio Foot-Ball Porto Alegrense,Left Winger,2026-12-31 00:00:00,right,169.0,9000000.0,exact
 João Ananias|2007|Santos,João Ananias,Santos,1256755,João Ananias,Santos Futebol Clube,Centre-Back,2030-06-30 00:00:00,left,188.0,500000.0,exact
-Anderson|2002|Vitória,Anderson,Vitória,1519143,Anderson Pato,Esporte Clube Vitória,Left Winger,2027-12-31 00:00:00,right,178.0,250000.0,tokens
 Anderson|1998|Chapecoense,Anderson,Chapecoense,598974,Anderson,Associação Chapecoense de Futebol,Goalkeeper,2027-12-31 00:00:00,left,190.0,450000.0,exact
 Felipe Anderson|1993|Palmeiras,Felipe Anderson,Palmeiras,159372,Felipe Anderson,Sociedade Esportiva Palmeiras,Left Winger,2027-12-31 00:00:00,right,175.0,1500000.0,exact
 Domingos Andrade|2003|Botafogo–RJ,Domingos Andrade,Botafogo–RJ,666541,Domingos Andrade,FC Porto,Defensive Midfield,,right,183.0,,exact_position_only
@@ -2782,7 +2779,6 @@ Lucas Arcanjo|1998|Vitória,Lucas Arcanjo,Vitória,645602,Lucas Arcanjo,Esporte 
 Jhon Arias|1997|Palmeiras,Jhon Arias,Palmeiras,588989,Jhon Arias,Sociedade Esportiva Palmeiras,Right Winger,2029-12-31 00:00:00,right,168.0,15000000.0,exact
 Giorgian de Arrascaeta|1994|Flamengo,Giorgian de Arrascaeta,Flamengo,248410,Giorgian de Arrascaeta,Clube de Regatas do Flamengo,Attacking Midfield,2028-12-31 00:00:00,right,177.0,14000000.0,exact
 Keny Arroyo|2006|Cruzeiro,Keny Arroyo,Cruzeiro,1074584,Keny Arroyo,Cruzeiro Esporte Clube,Right Winger,2029-12-31 00:00:00,left,176.0,10000000.0,exact
-Arthur|2005|Palmeiras,Arthur,Palmeiras,1115722,Arthur Gabriel,Sociedade Esportiva Palmeiras,Left-Back,2029-12-31 00:00:00,left,177.0,3000000.0,tokens
 Artur|1998|Botafogo–RJ,Artur,Botafogo–RJ,440658,Artur,São Paulo Futebol Clube,Right Winger,2026-12-31 00:00:00,left,168.0,8000000.0,exact
 Artur|1998|São Paulo,Artur,São Paulo,440658,Artur,São Paulo Futebol Clube,Right Winger,2026-12-31 00:00:00,left,168.0,8000000.0,exact
 Giovanni Augusto|1989|Chapecoense,Giovanni Augusto,Chapecoense,125513,Giovanni Augusto,Associação Chapecoense de Futebol,Attacking Midfield,2027-12-31 00:00:00,right,177.0,150000.0,exact
@@ -2817,19 +2813,19 @@ Yannick Bolasie|1989|Chapecoense,Yannick Bolasie,Chapecoense,75471,Yannick Bolas
 Gabriel Bontempo|2005|Santos,Gabriel Bontempo,Santos,1089958,Gabriel Bontempo,Santos Futebol Clube,Central Midfield,2030-12-31 00:00:00,right,181.0,9000000.0,exact
 Thiago Borbas|2002|Atlético Mineiro,Thiago Borbas,Atlético Mineiro,743951,Thiago Borbas,Real Oviedo,Centre-Forward,2027-12-31 00:00:00,right,186.0,3500000.0,exact
 Daniel Borges|1993|Mirassol,Daniel Borges,Mirassol,276877,Daniel Borges,Mirasol Futebol Clube,Right-Back,2026-12-31 00:00:00,right,174.0,300000.0,exact
-Marllon Borges|1992|Remo,Marllon Borges,Remo,166032,Marllon,Clube do Remo,Centre-Back,2026-12-31 00:00:00,right,186.0,350000.0,tokens
+Marllon Borges|1992|Remo,Marllon Borges,Remo,166032,Marllon,Clube do Remo,Centre-Back,2026-12-31 00:00:00,right,186.0,350000.0,tokens_first
 Rafael Borré|1995|Internacional,Rafael Borré,Internacional,323831,Rafael Borré,Club Atlético River Plate,Centre-Forward,2029-12-31 00:00:00,right,174.0,3500000.0,exact
 Dylan Borrero|2002|Chapecoense,Dylan Borrero,Chapecoense,662453,Dylan Borrero,CD América de Cali,Left Winger,2028-06-30 00:00:00,right,181.0,1000000.0,exact
 David Braga|2001|Remo,David Braga,Remo,1091022,David Braga,Clube do Remo,Defensive Midfield,2027-12-31 00:00:00,left,186.0,650000.0,exact
 Martin Braithwaite|1991|Grêmio,Martin Braithwaite,Grêmio,95732,Martin Braithwaite,Grêmio Foot-Ball Porto Alegrense,Centre-Forward,2027-12-31 00:00:00,right,177.0,1000000.0,exact
 Gabriel Brazão|2000|Santos,Gabriel Brazão,Santos,371247,Gabriel Brazão,Santos Futebol Clube,Goalkeeper,2028-12-31 00:00:00,right,192.0,12000000.0,exact
 Brenner|2000|Vasco da Gama,Brenner,Vasco da Gama,412366,Brenner,Club de Regatas Vasco da Gama,Centre-Forward,2029-12-31 00:00:00,right,175.0,4000000.0,exact
-Breno|1996|Coritiba,Breno,Coritiba,542598,Breno Lopes,Coritiba Foot Ball Club,Left Winger,2029-12-31 00:00:00,right,178.0,3000000.0,tokens
+Breno|1996|Coritiba,Breno,Coritiba,542598,Breno Lopes,Coritiba Foot Ball Club,Left Winger,2029-12-31 00:00:00,right,178.0,3000000.0,tokens_first
 Emanuel Brítez|1992|Vitória,Emanuel Brítez,Vitória,262851,Emanuel Brítez,Esporte Clube Vitória,Centre-Back,,right,178.0,,exact_position_only
 Bruninho|2008|Athletico–PR,Bruninho,Athletico–PR,1500420,Bruninho,Clube Atlético Paranaense,Right Winger,2030-03-31 00:00:00,left,175.0,7000000.0,exact
 Bruninho|2003|RB Bragantino,Bruninho,RB Bragantino,668234,Bruninho,Red Bull Bragantino,Attacking Midfield,2027-12-31 00:00:00,right,174.0,1000000.0,exact
 Fabrício Bruno|1996|Cruzeiro,Fabrício Bruno,Cruzeiro,432773,Fabrício Bruno,Cruzeiro Esporte Clube,Centre-Back,2030-12-31 00:00:00,right,190.0,12000000.0,exact
-Kaiki Bruno|2003|Cruzeiro,Kaiki Bruno,Cruzeiro,879217,Kaiki,Cruzeiro Esporte Clube,Left-Back,2027-12-31 00:00:00,left,172.0,14000000.0,tokens
+Kaiki Bruno|2003|Cruzeiro,Kaiki Bruno,Cruzeiro,879217,Kaiki,Cruzeiro Esporte Clube,Left-Back,2027-12-31 00:00:00,left,172.0,14000000.0,tokens_first
 Vitor Bueno|1994|Remo,Vitor Bueno,Remo,390368,Vitor Bueno,Clube do Remo,Attacking Midfield,2027-12-31 00:00:00,right,183.0,1000000.0,exact
 Fabricio Bustos|1996|Coritiba,Fabricio Bustos,Coritiba,275381,Fabricio Bustos,Club Atlético River Plate,Right-Back,2027-12-31 00:00:00,right,167.0,2000000.0,exact
 Aurélio Buta|1997|São Paulo,Aurélio Buta,São Paulo,258039,Aurélio Buta,FC Copenhagen,Right-Back,,right,172.0,2000000.0,exact
@@ -2860,12 +2856,12 @@ Cássio|1987|Cruzeiro,Cássio,Cruzeiro,50144,Cássio,Cruzeiro Esporte Clube,Goal
 Kevin Castaño|2000|Atlético Mineiro,Kevin Castaño,Atlético Mineiro,857948,Kevin Castaño,Club Atlético River Plate,Defensive Midfield,2028-12-31 00:00:00,right,179.0,5000000.0,exact
 Rodrigo Castillo|1999|Fluminense,Rodrigo Castillo,Fluminense,984416,Rodrigo Castillo,Fluminense Football Club,Centre-Forward,2030-12-31 00:00:00,right,187.0,6000000.0,exact
 Franco Catarozzi|2000|Remo,Franco Catarozzi,Remo,833886,Franco Catarozzi,Clube do Remo,Central Midfield,2026-12-31 00:00:00,left,179.0,350000.0,exact
-Caue|2006|RB Bragantino,Caue,RB Bragantino,1223728,Cauê Nascimento,Red Bull Bragantino,Left-Back,2029-02-27 00:00:00,left,,500000.0,tokens
-Murilo Cerqueira|1997|Palmeiras,Murilo Cerqueira,Palmeiras,458710,Murilo,Sociedade Esportiva Palmeiras,Centre-Back,2027-12-31 00:00:00,right,188.0,5000000.0,tokens
+Caue|2006|RB Bragantino,Caue,RB Bragantino,1223728,Cauê Nascimento,Red Bull Bragantino,Left-Back,2029-02-27 00:00:00,left,,500000.0,tokens_first
+Murilo Cerqueira|1997|Palmeiras,Murilo Cerqueira,Palmeiras,458710,Murilo,Sociedade Esportiva Palmeiras,Centre-Back,2027-12-31 00:00:00,right,188.0,5000000.0,tokens_first
 Kaio César|2004|Corinthians,Kaio César,Corinthians,766258,Kaio César,Al-Hilal Saudi Football Club,Right Winger,2026-12-31 00:00:00,left,168.0,4000000.0,exact
-Kayky Chagas|2003|Internacional,Kayky Chagas,Internacional,668265,Kayky,Sport Club Internacional,Right Winger,2026-12-31 00:00:00,left,172.0,5000000.0,tokens
+Kayky Chagas|2003|Internacional,Kayky Chagas,Internacional,668265,Kayky,Sport Club Internacional,Right Winger,2026-12-31 00:00:00,left,172.0,5000000.0,tokens_first
 Arthur Chaves|2001|Botafogo–RJ,Arthur Chaves,Botafogo–RJ,875332,Arthur Chaves,TSG 1899 Hoffenheim,Centre-Back,2029-06-30 00:00:00,right,188.0,5000000.0,exact
-Chico|1991|Mirassol,Chico,Mirassol,349166,Chico Kim,Mirasol Futebol Clube,Attacking Midfield,2026-12-31 00:00:00,right,175.0,150000.0,tokens
+Chico|1991|Mirassol,Chico,Mirassol,349166,Chico Kim,Mirasol Futebol Clube,Attacking Midfield,2026-12-31 00:00:00,right,175.0,150000.0,tokens_first
 Chiqueti|2005|Athletico–PR,Chiqueti,Athletico–PR,1094387,Chiqueti,Clube Atlético Paranaense,Attacking Midfield,2029-12-31 00:00:00,both,176.0,3000000.0,exact
 Christian|2000|Cruzeiro,Christian,Cruzeiro,658678,Christian,Cruzeiro Esporte Clube,Central Midfield,2027-12-31 00:00:00,right,178.0,12000000.0,exact
 Mamady Cissé|2007|Atlético Mineiro,Mamady Cissé,Atlético Mineiro,1410674,Mamady Cissé,Clube Atlético Mineiro,Central Midfield,2030-12-31 00:00:00,right,184.0,1000000.0,exact
@@ -2918,8 +2914,8 @@ Dudu|1997|Chapecoense,Dudu,Chapecoense,476362,Dudu,Clube Atlético Paranaense,Ri
 Edenilson|2005|Vitória,Edenilson,Vitória,1223829,Edenilson,Esporte Clube Vitória,Centre-Back,,right,182.0,,exact_position_only
 Edenílson|1989|Grêmio,Edenílson,Grêmio,169052,Edenilson,S. A. F. Botafogo,Central Midfield,2026-12-31 00:00:00,right,175.0,250000.0,exact
 Edenílson|1989|Botafogo–RJ,Edenílson,Botafogo–RJ,169052,Edenilson,S. A. F. Botafogo,Central Midfield,2026-12-31 00:00:00,right,175.0,250000.0,exact
-Edson|1998|Remo,Edson,Remo,686332,Edson Fernando,Karpaty Lviv,Defensive Midfield,2026-12-31 00:00:00,right,178.0,500000.0,tokens
-Edu|2000|Vitória,Edu,Vitória,371250,Edu Ribeiro,Esporte Clube Vitória,Centre-Back,2028-12-31 00:00:00,right,185.0,800000.0,tokens
+Edson|1998|Remo,Edson,Remo,686332,Edson Fernando,Karpaty Lviv,Defensive Midfield,2026-12-31 00:00:00,right,178.0,500000.0,tokens_first
+Edu|2000|Vitória,Edu,Vitória,371250,Edu Ribeiro,Esporte Clube Vitória,Centre-Back,2028-12-31 00:00:00,right,185.0,800000.0,tokens_first
 Carlos Eduardo|1989|Mirassol,Carlos Eduardo,Mirassol,110078,Eduardo,Mirasol Futebol Clube,Attacking Midfield,2026-12-31 00:00:00,right,184.0,600000.0,tokens
 Carlos Eduardo|1996|Mirassol,Carlos Eduardo,Mirassol,363794,Carlos Eduardo,Mirasol Futebol Clube,Right Winger,2026-12-31 00:00:00,right,173.0,500000.0,exact
 Luis Eduardo|2008|Grêmio,Luis Eduardo,Grêmio,1355268,Luis Eduardo,Grêmio Foot-Ball Porto Alegrense,Centre-Back,,right,188.0,,exact_position_only
@@ -2936,28 +2932,27 @@ Lucas Esquivel|2001|Athletico–PR,Lucas Esquivel,Athletico–PR,829969,Lucas Es
 Vitor Eudes|1998|Fluminense,Vitor Eudes,Fluminense,590039,Vitor Eudes,Fluminense Football Club,Goalkeeper,2027-12-31 00:00:00,right,194.0,400000.0,exact
 Lucas Evangelista|1995|Palmeiras,Lucas Evangelista,Palmeiras,270188,Lucas Evangelista,Sociedade Esportiva Palmeiras,Central Midfield,2027-12-31 00:00:00,left,181.0,4000000.0,exact
 Éverson|1990|Atlético Mineiro,Éverson,Atlético Mineiro,106032,Everson,Clube Atlético Mineiro,Goalkeeper,2027-12-31 00:00:00,right,193.0,900000.0,exact
-Everton|1997|Mirassol,Everton,Mirassol,458251,Everton Galdino,Mirasol Futebol Clube,Right Winger,2026-12-31 00:00:00,left,177.0,1000000.0,tokens
+Everton|1997|Mirassol,Everton,Mirassol,458251,Everton Galdino,Mirasol Futebol Clube,Right Winger,2026-12-31 00:00:00,left,177.0,1000000.0,tokens_first
 Everton|1995|Chapecoense,Everton,Chapecoense,856990,Everton,Associação Chapecoense de Futebol,Right-Back,2026-12-31 00:00:00,right,181.0,300000.0,exact
-Evertton|2003|Flamengo,Evertton,Flamengo,931007,Evertton Araújo,Clube de Regatas do Flamengo,Defensive Midfield,2028-12-31 00:00:00,right,184.0,10000000.0,tokens
+Evertton|2003|Flamengo,Evertton,Flamengo,931007,Evertton Araújo,Clube de Regatas do Flamengo,Defensive Midfield,2028-12-31 00:00:00,right,184.0,10000000.0,tokens_first
 Fabiano|2006|Palmeiras,Fabiano,Palmeiras,1093843,Fabiano,Karpaty Lviv,Left Winger,2027-01-31 00:00:00,right,184.0,200000.0,exact
 Fabinho|1999|Coritiba,Fabinho,Coritiba,704558,Fabinho,Coritiba Foot Ball Club,Right Winger,2027-12-31 00:00:00,left,181.0,1000000.0,exact
 Fabinho|2002|RB Bragantino,Fabinho,RB Bragantino,627230,Fabinho,Red Bull Bragantino,Defensive Midfield,2029-12-31 00:00:00,right,178.0,5000000.0,exact
 Fábio|1980|Fluminense,Fábio,Fluminense,22415,Fábio,Fluminense Football Club,Goalkeeper,2027-12-31 00:00:00,right,188.0,75000.0,exact
-Fabrício|2000|Vitória,Fabrício,Vitória,671959,Fabricio Sanguinetti,Internacional de Bogotá,Centre-Forward,2027-12-31 00:00:00,left,182.0,800000.0,tokens
 Fagner|1989|Cruzeiro,Fagner,Cruzeiro,47592,Fagner,Cruzeiro Esporte Clube,Right-Back,2026-12-31 00:00:00,right,168.0,200000.0,exact
 Juan Felipe Aguirre|1996|Athletico–PR,Juan Felipe Aguirre,Athletico–PR,570521,Juan Felipe Aguirre,Clube Atlético Paranaense,Centre-Back,2027-12-31 00:00:00,right,186.0,1500000.0,exact
 Felipinho|2001|Athletico–PR,Felipinho,Athletico–PR,1115489,Felipinho,Clube Atlético Paranaense,Central Midfield,2027-12-31 00:00:00,left,183.0,1000000.0,exact
 Igor Felisberto|2007|São Paulo,Igor Felisberto,São Paulo,1219848,Igor Felisberto,São Paulo Futebol Clube,Right-Back,,right,175.0,,exact_position_only
 Matheus Fernandes|1998|RB Bragantino,Matheus Fernandes,RB Bragantino,351892,Matheus Fernandes,Red Bull Bragantino,Defensive Midfield,2027-12-31 00:00:00,right,183.0,1000000.0,exact
 Nathan Fernandes|2005|Botafogo–RJ,Nathan Fernandes,Botafogo–RJ,1083600,Nathan Fernandes,S. A. F. Botafogo,Right Winger,2029-12-31 00:00:00,right,176.0,4000000.0,exact
-Roger Fernandes|2008|Grêmio,Roger Fernandes,Grêmio,1260202,Roger,Grêmio Foot-Ball Porto Alegrense,Right Winger,2028-12-31 00:00:00,left,,400000.0,tokens
+Roger Fernandes|2008|Grêmio,Roger Fernandes,Grêmio,1260202,Roger,Grêmio Foot-Ball Porto Alegrense,Right Winger,2028-12-31 00:00:00,left,,400000.0,tokens_first
 Fernandinho|1997|Mirassol,Fernandinho,Mirassol,442818,Fernandinho,Mirasol Futebol Clube,Left Winger,,right,175.0,,exact_position_only
 Fernando|1999|Chapecoense,Fernando,Chapecoense,550495,Fernando,Red Bull Bragantino,Centre-Forward,2027-12-31 00:00:00,right,176.0,1500000.0,exact
 Fernando|1999|RB Bragantino,Fernando,RB Bragantino,550495,Fernando,Red Bull Bragantino,Centre-Forward,2027-12-31 00:00:00,right,176.0,1500000.0,exact
 Luiz Fernando|1996|Athletico–PR,Luiz Fernando,Athletico–PR,571188,Luiz Fernando,Olimpik Donetsk,Left Winger,,right,174.0,,exact_position_only
 Nahuel Ferraresi|1998|Botafogo–RJ,Nahuel Ferraresi,Botafogo–RJ,466336,Nahuel Ferraresi,S. A. F. Botafogo,Centre-Back,2026-12-31 00:00:00,right,190.0,4500000.0,exact
 Nahuel Ferraresi|1998|São Paulo,Nahuel Ferraresi,São Paulo,466336,Nahuel Ferraresi,S. A. F. Botafogo,Centre-Back,2026-12-31 00:00:00,right,190.0,4500000.0,exact
-Djhordney Ferreira|2007|São Paulo,Djhordney Ferreira,São Paulo,1383716,Djhordney,São Paulo Futebol Clube,Central Midfield,2030-01-31 00:00:00,right,174.0,500000.0,tokens
+Djhordney Ferreira|2007|São Paulo,Djhordney Ferreira,São Paulo,1383716,Djhordney,São Paulo Futebol Clube,Central Midfield,2030-01-31 00:00:00,right,174.0,500000.0,tokens_first
 Nicolás Ferreira|2002|Remo,Nicolás Ferreira,Remo,995638,Nicolás Ferreira,Clube do Remo,Left Winger,2026-07-31 00:00:00,right,170.0,600000.0,exact
 Riquelme Fillipi|2006|Palmeiras,Riquelme Fillipi,Palmeiras,1124298,Riquelme Fillipi,Sociedade Esportiva Palmeiras,Left Winger,2029-12-31 00:00:00,right,176.0,1000000.0,exact
 Nathan Fogaça|1999|Mirassol,Nathan Fogaça,Mirassol,592363,Nathan Fogaça,Mirasol Futebol Clube,Centre-Forward,2026-12-31 00:00:00,right,178.0,1500000.0,exact
@@ -2970,13 +2965,12 @@ Fred|1993|Atlético Mineiro,Fred,Atlético Mineiro,191614,Fred,Fenerbahce,Centra
 Joaquín Freitas|2006|Flamengo,Joaquín Freitas,Flamengo,1324003,Joaquín Freitas,Club Atlético River Plate,Centre-Forward,2028-12-31 00:00:00,right,177.0,1000000.0,exact
 Lucas Freitas|2001|Vasco da Gama,Lucas Freitas,Vasco da Gama,809716,Lucas Freitas,Club de Regatas Vasco da Gama,Centre-Back,2027-12-31 00:00:00,left,184.0,1000000.0,exact
 Marlon Freitas|1995|Palmeiras,Marlon Freitas,Palmeiras,364972,Marlon Freitas,Sociedade Esportiva Palmeiras,Defensive Midfield,2028-12-31 00:00:00,right,185.0,6000000.0,exact
-Riquelme Freitas|2006|Grêmio,Riquelme Freitas,Grêmio,1221317,Riquelme,Grêmio Foot-Ball Porto Alegrense,Attacking Midfield,2027-12-31 00:00:00,right,181.0,2000000.0,tokens
+Riquelme Freitas|2006|Grêmio,Riquelme Freitas,Grêmio,1221317,Riquelme,Grêmio Foot-Ball Porto Alegrense,Attacking Midfield,2027-12-31 00:00:00,right,181.0,2000000.0,tokens_first
 Juan Freytes|2000|Fluminense,Juan Freytes,Fluminense,628750,Juan Pablo Freytes,Fluminense Football Club,Centre-Back,2028-12-31 00:00:00,left,182.0,5000000.0,tokens
 Adonis Frías|1998|Santos,Adonis Frías,Santos,598838,Adonis Frías,Santos Futebol Clube,Centre-Back,2028-12-31 00:00:00,right,189.0,3000000.0,exact
 Bruno Fuchs|1999|Palmeiras,Bruno Fuchs,Palmeiras,563692,Bruno Fuchs,Sociedade Esportiva Palmeiras,Centre-Back,2029-12-31 00:00:00,right,190.0,4000000.0,exact
 Gabriel|1992|RB Bragantino,Gabriel,RB Bragantino,213606,Gabriel,Red Bull Bragantino,Defensive Midfield,2026-12-31 00:00:00,right,171.0,900000.0,exact
-Gabriel|2001|Bahia,Gabriel,Bahia,740501,Gabriel Xavier,Esporte Clube Bahia,Centre-Back,2029-12-31 00:00:00,right,190.0,4000000.0,tokens
-Gabriel|1993|Mirassol,Gabriel,Mirassol,167291,Gabriel Pires,Mirasol Futebol Clube,Defensive Midfield,2026-12-15 00:00:00,left,187.0,400000.0,tokens
+Gabriel|1993|Mirassol,Gabriel,Mirassol,167291,Gabriel Pires,Mirasol Futebol Clube,Defensive Midfield,2026-12-15 00:00:00,left,187.0,400000.0,tokens_first
 Gabriel|1992|Vitória,Gabriel,Vitória,79242,Gabriel,Esporte Clube Vitória,Goalkeeper,2028-12-31 00:00:00,right,194.0,450000.0,exact
 Pedro Gabriel|2007|Grêmio,Pedro Gabriel,Grêmio,1253927,Pedro Gabriel,Grêmio Foot-Ball Porto Alegrense,Left-Back,2028-12-31 00:00:00,left,,2000000.0,exact
 Rhuan Gabriel|2006|Cruzeiro,Rhuan Gabriel,Cruzeiro,1091607,Rhuan Gabriel,Cruzeiro Esporte Clube,Attacking Midfield,,right,176.0,,exact_position_only
@@ -3072,8 +3066,8 @@ Ignacio Laquintana|1999|Vitória,Ignacio Laquintana,Vitória,577407,Ignacio Laqu
 Larson|2005|Palmeiras,Larson,Palmeiras,1116605,Larson,Sociedade Esportiva Palmeiras,Central Midfield,2030-12-31 00:00:00,right,183.0,400000.0,exact
 Joaquín Lavega|2005|Coritiba,Joaquín Lavega,Coritiba,895926,Joaquín Lavega,Coritiba Foot Ball Club,Left Winger,2026-12-31 00:00:00,left,172.0,4000000.0,exact
 Lawan|2005|Vitória,Lawan,Vitória,1083099,Lawan,Esporte Clube Vitória,Centre-Forward,,right,180.0,,exact_position_only
-Léo|1990|Chapecoense,Léo,Chapecoense,67144,Léo Vieira,Esporte Clube Bahia,Goalkeeper,2026-12-31 00:00:00,right,193.0,200000.0,tokens
-Léo|1990|Bahia,Léo,Bahia,67144,Léo Vieira,Esporte Clube Bahia,Goalkeeper,2026-12-31 00:00:00,right,193.0,200000.0,tokens
+Léo|1990|Chapecoense,Léo,Chapecoense,67144,Léo Vieira,Esporte Clube Bahia,Goalkeeper,2026-12-31 00:00:00,right,193.0,200000.0,tokens_first
+Léo|1990|Bahia,Léo,Bahia,67144,Léo Vieira,Esporte Clube Bahia,Goalkeeper,2026-12-31 00:00:00,right,193.0,200000.0,tokens_first
 Bruno Leonardo|1996|Chapecoense,Bruno Leonardo,Chapecoense,729587,Bruno Leonardo,Associação Chapecoense de Futebol,Centre-Back,2027-12-31 00:00:00,right,187.0,400000.0,exact
 Hugo Leonardo|2004|São Paulo,Hugo Leonardo,São Paulo,1094501,Hugo Leonardo,São Paulo Futebol Clube,Defensive Midfield,,left,175.0,,exact_position_only
 Leozinho|1998|Athletico–PR,Leozinho,Athletico–PR,1110658,Leozinho,Clube Atlético Paranaense,Right Winger,2028-12-31 00:00:00,left,175.0,750000.0,exact
@@ -3091,8 +3085,7 @@ Bruno Lopes|2007|Vasco da Gama,Bruno Lopes,Vasco da Gama,1279930,Bruno Lopes,Clu
 Flaco López|2000|Palmeiras,Flaco López,Palmeiras,844797,Flaco López,Sociedade Esportiva Palmeiras,Centre-Forward,2029-12-31 00:00:00,left,190.0,25000000.0,exact
 Renzo López|1994|Vitória,Renzo López,Vitória,248030,Renzo López,Esporte Clube Vitória,Centre-Forward,2026-06-30 00:00:00,right,192.0,650000.0,exact
 Lorran|2006|Flamengo,Lorran,Flamengo,1009030,Lorran,Clube de Regatas do Flamengo,Attacking Midfield,2029-12-31 00:00:00,left,180.0,4500000.0,exact
-Lucas|1999|Vitória,Lucas,Vitória,608943,Lucas Silva,Esporte Clube Vitória,Right Winger,2026-12-31 00:00:00,right,182.0,700000.0,tokens
-André Lucas|2006|Palmeiras,André Lucas,Palmeiras,1221818,André,Sport Club Corinthians Paulista,Central Midfield,2029-12-31 00:00:00,right,183.0,16000000.0,tokens
+Lucas|1999|Vitória,Lucas,Vitória,608943,Lucas Silva,Esporte Clube Vitória,Right Winger,2026-12-31 00:00:00,right,182.0,700000.0,tokens_first
 Ayrton Lucas|1997|Flamengo,Ayrton Lucas,Flamengo,349585,Ayrton Lucas,Clube de Regatas do Flamengo,Left-Back,2027-12-31 00:00:00,left,180.0,4000000.0,exact
 Jean Lucas|1998|Bahia,Jean Lucas,Bahia,578872,Jean Lucas,Esporte Clube Bahia,Central Midfield,2028-12-31 00:00:00,right,181.0,13000000.0,exact
 João Lucas|1998|Remo,João Lucas,Remo,672292,João Lucas,Clube do Remo,Right-Back,2026-12-31 00:00:00,right,181.0,1500000.0,exact
@@ -3102,8 +3095,8 @@ Luighi|2006|Palmeiras,Luighi,Palmeiras,1158001,Luighi,Sociedade Esportiva Palmei
 André Luis|1994|Mirassol,André Luis,Mirassol,539203,André Luis,Mirasol Futebol Clube,Centre-Forward,2026-12-31 00:00:00,right,184.0,1000000.0,exact
 José Luis Rodríguez|1997|Vasco da Gama,José Luis Rodríguez,Vasco da Gama,430339,José Luis Rodríguez,Club de Regatas Vasco da Gama,Right-Back,2027-12-31 00:00:00,right,183.0,1500000.0,exact
 Victor Luis|1993|Mirassol,Victor Luis,Mirassol,234538,Victor Luís,Mirasol Futebol Clube,Left-Back,2026-12-10 00:00:00,left,177.0,300000.0,exact
-Wallisson Luiz|1997|Mirassol,Wallisson Luiz,Mirassol,742073,Wallisson,Coritiba Foot Ball Club,Defensive Midfield,2028-12-31 00:00:00,right,184.0,900000.0,tokens
-Wallisson Luiz|1997|Coritiba,Wallisson Luiz,Coritiba,742073,Wallisson,Coritiba Foot Ball Club,Defensive Midfield,2028-12-31 00:00:00,right,184.0,900000.0,tokens
+Wallisson Luiz|1997|Mirassol,Wallisson Luiz,Mirassol,742073,Wallisson,Coritiba Foot Ball Club,Defensive Midfield,2028-12-31 00:00:00,right,184.0,900000.0,tokens_first
+Wallisson Luiz|1997|Coritiba,Wallisson Luiz,Coritiba,742073,Wallisson,Coritiba Foot Ball Club,Defensive Midfield,2028-12-31 00:00:00,right,184.0,900000.0,tokens_first
 Lyanco|1997|Atlético Mineiro,Lyanco,Atlético Mineiro,379807,Lyanco,Clube Atlético Mineiro,Centre-Back,2029-12-31 00:00:00,right,187.0,4500000.0,exact
 Willian Machado|1996|Mirassol,Willian Machado,Mirassol,592340,Willian Machado,Mirasol Futebol Clube,Centre-Back,2028-12-31 00:00:00,left,186.0,2000000.0,exact
 Pablo Maia|2002|São Paulo,Pablo Maia,São Paulo,892089,Pablo Maia,São Paulo Futebol Clube,Defensive Midfield,2029-12-31 00:00:00,right,178.0,5000000.0,exact
@@ -3114,16 +3107,15 @@ Mancha|2001|Chapecoense,Mancha,Chapecoense,871650,Mancha,Associação Chapecoens
 Alef Manga|1994|Remo,Alef Manga,Remo,612479,Alef Manga,Clube do Remo,Left Winger,2026-12-31 00:00:00,right,190.0,600000.0,exact
 Fernando Marçal|1989|Botafogo–RJ,Fernando Marçal,Botafogo–RJ,137745,Marçal,S. A. F. Botafogo,Left-Back,2026-12-31 00:00:00,left,178.0,200000.0,tokens
 Marcelinho|1998|Remo,Marcelinho,Remo,681494,Marcelinho,Clube do Remo,Right-Back,2026-12-31 00:00:00,right,174.0,600000.0,exact
-Marcelinho|2004|RB Bragantino,Marcelinho,RB Bragantino,1084073,Marcelinho Braz,Red Bull Bragantino,Attacking Midfield,2028-05-31 00:00:00,left,178.0,400000.0,tokens
+Marcelinho|2004|RB Bragantino,Marcelinho,RB Bragantino,1084073,Marcelinho Braz,Red Bull Bragantino,Attacking Midfield,2028-05-31 00:00:00,left,178.0,400000.0,tokens_first
 João Marcelo|2000|Cruzeiro,João Marcelo,Cruzeiro,744024,João Marcelo,Cruzeiro Esporte Clube,Centre-Back,2028-12-31 00:00:00,right,190.0,3000000.0,exact
 Marcinho|1995|Chapecoense,Marcinho,Chapecoense,514500,Marcinho,Associação Chapecoense de Futebol,Right Winger,2026-11-30 00:00:00,right,176.0,650000.0,exact
 Zé Marcos|1998|Vitória,Zé Marcos,Vitória,323850,Zé Marcos,Esporte Clube Vitória,Centre-Back,,left,188.0,,exact_position_only
 Marinho|1990|Vitória,Marinho,Vitória,74758,Marinho,Esporte Clube Vitória,Right Winger,2026-12-31 00:00:00,left,169.0,200000.0,exact
 Guillermo Maripán|1994|Internacional,Guillermo Maripán,Internacional,249730,Guillermo Maripán,Torino FC,Centre-Back,,right,193.0,2000000.0,exact
-Marlon|1994|Remo,Marlon,Remo,550755,Marlon Sierra,Llaneros FC,Central Midfield,,right,174.0,50000.0,tokens
 Marlon|1997|Grêmio,Marlon,Grêmio,406675,Marlon,Grêmio Foot-Ball Porto Alegrense,Left-Back,2028-12-31 00:00:00,left,178.0,4000000.0,exact
 Gustavo Marques|2001|RB Bragantino,Gustavo Marques,RB Bragantino,977465,Gustavo Marques,Red Bull Bragantino,Centre-Back,2030-06-30 00:00:00,right,189.0,5000000.0,exact
-Lucca Marques|2007|São Paulo,Lucca Marques,São Paulo,1269378,Lucca,São Paulo Futebol Clube,Left Winger,2028-04-30 00:00:00,right,172.0,3000000.0,tokens
+Lucca Marques|2007|São Paulo,Lucca Marques,São Paulo,1269378,Lucca,São Paulo Futebol Clube,Left Winger,2028-04-30 00:00:00,right,172.0,3000000.0,tokens_first
 Renato Marques|2003|Mirassol,Renato Marques,Mirassol,985351,Renato Marques,Coritiba Foot Ball Club,Centre-Forward,2026-12-31 00:00:00,right,180.0,1000000.0,exact
 Renato Marques|2003|Coritiba,Renato Marques,Coritiba,985351,Renato Marques,Coritiba Foot Ball Club,Centre-Forward,2026-12-31 00:00:00,right,180.0,1000000.0,exact
 Marquinhos|2007|Botafogo–RJ,Marquinhos,Botafogo–RJ,1284052,Marquinhos,S. A. F. Botafogo,Defensive Midfield,,right,185.0,,exact_position_only
@@ -3131,7 +3123,6 @@ Marquinhos|2003|Cruzeiro,Marquinhos,Cruzeiro,668268,Marquinhos,Cruzeiro Esporte 
 Martinelli|2001|Fluminense,Martinelli,Fluminense,815558,Martinelli,Fluminense Football Club,Defensive Midfield,2030-12-31 00:00:00,right,176.0,16000000.0,exact
 Emiliano Martínez|1999|Palmeiras,Emiliano Martínez,Palmeiras,707447,Emiliano Martínez,Sociedade Esportiva Palmeiras,Defensive Midfield,2029-12-31 00:00:00,right,184.0,6500000.0,exact
 Emmanuel Martínez|1994|Vitória,Emmanuel Martínez,Vitória,360526,Emmanuel Martínez,Esporte Clube Vitória,Attacking Midfield,2027-12-31 00:00:00,right,169.0,1200000.0,exact
-Andre Martins|2001|Grêmio,Andre Martins,Grêmio,800176,André,Wolverhampton Wanderers,Defensive Midfield,2030-06-30 00:00:00,right,176.0,25000000.0,tokens
 David Martins|2007|Bahia,David Martins,Bahia,1255012,David Martins,Esporte Clube Bahia,Attacking Midfield,,left,,,exact_position_only
 Matheus Martins|2003|Botafogo–RJ,Matheus Martins,Botafogo–RJ,668228,Matheus Martins,S. A. F. Botafogo,Left Winger,2028-12-31 00:00:00,right,183.0,6000000.0,exact
 Gustavo Martins Santos|2002|Grêmio,Gustavo Martins Santos,Grêmio,874223,Gustavo Martins,Grêmio Foot-Ball Porto Alegrense,Centre-Back,2027-12-31 00:00:00,right,191.0,4000000.0,tokens
@@ -3150,7 +3141,7 @@ Arthur Melo|1996|Grêmio,Arthur Melo,Grêmio,362842,Arthur Melo,Grêmio Foot-Bal
 Arthur Melo|1996|Santos,Arthur Melo,Santos,362842,Arthur Melo,Grêmio Foot-Ball Porto Alegrense,Central Midfield,2026-06-30 00:00:00,right,172.0,4000000.0,exact
 Bruno Melo|1992|Coritiba,Bruno Melo,Coritiba,538230,Bruno Melo,Coritiba Foot Ball Club,Left-Back,2026-12-31 00:00:00,left,183.0,250000.0,exact
 Eduardo Melo|2001|Remo,Eduardo Melo,Remo,738503,Eduardo Melo,Clube do Remo,Centre-Forward,2026-12-31 00:00:00,right,185.0,75000.0,exact
-Memphis|1994|Corinthians,Memphis,Corinthians,167850,Memphis Depay,Sport Club Corinthians Paulista,Centre-Forward,2026-07-31 00:00:00,right,178.0,7000000.0,tokens
+Memphis|1994|Corinthians,Memphis,Corinthians,167850,Memphis Depay,Sport Club Corinthians Paulista,Centre-Forward,2026-07-31 00:00:00,right,178.0,7000000.0,tokens_first
 Nathan Mendes|2002|Vitória,Nathan Mendes,Vitória,887801,Nathan Mendes,Esporte Clube Vitória,Right-Back,2026-12-31 00:00:00,right,182.0,1500000.0,exact
 Thiago Mendes|1992|Vasco da Gama,Thiago Mendes,Vasco da Gama,135617,Thiago Mendes,Club de Regatas Vasco da Gama,Defensive Midfield,2027-12-31 00:00:00,right,177.0,1300000.0,exact
 Stiven Mendoza|1992|Athletico–PR,Stiven Mendoza,Athletico–PR,131101,Stiven Mendoza,Clube Atlético Paranaense,Left Winger,2027-12-31 00:00:00,left,171.0,600000.0,exact
@@ -3198,18 +3189,18 @@ Erick Noriega|2001|Grêmio,Erick Noriega,Grêmio,723853,Erick Noriega,Grêmio Fo
 Brian Ocampo|1999|Coritiba,Brian Ocampo,Coritiba,598765,Brian Ocampo,Coritiba Foot Ball Club,Left Winger,2029-06-30 00:00:00,right,172.0,900000.0,exact
 Christian Oliva|1996|Santos,Christian Oliva,Santos,563812,Christian Oliva,Santos Futebol Clube,Defensive Midfield,2028-12-31 00:00:00,right,178.0,1400000.0,exact
 Lucas Oliveira|1996|Mirassol,Lucas Oliveira,Mirassol,592373,Lucas Oliveira,Mirasol Futebol Clube,Centre-Back,2026-12-31 00:00:00,right,187.0,1000000.0,exact
-Cauly Oliveira Souza|1995|São Paulo,Cauly Oliveira Souza,São Paulo,162812,Cauly,São Paulo Futebol Clube,Attacking Midfield,2026-12-31 00:00:00,both,175.0,3000000.0,tokens
+Cauly Oliveira Souza|1995|São Paulo,Cauly Oliveira Souza,São Paulo,162812,Cauly,São Paulo Futebol Clube,Attacking Midfield,2026-12-31 00:00:00,both,175.0,3000000.0,tokens_first
 Cristian Olivera|2002|Bahia,Cristian Olivera,Bahia,657746,Cristian Olivera,Esporte Clube Bahia,Right Winger,2026-12-31 00:00:00,right,170.0,5000000.0,exact
 Leo Ortiz|1996|Flamengo,Leo Ortiz,Flamengo,374136,Léo Ortiz,Clube de Regatas do Flamengo,Centre-Back,2028-12-31 00:00:00,right,185.0,12000000.0,exact
 Luis Osorio|2006|São Paulo,Luis Osorio,São Paulo,1221747,Luis Osorio,São Paulo Futebol Clube,Centre-Back,,left,191.0,,exact_position_only
 Osvaldo|1987|Vitória,Osvaldo,Vitória,76191,Osvaldo,Esporte Clube Vitória,Right Winger,2026-06-30 00:00:00,right,170.0,75000.0,exact
-Otávio|2005|Cruzeiro,Otávio,Cruzeiro,997947,Otávio Costa,Cruzeiro Esporte Clube,Goalkeeper,2028-12-31 00:00:00,right,192.0,500000.0,tokens
+Otávio|2005|Cruzeiro,Otávio,Cruzeiro,997947,Otávio Costa,Cruzeiro Esporte Clube,Goalkeeper,2028-12-31 00:00:00,right,192.0,500000.0,tokens_first
 Otávio|1994|Fluminense,Otávio,Fluminense,312314,Otávio,Fluminense Football Club,Defensive Midfield,2027-12-31 00:00:00,right,173.0,1200000.0,exact
 João Othavio Basso|1997|Santos,João Othavio Basso,Santos,410183,João Basso,Santos Futebol Clube,Centre-Back,2026-11-30 00:00:00,right,187.0,2000000.0,tokens
 Ruan Pablo|2008|Bahia,Ruan Pablo,Bahia,1220614,Ruan Pablo,Esporte Clube Bahia,Left Winger,2030-12-31 00:00:00,both,183.0,8000000.0,exact
 Bruno Pacheco|1991|Chapecoense,Bruno Pacheco,Chapecoense,435163,Bruno Pacheco,Associação Chapecoense de Futebol,Left-Back,2026-12-31 00:00:00,left,175.0,250000.0,exact
 Luis Pacheco|2008|Palmeiras,Luis Pacheco,Palmeiras,1268048,Luis Pacheco,Sociedade Esportiva Palmeiras,Defensive Midfield,2029-12-31 00:00:00,right,180.0,500000.0,exact
-Kaio Pantaleão|1995|Botafogo–RJ,Kaio Pantaleão,Botafogo–RJ,523363,Kaio,S. A. F. Botafogo,Centre-Back,2028-06-30 00:00:00,right,186.0,1800000.0,tokens
+Kaio Pantaleão|1995|Botafogo–RJ,Kaio Pantaleão,Botafogo–RJ,523363,Kaio,S. A. F. Botafogo,Centre-Back,2028-06-30 00:00:00,right,186.0,1800000.0,tokens_first
 Lucas Paquetá|1997|Flamengo,Lucas Paquetá,Flamengo,444523,Lucas Paquetá,West Ham United,Attacking Midfield,2030-12-31 00:00:00,left,183.0,32000000.0,exact
 Kauã Pascini|2008|Atlético Mineiro,Kauã Pascini,Atlético Mineiro,1355484,Kauã Pascini,Clube Atlético Mineiro,Left-Back,2030-12-31 00:00:00,left,172.0,500000.0,exact
 Patrick|1992|Remo,Patrick,Remo,333159,Patrick,Clube do Remo,Central Midfield,2026-12-31 00:00:00,left,176.0,600000.0,exact
@@ -3229,7 +3220,7 @@ Pedro|1997|Flamengo,Pedro,Flamengo,432895,Pedro,Clube de Regatas do Flamengo,Cen
 João Pedro Chermont|2006|Coritiba,João Pedro Chermont,Coritiba,1004741,Pedro,AO FK Zenit Sankt-Peterburg,Left Winger,2030-06-30 00:00:00,right,170.0,20000000.0,tokens
 João Pedro|2003|Corinthians,João Pedro,Corinthians,876440,João Pedro,Radomiak Radom,Left-Back,,left,186.0,300000.0,exact
 João Pedro|1996|Grêmio,João Pedro,Grêmio,342024,João Pedro,Grêmio Foot-Ball Porto Alegrense,Right-Back,2027-12-31 00:00:00,right,179.0,1500000.0,exact
-Léo Pelé|1996|Athletico–PR,Léo Pelé,Athletico–PR,403296,Léo,Clube Atlético Paranaense,Centre-Back,2028-12-31 00:00:00,left,183.0,1200000.0,tokens
+Léo Pelé|1996|Athletico–PR,Léo Pelé,Athletico–PR,403296,Léo,Clube Atlético Paranaense,Centre-Back,2028-12-31 00:00:00,left,183.0,1200000.0,tokens_first
 Andreas Pereira|1996|Palmeiras,Andreas Pereira,Palmeiras,203394,Andreas Pereira,Sociedade Esportiva Palmeiras,Central Midfield,2028-12-31 00:00:00,right,178.0,14000000.0,exact
 Gabriel Pereira|2000|Vasco da Gama,Gabriel Pereira,Vasco da Gama,742095,Gabriel Pereira,FC Copenhagen,Centre-Back,2029-06-30 00:00:00,right,188.0,6000000.0,exact
 Léo Pereira|1996|Flamengo,Léo Pereira,Flamengo,288431,Léo Pereira,Clube de Regatas do Flamengo,Centre-Back,2027-12-31 00:00:00,left,189.0,12000000.0,exact
@@ -3237,12 +3228,11 @@ Matheus Pereira|1996|Cruzeiro,Matheus Pereira,Cruzeiro,225984,Matheus Pereira,Cr
 Luan Peres Petroni|1994|Santos,Luan Peres Petroni,Santos,347913,Luan Peres,Santos Futebol Clube,Centre-Back,2027-12-31 00:00:00,left,190.0,700000.0,tokens
 Leonel Pérez|2004|Grêmio,Leonel Pérez,Grêmio,839031,Leonel Pérez,Grêmio Foot-Ball Porto Alegrense,Defensive Midfield,2029-12-31 00:00:00,right,186.0,6000000.0,exact
 Tomás Pérez|2005|Atlético Mineiro,Tomás Pérez,Atlético Mineiro,1152154,Tomás Pérez,Clube Atlético Mineiro,Defensive Midfield,2026-12-31 00:00:00,right,182.0,3000000.0,exact
-Pedro Perotti|1997|Chapecoense,Pedro Perotti,Chapecoense,432895,Pedro,Clube de Regatas do Flamengo,Centre-Forward,2027-12-31 00:00:00,right,185.0,20000000.0,tokens
-Josué Pesqueira|1990|Coritiba,Josué Pesqueira,Coritiba,72772,Josué,Coritiba Foot Ball Club,Attacking Midfield,2026-12-31 00:00:00,left,174.0,350000.0,tokens
+Josué Pesqueira|1990|Coritiba,Josué Pesqueira,Coritiba,72772,Josué,Coritiba Foot Ball Club,Attacking Midfield,2026-12-31 00:00:00,left,174.0,350000.0,tokens_first
 Neto Pessoa|1994|Chapecoense,Neto Pessoa,Chapecoense,639751,Neto Pessoa,Associação Chapecoense de Futebol,Centre-Forward,2027-04-30 00:00:00,left,182.0,350000.0,exact
 Yago Pikachu|1992|Remo,Yago Pikachu,Remo,265660,Yago Pikachu,Clube do Remo,Right Winger,2026-12-31 00:00:00,right,172.0,600000.0,exact
 Joaquín Piquerez|1998|Palmeiras,Joaquín Piquerez,Palmeiras,496268,Joaquín Piquerez,Sociedade Esportiva Palmeiras,Left-Back,2030-12-31 00:00:00,left,185.0,12000000.0,exact
-Rafael Pires|1989|São Paulo,Rafael Pires,São Paulo,68097,Rafael,São Paulo Futebol Clube,Goalkeeper,2027-12-31 00:00:00,left,192.0,400000.0,tokens
+Rafael Pires|1989|São Paulo,Rafael Pires,São Paulo,68097,Rafael,São Paulo Futebol Clube,Goalkeeper,2027-12-31 00:00:00,left,192.0,400000.0,tokens_first
 Lucas Piton|2000|Vasco da Gama,Lucas Piton,Vasco da Gama,670201,Lucas Piton,Club de Regatas Vasco da Gama,Left-Back,2028-12-31 00:00:00,left,175.0,6000000.0,exact
 Isidro Pitta|1999|RB Bragantino,Isidro Pitta,RB Bragantino,675178,Isidro Pitta,Red Bull Bragantino,Centre-Forward,2028-12-31 00:00:00,right,185.0,7500000.0,exact
 Gonzalo Plata|2000|Flamengo,Gonzalo Plata,Flamengo,592735,Gonzalo Plata,Clube de Regatas do Flamengo,Right Winger,2029-06-30 00:00:00,left,178.0,9000000.0,exact
@@ -3269,7 +3259,7 @@ Pedro Raul|1996|Corinthians,Pedro Raul,Corinthians,547443,Pedro Raul,Sport Club 
 Raykkonen|2008|Internacional,Raykkonen,Internacional,1355429,Raykkonen,Sport Club Internacional,Centre-Forward,2029-02-01 00:00:00,right,187.0,1000000.0,exact
 Reinaldo|1989|Mirassol,Reinaldo,Mirassol,225617,Reinaldo,Mirasol Futebol Clube,Left-Back,2026-12-31 00:00:00,left,178.0,350000.0,exact
 Reinier|2002|Atlético Mineiro,Reinier,Atlético Mineiro,627226,Reinier,Clube Atlético Mineiro,Attacking Midfield,2029-12-31 00:00:00,right,185.0,2000000.0,exact
-Renan|2000|Athletico–PR,Renan,Athletico–PR,883623,Renan Peixoto,Clube Atlético Paranaense,Centre-Forward,2028-02-29 00:00:00,right,185.0,1500000.0,tokens
+Renan|2000|Athletico–PR,Renan,Athletico–PR,883623,Renan Peixoto,Clube Atlético Paranaense,Centre-Forward,2028-02-29 00:00:00,right,185.0,1500000.0,tokens_first
 Robert Renan|2003|Vasco da Gama,Robert Renan,Vasco da Gama,958598,Robert Renan,Club de Regatas Vasco da Gama,Centre-Back,2026-12-31 00:00:00,left,186.0,10000000.0,exact
 Renê|1992|Fluminense,Renê,Fluminense,212209,Renê,Fluminense Football Club,Left-Back,2027-12-31 00:00:00,left,174.0,400000.0,exact
 Murilo Rhikman|2006|Cruzeiro,Murilo Rhikman,Cruzeiro,1083245,Murilo Rhikman,Cruzeiro Esporte Clube,Defensive Midfield,2029-01-31 00:00:00,right,184.0,500000.0,exact
@@ -3277,7 +3267,7 @@ Everton Ribeiro|1989|Bahia,Everton Ribeiro,Bahia,52896,Everton Ribeiro,Esporte C
 Zé Ricardo|1999|Remo,Zé Ricardo,Remo,600549,Zé Ricardo,Clube do Remo,Defensive Midfield,2026-12-31 00:00:00,right,180.0,500000.0,exact
 Riccieli|1998|Vitória,Riccieli,Vitória,646677,Riccieli,Esporte Clube Vitória,Centre-Back,2026-12-31 00:00:00,right,187.0,1800000.0,exact
 Richard|1994|Coritiba,Richard,Coritiba,530737,Richard,Sport Club Internacional,Defensive Midfield,2026-12-31 00:00:00,right,191.0,500000.0,exact
-Charles Rigon Matos|1996|Corinthians,Charles Rigon Matos,Corinthians,486078,Charles,Sport Club Corinthians Paulista,Defensive Midfield,2028-12-31 00:00:00,right,187.0,900000.0,tokens
+Charles Rigon Matos|1996|Corinthians,Charles Rigon Matos,Corinthians,486078,Charles,Sport Club Corinthians Paulista,Defensive Midfield,2028-12-31 00:00:00,right,187.0,900000.0,tokens_first
 Tomás Rincón|1988|Santos,Tomás Rincón,Santos,75942,Tomás Rincón,Santos Futebol Clube,Defensive Midfield,2026-12-31 00:00:00,right,175.0,100000.0,exact
 Riquelme|2007|Fluminense,Riquelme,Fluminense,1219749,Riquelme,Fluminense Football Club,Right Winger,2030-08-31 00:00:00,left,175.0,6000000.0,exact
 Jorge Rivaldo|2003|Athletico–PR,Jorge Rivaldo,Athletico–PR,1071293,Jorge Rivaldo,Clube Atlético Paranaense,Centre-Forward,2030-06-30 00:00:00,right,189.0,2000000.0,exact
@@ -3286,7 +3276,6 @@ Marcos Rocha|1988|Grêmio,Marcos Rocha,Grêmio,75435,Marcos Rocha,Grêmio Foot-B
 Pedro Rocha Neves|1994|Coritiba,Pedro Rocha Neves,Coritiba,362844,Pedro Rocha,Coritiba Foot Ball Club,Centre-Forward,2026-12-31 00:00:00,right,175.0,1500000.0,tokens
 Sergio Rochet|1993|Internacional,Sergio Rochet,Internacional,264014,Sergio Rochet,Sport Club Internacional,Goalkeeper,2026-12-31 00:00:00,right,189.0,1800000.0,exact
 Rodinei|1992|Santos,Rodinei,Santos,185966,Rodinei,Olympiakos Syndesmos Filathlon Peiraios,Right-Back,2027-06-30 00:00:00,right,175.0,800000.0,exact
-Rodrigo|2004|RB Bragantino,Rodrigo,RB Bragantino,927636,Rodrigo Melro,GD Chaves,Attacking Midfield,2025-06-30 00:00:00,right,177.0,100000.0,tokens
 Rodrigues|1997|Mirassol,Rodrigues,Mirassol,445101,Rodrigues,Mirasol Futebol Clube,Centre-Back,2026-12-31 00:00:00,right,188.0,700000.0,exact
 Rodrigo Rodrigues|1996|Coritiba,Rodrigo Rodrigues,Coritiba,638262,Rodrigo Rodrigues,Coritiba Foot Ball Club,Centre-Forward,2027-06-30 00:00:00,right,191.0,500000.0,exact
 Alan Rodríguez|2000|Internacional,Alan Rodríguez,Internacional,465817,Alan Rodríguez,Sport Club Internacional,Central Midfield,2029-12-31 00:00:00,right,174.0,2300000.0,exact
@@ -3317,9 +3306,9 @@ Alex Sandro|1991|Flamengo,Alex Sandro,Flamengo,79960,Alex Sandro,Clube de Regata
 Agustín Sant'Anna|1997|RB Bragantino,Agustín Sant'Anna,RB Bragantino,400661,Agustín Sant'Anna,Red Bull Bragantino,Right-Back,2027-12-31 00:00:00,right,173.0,3500000.0,exact
 Alex Santana|1995|Corinthians,Alex Santana,Corinthians,219835,Alex Santana,Sport Club Corinthians Paulista,Central Midfield,2027-12-31 00:00:00,right,182.0,1000000.0,exact
 Santos|1990|Athletico–PR,Santos,Athletico–PR,140811,Santos,Clube Atlético Paranaense,Goalkeeper,2026-12-31 00:00:00,right,188.0,400000.0,exact
-Ademir Santos|1995|Bahia,Ademir Santos,Bahia,544259,Ademir,Esporte Clube Bahia,Right Winger,2026-12-31 00:00:00,left,172.0,1200000.0,tokens
-Danilo Santos|2001|Botafogo–RJ,Danilo Santos,Botafogo–RJ,808509,Danilo,S. A. F. Botafogo,Central Midfield,2029-06-30 00:00:00,left,177.0,32000000.0,tokens
-Eduardo Santos|1997|RB Bragantino,Eduardo Santos,RB Bragantino,564546,Eduardo,Red Bull Bragantino,Centre-Back,2028-12-29 00:00:00,right,196.0,750000.0,tokens
+Ademir Santos|1995|Bahia,Ademir Santos,Bahia,544259,Ademir,Esporte Clube Bahia,Right Winger,2026-12-31 00:00:00,left,172.0,1200000.0,tokens_first
+Danilo Santos|2001|Botafogo–RJ,Danilo Santos,Botafogo–RJ,697520,Santos,Melbourne Victory,Left Winger,2027-06-30 00:00:00,left,182.0,450000.0,tokens
+Eduardo Santos|1997|RB Bragantino,Eduardo Santos,RB Bragantino,564546,Eduardo,Red Bull Bragantino,Centre-Back,2028-12-29 00:00:00,right,196.0,750000.0,tokens_first
 Júnior Santos|1994|Botafogo–RJ,Júnior Santos,Botafogo–RJ,592347,Júnior Santos,S. A. F. Botafogo,Right Winger,2026-12-31 00:00:00,right,188.0,3000000.0,exact
 Rafael Santos|1989|Chapecoense,Rafael Santos,Chapecoense,93243,Rafael Santos,Associação Chapecoense de Futebol,Goalkeeper,2026-12-31 00:00:00,right,191.0,75000.0,exact
 Eduardo Sasha|1992|RB Bragantino,Eduardo Sasha,RB Bragantino,162883,Eduardo Sasha,Red Bull Bragantino,Centre-Forward,2027-12-31 00:00:00,right,173.0,800000.0,exact
@@ -3327,22 +3316,22 @@ Jefferson Savarino|1996|Fluminense,Jefferson Savarino,Fluminense,309193,Jefferso
 Savio|1995|Remo,Savio,Remo,607093,Sávio,Rio Ave FC,Left-Back,2025-06-30 00:00:00,left,173.0,200000.0,exact
 Gustavo Scarpa|1994|Atlético Mineiro,Gustavo Scarpa,Atlético Mineiro,330085,Gustavo Scarpa,Clube Atlético Mineiro,Attacking Midfield,2027-12-31 00:00:00,left,177.0,4500000.0,exact
 João Schmidt|1993|Santos,João Schmidt,Santos,198859,João Schmidt,Santos Futebol Clube,Defensive Midfield,2027-12-31 00:00:00,left,183.0,700000.0,exact
-Cleiton Schwengber|1997|RB Bragantino,Cleiton Schwengber,RB Bragantino,468247,Cleiton,Red Bull Bragantino,Goalkeeper,2027-12-31 00:00:00,right,190.0,5000000.0,tokens
+Cleiton Schwengber|1997|RB Bragantino,Cleiton Schwengber,RB Bragantino,468247,Cleiton,Red Bull Bragantino,Goalkeeper,2027-12-31 00:00:00,right,190.0,5000000.0,tokens_first
 Kevin Serna|1997|Fluminense,Kevin Serna,Fluminense,745927,Kevin Serna,Fluminense Football Club,Right Winger,2028-12-31 00:00:00,right,182.0,5000000.0,exact
 Shaylon|1997|Mirassol,Shaylon,Mirassol,480274,Shaylon,Mirasol Futebol Clube,Attacking Midfield,2026-12-31 00:00:00,left,178.0,1000000.0,exact
 André Silva|1997|São Paulo,André Silva,São Paulo,565232,André Silva,São Paulo Futebol Clube,Centre-Forward,2027-12-31 00:00:00,left,181.0,3000000.0,exact
 Gustavo Silva|1997|Mirassol,Gustavo Silva,Mirassol,636314,Gustavo Silva,Esporte Clube Vitória,Right Winger,,right,168.0,,exact_position_only
 João Pedro Sousa Silva|1996|Remo,João Pedro Sousa Silva,Remo,298410,João Pedro,Clube do Remo,Centre-Forward,2026-12-31 00:00:00,right,185.0,800000.0,tokens
-Luan Silva|1999|São Paulo,Luan Silva,São Paulo,574904,Luan,São Paulo Futebol Clube,Defensive Midfield,2026-12-31 00:00:00,right,175.0,1000000.0,tokens
+Luan Silva|1999|São Paulo,Luan Silva,São Paulo,574904,Luan,São Paulo Futebol Clube,Defensive Midfield,2026-12-31 00:00:00,right,175.0,1000000.0,tokens_first
 Lucas Silva|1993|Cruzeiro,Lucas Silva,Cruzeiro,218118,Lucas Silva,Cruzeiro Esporte Clube,Defensive Midfield,2027-12-31 00:00:00,right,181.0,450000.0,exact
 Matheus Pereira da Silva|1998|Corinthians,Matheus Pereira da Silva,Corinthians,323934,Matheus Pereira,Sport Club Corinthians Paulista,Central Midfield,2026-12-31 00:00:00,left,183.0,2500000.0,tokens
-Patrick Silva|2004|RB Bragantino,Patrick Silva,RB Bragantino,1082625,Patrick,Clube Atlético Mineiro,Defensive Midfield,2028-12-31 00:00:00,left,187.0,1500000.0,tokens
+Patrick Silva|2004|RB Bragantino,Patrick Silva,RB Bragantino,1082625,Patrick,Clube Atlético Mineiro,Defensive Midfield,2028-12-31 00:00:00,left,187.0,1500000.0,tokens_first
 Thiago Silva|1984|Fluminense,Thiago Silva,Fluminense,29241,Thiago Silva,Fluminense Football Club,Centre-Back,2026-12-31 00:00:00,right,181.0,500000.0,exact
 Luis Sinisterra|1999|Cruzeiro,Luis Sinisterra,Cruzeiro,512385,Luis Sinisterra,Cruzeiro Esporte Clube,Left Winger,2028-12-31 00:00:00,right,172.0,11000000.0,exact
 Cauã Soares|2008|Atlético Mineiro,Cauã Soares,Atlético Mineiro,1365061,Cauã Soares,Clube Atlético Mineiro,Second Striker,2027-12-31 00:00:00,right,183.0,500000.0,exact
 Cédric Soares|1991|São Paulo,Cédric Soares,São Paulo,112988,Cédric Soares,São Paulo Futebol Clube,Right-Back,2027-12-31 00:00:00,right,171.0,500000.0,exact
-Everton Soares|1996|Santos,Everton Soares,Santos,321239,Everton,Clube de Regatas do Flamengo,Left Winger,2026-12-31 00:00:00,right,174.0,7000000.0,tokens
-Everton Soares|1996|Flamengo,Everton Soares,Flamengo,321239,Everton,Clube de Regatas do Flamengo,Left Winger,2026-12-31 00:00:00,right,174.0,7000000.0,tokens
+Everton Soares|1996|Santos,Everton Soares,Santos,321239,Everton,Clube de Regatas do Flamengo,Left Winger,2026-12-31 00:00:00,right,174.0,7000000.0,tokens_first
+Everton Soares|1996|Flamengo,Everton Soares,Flamengo,321239,Everton,Clube de Regatas do Flamengo,Left Winger,2026-12-31 00:00:00,right,174.0,7000000.0,tokens_first
 Tiquinho Soares|1991|Mirassol,Tiquinho Soares,Mirassol,103381,Tiquinho Soares,Mirasol Futebol Clube,Centre-Forward,2026-12-31 00:00:00,right,187.0,800000.0,exact
 Tiquinho Soares|1991|Botafogo–RJ,Tiquinho Soares,Botafogo–RJ,103381,Tiquinho Soares,Mirasol Futebol Clube,Centre-Forward,2026-12-31 00:00:00,right,187.0,800000.0,exact
 Fernando Sobral|1994|Coritiba,Fernando Sobral,Coritiba,350342,Fernando Sobral,Coritiba Foot Ball Club,Central Midfield,2026-12-31 00:00:00,right,178.0,1500000.0,exact
@@ -3350,16 +3339,16 @@ Ignacio Sosa|2003|RB Bragantino,Ignacio Sosa,RB Bragantino,881645,Ignacio Sosa,R
 Ramón Sosa|1999|Palmeiras,Ramón Sosa,Palmeiras,745191,Ramón Sosa,Sociedade Esportiva Palmeiras,Second Striker,2030-06-30 00:00:00,right,178.0,10000000.0,exact
 Santiago Sosa|1999|Vasco da Gama,Santiago Sosa,Vasco da Gama,576026,Santiago Sosa,Racing Club Asociación Civil de Avellaneda,Defensive Midfield,2027-12-31 00:00:00,right,182.0,8000000.0,exact
 Yeferson Soteldo|1997|Fluminense,Yeferson Soteldo,Fluminense,312294,Yeferson Soteldo,Fluminense Football Club,Left Winger,2028-12-31 00:00:00,right,160.0,3500000.0,exact
-Renê Sousa|2003|Vitória,Renê Sousa,Vitória,1093951,Renê,Esporte Clube Vitória,Left Winger,2029-12-31 00:00:00,right,183.0,1000000.0,tokens
-Fabiano Souza|2000|Vitória,Fabiano Souza,Vitória,657387,Fabiano,Esporte Clube Vitória,Right-Back,2027-06-30 00:00:00,right,175.0,1500000.0,tokens
+Renê Sousa|2003|Vitória,Renê Sousa,Vitória,1093951,Renê,Esporte Clube Vitória,Left Winger,2029-12-31 00:00:00,right,183.0,1000000.0,tokens_first
+Fabiano Souza|2000|Vitória,Fabiano Souza,Vitória,657387,Fabiano,Esporte Clube Vitória,Right-Back,2027-06-30 00:00:00,right,175.0,1500000.0,tokens_first
 Hugo Souza|1999|Corinthians,Hugo Souza,Corinthians,574901,Hugo Souza,Sport Club Corinthians Paulista,Goalkeeper,2030-12-31 00:00:00,right,199.0,11000000.0,exact
 Igor Vinícius de Souza|1997|Santos,Igor Vinícius de Souza,Santos,552240,Igor Vinícius,Santos Futebol Clube,Right-Back,2028-06-30 00:00:00,right,174.0,2000000.0,tokens
 Claudio Spinelli|1997|Vasco da Gama,Claudio Spinelli,Vasco da Gama,504882,Claudio Spinelli,Club de Regatas Vasco da Gama,Centre-Forward,2028-12-31 00:00:00,right,180.0,3000000.0,exact
-Raul Steffens|1997|Botafogo–RJ,Raul Steffens,Botafogo–RJ,520093,Raul,S. A. F. Botafogo,Goalkeeper,2027-12-31 00:00:00,right,190.0,400000.0,tokens
-Everaldo Stum|1991|Fluminense,Everaldo Stum,Fluminense,205041,Everaldo,Esporte Clube Bahia,Centre-Forward,2026-12-31 00:00:00,right,182.0,350000.0,tokens
-Everaldo Stum|1991|Bahia,Everaldo Stum,Bahia,205041,Everaldo,Esporte Clube Bahia,Centre-Forward,2026-12-31 00:00:00,right,182.0,350000.0,tokens
+Raul Steffens|1997|Botafogo–RJ,Raul Steffens,Botafogo–RJ,520093,Raul,S. A. F. Botafogo,Goalkeeper,2027-12-31 00:00:00,right,190.0,400000.0,tokens_first
+Everaldo Stum|1991|Fluminense,Everaldo Stum,Fluminense,205041,Everaldo,Esporte Clube Bahia,Centre-Forward,2026-12-31 00:00:00,right,182.0,350000.0,tokens_first
+Everaldo Stum|1991|Bahia,Everaldo Stum,Bahia,205041,Everaldo,Esporte Clube Bahia,Centre-Forward,2026-12-31 00:00:00,right,182.0,350000.0,tokens_first
 Bruno Tabata|1997|Internacional,Bruno Tabata,Internacional,438202,Bruno Tabata,Sport Club Internacional,Right Winger,2027-12-31 00:00:00,left,175.0,1500000.0,exact
-Rubens Tadeu|2003|Chapecoense,Rubens Tadeu,Chapecoense,997465,Rubens,Associação Chapecoense de Futebol,Right Winger,2027-12-10 00:00:00,left,178.0,250000.0,tokens
+Rubens Tadeu|2003|Chapecoense,Rubens Tadeu,Chapecoense,997465,Rubens,Associação Chapecoense de Futebol,Right Winger,2027-12-10 00:00:00,left,178.0,250000.0,tokens_first
 Gabriel Taliari|1997|Remo,Gabriel Taliari,Remo,585876,Gabriel Taliari,Clube do Remo,Centre-Forward,2028-12-31 00:00:00,right,177.0,1800000.0,exact
 Gonzalo Tapia|2002|São Paulo,Gonzalo Tapia,São Paulo,662739,Gonzalo Tapia,São Paulo Futebol Clube,Centre-Forward,2029-12-31 00:00:00,right,179.0,3500000.0,exact
 Diego Tarzia|2003|Vitória,Diego Tarzia,Vitória,1225755,Diego Tarzia,Esporte Clube Vitória,Left Winger,2026-12-31 00:00:00,left,174.0,2000000.0,exact
@@ -3396,8 +3385,8 @@ Lucas Villalba|2001|Botafogo–RJ,Lucas Villalba,Botafogo–RJ,874844,Lucas Vill
 Néiser Villarreal|2005|Cruzeiro,Néiser Villarreal,Cruzeiro,1182665,Néiser Villarreal,Cruzeiro Esporte Clube,Centre-Forward,2030-12-31 00:00:00,right,186.0,4000000.0,exact
 Mathías Villasanti|1997|Grêmio,Mathías Villasanti,Grêmio,436385,Mathías Villasanti,Grêmio Foot-Ball Porto Alegrense,Defensive Midfield,2029-12-31 00:00:00,right,178.0,4000000.0,exact
 Matías Viña|1997|Cruzeiro,Matías Viña,Cruzeiro,439072,Matías Viña,Club Atlético River Plate,Left-Back,2026-12-31 00:00:00,left,180.0,3500000.0,exact
-Vinicius|1999|Chapecoense,Vinicius,Chapecoense,813108,Vinicius Balieiro,Associação Chapecoense de Futebol,Defensive Midfield,2026-12-31 00:00:00,right,178.0,400000.0,tokens
-Alix Vinicius|1999|RB Bragantino,Alix Vinicius,RB Bragantino,880217,Alix,Red Bull Bragantino,Centre-Back,2028-12-31 00:00:00,right,195.0,3000000.0,tokens
+Vinicius|1999|Chapecoense,Vinicius,Chapecoense,813108,Vinicius Balieiro,Associação Chapecoense de Futebol,Defensive Midfield,2026-12-31 00:00:00,right,178.0,400000.0,tokens_first
+Alix Vinicius|1999|RB Bragantino,Alix Vinicius,RB Bragantino,880217,Alix,Red Bull Bragantino,Centre-Back,2028-12-31 00:00:00,right,195.0,3000000.0,tokens_first
 Carlos Vinícius|1995|Grêmio,Carlos Vinícius,Grêmio,525287,Carlos Vinícius,Grêmio Foot-Ball Porto Alegrense,Centre-Forward,2026-12-31 00:00:00,left,190.0,7000000.0,exact
 Marcos Vinicius|1997|Chapecoense,Marcos Vinicius,Chapecoense,594006,Marcos Vinícius,Associação Chapecoense de Futebol,Right-Back,2026-12-31 00:00:00,right,176.0,400000.0,exact
 Vitão|2000|Flamengo,Vitão,Flamengo,428783,Vitão,Clube de Regatas do Flamengo,Centre-Back,2029-12-31 00:00:00,right,185.0,10000000.0,exact
@@ -3409,10 +3398,10 @@ João Vitor|1998|Chapecoense,João Vitor,Chapecoense,935978,João Vitor,Associa�
 Zé Vitor|2000|Vitória,Zé Vitor,Vitória,825780,Zé Vitor,Esporte Clube Vitória,Central Midfield,2026-12-31 00:00:00,right,194.0,500000.0,exact
 Kevin Viveros|2000|Athletico–PR,Kevin Viveros,Athletico–PR,580461,Kevin Viveros,Clube Atlético Paranaense,Centre-Forward,2028-06-30 00:00:00,right,180.0,10000000.0,exact
 Tiago Volpi|1990|RB Bragantino,Tiago Volpi,RB Bragantino,227671,Tiago Volpi,Red Bull Bragantino,Goalkeeper,2026-12-31 00:00:00,right,189.0,900000.0,exact
-Wagner|1999|Grêmio,Wagner,Grêmio,671572,Wagner Leonardo,Grêmio Foot-Ball Porto Alegrense,Centre-Back,2028-12-31 00:00:00,left,186.0,3000000.0,tokens
+Wagner|1999|Grêmio,Wagner,Grêmio,671572,Wagner Leonardo,Grêmio Foot-Ball Porto Alegrense,Centre-Back,2028-12-31 00:00:00,left,186.0,3000000.0,tokens_first
 Walace|1995|Vitória,Walace,Vitória,323954,Walace,Esporte Clube Vitória,Defensive Midfield,2026-12-31 00:00:00,right,188.0,2500000.0,exact
-Wallace|2005|RB Bragantino,Wallace,RB Bragantino,1082602,Wallace Yan,Clube de Regatas do Flamengo,Centre-Forward,2027-12-31 00:00:00,right,182.0,5000000.0,tokens
-Wallace|2005|Flamengo,Wallace,Flamengo,1082602,Wallace Yan,Clube de Regatas do Flamengo,Centre-Forward,2027-12-31 00:00:00,right,182.0,5000000.0,tokens
+Wallace|2005|RB Bragantino,Wallace,RB Bragantino,1082602,Wallace Yan,Clube de Regatas do Flamengo,Centre-Forward,2027-12-31 00:00:00,right,182.0,5000000.0,tokens_first
+Wallace|2005|Flamengo,Wallace,Flamengo,1082602,Wallace Yan,Clube de Regatas do Flamengo,Centre-Forward,2027-12-31 00:00:00,right,182.0,5000000.0,tokens_first
 Walter|1987|Mirassol,Walter,Mirassol,269860,Walter,Mirasol Futebol Clube,Goalkeeper,2026-12-31 00:00:00,right,188.0,150000.0,exact
 Wanderson|1994|Cruzeiro,Wanderson,Cruzeiro,236202,Wanderson,Cruzeiro Esporte Clube,Left Winger,2027-12-31 00:00:00,right,175.0,3000000.0,exact
 Warleson|1996|Botafogo–RJ,Warleson,Botafogo–RJ,477460,Warleson,Cercle Brugge,Goalkeeper,2027-06-30 00:00:00,right,190.0,2000000.0,exact
@@ -3421,11 +3410,11 @@ Wesley|2005|Cruzeiro,Wesley,Cruzeiro,1007378,Wesley,Al-Nassr Football Club,Left 
 Wéverton|1987|Grêmio,Wéverton,Grêmio,69400,Weverton,Grêmio Foot-Ball Porto Alegrense,Goalkeeper,2028-12-31 00:00:00,right,189.0,700000.0,exact
 William|1995|Cruzeiro,William,Cruzeiro,341710,William,Cruzeiro Esporte Clube,Right-Back,2026-12-31 00:00:00,right,171.0,3000000.0,exact
 Willian|1988|Grêmio,Willian,Grêmio,52769,Willian,Grêmio Foot-Ball Porto Alegrense,Left Winger,2026-12-31 00:00:00,right,175.0,400000.0,exact
-Willian|1993|Coritiba,Willian,Coritiba,252900,Willian Oliveira,Coritiba Foot Ball Club,Defensive Midfield,2026-12-31 00:00:00,right,179.0,300000.0,tokens
+Willian|1993|Coritiba,Willian,Coritiba,252900,Willian Oliveira,Coritiba Foot Ball Club,Defensive Midfield,2026-12-31 00:00:00,right,179.0,300000.0,tokens_first
 Mateus Xavier|2007|Santos,Mateus Xavier,Santos,1220141,Mateus Xavier,Santos Futebol Clube,Left Winger,2028-12-31 00:00:00,left,,400000.0,exact
 Samuel Xavier|1990|Fluminense,Samuel Xavier,Fluminense,198250,Samuel Xavier,Fluminense Football Club,Right-Back,2027-12-31 00:00:00,right,166.0,200000.0,exact
 Ythallo|2004|Botafogo–RJ,Ythallo,Botafogo–RJ,980854,Ythallo,S. A. F. Botafogo,Centre-Back,2027-12-31 00:00:00,right,193.0,300000.0,exact
-Yuri|1994|Mirassol,Yuri,Mirassol,373193,Yuri Lara,Mirasol Futebol Clube,Defensive Midfield,2026-12-31 00:00:00,right,173.0,500000.0,tokens
+Yuri|1994|Mirassol,Yuri,Mirassol,373193,Yuri Lara,Mirasol Futebol Clube,Defensive Midfield,2026-12-31 00:00:00,right,173.0,500000.0,tokens_first
 Bruno Zapelli|2002|Athletico–PR,Bruno Zapelli,Athletico–PR,711600,Bruno Zapelli,Clube Atlético Paranaense,Attacking Midfield,2028-07-01 00:00:00,right,183.0,4500000.0,exact
 Hakim Ziyech|1993|Botafogo–RJ,Hakim Ziyech,Botafogo–RJ,217111,Hakim Ziyech,Galatasaray,Right Winger,2027-06-30 00:00:00,left,180.0,3000000.0,exact
 Bernardo Zortea|2007|Grêmio,Bernardo Zortea,Grêmio,1253926,Bernardo Zortea,Grêmio Foot-Ball Porto Alegrense,Defensive Midfield,,right,184.0,,exact_position_only
@@ -3594,7 +3583,7 @@ Ben Gibson|1993|Stoke City,Ben Gibson,Stoke City,128904,Ben Gibson,Norwich City,
 Lewis Gibson|2000|Preston,Lewis Gibson,Preston,419325,Lewis Gibson,Everton FC,Centre-Back,,left,185.0,,exact_position_only
 Airidas Golambeckis|2007|West Ham,Airidas Golambeckis,West Ham,1108668,Airidas Golambeckis,West Ham United,Centre-Back,,,,,exact_position_only
 Rodrigo Gomes|2003|Wolves,Rodrigo Gomes,Wolves,667121,Rodrigo Gomes,Wolverhampton Wanderers,Left Midfield,2029-06-30 00:00:00,right,175.0,15000000.0,exact
-Toti Gomes|1999|Wolves,Toti Gomes,Wolves,606718,Toti,Wolverhampton Wanderers,Centre-Back,2029-06-30 00:00:00,left,187.0,18000000.0,tokens
+Toti Gomes|1999|Wolves,Toti Gomes,Wolves,606718,Toti,Wolverhampton Wanderers,Centre-Back,2029-06-30 00:00:00,left,187.0,18000000.0,tokens_first
 Luke Graham|2004|Stoke City,Luke Graham,Stoke City,1001839,Luke Graham,Dundee FC,Centre-Back,2030-06-30 00:00:00,left,192.0,2000000.0,exact
 Karlan Grant|1997|Charlton Athletic,Karlan Grant,Charlton Athletic,314183,Karlan Grant,West Bromwich Albion,Centre-Forward,,right,183.0,,exact_position_only
 Demarai Gray|1996|Birmingham City,Demarai Gray,Birmingham City,292417,Demarai Gray,,Left Winger,2028-06-30 00:00:00,right,183.0,3500000.0,exact
@@ -3615,7 +3604,7 @@ Tomi Horvat|1999|Bristol City,Tomi Horvat,Bristol City,340415,Tomi Horvat,Sportk
 Andreas Hountondji|2002|Burnley,Andreas Hountondji,Burnley,704155,Andréas Hountondji,FC St. Pauli,Centre-Forward,2028-06-30 00:00:00,right,190.0,3000000.0,exact
 Bashir Humphreys|2003|Burnley,Bashir Humphreys,Burnley,612517,Bashir Humphreys,Burnley FC,Centre-Back,2029-06-30 00:00:00,left,186.0,12000000.0,exact
 Adam Idah|2001|Swansea City,Adam Idah,Swansea City,434223,Adam Idah,Celtic FC,Centre-Forward,2030-06-30 00:00:00,right,190.0,4500000.0,exact
-Igor|1998|Burnley,Igor,Burnley,380350,Igor Julio,West Ham United,Centre-Back,2027-06-30 00:00:00,left,188.0,10000000.0,tokens
+Igor|1998|Burnley,Igor,Burnley,380350,Igor Julio,West Ham United,Centre-Back,2027-06-30 00:00:00,left,188.0,10000000.0,tokens_first
 Samuel Iling-Junior|2003|Bolton,Samuel Iling-Junior,Bolton,581672,Samuel Iling-Junior,Pisa Sporting Club,Left Midfield,2029-06-30 00:00:00,left,182.0,6500000.0,exact
 Danny Imray|2003|Wrexham,Danny Imray,Wrexham,862109,Danny Imray,Crystal Palace,Right-Back,,right,178.0,,exact_position_only
 Svante Ingelsson|1998|Stoke City,Svante Ingelsson,Stoke City,321079,Svante Ingelsson,Udinese Calcio,Attacking Midfield,,left,189.0,,exact_position_only
@@ -3634,7 +3623,6 @@ Ben Johnson|2000|Stoke City,Ben Johnson,Stoke City,468002,Ben Johnson,Ipswich To
 Max Johnston|2003|Derby County,Max Johnston,Derby County,652632,Max Johnston,Sportklub Puntigamer Sturm Graz,Right-Back,2029-06-30 00:00:00,right,185.0,3000000.0,exact
 Alfie Jones|1997|Middlesbrough,Alfie Jones,Middlesbrough,340990,Alfie Jones,Middlesbrough FC,Centre-Back,2029-06-30 00:00:00,right,191.0,6000000.0,exact
 Lloyd Jones|1995|Charlton Athletic,Lloyd Jones,Charlton Athletic,244040,Lloyd Jones,Liverpool FC,Centre-Back,,right,191.0,,exact_position_only
-Christian Joseph|2000|Bolton,Christian Joseph,Bolton,658678,Christian,Cruzeiro Esporte Clube,Central Midfield,2027-12-31 00:00:00,right,178.0,12000000.0,tokens
 Bae Jun-ho|2003|Stoke City,Bae Jun-ho,Stoke City,912081,Jun-ho Bae,Stoke City,Attacking Midfield,2027-06-30 00:00:00,right,180.0,4000000.0,tokens
 Elijah Just|2000|Swansea City,Elijah Just,Swansea City,485672,Elijah Just,Motherwell FC,Attacking Midfield,2027-05-31 00:00:00,left,176.0,2500000.0,exact
 Mathias Jørgensen|2000|Blackburn,Mathias Jørgensen,Blackburn,542796,Mathias Jørgensen,Aalborg BK,Right Winger,2029-06-30 00:00:00,right,185.0,2500000.0,exact
@@ -3682,7 +3670,7 @@ Filip Lissah|2004|Swansea City,Filip Lissah,Swansea City,863734,Filip Lissah,Fal
 Ryan Longman|2000|Wrexham,Ryan Longman,Wrexham,512175,Ryan Longman,Brighton & Hove Albion,Right Winger,,right,180.0,,exact_position_only
 Fer López|2004|Wolves,Fer López,Wolves,1064471,Fer López,Celta de Vigo,Attacking Midfield,2030-06-30 00:00:00,left,188.0,16000000.0,exact
 Zak Lovelace|2006|Millwall,Zak Lovelace,Millwall,913136,Zak Lovelace,Rangers FC,Left Winger,,right,182.0,500000.0,exact
-Lucas|2001|Burnley,Lucas,Burnley,927768,Lucas Pires,Burnley FC,Left-Back,2028-06-30 00:00:00,left,182.0,4000000.0,tokens
+Lucas|2001|Burnley,Lucas,Burnley,927768,Lucas Pires,Burnley FC,Left-Back,2028-06-30 00:00:00,left,182.0,4000000.0,tokens_first
 Kristoffer Lund|2002|Birmingham City,Kristoffer Lund,Birmingham City,623773,Kristoffer Lund,1.FC Köln,Left-Back,2028-06-30 00:00:00,left,184.0,4000000.0,exact
 Othmane Maamma|2005|Watford,Othmane Maamma,Watford,1081219,Othmane Maamma,Montpellier HSC,Right Winger,2029-06-30 00:00:00,both,182.0,300000.0,exact
 Nicolas Madsen|2000|QPR,Nicolas Madsen,QPR,464599,Nicolas Madsen,KVC Westerlo,Central Midfield,2029-06-30 00:00:00,right,192.0,3500000.0,exact
@@ -3710,7 +3698,7 @@ Sean McLoughlin|1996|Blackburn,Sean McLoughlin,Blackburn,524210,Sean McLoughlin,
 Luke McNally|1999|Bristol City,Luke McNally,Bristol City,535927,Luke McNally,Burnley FC,Centre-Back,2026-06-30 00:00:00,right,193.0,3800000.0,exact
 Jayden Meghoma|2006|Portsmouth,Jayden Meghoma,Portsmouth,954104,Jayden Meghoma,Brentford FC,Left-Back,2028-06-30 00:00:00,left,176.0,2000000.0,exact
 Henrik Meister|2003|Derby County,Henrik Meister,Derby County,914934,Henrik Meister,Pisa Sporting Club,Centre-Forward,2028-06-30 00:00:00,right,192.0,3800000.0,exact
-Hannibal Mejbri|2003|Burnley,Hannibal Mejbri,Burnley,607224,Hannibal,Burnley FC,Attacking Midfield,2028-06-30 00:00:00,right,177.0,15000000.0,tokens
+Hannibal Mejbri|2003|Burnley,Hannibal Mejbri,Burnley,607224,Hannibal,Burnley FC,Attacking Midfield,2028-06-30 00:00:00,right,177.0,15000000.0,tokens_first
 Chris Mepham|1997|West Brom,Chris Mepham,West Brom,480987,Chris Mepham,West Bromwich Albion,Centre-Back,2028-06-30 00:00:00,right,190.0,3000000.0,exact
 Ivan Mesík|2001|Charlton Athletic,Ivan Mesík,Charlton Athletic,482838,Ivan Mesik,Heracles Almelo,Centre-Back,2030-06-30 00:00:00,left,187.0,600000.0,exact
 Jenson Metcalfe|2004|Millwall,Jenson Metcalfe,Millwall,855890,Jenson Metcalfe,Everton FC,Central Midfield,2028-06-30 00:00:00,right,183.0,200000.0,exact
@@ -4576,7 +4564,7 @@ Thomas Delaney|1991|FC Copenhagen,Thomas Delaney,FC Copenhagen,91849,Thomas Dela
 Emmanuel Dennis|1997|Brøndby,Emmanuel Dennis,Brøndby,448854,Emmanuel Dennis,Bröndby IF,Centre-Forward,2028-06-30 00:00:00,right,175.0,1200000.0,exact
 Ousmane Diao|2004|Midtjylland,Ousmane Diao,Midtjylland,1099668,Ousmane Diao,FC Midtjylland,Centre-Back,2029-06-30 00:00:00,right,187.0,8000000.0,exact
 Marko Divkovic|1999|Brøndby,Marko Divkovic,Brøndby,515613,Marko Divković,Bröndby IF,Left-Back,2028-06-30 00:00:00,left,181.0,2700000.0,exact
-Franculino Djú|2004|Midtjylland,Franculino Djú,Midtjylland,929090,Franculino,FC Midtjylland,Centre-Forward,2029-12-31 00:00:00,left,186.0,22000000.0,tokens
+Franculino Djú|2004|Midtjylland,Franculino Djú,Midtjylland,929090,Franculino,FC Midtjylland,Centre-Forward,2029-12-31 00:00:00,left,186.0,22000000.0,tokens_first
 Ebube Duru|1999|SønderjyskE,Ebube Duru,SønderjyskE,638971,Ebube Duru,Sönderjyske Fodbold,Left-Back,2027-06-30 00:00:00,left,182.0,350000.0,exact
 Nikolas Dyhr|2001|Randers,Nikolas Dyhr,Randers,462837,Nikolas Dyhr,Randers FC,Left-Back,2028-06-30 00:00:00,left,179.0,2500000.0,exact
 Cyril Edudzi|2006|Randers,Cyril Edudzi,Randers,1380482,Cyril Edudzi,Randers FC,Left Winger,2029-12-31 00:00:00,right,182.0,400000.0,exact
@@ -4782,7 +4770,6 @@ Mikkel Øxenberg|2007|Silkeborg,Mikkel Øxenberg,Silkeborg,1086462,Mikkel Øxenb
 Sławomir Abramowicz|2004|Jagiellonia,Sławomir Abramowicz,Jagiellonia,805834,Sławomir Abramowicz,Jagiellonia Bialystok,Goalkeeper,2028-06-30 00:00:00,left,189.0,5000000.0,exact
 Kellyn Acosta|1995|Pogoń Szczecin,Kellyn Acosta,Pogoń Szczecin,189895,Kellyn Acosta,Pogon Szczecin,Defensive Midfield,2027-06-30 00:00:00,right,177.0,1000000.0,exact
 Rafał Adamski|2001|Legia Warsaw,Rafał Adamski,Legia Warsaw,549982,Rafał Adamski,Legia Warszawa,Centre-Forward,2029-06-30 00:00:00,right,196.0,650000.0,exact
-Ronaldo Afonso|2000|Radomiak,Ronaldo Afonso,Radomiak,866670,Ronaldo,FK Rostov,Right Winger,2028-06-30 00:00:00,right,177.0,3500000.0,tokens
 Jeremy Agbonifo|2005|Jagiellonia,Jeremy Agbonifo,Jagiellonia,1057820,Jeremy Agbonifo,FC Basel 1893,Right Winger,2028-06-30 00:00:00,left,178.0,4500000.0,exact
 Mads Agger|1999|Pogoń Szczecin,Mads Agger,Pogoń Szczecin,793873,Mads Agger,Sönderjyske Fodbold,Right Winger,2029-06-30 00:00:00,left,181.0,1200000.0,exact
 Yannick Agnero|2003|Lech Poznań,Yannick Agnero,Lech Poznań,926954,Yannick Agnero,Lech Poznan,Centre-Forward,2030-06-30 00:00:00,left,185.0,1500000.0,exact
@@ -4856,7 +4843,6 @@ Jakub Czerwiński|1991|Piast Gliwice,Jakub Czerwiński,Piast Gliwice,143282,Jaku
 Karol Czubak|2000|Motor Lublin,Karol Czubak,Motor Lublin,622871,Karol Czubak,Motor Lublin Spółka Akcyjna,Centre-Forward,2027-06-30 00:00:00,right,193.0,2500000.0,exact
 Damian Dąbrowski|1992|Zagłębie Lubin,Damian Dąbrowski,Zagłębie Lubin,143118,Damian Dąbrowski,Zaglebie Lubin,Defensive Midfield,2027-06-30 00:00:00,right,182.0,250000.0,exact
 Stjepan Davidović|2005|Korona Kielce,Stjepan Davidović,Korona Kielce,1157482,Stjepan Davidovic,Korona Kielce,Attacking Midfield,2029-06-30 00:00:00,left,186.0,650000.0,exact
-Robert Deziel|2005|Legia Warsaw,Robert Deziel,Legia Warsaw,1084714,Robert,FC Copenhagen,Left Winger,2029-12-31 00:00:00,right,171.0,2500000.0,tokens
 Adrián Diéguez|1996|Radomiak,Adrián Diéguez,Radomiak,355335,Adrián Diéguez,Radomiak Radom,Centre-Back,2027-06-30 00:00:00,left,188.0,600000.0,exact
 Bastien Donio|2005|Górnik Zabrze,Bastien Donio,Górnik Zabrze,1168260,Bastien Donio,Górnik Zabrze,Defensive Midfield,2028-06-30 00:00:00,right,178.0,300000.0,exact
 Anastasios Donis|1996|Radomiak,Anastasios Donis,Radomiak,243606,Anastasios Donis,Aris Thessalonikis,Left Winger,2027-06-30 00:00:00,right,178.0,500000.0,exact
@@ -4918,7 +4904,7 @@ Artur Jędrzejczyk|1987|Legia Warsaw,Artur Jędrzejczyk,Legia Warsaw,42401,Artur
 Erik Jirka|1997|Katowice,Erik Jirka,Katowice,339693,Erik Jirka,Piast Gliwice,Right Midfield,2028-06-30 00:00:00,right,182.0,700000.0,exact
 Josema|1996|Górnik Zabrze,Josema,Górnik Zabrze,255892,Josema,Górnik Zabrze,Centre-Back,2028-06-30 00:00:00,left,182.0,800000.0,exact
 Kamil Jóźwiak|1998|Jagiellonia,Kamil Jóźwiak,Jagiellonia,289167,Kamil Jóźwiak,Jagiellonia Bialystok,Left Winger,2027-06-30 00:00:00,right,176.0,400000.0,exact
-Juande|1999|Piast Gliwice,Juande,Piast Gliwice,465317,Juande Rivas,Piast Gliwice,Centre-Back,2027-06-30 00:00:00,right,187.0,850000.0,tokens
+Juande|1999|Piast Gliwice,Juande,Piast Gliwice,465317,Juande Rivas,Piast Gliwice,Centre-Back,2027-06-30 00:00:00,right,187.0,850000.0,tokens_first
 Jan Jurčec|2000|Śląsk Wrocław,Jan Jurčec,Śląsk Wrocław,672616,Jan Jurcec,Kryvbas Kryvyi Rig,Right-Back,2027-06-30 00:00:00,right,177.0,1500000.0,exact
 Deni Jurić|1997|Wisła Płock,Deni Jurić,Wisła Płock,407697,Deni Jurić,Wisla Plock,Centre-Forward,2028-06-30 00:00:00,right,188.0,500000.0,exact
 Musa Juwara|2001|Pogoń Szczecin,Musa Juwara,Pogoń Szczecin,562030,Musa Juwara,Pogon Szczecin,Right Winger,2028-06-30 00:00:00,left,170.0,500000.0,exact
@@ -6173,7 +6159,6 @@ Walter Núñez|2003|Newell's,Walter Núñez,Newell's,1020838,Walter Núñez,Club
 Tomás O'Connor|2004|Gimnasia–M,Tomás O'Connor,Gimnasia–M,1027880,Tomás O'Connor,Club Atlético Gimnasia y Esgrima de Mendoza,Central Midfield,2026-12-31 00:00:00,right,175.0,700000.0,exact
 Gabriel Obredor|1997|Dep. Riestra,Gabriel Obredor,Dep. Riestra,1118715,Gabriel Obredor,Asociación de Fomento Deportivo Riestra Barrio Colón,Right Winger,2026-12-31 00:00:00,right,193.0,175000.0,exact
 Álvaro Ocampo|2004|Belgrano,Álvaro Ocampo,Belgrano,1322673,Álvaro Ocampo,Club Atlético Belgrano,Centre-Back,2026-12-31 00:00:00,left,184.0,75000.0,exact
-Pedro Ojeda|1997|Huracán,Pedro Ojeda,Huracán,432895,Pedro,Clube de Regatas do Flamengo,Centre-Forward,2027-12-31 00:00:00,right,185.0,20000000.0,tokens
 Sergio Ojeda|1992|Estudiantes–RC,Sergio Ojeda,Estudiantes–RC,261240,Sergio Ojeda,Asociación Atlética Estudiantes,Centre-Back,2026-12-31 00:00:00,right,183.0,50000.0,exact
 Tomás Olmos|2005|Estudiantes–RC,Tomás Olmos,Estudiantes–RC,1126741,Tomás Olmos,Club Atlético Talleres,Right-Back,2027-12-31 00:00:00,right,170.0,150000.0,exact
 Nicolás Omar Goitea|1997|Newell's,Nicolás Omar Goitea,Newell's,840768,Nicolás Goitea,Club Atlético Newell’s Old Boys,Centre-Back,2026-12-31 00:00:00,right,185.0,300000.0,tokens
@@ -6248,7 +6233,6 @@ Juan Pignani|2001|C. Córdoba–SdE,Juan Pignani,C. Córdoba–SdE,984882,Juan P
 Facundo Pimienta|2003|Atlé Tucumán,Facundo Pimienta,Atlé Tucumán,1162321,Facundo Pimienta,Club Atlético Tucumán,Right Winger,,right,163.0,,exact_position_only
 Gonzalo Piñeiro|2000|Tigre,Gonzalo Piñeiro,Tigre,1011262,Gonzalo Piñeiro,Club Atlético Tigre,Defensive Midfield,2026-12-31 00:00:00,right,176.0,225000.0,exact
 Lisandro Piñero|2007|Banfield,Lisandro Piñero,Banfield,1301427,Lisandro Piñero,Club Atlético Banfield,Left Winger,2027-12-31 00:00:00,right,169.0,400000.0,exact
-Lucas Piovi|1992|Estudiantes–LP,Lucas Piovi,Estudiantes–LP,190314,Lucas,Portimonense SC,Centre-Back,2023-06-30 00:00:00,right,193.0,400000.0,tokens
 Bruno Pittón|1993|Unión,Bruno Pittón,Unión,395216,Bruno Pittón,Club Atlético Unión,Left-Back,2026-12-31 00:00:00,left,179.0,250000.0,exact
 Mauro Pittón|1994|Unión,Mauro Pittón,Unión,376710,Mauro Pittón,Club Atlético Unión,Defensive Midfield,2026-12-31 00:00:00,right,181.0,2300000.0,exact
 Damián Pizarro|2005|Racing Club,Damián Pizarro,Racing Club,950593,Damián Pizarro,Le Havre AC,Centre-Forward,2026-12-31 00:00:00,right,187.0,2000000.0,exact
@@ -6569,7 +6553,7 @@ Alejandro Bedoya|1987|Philadelphia,Alejandro Bedoya,Philadelphia,111783,Alejandr
 Jon Bell|1997|Austin FC,Jon Bell,Austin FC,735811,Jon Bell,Austin FC,Centre-Back,2028-06-30 00:00:00,left,185.0,300000.0,exact
 Ben Bender|2001|Philadelphia,Ben Bender,Philadelphia,972143,Ben Bender,Philadelphia Union,Central Midfield,2027-06-30 00:00:00,right,183.0,300000.0,exact
 Nehuén Benedetti|2005|RB New York,Nehuén Benedetti,RB New York,1202094,Nehuén Benedetti,Red Bull New York,Central Midfield,2029-12-31 00:00:00,right,175.0,100000.0,exact
-Ramiro Benetti|1993|FC Dallas,Ramiro Benetti,FC Dallas,258070,Ramiro,FC Dallas,Central Midfield,2026-12-31 00:00:00,right,169.0,500000.0,tokens
+Ramiro Benetti|1993|FC Dallas,Ramiro Benetti,FC Dallas,258070,Ramiro,FC Dallas,Central Midfield,2026-12-31 00:00:00,right,169.0,500000.0,tokens_first
 Lasse Berg Johnsen|1999|Sporting KC,Lasse Berg Johnsen,Sporting KC,663424,Lasse Berg Johnsen,Sporting Kansas City,Central Midfield,2028-06-30 00:00:00,right,179.0,3000000.0,exact
 Gustav Berggren|1997|RB New York,Gustav Berggren,RB New York,258007,Gustav Berggren,Red Bull New York,Defensive Midfield,2028-12-31 00:00:00,right,187.0,2500000.0,exact
 Sebastian Berhalter|2001|Vancouver,Sebastian Berhalter,Vancouver,734761,Sebastian Berhalter,Vancouver Whitecaps FC,Central Midfield,2026-12-31 00:00:00,right,175.0,8000000.0,exact
@@ -6633,7 +6617,6 @@ Wikelman Carmona|2003|CF Montréal,Wikelman Carmona,CF Montréal,661147,Wikelman
 Wilder Cartagena|1994|Orlando City,Wilder Cartagena,Orlando City,224669,Wilder Cartagena,Orlando City Soccer Club,Defensive Midfield,2026-12-31 00:00:00,right,180.0,1200000.0,exact
 Cabral Carter|2004|LAFC,Cabral Carter,LAFC,999364,Cabral Carter,Los Angeles Football Club,Goalkeeper,2027-12-31 00:00:00,,188.0,75000.0,exact
 Casemiro|1992|Inter Miami,Casemiro,Inter Miami,16306,Casemiro,Manchester United,Defensive Midfield,,right,185.0,6000000.0,exact
-Pedro Castro|2006|RB New York,Pedro Castro,RB New York,1004741,Pedro,AO FK Zenit Sankt-Peterburg,Left Winger,2030-06-30 00:00:00,right,170.0,20000000.0,tokens
 Nico Cavallo|2001|NYCFC,Nico Cavallo,NYCFC,1377781,Nico Cavallo,New York City Football Club,Left-Back,2026-12-31 00:00:00,,185.0,600000.0,exact
 Brayan Ceballos|2001|NE Revolution,Brayan Ceballos,NE Revolution,650863,Brayan Ceballos,New England Revolution,Centre-Back,2027-12-31 00:00:00,right,185.0,1800000.0,exact
 Brayan Ceballos|2001|CF Montréal,Brayan Ceballos,CF Montréal,650863,Brayan Ceballos,New England Revolution,Centre-Back,2027-12-31 00:00:00,right,185.0,1800000.0,exact
@@ -6693,7 +6676,6 @@ Paulo Díaz|1994|Atlanta Utd,Paulo Díaz,Atlanta Utd,271478,Paulo Díaz,Club Atl
 Mamadou Dieng|2004|Minnesota Utd,Mamadou Dieng,Minnesota Utd,1234055,Mamadou Dieng,Minnesota United FC,Centre-Forward,2026-12-31 00:00:00,both,188.0,250000.0,exact
 Griffin Dillon|2003|Real Salt Lake,Griffin Dillon,Real Salt Lake,892004,Griffin Dillon,Real Salt Lake,Central Midfield,,,180.0,600000.0,exact
 Puso Dithejane|2004|Chicago Fire,Puso Dithejane,Chicago Fire,1151605,Puso Dithejane,Chicago Fire Soccer Club,Right Winger,2030-06-30 00:00:00,,183.0,1000000.0,exact
-Innocent Dje|2003|Chicago Fire,Innocent Dje,Chicago Fire,1292917,Djé,CD Santa Clara,Central Midfield,2030-06-30 00:00:00,right,178.0,800000.0,tokens
 Nikola Djordjevic|2002|Vancouver,Nikola Djordjevic,Vancouver,1379963,Nikola Djordjevic,Vancouver Whitecaps FC,Right-Back,2026-12-31 00:00:00,,175.0,150000.0,exact
 Ronald Donkor|2004|RB New York,Ronald Donkor,RB New York,1135739,Ronald Donkor,Red Bull New York,Central Midfield,2030-06-30 00:00:00,,173.0,2000000.0,exact
 Niklas Dorsch|1998|Toronto FC,Niklas Dorsch,Toronto FC,251302,Niklas Dorsch,1. Fußballclub Heidenheim 1846,Defensive Midfield,2028-06-30 00:00:00,right,178.0,2500000.0,exact
@@ -6846,7 +6828,7 @@ Jackson Hopkins|2004|D.C. United,Jackson Hopkins,D.C. United,912098,Jackson Hopk
 Ethan Horvath|1995|RB New York,Ethan Horvath,RB New York,242284,Ethan Horvath,Red Bull New York,Goalkeeper,2027-06-30 00:00:00,right,195.0,1000000.0,exact
 Lucas Hoyos|1989|Atlanta Utd,Lucas Hoyos,Atlanta Utd,75462,Lucas Hoyos,Atlanta United Football Club,Goalkeeper,2026-12-31 00:00:00,right,183.0,150000.0,exact
 Keegan Hughes|2000|NE Revolution,Keegan Hughes,NE Revolution,1101364,Keegan Hughes,New England Revolution,Centre-Back,,,191.0,,exact_position_only
-Iago|2005|Orlando City,Iago,Orlando City,1012174,Iago Teodoro,Orlando City Soccer Club,Centre-Back,2029-06-30 00:00:00,right,188.0,1500000.0,tokens
+Iago|2005|Orlando City,Iago,Orlando City,1012174,Iago Teodoro,Orlando City Soccer Club,Centre-Back,2029-06-30 00:00:00,right,188.0,1500000.0,tokens_first
 Sebastien Ibeagha|1992|FC Dallas,Sebastien Ibeagha,FC Dallas,170854,Sebastien Ibeagha,FC Dallas,Centre-Back,2026-12-31 00:00:00,right,189.0,200000.0,exact
 Aliyu Ibrahim|2002|Houston,Aliyu Ibrahim,Houston,647958,Ibrahim Aliyu,Houston Dynamo,Centre-Forward,2026-12-31 00:00:00,,184.0,1000000.0,tokens
 Mitja Ilenič|2004|NYCFC,Mitja Ilenič,NYCFC,822074,Mitja Ilenic,Raków Częstochowa,Right Midfield,2026-12-31 00:00:00,right,180.0,1200000.0,exact
@@ -7082,6 +7064,7 @@ Donavan Phillip|2005|Colorado Rapids,Donavan Phillip,Colorado Rapids,1495908,Don
 Hugo Picard|2003|Columbus Crew,Hugo Picard,Columbus Crew,944181,Hugo Picard,Columbus Crew,Left Midfield,2028-12-31 00:00:00,right,168.0,3000000.0,exact
 Fafà Picault|1991|Atlanta Utd,Fafà Picault,Atlanta Utd,216683,Fafà Picault,Atlanta United Football Club,Left Winger,2026-12-31 00:00:00,right,173.0,200000.0,exact
 Alejandro Piedrahita|2002|Toronto FC,Alejandro Piedrahita,Toronto FC,853948,Alejandro Piedrahita,Club de Gimnasia y Esgrima La Plata,Left Winger,,right,182.0,,exact_position_only
+Kevin Pierre|2003|NYCFC,Kevin Pierre,NYCFC,1498219,Kevin Pierre Jr.,New York City Football Club,Central Midfield,2026-12-31 00:00:00,,,75000.0,tokens
 Neil Pierre|2007|Philadelphia,Neil Pierre,Philadelphia,1007391,Neil Pierre,Philadelphia Union,Centre-Back,,right,201.0,,exact_position_only
 Samuel Piette|1994|CF Montréal,Samuel Piette,CF Montréal,189019,Samuel Piette,Club de Foot Montréal,Defensive Midfield,2027-12-31 00:00:00,right,171.0,600000.0,exact
 Ian Pilcher|2003|San Diego FC,Ian Pilcher,San Diego FC,1371974,Ian Pilcher,San Diego Football Club,Centre-Back,2026-12-31 00:00:00,left,185.0,500000.0,exact
@@ -7257,7 +7240,7 @@ Sékou Tidiany Bangoura|2002|Columbus Crew,Sékou Tidiany Bangoura,Columbus Crew
 Timothy Tillman|1999|LAFC,Timothy Tillman,LAFC,310662,Timothy Tillman,Los Angeles Football Club,Central Midfield,2028-12-31 00:00:00,right,183.0,3000000.0,exact
 Harry Toffolo|1995|Charlotte,Harry Toffolo,Charlotte,198516,Harry Toffolo,Charlotte Football Club,Left-Back,2028-12-31 00:00:00,left,183.0,2000000.0,exact
 Cayman Togashi|1993|Atlanta Utd,Cayman Togashi,Atlanta Utd,386091,Cayman Togashi,Atlanta United Football Club,Centre-Forward,2026-12-31 00:00:00,right,178.0,150000.0,exact
-Nouhou Tolo|1997|Seattle Sounders,Nouhou Tolo,Seattle Sounders,436332,Nouhou,Seattle Sounders FC,Left-Back,2029-06-30 00:00:00,left,178.0,3500000.0,tokens
+Nouhou Tolo|1997|Seattle Sounders,Nouhou Tolo,Seattle Sounders,436332,Nouhou,Seattle Sounders FC,Left-Back,2029-06-30 00:00:00,left,178.0,3500000.0,tokens_first
 Joshua Torquato|2007|FC Dallas,Joshua Torquato,FC Dallas,1384705,Joshua Torquato,FC Dallas,Left-Back,2027-12-31 00:00:00,,172.0,200000.0,exact
 Ervin Torres|2007|Austin FC,Ervin Torres,Austin FC,1010296,Ervin Torres,Austin FC,Central Midfield,2028-12-31 00:00:00,,178.0,100000.0,exact
 Facundo Torres|2000|Austin FC,Facundo Torres,Austin FC,465822,Facundo Torres,Austin FC,Right Winger,2030-06-30 00:00:00,left,177.0,10000000.0,exact
@@ -7405,7 +7388,7 @@ Romain Correia|1999|Marítimo,Romain Correia,Marítimo,416088,Romain Correia,FC 
 Alberto costa|2003|Porto,Alberto costa,Porto,877139,Alberto Costa,FC Porto,Right-Back,2030-06-30 00:00:00,right,186.0,18000000.0,exact
 Diogo Costa|1999|Porto,Diogo Costa,Porto,357153,Diogo Costa,FC Porto,Goalkeeper,2030-06-30 00:00:00,right,188.0,40000000.0,exact
 Gonçalo Costa|2000|Estoril,Gonçalo Costa,Estoril,383014,Gonçalo Costa,GD Estoril Praia,Left-Back,2028-06-30 00:00:00,left,179.0,600000.0,exact
-Murilo Costa|1994|Gil Vicente FC,Murilo Costa,Gil Vicente FC,345061,Murilo,Gil Vicente FC,Right Winger,2028-06-30 00:00:00,left,177.0,800000.0,tokens
+Murilo Costa|1994|Gil Vicente FC,Murilo Costa,Gil Vicente FC,345061,Murilo,Gil Vicente FC,Right Winger,2028-06-30 00:00:00,left,177.0,800000.0,tokens_first
 Samuel Dahl|2003|Benfica,Samuel Dahl,Benfica,605396,Samuel Dahl,SL Benfica,Left-Back,2029-06-30 00:00:00,left,174.0,13000000.0,exact
 Vladan Danilović|1999|Marítimo,Vladan Danilović,Marítimo,456898,Vladan Danilovic,CD Nacional,Defensive Midfield,,right,183.0,,exact_position_only
 Mathias De Amorim|2004|Famalicão,Mathias De Amorim,Famalicão,1061975,Mathias de Amorim,FC Famalicão,Central Midfield,2028-06-30 00:00:00,right,174.0,10000000.0,exact
@@ -7450,7 +7433,7 @@ Figueiredo|2001|Alverca,Figueiredo,Alverca,703324,Figueiredo,FC Alverca,Left Win
 Mateo Flores|2004|Arouca,Mateo Flores,Arouca,1061283,Mateo Flores,FC Arouca,Central Midfield,2029-06-30 00:00:00,left,178.0,1000000.0,exact
 Seko Fofana|1995|Porto,Seko Fofana,Porto,182893,Seko Fofana,Stade Rennais FC,Central Midfield,2029-06-30 00:00:00,right,185.0,8000000.0,exact
 José Fontán|2000|Arouca,José Fontán,Arouca,609361,José Fontán,FC Arouca,Centre-Back,2027-06-30 00:00:00,left,182.0,1800000.0,exact
-Bernardo Fontes|2002|Braga,Bernardo Fontes,Braga,719646,Bernardo,CD Tondela,Goalkeeper,2030-06-30 00:00:00,left,196.0,5000000.0,tokens
+Bernardo Fontes|2002|Braga,Bernardo Fontes,Braga,719646,Bernardo,CD Tondela,Goalkeeper,2030-06-30 00:00:00,left,196.0,5000000.0,tokens_first
 Lucas França|1996|Santa Clara,Lucas França,Santa Clara,418615,Lucas França,CD Nacional,Goalkeeper,,right,194.0,600000.0,exact
 Matheus França|2004|Alverca,Matheus França,Alverca,743597,Matheus França,Club de Regatas Vasco da Gama,Attacking Midfield,2026-06-30 00:00:00,right,184.0,6000000.0,exact
 Iván Fresneda|2004|Sporting CP,Iván Fresneda,Sporting CP,946883,Iván Fresneda,Sporting CP,Right-Back,2028-06-30 00:00:00,right,183.0,15000000.0,exact
@@ -7482,7 +7465,7 @@ Ryan Guilherme|2002|Rio Ave,Ryan Guilherme,Rio Ave,877787,Ryan Guilherme,Rio Ave
 Rafik Guitane|1999|Estoril,Rafik Guitane,Estoril,394328,Rafik Guitane,GD Estoril Praia,Right Winger,2027-06-30 00:00:00,left,170.0,5000000.0,exact
 Deniz Gül|2004|Porto,Deniz Gül,Porto,1063292,Deniz Gül,FC Porto,Centre-Forward,2029-06-30 00:00:00,right,192.0,5000000.0,exact
 Raphael Guzzo|1995|Marítimo,Raphael Guzzo,Marítimo,197880,Raphael Guzzo,GD Chaves,Central Midfield,2026-06-30 00:00:00,right,178.0,600000.0,exact
-Héctor|1995|Gil Vicente FC,Héctor,Gil Vicente FC,273738,Héctor Hernández,Gil Vicente FC,Centre-Forward,2027-06-30 00:00:00,right,180.0,800000.0,tokens
+Héctor|1995|Gil Vicente FC,Héctor,Gil Vicente FC,273738,Héctor Hernández,Gil Vicente FC,Centre-Forward,2027-06-30 00:00:00,right,180.0,800000.0,tokens_first
 Paulo Henrique|1996|Marítimo,Paulo Henrique,Marítimo,292365,Paulo Henrique,Radomiak Radom,Left-Back,2027-06-30 00:00:00,right,182.0,600000.0,exact
 Jordan Holsgrove|1999|Estoril,Jordan Holsgrove,Estoril,429309,Jordan Holsgrove,GD Estoril Praia,Defensive Midfield,2028-06-30 00:00:00,left,180.0,5000000.0,exact
 Kevin Höög-Jansson|2000|Estrela,Kevin Höög-Jansson,Estrela,626854,Kevin Höög Jansson,CF Estrela Amadora,Defensive Midfield,2028-06-30 00:00:00,left,190.0,400000.0,exact
@@ -7500,12 +7483,12 @@ Isaac James|2004|Alverca,Isaac James,Alverca,746642,Isaac James,FC Alverca,Left-
 Mathis Jangeal|2008|Famalicão,Mathis Jangeal,Famalicão,1185887,Mathis Jangéal,Paris Saint-Germain,Attacking Midfield,,right,180.0,,exact_position_only
 Alassana Jatta|1999|Casa Pia,Alassana Jatta,Casa Pia,631704,Alassana Jatta,Viborg FF,Centre-Forward,2026-06-30 00:00:00,right,192.0,325000.0,exact
 Markus Jensen|2005|Nacional,Markus Jensen,Nacional,794592,Markus Jensen,Odense Boldklub,Left Winger,2027-06-30 00:00:00,both,184.0,350000.0,exact
-Alisson Jesus|2005|Estrela,Alisson Jesus,Estrela,1083070,Alisson,FC Shakhtar Donetsk,Right Winger,2029-12-31 00:00:00,left,183.0,9000000.0,tokens
+Alisson Jesus|2005|Estrela,Alisson Jesus,Estrela,1083070,Alisson,FC Shakhtar Donetsk,Right Winger,2029-12-31 00:00:00,left,183.0,9000000.0,tokens_first
 Nile John|2003|Moreirense,Nile John,Moreirense,581683,Nile John,Moreirense FC,Central Midfield,2029-06-30 00:00:00,right,176.0,500000.0,exact
 Joan Jordán|1994|Estrela,Joan Jordán,Estrela,263727,Joan Jordán,Sevilla FC,Central Midfield,2027-06-30 00:00:00,right,185.0,1000000.0,exact
 Igor Julião|1994|Marítimo,Igor Julião,Marítimo,223977,Igor Julião,FC Vizela,Right-Back,2026-06-30 00:00:00,right,175.0,500000.0,exact
 Roko Jurišić|2001|Estoril,Roko Jurišić,Estoril,570721,Roko Jurisic,NK Osijek,Left-Back,2027-06-30 00:00:00,left,173.0,650000.0,exact
-Kaique|2003|Sporting CP,Kaique,Sporting CP,964590,Kaique Pereira,Sociedade Esportiva Palmeiras,Goalkeeper,2026-12-31 00:00:00,right,193.0,2000000.0,tokens
+Kaique|2003|Sporting CP,Kaique,Sporting CP,964590,Kaique Pereira,Sociedade Esportiva Palmeiras,Goalkeeper,2026-12-31 00:00:00,right,193.0,2000000.0,tokens_first
 Jakub Kamiński|2002|Benfica,Jakub Kamiński,Benfica,407098,Jakub Kamiński,1.FC Köln,Left Winger,2031-06-30 00:00:00,right,179.0,17000000.0,exact
 Souffian El Karouani|2000|Benfica,Souffian El Karouani,Benfica,541134,Souffian El Karouani,FC Utrecht,Left-Back,2029-06-30 00:00:00,left,178.0,15000000.0,exact
 Zakaria Kessary|2006|Alverca,Zakaria Kessary,Alverca,1245251,Zakaria Kassary,FC Alverca,Central Midfield,2029-06-30 00:00:00,right,178.0,150000.0,fuzzy
@@ -7628,7 +7611,7 @@ Richard Ríos|2000|Benfica,Richard Ríos,Benfica,735573,Richard Ríos,SL Benfica
 Robinho|2002|Estrela,Robinho,Estrela,1093626,Robinho,CF Estrela Amadora,Central Midfield,2028-06-30 00:00:00,right,180.0,600000.0,exact
 Joel Robles|1990|Estoril,Joel Robles,Estoril,101118,Joel Robles,GD Estoril Praia,Goalkeeper,2028-06-30 00:00:00,right,194.0,350000.0,exact
 Rochinha|1995|Casa Pia,Rochinha,Casa Pia,290336,Rochinha,FC Famalicão,Left Winger,2027-06-30 00:00:00,right,169.0,500000.0,exact
-Rodri|2003|Moreirense,Rodri,Moreirense,668178,Rodri Alonso,Moreirense FC,Central Midfield,2028-06-30 00:00:00,right,172.0,2000000.0,tokens
+Rodri|2003|Moreirense,Rodri,Moreirense,668178,Rodri Alonso,Moreirense FC,Central Midfield,2028-06-30 00:00:00,right,172.0,2000000.0,tokens_first
 Diego Rodrigues|2005|Braga,Diego Rodrigues,Braga,984540,Diego Rodrigues,SC Braga,Central Midfield,2030-06-30 00:00:00,right,185.0,5000000.0,exact
 Víctor Rofino|2002|Famalicão,Víctor Rofino,Famalicão,709999,Víctor Rofino,Real Valladolid CF,Centre-Back,2025-06-30 00:00:00,,185.0,150000.0,exact
 Guilherme Romão|1997|Santa Clara,Guilherme Romão,Santa Clara,519879,Guilherme Romão,CD Santa Clara,Left-Back,2026-06-30 00:00:00,left,176.0,400000.0,exact
@@ -7652,7 +7635,7 @@ Malik Sellouki|2000|Rio Ave,Malik Sellouki,Rio Ave,811430,Malik Sellouki,OGC Nic
 Vivaldo Semedo|2005|Alverca,Vivaldo Semedo,Alverca,1014243,Vivaldo Semedo,FC Volendam,Centre-Forward,2025-06-30 00:00:00,left,192.0,500000.0,exact
 Patrick Sequeira|1999|Casa Pia,Patrick Sequeira,Casa Pia,378482,Patrick Sequeira,Casa Pia AC,Goalkeeper,2027-06-30 00:00:00,right,190.0,3500000.0,exact
 Ahmed Sidibé|2002|Vit. Guimarães,Ahmed Sidibé,Vit. Guimarães,808477,Ahmed Sidibé,AS Saint-Étienne,Central Midfield,,left,189.0,,exact_position_only
-Sidney|1997|Santa Clara,Sidney,Santa Clara,657155,Sidney Lima,CD Santa Clara,Centre-Back,2027-06-30 00:00:00,right,182.0,3500000.0,tokens
+Sidney|1997|Santa Clara,Sidney,Santa Clara,657155,Sidney Lima,CD Santa Clara,Centre-Back,2027-06-30 00:00:00,right,182.0,3500000.0,tokens_first
 Ismael Sierra|2003|Estoril,Ismael Sierra,Estoril,718195,Ismael Sierra,Villarreal CF,Centre-Back,2027-06-30 00:00:00,right,192.0,200000.0,exact
 André Silva|1995|Porto,André Silva,Porto,198008,André Silva,Elche CF,Centre-Forward,2027-06-30 00:00:00,right,186.0,3000000.0,exact
 Gustavo da Silva|1999|Vit. Guimarães,Gustavo da Silva,Vit. Guimarães,1047860,Gustavo Silva,Vitória Guimarães SC,Right Winger,2028-06-30 00:00:00,right,180.0,4000000.0,tokens
@@ -7692,7 +7675,7 @@ Martin Turk|2003|Estoril,Martin Turk,Estoril,700643,Martin Turk,GD Estoril Praia
 Abubakar Umar|2006|Famalicão,Abubakar Umar,Famalicão,1133954,Umar Abubakar,FC Famalicão,Centre-Forward,2030-06-30 00:00:00,right,190.0,1000000.0,tokens
 Georgios Vagiannidis|2001|Sporting CP,Georgios Vagiannidis,Sporting CP,546186,Georgios Vagiannidis,Sporting CP,Right-Back,2030-06-30 00:00:00,right,182.0,8000000.0,exact
 Alan Varela|2001|Porto,Alan Varela,Porto,756990,Alan Varela,FC Porto,Defensive Midfield,2030-06-30 00:00:00,right,177.0,32000000.0,exact
-Nilton Varela|2001|Marítimo,Nilton Varela,Marítimo,681829,Nilton,CF Estrela Amadora,Left-Back,2028-06-30 00:00:00,left,182.0,1200000.0,tokens
+Nilton Varela|2001|Marítimo,Nilton Varela,Marítimo,681829,Nilton,CF Estrela Amadora,Left-Back,2028-06-30 00:00:00,left,182.0,1200000.0,tokens_first
 João Vasconcelos|2005|Santa Clara,João Vasconcelos,Santa Clara,898715,Vasconcelos,SC Braga,Attacking Midfield,2028-06-30 00:00:00,left,180.0,1500000.0,tokens
 Gabriel Veiga|2002|Porto,Gabriel Veiga,Porto,699704,Gabri Veiga,FC Porto,Attacking Midfield,2030-06-30 00:00:00,right,185.0,30000000.0,surname
 João Veloso|2005|Moreirense,João Veloso,Moreirense,637792,João Veloso,SL Benfica,Central Midfield,2028-06-30 00:00:00,right,185.0,1500000.0,exact
@@ -7700,7 +7683,7 @@ Pau Victor|2001|Braga,Pau Victor,Braga,707572,Pau Víctor,SC Braga,Centre-Forwar
 André Vidigal|1998|Alverca,André Vidigal,Alverca,426624,André Vidigal,CS Marítimo,Left Winger,2024-06-30 00:00:00,right,176.0,1500000.0,exact
 Fran Vieites|1999|Marítimo,Fran Vieites,Marítimo,551182,Fran Vieites,Real Betis Balompié,Goalkeeper,2027-06-30 00:00:00,left,196.0,500000.0,exact
 Marcos Vinicios Sorriso|2001|Famalicão,Marcos Vinicios Sorriso,Famalicão,868101,Sorriso,FC Famalicão,Left Winger,2029-06-30 00:00:00,right,175.0,5000000.0,tokens
-Vinícius|1999|Santa Clara,Vinícius,Santa Clara,688881,Vinícius Lopes,CD Santa Clara,Right Winger,2028-06-30 00:00:00,right,180.0,2500000.0,tokens
+Vinícius|1999|Santa Clara,Vinícius,Santa Clara,688881,Vinícius Lopes,CD Santa Clara,Right Winger,2028-06-30 00:00:00,right,180.0,2500000.0,tokens_first
 Vitinho|2004|Santa Clara,Vitinho,Santa Clara,834898,Vitinho,Clube Atlético Mineiro,Defensive Midfield,2026-12-31 00:00:00,,178.0,200000.0,exact
 Zé Vitor|2001|Nacional,Zé Vitor,Nacional,879236,Zé Vítor,CD Nacional,Centre-Back,2027-06-30 00:00:00,left,189.0,2500000.0,exact
 Marious Vrousai|1998|Rio Ave,Marious Vrousai,Rio Ave,395632,Marios Vrousai,Rio Ave FC,Right-Back,2027-06-30 00:00:00,right,183.0,3000000.0,surname
@@ -8208,8 +8191,8 @@ Aleksandar Sedlar|1991|Novi Beograd,Aleksandar Sedlar,Novi Beograd,237499,Aleksa
 Zlatan Šehović|2000|Čukarički,Zlatan Šehović,Čukarički,470789,Zlatan Sehovic,FK Dukla Prague,Left-Back,2027-06-30 00:00:00,left,183.0,375000.0,exact
 Kristian Sekularac|2003|Železničar,Kristian Sekularac,Železničar,539810,Kristian Sekularac,FK Zeleznicar Pancevo,Attacking Midfield,2028-06-30 00:00:00,right,188.0,150000.0,exact
 Otabek Shukurov|1996|Radnik Surdulica,Otabek Shukurov,Radnik Surdulica,294525,Otabek Shukurov,,Central Midfield,2026-06-30 00:00:00,right,183.0,1500000.0,exact
-Sidney|1997|Partizan,Sidney,Partizan,657155,Sidney Lima,CD Santa Clara,Centre-Back,2027-06-30 00:00:00,right,182.0,3500000.0,tokens
-Simão|2006|Železničar,Simão,Železničar,1335777,Simão Pedro,FK Zeleznicar Pancevo,Left Winger,2029-06-30 00:00:00,right,181.0,700000.0,tokens
+Sidney|1997|Partizan,Sidney,Partizan,657155,Sidney Lima,CD Santa Clara,Centre-Back,2027-06-30 00:00:00,right,182.0,3500000.0,tokens_first
+Simão|2006|Železničar,Simão,Železničar,1335777,Simão Pedro,FK Zeleznicar Pancevo,Left Winger,2029-06-30 00:00:00,right,181.0,700000.0,tokens_first
 Nikola Simić|2007|Partizan,Nikola Simić,Partizan,1011580,Nikola Simic,FK Partizan Belgrade,Centre-Back,2029-06-30 00:00:00,both,192.0,6000000.0,exact
 Slobodan Simović|1989|Radnički 1923,Slobodan Simović,Radnički 1923,60490,Slobodan Simovic,FK Radnicki 1923 Kragujevac,Centre-Back,,right,192.0,50000.0,exact
 Moussa Sissako|2000|Novi Beograd,Moussa Sissako,Novi Beograd,536475,Moussa Sissako,FK IMT Belgrad,Centre-Back,2027-06-30 00:00:00,right,188.0,350000.0,exact
@@ -8372,7 +8355,7 @@ Martin Hongla|1998|Aris,Martin Hongla,Aris,398808,Martin Hongla,Aris Thessalonik
 Elton Hoxha|2006|Atromitos,Elton Hoxha,Atromitos,1076005,Elton Hoxha,APS Atromitos Athinon,Attacking Midfield,,both,182.0,,exact_position_only
 Jakub Hromada|1996|Iraklis,Jakub Hromada,Iraklis,186380,Jakub Hromada,FC Rapid 1923,Defensive Midfield,2027-06-30 00:00:00,right,180.0,500000.0,exact
 Uroš Ignjatović|2001|Kalamata,Uroš Ignjatović,Kalamata,629879,Uros Ignjatovic,FK Napredak Krusevac,Right-Back,2028-06-30 00:00:00,right,171.0,600000.0,exact
-Ivi|1994|Iraklis,Ivi,Iraklis,282371,Ivi López,Raków Częstochowa,Attacking Midfield,,right,174.0,600000.0,tokens
+Ivi|1994|Iraklis,Ivi,Iraklis,282371,Ivi López,Raków Częstochowa,Attacking Midfield,,right,174.0,600000.0,tokens_first
 Adriano Jagusic|2005|Panathinaikos,Adriano Jagusic,Panathinaikos,1024285,Adriano Jagusic,Slaven Belupo Koprivnica,Attacking Midfield,2030-06-30 00:00:00,left,178.0,5000000.0,exact
 Kristijan Jakić|1997|PAOK,Kristijan Jakić,PAOK,374954,Kristijan Jakic,FC Augsburg,Defensive Midfield,2028-06-30 00:00:00,right,181.0,6000000.0,exact
 Fredrik Jensen|1997|Aris,Fredrik Jensen,Aris,249157,Fredrik Jensen,Aris Thessalonikis,Attacking Midfield,2028-06-30 00:00:00,right,183.0,2000000.0,exact
@@ -8412,7 +8395,7 @@ Lazaros Lamprou|1997|Volos,Lazaros Lamprou,Volos,292356,Lazaros Lamprou,Volou Ne
 Dimitrios Laskaris|2005|Asteras Tripoli,Dimitrios Laskaris,Asteras Tripoli,895906,Dimitrios Laskaris,A.G.S Asteras Tripolis,Centre-Back,2029-06-30 00:00:00,right,185.0,200000.0,exact
 Rasmus Lauritsen|1996|Iraklis,Rasmus Lauritsen,Iraklis,325994,Rasmus Lauritsen,Bröndby IF,Centre-Back,2027-06-30 00:00:00,right,188.0,1000000.0,exact
 Quentin Lecoeuche|1994|Volos,Quentin Lecoeuche,Volos,332142,Quentin Lecoeuche,Wisla Plock,Left Midfield,,left,172.0,300000.0,exact
-Fabiano Leismann|1991|Aris,Fabiano Leismann,Aris,271335,Fabiano,Aris Thessalonikis,Centre-Back,2027-06-30 00:00:00,right,188.0,450000.0,tokens
+Fabiano Leismann|1991|Aris,Fabiano Leismann,Aris,271335,Fabiano,Aris Thessalonikis,Centre-Back,2027-06-30 00:00:00,right,188.0,450000.0,tokens_first
 Aaron Leya Iseka|1997|OFI Crete,Aaron Leya Iseka,OFI Crete,289587,Aaron Leya Iseka,Omilos Filathlon Irakliou FC,Centre-Forward,2027-06-30 00:00:00,right,183.0,400000.0,exact
 Panagiotis Liagas|1999|Levadiakos,Panagiotis Liagas,Levadiakos,586744,Panagiotis Liagas,APO Levadiakos Football Club,Centre-Back,2028-06-30 00:00:00,right,189.0,1000000.0,exact
 Argyrios Liatsikouras|2006|Kalamata,Argyrios Liatsikouras,Kalamata,1077556,Argyrios Liatsikouras,Olympiakos Syndesmos Filathlon Peiraios,Defensive Midfield,2028-06-30 00:00:00,right,185.0,300000.0,exact
@@ -8682,7 +8665,7 @@ Anfernee Dijksteel|1996|Kocaelispor,Anfernee Dijksteel,Kocaelispor,428302,Anfern
 Deniz Dilmen|2005|Başakşehir,Deniz Dilmen,Başakşehir,842465,Deniz Dilmen,Basaksehir FK,Goalkeeper,2027-06-30 00:00:00,left,200.0,300000.0,exact
 Mohamed Diomandé|2001|Yeni Çorumspor,Mohamed Diomandé,Yeni Çorumspor,658531,Mohamed Diomandé,Rangers FC,Central Midfield,2028-06-30 00:00:00,left,183.0,7000000.0,exact
 Tiago Djaló|2000|Beşiktaş,Tiago Djaló,Beşiktaş,420465,Tiago Djaló,Beşiktaş Jimnastik Kulübü,Centre-Back,2028-06-30 00:00:00,right,190.0,7000000.0,exact
-Franculino Djú|2004|Trabzonspor,Franculino Djú,Trabzonspor,929090,Franculino,FC Midtjylland,Centre-Forward,2029-12-31 00:00:00,left,186.0,22000000.0,tokens
+Franculino Djú|2004|Trabzonspor,Franculino Djú,Trabzonspor,929090,Franculino,FC Midtjylland,Centre-Forward,2029-12-31 00:00:00,left,186.0,22000000.0,tokens_first
 Efe Doğan|2004|Rizespor,Efe Doğan,Rizespor,966488,Efe Doğan,Caykur Rizespor,Goalkeeper,2029-06-30 00:00:00,right,195.0,150000.0,exact
 Iustin Doicaru|2007|Rizespor,Iustin Doicaru,Rizespor,1050693,Iustin Doicaru,FCV Farul Constanta,Right Winger,,left,184.0,100000.0,exact
 Jean-Luc Dompé|1995|Konyaspor,Jean-Luc Dompé,Konyaspor,291222,Jean-Luc Dompé,Hamburger SV,Left Winger,2027-06-30 00:00:00,right,170.0,2500000.0,exact
@@ -8707,6 +8690,7 @@ Andri Fannar Baldursson|2002|Kasımpaşa,Andri Fannar Baldursson,Kasımpaşa,464
 Abbosbek Fayzullayev|2003|Başakşehir,Abbosbek Fayzullayev,Başakşehir,754037,Abbosbek Fayzullaev,Basaksehir FK,Right Winger,2030-06-30 00:00:00,right,167.0,7000000.0,fuzzy
 Marcos Felipe|1996|Yeni Çorumspor,Marcos Felipe,Yeni Çorumspor,283166,Marcos Felipe,Eyüpspor,Goalkeeper,2028-06-30 00:00:00,right,188.0,1500000.0,exact
 Paolo Fernandes|1998|Alanyaspor,Paolo Fernandes,Alanyaspor,284876,Paolo Fernandes,Al-Khaleej Club (Saihat),Right Winger,2027-06-30 00:00:00,left,167.0,1000000.0,exact
+Fernando|1993|Erzurum BB,Fernando,Erzurum BB,122582,Juan Fernando Quintero,Club Atlético River Plate,Attacking Midfield,2027-12-31 00:00:00,left,167.0,1800000.0,tokens
 Yahia Fofana|2000|Rizespor,Yahia Fofana,Rizespor,418651,Yahia Fofana,Caykur Rizespor,Goalkeeper,2028-06-30 00:00:00,right,194.0,5000000.0,exact
 Fredy|1990|Yeni Çorumspor,Fredy,Yeni Çorumspor,87854,Fredy,Bodrum FK,Central Midfield,2027-06-30 00:00:00,right,170.0,225000.0,exact
 Karamba Gassama|2005|Gaziantep,Karamba Gassama,Gaziantep,1111215,Karamba Gassama,Gaziantep FK,Central Midfield,2029-06-30 00:00:00,right,185.0,500000.0,exact
@@ -8760,7 +8744,7 @@ Fatih Kaya|1999|Samsunspor,Fatih Kaya,Samsunspor,368825,Fatih Kaya,Sint-Truidens
 İbrahim Kaya|2001|Alanyaspor,İbrahim Kaya,Alanyaspor,712127,İbrahim Kaya,Alanyaspor,Attacking Midfield,2029-06-30 00:00:00,right,184.0,1500000.0,exact
 Yalçın Kayan|1999|Samsunspor,Yalçın Kayan,Samsunspor,605266,Yalçın Kayan,Eyüpspor,Central Midfield,2028-06-30 00:00:00,left,180.0,1000000.0,exact
 Jakub Kałuziński|2002|Başakşehir,Jakub Kałuziński,Başakşehir,699418,Jakub Kaluzinski,Basaksehir FK,Defensive Midfield,2029-06-30 00:00:00,both,184.0,2500000.0,exact
-Thalisson Kelven|1998|Gençlerbirliği,Thalisson Kelven,Gençlerbirliği,323876,Thalisson,Gençlerbirliği Spor Kulübü,Centre-Back,2027-06-30 00:00:00,right,185.0,700000.0,tokens
+Thalisson Kelven|1998|Gençlerbirliği,Thalisson Kelven,Gençlerbirliği,323876,Thalisson,Gençlerbirliği Spor Kulübü,Centre-Back,2027-06-30 00:00:00,right,185.0,700000.0,tokens_first
 Ensar Kemaloğlu|1998|Gençlerbirliği,Ensar Kemaloğlu,Gençlerbirliği,457774,Ensar Kemaloğlu,Gençlerbirliği Spor Kulübü,Central Midfield,2027-06-30 00:00:00,right,177.0,200000.0,exact
 Olivier Kemen|1996|Başakşehir,Olivier Kemen,Başakşehir,243725,Olivier Kemen,Basaksehir FK,Central Midfield,2027-06-30 00:00:00,right,179.0,2500000.0,exact
 Gyrano Kerk|1995|Erzurum BB,Gyrano Kerk,Erzurum BB,268112,Gyrano Kerk,Royal Antwerp FC,Right Winger,,right,183.0,3000000.0,exact
@@ -8797,7 +8781,6 @@ Ermin Mahmić|2005|Yeni Çorumspor,Ermin Mahmić,Yeni Çorumspor,803049,Ermin Ma
 Antoine Makoumbou|1998|Samsunspor,Antoine Makoumbou,Samsunspor,460651,Antoine Makoumbou,Samsunspor,Defensive Midfield,2029-06-30 00:00:00,right,187.0,4000000.0,exact
 Gaius Makouta|1997|Alanyaspor,Gaius Makouta,Alanyaspor,450173,Gaius Makouta,Alanyaspor,Defensive Midfield,2027-06-30 00:00:00,right,180.0,2000000.0,exact
 Ruslan Malinovskyi|1993|Trabzonspor,Ruslan Malinovskyi,Trabzonspor,207877,Ruslan Malinovskyi,Genoa CFC,Central Midfield,2029-06-30 00:00:00,left,181.0,2500000.0,exact
-Andre Martins|2001|Göztepe,Andre Martins,Göztepe,800176,André,Wolverhampton Wanderers,Defensive Midfield,2030-06-30 00:00:00,right,176.0,25000000.0,tokens
 Prince Martor Jr.|2007|Gençlerbirliği,Prince Martor Jr.,Gençlerbirliği,1442800,Prince Martor Jr.,Gençlerbirliği Spor Kulübü,Left Winger,,right,175.0,,exact_position_only
 Chandrel Massanga|1999|Eyüpspor,Chandrel Massanga,Eyüpspor,752455,Chandrel Massanga,Hatayspor,Defensive Midfield,2027-06-30 00:00:00,right,172.0,800000.0,exact
 Arthur Masuaku|1993|Konyaspor,Arthur Masuaku,Konyaspor,181380,Arthur Masuaku,Sunderland AFC,Left-Back,2027-06-30 00:00:00,left,179.0,2000000.0,exact
@@ -8817,7 +8800,7 @@ Attila Mocsi|2000|Rizespor,Attila Mocsi,Rizespor,496996,Attila Mocsi,Caykur Rize
 Mostafa Mohamed|1997|Konyaspor,Mostafa Mohamed,Konyaspor,462348,Mostafa Mohamed,FC Nantes,Centre-Forward,2027-06-30 00:00:00,right,185.0,3500000.0,exact
 Horaţiu Moldovan|1998|Eyüpspor,Horaţiu Moldovan,Eyüpspor,525438,Horațiu Moldovan,Real Oviedo,Goalkeeper,2027-06-30 00:00:00,right,193.0,1800000.0,exact
 Mame Mor Faye|2005|Rizespor,Mame Mor Faye,Rizespor,1111241,Mame Mor Faye,Caykur Rizespor,Right Winger,2025-06-30 00:00:00,right,182.0,275000.0,exact
-Ederson Moraes|1993|Fenerbahçe,Ederson Moraes,Fenerbahçe,238223,Ederson,Manchester City,Goalkeeper,2028-06-30 00:00:00,left,188.0,10000000.0,tokens
+Ederson Moraes|1993|Fenerbahçe,Ederson Moraes,Fenerbahçe,238223,Ederson,Manchester City,Goalkeeper,2028-06-30 00:00:00,left,188.0,10000000.0,tokens_first
 Marius Mouandilmadji|1998|Samsunspor,Marius Mouandilmadji,Samsunspor,598399,Marius Mouandilmadji,Samsunspor,Centre-Forward,2028-06-30 00:00:00,right,190.0,7000000.0,exact
 Kevin Mouanga|2000|Kasımpaşa,Kevin Mouanga,Kasımpaşa,629637,Kévin Mouanga,Football Club Lausanne-Sport,Centre-Back,2027-06-30 00:00:00,right,191.0,1500000.0,exact
 Youssoufa Moukoko|2004|Yeni Çorumspor,Youssoufa Moukoko,Yeni Çorumspor,467720,Youssoufa Moukoko,FC Copenhagen,Centre-Forward,2030-06-30 00:00:00,left,179.0,5000000.0,exact
@@ -8889,7 +8872,7 @@ Mohamed Salah|1992|Trabzonspor,Mohamed Salah,Trabzonspor,148455,Mohamed Salah,Li
 Roland Sallai|1997|Galatasaray,Roland Sallai,Galatasaray,332798,Roland Sallai,Galatasaray,Right-Back,2028-06-30 00:00:00,right,183.0,14000000.0,exact
 Davinson Sánchez|1996|Galatasaray,Davinson Sánchez,Galatasaray,341429,Davinson Sánchez,Galatasaray,Centre-Back,2029-06-30 00:00:00,right,188.0,16000000.0,exact
 Leroy Sané|1996|Galatasaray,Leroy Sané,Galatasaray,192565,Leroy Sané,Galatasaray,Right Winger,2028-06-30 00:00:00,left,183.0,20000000.0,exact
-Juan Santos|2002|Göztepe,Juan Santos,Göztepe,662332,Juan,Göztepe,Centre-Forward,2029-06-30 00:00:00,right,181.0,12000000.0,tokens
+Juan Santos|2002|Göztepe,Juan Santos,Göztepe,662332,Juan,Göztepe,Centre-Forward,2029-06-30 00:00:00,right,181.0,12000000.0,tokens_first
 Gabriel Sara|1999|Galatasaray,Gabriel Sara,Galatasaray,553469,Gabriel Sara,Galatasaray,Central Midfield,2029-06-30 00:00:00,left,177.0,27000000.0,exact
 Yusuf Sari|1998|Başakşehir,Yusuf Sari,Başakşehir,517376,Yusuf Sarı,Basaksehir FK,Right Winger,2028-06-30 00:00:00,left,168.0,4000000.0,exact
 Efe Sarikaya|2005|Gaziantep,Efe Sarikaya,Gaziantep,975729,Efe Sarikaya,Altay SK,Centre-Back,,left,,,exact_position_only
