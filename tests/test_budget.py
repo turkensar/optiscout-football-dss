@@ -146,9 +146,35 @@ def test_matcher_requires_club_for_first_name_only_match():
     out = match(fb, tm).set_index("Row_Key")
     assert "Rayan Kwedi Mandengue|2006|Auxerre" not in out.index
     assert out.loc["Gabriel Magalhães|1997|Arsenal", "Match_Method"] == "tokens_first"
-    assert out.loc["Bremer|1997|Juventus", "Match_Method"] == "tokens"
+    assert out.loc["Bremer|1997|Juventus", "Match_Method"] == "tokens_inner"
     # Kulup farkli ama uyruk tutuyor: transfer olmus oyuncu korunur
     assert out.loc["Ederson Moraes|1993|Fenerbahçe", "Market_Value_EUR"] == 10_000_000
     # Ayni kaydi birebir isim eslesmesi sahiplendi: ilk-isim eslesmesi duser
     assert out.loc["Pedro|1997|Flamengo", "Match_Method"] == "exact"
     assert "Pedro Perotti|1997|Chapecoense" not in out.index
+
+
+def test_single_word_inside_longer_name_needs_same_club():
+    """'Arthur' (Palmeiras) soyadi Arthur olan Brentford'lu oyuncuya degil, Palmeiras'taki
+    'Arthur Gabriel'e gitmeli; 'Santos' kaydi da 'Ayoni Santos'a baska kulupte baglanmamali."""
+    fb = pd.DataFrame([
+        dict(Player="Arthur", Squad="Palmeiras", Born=2006, Nation="BRA"),
+        dict(Player="Benjamin Arthur", Squad="Brentford", Born=2006, Nation="ENG"),
+        dict(Player="Ayoni Santos", Squad="PSV", Born=2006, Nation="BRA"),
+    ])
+    fb["norm_name"] = fb["Player"].map(normalize)
+    fb["Row_Key"] = fb["Player"] + "|" + fb["Born"].astype(str) + "|" + fb["Squad"]
+    tm = pd.DataFrame([
+        dict(player_id=1, name="Benjamin Arthur", current_club_name="Brentford Football Club",
+             birth_year=2006, market_value_in_eur=5_000_000, sub_position="Centre-Back"),
+        dict(player_id=2, name="Arthur Gabriel", current_club_name="Sociedade Esportiva Palmeiras",
+             birth_year=2006, market_value_in_eur=3_000_000, sub_position="Left-Back"),
+        dict(player_id=3, name="Santos", current_club_name="Melbourne Victory",
+             birth_year=2006, market_value_in_eur=500_000, sub_position="Centre-Forward"),
+    ])
+    tm["country_of_citizenship"] = ["England", "Brazil", "Brazil"]
+    tm["norm_name"] = tm["name"].map(normalize)
+    out = match(fb, tm).set_index("Row_Key")
+    assert out.loc["Arthur|2006|Palmeiras", "TM_Name"] == "Arthur Gabriel"
+    assert out.loc["Benjamin Arthur|2006|Brentford", "Match_Method"] == "exact"
+    assert "Ayoni Santos|2006|PSV" not in out.index
