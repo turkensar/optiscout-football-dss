@@ -14,8 +14,12 @@ Varsayilan olarak ana veri dosyasi + `data/leagues/` klasorundeki tum ek lig dos
 Eslestirme adimlari (her FBref satiri icin, ayni dogum yilindaki adaylar arasinda):
     1. exact   : normalize edilmis tam isim ayni
     2. tokens  : bir ismin tum kelimeleri digerinin icinde (ör. "Vinicius Junior" <-> "Vinicius Jose Paixao de Oliveira Junior")
-       tokens_first: tek kelimelik isim digerinin ILK kelimesi (ör. "Rayan" <-> "Rayan Kwedi Mandengue").
-       Bu yalnizca ortak bir ilk isimdir; kulup tutmuyorsa uyruk da tutmalidir.
+       Tek kelimelik isim uzun ismin icindeyse bu zayif bir ipucudur ve iki alt ture ayrilir:
+       tokens_first: digerinin ILK kelimesi (ör. "Rayan" <-> "Rayan Kwedi Mandengue"). Ortak bir
+         ilk isimdir; kulup tutmuyorsa uyruk tutmalidir (tek isimle anilan transferler: "Ederson").
+       tokens_inner: digerinin soyadi ya da orta ismi (ör. "Santos" <-> "Ayoni Santos",
+         "Arthur" <-> "Benjamin Arthur"). Kulup tutmuyorsa kabul edilmez.
+       Ikisi de cok kelimeli "tokens" eslesmesinden zayif sayilir; esit adaylar arasinda kulup secer.
     3. surname : soyad ayni, ilk ismin ilk 3 harfi ayni (ör. "Alex Grimaldo" <-> "Alejandro Grimaldo")
     4. fuzzy   : difflib benzerligi >= 0.85
 Birden fazla aday kalirsa kulup adi benzerligi ile secilir; yine belirsizse eslestirilmez.
@@ -71,8 +75,9 @@ def name_score(fb: str, tm: str) -> tuple:
     fb_t, tm_t = set(fb.split()), set(tm.split())
     if fb_t and tm_t and (fb_t <= tm_t or tm_t <= fb_t):
         short, long_ = (fb.split(), tm.split()) if len(fb_t) <= len(tm_t) else (tm.split(), fb.split())
-        if len(short) == 1 and len(long_) > 1 and short[0] == long_[0]:
-            return "tokens_first", 0.94  # yalnizca ilk isim ortak: kulup teyidi gerekir
+        if len(short) == 1 and len(long_) > 1:
+            # Yalnizca tek bir kelime ortak: kulup (ya da ilk isimde uyruk) teyidi gerekir
+            return ("tokens_first" if short[0] == long_[0] else "tokens_inner"), 0.94
         return "tokens", 0.95
     fb_l, tm_l = fb.split(), tm.split()
     if (len(fb_l) > 1 and len(tm_l) > 1 and fb_l[-1] == tm_l[-1]
@@ -190,7 +195,7 @@ def match(fb: pd.DataFrame, tm: pd.DataFrame) -> pd.DataFrame:
             if top[0][1] - top[1][1] < 0.2:
                 continue
         score, club_sim, method, c = top[0]
-        if method in ("fuzzy", "surname") and club_sim < 0.5:
+        if method in ("fuzzy", "surname", "tokens_inner") and club_sim < 0.5:
             continue  # zayif isim benzerligi + farkli kulup: guvenilmez
         out.append({
             "Row_Key": row.Row_Key,
