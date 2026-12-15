@@ -1,0 +1,93 @@
+{
+  "_aciklama": "lig klasoru -> [FotMob lig no, FotMob sezon istatistik no]. Sezon no her sezon degisir; FotMob'da ligin Stats sayfasindaki data.fotmob.com/stats/<lig>/season/<NO>/ baglantisindan okunur.",
+  "leagues": {
+    "premier_league": [
+      47,
+      36781
+    ],
+    "la_liga": [
+      87,
+      38843
+    ],
+    "bundesliga": [
+      54,
+      1000001451
+    ],
+    "serie_a": [
+      55,
+      36072
+    ],
+    "ligue_1": [
+      53,
+      1000001834
+    ],
+    "super_lig": [
+      71,
+      1000000512
+    ],
+    "primeira_liga": [
+      61,
+      40067
+    ],
+    "eredivisie": [
+      57,
+      36577
+    ],
+    "belgian_pro_league": [
+      40,
+      1000001137
+    ],
+    "championship": [
+      48,
+      1000000498
+    ],
+    "brasileirao": [
+      268,
+      1000000388
+    ],
+    "liga_profesional_argentina": [
+      112,
+      1000000477
+    ],
+    "mls": [
+      130,
+      29580
+    ],
+    "austrian_bundesliga": [
+      38,
+      1000000625
+    ],
+    "swiss_super_league": [
+      69,
+      37305
+    ],
+    "danish_superliga": [
+      46,
+      35802
+    ],
+    "scottish_premiership": [
+      64,
+      36832
+    ],
+    "czech_first_league": [
+      122,
+      38000
+    ],
+    "croatian_football_league": [
+      252,
+      1000002048
+    ],
+    "ekstraklasa": [
+      196,
+      1000000591
+    ],
+    "super_league_greece": [
+      135,
+      44734
+    ],
+    "serbian_superliga": [
+      182,
+      1000000451
+    ]
+  }
+}

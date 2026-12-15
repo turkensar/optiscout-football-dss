@@ -176,6 +176,28 @@ Gerçekçilik kuralı olmadan model her kulübe skor/fiyat oranı en iyi birkaç
 
 Bu kurallarla aynı oyuncunun önerildiği en fazla kulüp sayısı 14'ten 5'e düştü. Kural arayüzden kapatılabilir; %50'lik eşik "Kulüp seviyesi toleransı" ayarıyla değiştirilebilir. Eşikler varsayımdır: maaş, oyuncunun isteği ve Avrupa kupası gibi etkenler modelde yoktur.
 
+## 🎨 Takım Stili Uyumu
+
+Fenerbahçe ya da Galatasaray gibi topa sahip olan, rakiplerinin kapanıp az alan verdiği bir takım için,
+benzer rolde oynayan takımlardan gelen oyuncular daha az uyum riski taşır: kontra oynayan bir takımın
+yıldızı aynı rakamları kapalı savunmalara karşı üretemeyebilir.
+
+- **Veri:** FotMob'un takım sezon istatistikleri (`scripts/update_team_style.py` → `data/team_style.csv`),
+  22 ligin tamamı. Haftalık GitHub işi dosyayı da yeniler; FotMob'a ulaşılamazsa eski dosya kalır.
+  Lig ve sezon numaraları `data/fotmob_leagues.json`'dadır (sezon numarası her sezon değişir).
+- **Profil:** topa sahip olma (ağırlık 2), xG payı = xG / (xG + yenen xG) (1,5; xG verilmeyen liglerde gol
+  payı), rakip ceza sahasında maç başı topla buluşma (1,5), isabetli pas (1), uzun top oranı (0,7), son
+  üçte birde top kazanma / önde pres (1), top kapma + araya girme (0,7), isabetli orta (0,5).
+  Her özellik **takımın kendi ligine göre** z-skoruna çevrilir; böylece Süper Lig'de ligini domine eden
+  takım, Hollanda ya da Yunanistan'da aynı rolü oynayan takımla eşleşir.
+- **Uyum (0-1):** ağırlıklı ortalama kare farkın RBF çekirdeği, `exp(-0,5·d²)`.
+- **Kullanım:** kenar çubuğundaki *Takım stili uyumu* ağırlığı (varsayılan %20) ile transfer planında
+  (MILP amaç fonksiyonu) ve ikame aramasında (sıralama) aday skoru `1 + ağırlık × (uyum − 0,5)` ile çarpılır.
+  Raporlanan skorlar değişmez; tablolarda "Takım Stili" sütunu görünür. 4. sekmede kulübün stil profili ve
+  stile en yakın takımlar listelenir.
+- **Sınırlama:** PPDA yerine "son üçte birde top kazanma" kullanılır; FotMob verisi yalnızca ticari olmayan
+  kullanım içindir ve repoya yalnızca takım düzeyindeki toplam/ortalama sayılar yazılır.
+
 ## 📝 Sözleşme Durumu ve Tahmini Transfer Bedeli
 
 Piyasa değeri, bir oyuncunun gerçekte kaça alınabileceğini her zaman göstermez. Sözleşmesi bitmek üzere olan bir oyuncuyu kulübü bedelsiz kaybetmemek için ucuza satar; sözleşmesi bitmiş oyuncu ise bedelsiz gelir. OptiScout, Transfermarkt'taki sözleşme bitiş tarihini kullanarak bir sonraki yaz transfer dönemi (1 Temmuz 2027) için **tahmini transfer bedeli** hesaplar:

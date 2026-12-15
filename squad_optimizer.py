@@ -252,9 +252,13 @@ class SquadOptimizer:
         sale_value: np.ndarray = None,
         max_sales: int = None,
         required_mask: np.ndarray = None,
+        score_multiplier: np.ndarray = None,
     ) -> dict:
         """
         Ortak MILP çekirdeği. `pool` indeksi 0..n-1 olmalıdır.
+
+        score_multiplier   : yalnızca amaç fonksiyonunda skoru çarpar (ör. takım stili uyumu);
+                             raporlanan skorlar değişmez
 
         required_mask      : bu satırların kişileri ilk 11'de mutlaka yer alır (kilitli oyuncu)
 
@@ -296,7 +300,8 @@ class SquadOptimizer:
         var_role = np.array(var_role)
         var_fit = np.array(var_fit)
         n_vars = len(var_player)
-        c = -1.0 * scores[var_player] * var_fit
+        obj_scores = scores * score_multiplier if score_multiplier is not None else scores
+        c = -1.0 * obj_scores[var_player] * var_fit
 
         # Esitlik bozucu: skor neredeyse ayniysa ucuz kadroyu sec. 1e-12/€ ile
         # €1 milyarlik kadronun cezasi 0.001 puan; skor siralamasini degistirmez.
@@ -475,6 +480,8 @@ class SquadOptimizer:
         realistic: bool = True,
         step_down: float = None,
         max_value_share: float = None,
+        style_fit: dict = None,
+        style_weight: float = 0.0,
     ) -> dict:
         """
         Kulüp boşluk analizi ve transfer planı.
@@ -493,6 +500,11 @@ class SquadOptimizer:
         geliri bütçeye eklenebilir; satış geliri de `cost_column` ile hesaplanır
         (sözleşmesi biten oyuncu az gelir getirir). Kimin satılacağına model karar verir;
         bir oyuncu yalnızca satışı daha iyi bir transferi finanse ediyorsa satılır.
+
+        `style_fit` (kulüp -> 0-1 takım stili uyumu, team_style.TeamStyle.fit_map) ve
+        `style_weight` verilirse, dış adayların skoru seçimde 1 + ağırlık·(uyum − 0.5) ile
+        çarpılır: kulübe benzer oynayan takımlardan gelen oyuncular hafifçe öne çıkar.
+        Raporlanan skorlar değişmez; adaylara "Team_Style_Fit" sütunu eklenir.
         """
         if formation not in self.FORMATIONS:
             raise ValueError(f"Gecersiz formasyon: {formation}")
@@ -513,12 +525,18 @@ class SquadOptimizer:
             ext = ext[self.realistic_target_mask(ext, self.club_value(club), step_down, max_value_share)]
         n_unrealistic = n_before - len(ext)
 
+        # Takım stili uyumu (yalnızca dış adaylar; verisi olmayan kulüp nötr)
+        style_fit = style_fit or {}
+        ext = ext.assign(Team_Style_Fit=ext["Squad"].map(style_fit))
+        style_mult_ext = (1.0 + style_weight * (ext["Team_Style_Fit"].fillna(0.5) - 0.5)).to_numpy(dtype=float)
+
         # 1) Mevcut 11
         baseline = self.club_xi(club, formation, allow_out_of_position, emergency_fit)
 
         # 3) Transfer planı
         pool = pd.concat([own, ext], ignore_index=True)
         is_external = np.r_[np.zeros(len(own), dtype=bool), np.ones(len(ext), dtype=bool)]
+        multiplier = np.r_[np.ones(len(own)), style_mult_ext] if style_weight else None
         cost = np.where(is_external, pool[cost_column].fillna(0.0).to_numpy(dtype=float), 0.0)
         sale_kwargs = {}
         if allow_sales:
@@ -544,6 +562,7 @@ class SquadOptimizer:
             max_external=max_signings,
             emergency_mask=~is_external,
             emergency_fit=emergency_fit,
+            score_multiplier=multiplier,
             **sale_kwargs,
         )
 
@@ -583,11 +602,15 @@ class SquadOptimizer:
                     eff = rec[self.score_column] * fit
                     if eff <= gap["Effective_Score"]:
                         continue
+                    sf = rec.get("Team_Style_Fit")
+                    mult = 1.0 + style_weight * ((0.5 if sf is None or pd.isna(sf) else sf) - 0.5)
                     rows.append({**rec, "Role_Fit": fit, "Effective_Score": round(eff, 1),
-                                 "Improvement": round(eff - gap["Effective_Score"], 1)})
+                                 "Improvement": round(eff - gap["Effective_Score"], 1),
+                                 "_rank": (eff * mult) - gap["Effective_Score"]})
                 cand = pd.DataFrame(rows)
                 if not cand.empty:
-                    cand = cand.sort_values(["Improvement", cost_column], ascending=[False, True]).head(n_candidates)
+                    cand = (cand.sort_values(["_rank", cost_column], ascending=[False, True])
+                            .head(n_candidates).drop(columns="_rank"))
                 result["candidates"][f"{role}|{gap['Row_Key']}"] = cand
 
         if plan["status"] == "Optimal":

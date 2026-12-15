@@ -76,6 +76,8 @@ class PlayerSimilarityEngine:
         style_weight: float = 0.65,
         level_weight: float = 0.35,
         gamma: float = 0.25,
+        style_fit: dict = None,
+        team_style_weight: float = 0.0,
     ) -> pd.DataFrame:
         """
         Hibrit `Similarity_Score` (-100 ile 100 arası):
@@ -87,6 +89,11 @@ class PlayerSimilarityEngine:
           sırf seviyesi yakın diye yüksek puan alamaz ve skor 0 civarında sıçramaz.
           Her alanda +1σ olan bir oyuncu ile +3σ olan bir yıldız aynı yönde olsalar bile
           %100 yerine ~%78 benzer çıkar. Zıt profillerde (kosinüs < 0) skor kosinüstür.
+
+        `style_fit` (kulüp -> 0-1, hedef oyuncunun kulübüne takım stili uyumu) ve
+        `team_style_weight` verilirse sıralama, benzerlik x (1 + ağırlık·(uyum − 0.5)) ile
+        yapılır; benzer oynayan takımlardaki adaylar hafifçe öne çıkar. Benzerlik skoru
+        değişmez; "Team_Style_Fit" sütunu eklenir.
         """
         if style_weight < 0 or level_weight < 0 or style_weight + level_weight <= 0:
             raise ValueError("style_weight ve level_weight negatif olamaz, toplamlari pozitif olmali")
@@ -159,6 +166,10 @@ class PlayerSimilarityEngine:
         if exclude_same_squad:
             results = results[results["Squad"] != target_row["Squad"]]
 
+        results["Team_Style_Fit"] = results["Squad"].map(style_fit or {})
+        mult = 1.0 + team_style_weight * (results["Team_Style_Fit"].fillna(0.5) - 0.5)
+        results["_rank"] = np.where(results["Similarity_Score"] > 0,
+                                    results["Similarity_Score"] * mult, results["Similarity_Score"])
         return results.sort_values(
-            by=["Similarity_Score", "OptiScout_Score"], ascending=[False, False]
-        ).head(top_n)
+            by=["_rank", "OptiScout_Score"], ascending=[False, False]
+        ).head(top_n).drop(columns="_rank")

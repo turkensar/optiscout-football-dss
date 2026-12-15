@@ -199,6 +199,7 @@ def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--skip-big5", action="store_true")
     parser.add_argument("--skip-tm", action="store_true")
+    parser.add_argument("--skip-team-style", action="store_true", help="FotMob takim stili verisini cekme")
     parser.add_argument("--big5-file", help="Elle indirilmis tam Big-5 dosyasi (Kaggle'a baglanmaz)")
     parser.add_argument("--tm-file", help="Elle indirilmis Transfermarkt players.csv (Kaggle'a baglanmaz)")
     args = parser.parse_args(argv)
@@ -244,6 +245,14 @@ def main(argv=None) -> int:
                 transfermarkt_snapshot=tm_snapshot,
                 transfermarkt_sha256=tm_info["sha256"] if tm_info else None,
             )
+        # Takim stili (FotMob). Ag hatasi veri guncellemesini durdurmaz: eski dosya kalir.
+        if not args.skip_team_style:
+            try:
+                from scripts.update_team_style import main as update_team_style
+                if update_team_style([]) != 0:
+                    print("UYARI: takim stili guncellenemedi; onceki data/team_style.csv kullaniliyor.")
+            except Exception as exc:  # noqa: BLE001
+                print(f"UYARI: takim stili guncellenemedi ({exc}); onceki dosya kullaniliyor.")
         # Form gecmisi: guncel verinin skorlarini data/history'ye ekle (veri degismediyse yazmaz)
         from scripts.snapshot import main as snapshot
         snapshot([])

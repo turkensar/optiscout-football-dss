@@ -13,6 +13,7 @@ from data_processor import (BIG5_LEAGUE_STRENGTH, DEFAULT_LEAGUE_STRENGTH, ROLE_
 from similarity_engine import PlayerSimilarityEngine
 import headtohead as h2h
 from squad_optimizer import SquadOptimizer
+from team_style import FEATURES as TEAM_STYLE_FEATURES, TeamStyle
 from value_model import MarketValueModel
 
 st.set_page_config(
@@ -46,11 +47,38 @@ def extra_leagues() -> list:
 # Aşağıdaki fonksiyonlar sonuçlarını girdilerine göre önbelleğe alır; böylece örneğin
 # 1. sekmedeki yaş filtresi değişince MILP ve benzerlik hesabı tekrar yapılmaz.
 # Listeler önbellek anahtarı olabilmesi için tuple olarak geçirilir.
+LEAGUE_FOLDER_NAMES = {
+    "premier_league": "Premier League", "la_liga": "La Liga", "bundesliga": "Bundesliga",
+    "serie_a": "Serie A", "ligue_1": "Ligue 1", "super_lig": "Süper Lig",
+    "primeira_liga": "Primeira Liga", "eredivisie": "Eredivisie", "belgian_pro_league": "Belçika",
+    "championship": "Championship", "brasileirao": "Brasileirão", "liga_profesional_argentina": "Arjantin",
+    "mls": "MLS", "austrian_bundesliga": "Avusturya", "swiss_super_league": "İsviçre",
+    "danish_superliga": "Danimarka", "scottish_premiership": "İskoçya", "czech_first_league": "Çekya",
+    "croatian_football_league": "Hırvatistan", "ekstraklasa": "Polonya",
+    "super_league_greece": "Yunanistan", "serbian_superliga": "Sırbistan",
+}
+
+
+@st.cache_resource(show_spinner=False)
+def team_style() -> TeamStyle:
+    return TeamStyle()
+
+
 @st.cache_data(max_entries=64, show_spinner=False)
-def cached_similar_players(min_minutes: int, target_key: str, top_n: int, max_age: int, leagues: tuple):
+def cached_style_fit(club: str) -> dict:
+    """Kulübe takım stili uyumu: kulüp -> 0-1 (veri yoksa boş)."""
+    return team_style().fit_map(club)
+
+
+@st.cache_data(max_entries=64, show_spinner=False)
+def cached_similar_players(min_minutes: int, target_key: str, top_n: int, max_age: int, leagues: tuple,
+                           team_style_weight: float = 0.0):
     df, _, _ = load_processed_data(min_minutes)
+    target_squad = df.loc[df["Row_Key"] == target_key, "Squad"]
+    fit = cached_style_fit(target_squad.iloc[0]) if len(target_squad) else {}
     return PlayerSimilarityEngine(df).find_similar_players(
-        target_key=target_key, top_n=top_n, max_age=max_age, leagues=list(leagues)
+        target_key=target_key, top_n=top_n, max_age=max_age, leagues=list(leagues),
+        style_fit=fit, team_style_weight=team_style_weight,
     )
 
 
@@ -80,10 +108,11 @@ def cached_frontier(min_minutes: int, score_mix: tuple, leagues: tuple, excluded
 
 @st.cache_data(max_entries=32, show_spinner="Transfer planı hesaplanıyor...")
 def cached_transfer_plan(min_minutes: int, score_mix: tuple, leagues: tuple, club: str,
-                         protected_ids: tuple = None, **kwargs):
+                         protected_ids: tuple = None, style_weight: float = 0.0, **kwargs):
     return _optimizer(min_minutes, score_mix).plan_transfers(
         club, target_leagues=list(leagues),
-        protected_ids=list(protected_ids) if protected_ids is not None else None, **kwargs)
+        protected_ids=list(protected_ids) if protected_ids is not None else None,
+        style_fit=cached_style_fit(club) if style_weight else None, style_weight=style_weight, **kwargs)
 
 
 @st.cache_data(max_entries=64, show_spinner=False)
@@ -109,7 +138,7 @@ COLUMN_LABELS = {
     "Gls": "Gol", "Ast": "Asist", "Gls_p90": "Gol/90", "Ast_p90": "Asist/90",
     "Def_Actions_p90": "Savunma Aks./90", "GA_non_pk_p90": "PS'siz G+A/90",
     "OptiScout_Score": "OptiScout", "Effective_Score": "Rol Skoru",
-    "Similarity_Score": "Benzerlik", "Style_Score": "Stil", "Level_Score": "Seviye", "Market_Value_M": "Piyasa Değeri",
+    "Similarity_Score": "Benzerlik", "Team_Style_Fit": "Takım Stili", "Style_Score": "Stil", "Level_Score": "Seviye", "Market_Value_M": "Piyasa Değeri",
     "Role_Fit": "Rol Uyumu", "Improvement": "Kazanç",
     "Pred_Value_M": "Tahmini Değer", "Value_Ratio": "Fırsat Katsayısı",
     "Contract_Label": "Sözleşme", "Contract_Source": "Sözleşme Kaynağı", "Sale_Value_M": "Satış Geliri", "Importance_Label": "Takımdaki Rolü",
@@ -369,6 +398,19 @@ if not selected_leagues:
 
 filtered_df = df[df["League"].isin(selected_leagues)].copy()
 
+if team_style().available:
+    team_style_pct = st.sidebar.slider(
+        "🎨 Takım stili uyumu (%)", 0, 40, 20, 5,
+        help="Transfer planında ve ikame aramasında, kulübe benzer oynayan takımlardan gelen oyuncuları "
+             "öne çıkarır (topa sahip olma, xG payı, rakip ceza sahasında topla buluşma, pas, pres...). "
+             "Uyum 0-1 arasıdır; aday skoru 1 + ağırlık × (uyum − 0,5) ile çarpılır. %20'de en benzer "
+             "takımdan gelen oyuncu ×1,10, zıt stilde oynayan ×0,90 sayılır. 0: kapalı. "
+             "Kaynak: FotMob takım istatistikleri.",
+    )
+else:
+    team_style_pct = 0
+team_style_weight = team_style_pct / 100.0
+
 st.sidebar.markdown("---")
 st.sidebar.metric("Analiz Edilen Oyuncu Havuzu", f"{len(filtered_df)} Oyuncu")
 
@@ -520,7 +562,7 @@ with tab2:
         top_n_sim = st.slider("Listelenecek Oyuncu Sayısı", 5, 20, 10)
 
     similar_df = cached_similar_players(
-        data_key, target_key, top_n_sim, sim_max_age, tuple(selected_leagues)
+        data_key, target_key, top_n_sim, sim_max_age, tuple(selected_leagues), team_style_weight
     )
 
     ref_row = df[df["Row_Key"] == target_key].iloc[0]
@@ -535,12 +577,17 @@ with tab2:
         sim_cols = [
             "Player", "Squad", "Age", "Similarity_Score", "Style_Score", "Level_Score", "OptiScout_Score",
             "Gls_p90", "Ast_p90",
-        ] + (["Market_Value_M"] if has_values else [])
-        show_table(similar_df[sim_cols], hide_index=True)
+        ] + (["Team_Style_Fit"] if team_style_weight else []) + (["Market_Value_M"] if has_values else [])
+        sim_view = similar_df[sim_cols].copy()
+        if "Team_Style_Fit" in sim_view:
+            sim_view["Team_Style_Fit"] = (sim_view["Team_Style_Fit"] * 100).round(0)
+        show_table(sim_view, hide_index=True)
         st.caption(
             "**Stil:** profilin yönü (kosinüs benzerliği; 100 aynı profil, 0 ilişkisiz, negatif zıt). "
             "**Seviye:** üretim hacminin yakınlığı (aynı yönde ama çok daha üretken bir yıldız düşük alır). "
             "**Benzerlik** = Stil × (0,65 + 0,35 × Seviye)."
+            + (f" **Takım stili:** adayın takımının, {ref_row['Squad']}'ın oyun stiline uyumu (0-100); "
+               "sıralama benzerlik × takım stili çarpanıyla yapılır." if team_style_weight else "")
         )
 
     with col_radar:
@@ -854,6 +901,7 @@ with tab4:
             max_sales=max_sales,
             realistic=realistic,
             step_down=step_down_pct / 100.0,
+            style_weight=team_style_weight,
         )
         st.caption(
             f"{club} kadrosu, kenar çubuğundaki minimum süre filtresini (≥ {min_mins} dk) geçen "
@@ -964,10 +1012,11 @@ with tab4:
                 if plan["signings"].empty:
                     st.write("Bu bütçeyle mevcut 11'i iyileştiren bir transfer bulunamadı.")
                 else:
+                    sg = plan["signings"].assign(Team_Style_Fit=(plan["signings"].get("Team_Style_Fit") * 100).round(0))
                     show_table(
-                        plan["signings"][["Assigned_Role", "Player", "Squad"]
-                                         + (["Importance_Label", "Contract_Label", "Contract_Source", "Est_Fee_M"] if use_contracts else ["Market_Value_M"])
-                                         + ["Effective_Score"]],
+                        sg[["Assigned_Role", "Player", "Squad"]
+                           + (["Importance_Label", "Contract_Label", "Contract_Source", "Est_Fee_M"] if use_contracts else ["Market_Value_M"])
+                           + ["Effective_Score"] + (["Team_Style_Fit"] if team_style_weight else [])],
                         hide_index=True,
                     )
                 if not plan["sold"].empty:
@@ -981,6 +1030,37 @@ with tab4:
                         hide_index=True,
                     )
 
+            if team_style().available and team_style().profile(club).size:
+                with st.expander(f"🎨 {club} oyun stili ve stile en yakın takımlar"):
+                    ts = team_style()
+                    prof = ts.profile(club)
+                    labels = {f: lab for f, (lab, _) in TEAM_STYLE_FEATURES.items()}
+                    zrow = pd.DataFrame({
+                        "Özellik": [labels[f] for f in labels],
+                        "Değer": [prof[f] for f in labels],
+                        "Lig içi z": [prof[f"z_{f}"] for f in labels],
+                    })
+                    s1, s2 = st.columns([2, 3])
+                    with s1:
+                        st.dataframe(zrow, hide_index=True, width="stretch", column_config={
+                            "Değer": st.column_config.NumberColumn(format="%.2f"),
+                            "Lig içi z": st.column_config.NumberColumn(format="%+.1f")})
+                    with s2:
+                        tw = ts.twins(club, 12)
+                        tw = tw.assign(Uyum=(tw["Style_Fit"] * 100).round(0),
+                                       Lig=tw["League_Folder"].map(lambda f: LEAGUE_FOLDER_NAMES.get(f, f)))
+                        st.dataframe(tw[["Squad", "Lig", "Poss", "xG_Share", "Uyum"]].rename(
+                            columns={"Squad": "Takım", "Poss": "Topa sahip olma %", "xG_Share": "xG payı"}),
+                            hide_index=True, width="stretch", column_config={
+                                "xG payı": st.column_config.NumberColumn(format="%.2f")})
+                    st.caption(
+                        "Profil, takımın kendi ligine göre konumudur (z: lig ortalamasından kaç standart sapma). "
+                        "Böylece ligindeki rakipleri kapanıp savunma yapan, topa sahip olan takımlar ligin "
+                        "seviyesinden bağımsız olarak eşleşir. Uyum 0-100; kaynak FotMob takım istatistikleri."
+                        + (" Kenar çubuğundaki takım stili ağırlığı açıkken bu takımlardan gelen adaylar "
+                           "transfer planında hafifçe öne çıkar." if team_style_weight else "")
+                    )
+
             st.markdown("**🔎 Boşluk başına alternatif adaylar** (bütçeye sığan, mevcut oyuncudan daha iyi)")
             for key, cand in plan["candidates"].items():
                 role, row_key = key.split("|", 1)
@@ -991,10 +1071,11 @@ with tab4:
                     if cand.empty:
                         st.write("Bütçeye sığan daha iyi bir aday yok.")
                     else:
+                        cv = cand.assign(Team_Style_Fit=(cand.get("Team_Style_Fit") * 100).round(0))
                         show_table(
-                            cand[["Player", "Squad", "League", "Age", "TM_Sub_Position", "Market_Value_M"]
-                                 + (["Contract_Label", "Contract_Source", "Est_Fee_M"] if use_contracts else [])
-                                 + ["Effective_Score", "Improvement"]],
+                            cv[["Player", "Squad", "League", "Age", "TM_Sub_Position", "Market_Value_M"]
+                               + (["Contract_Label", "Contract_Source", "Est_Fee_M"] if use_contracts else [])
+                               + ["Effective_Score", "Improvement"] + (["Team_Style_Fit"] if team_style_weight else [])],
                             hide_index=True,
                         )
 
