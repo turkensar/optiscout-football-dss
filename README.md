@@ -176,6 +176,24 @@ Gerçekçilik kuralı olmadan model her kulübe skor/fiyat oranı en iyi birkaç
 
 Bu kurallarla aynı oyuncunun önerildiği en fazla kulüp sayısı 14'ten 5'e düştü. Kural arayüzden kapatılabilir; %50'lik eşik "Kulüp seviyesi toleransı" ayarıyla değiştirilebilir. Eşikler varsayımdır: maaş, oyuncunun isteği ve Avrupa kupası gibi etkenler modelde yoktur.
 
+## 📊 FotMob Gelişmiş Oyuncu Metrikleri
+
+FBref, Ocak 2026'da Opta verisi gidince xG, progresif pas gibi gelişmiş istatistikleri kaldırdı. Bu
+boşluk FotMob'un sezon istatistik dosyalarıyla doldurulur (`scripts/update_fotmob_players.py` →
+`data/fotmob_players.csv`, 22 lig; haftalık GitHub işi de yeniler).
+
+- **Metrikler:** xG, xA, xGOT, yaratılan şans, büyük fırsat yaratma, rakip ceza sahasında topla
+  buluşma, çizgi kıran pas, top kazanma, son üçte birde top kazanma, savunma aksiyonu, dripling,
+  pas isabeti, kalecide önlenen gol ve FotMob reytingi.
+- **Eşleştirme:** FotMob takımı → FBref kulübü, sonra aynı kulüp içinde oyuncu adı. 90+ dakika oynayan
+  oyuncuların ligine göre %89-100'ü eşleşir.
+- **Skora katkı:** Hücumda xG (%25) ve ceza sahası teması (%15); yaratıcılıkta xA (%20), yaratılan şans
+  (%15) ve çizgi kıran pas (%15); savunmada top kazanma (%20) ve önde top kazanma (%20); kalecilikte
+  önlenen gol (%30). Bu metrikler de diğerleri gibi küçük örneklem ve lig gücü düzeltmesinden geçer.
+- **Eksik veri:** FotMob'un listelemediği oyuncuda o metrik atlanır ve ağırlığı diğer metriklere dağılır
+  (50 sayılmaz). PPDA hiçbir ücretsiz kaynakta tüm ligler için yok; önde pres için "son üçte birde top
+  kazanma" kullanılır.
+
 ## 🎨 Takım Stili Uyumu
 
 Fenerbahçe ya da Galatasaray gibi topa sahip olan, rakiplerinin kapanıp az alan verdiği bir takım için,

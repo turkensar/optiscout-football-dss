@@ -136,6 +136,10 @@ COLUMN_LABELS = {
     "Player": "Oyuncu", "Squad": "Kulüp", "League": "Lig", "Age": "Yaş", "Min": "Dakika",
     "Score_Group": "Rol", "TM_Sub_Position": "Alt Mevki (TM)", "Assigned_Role": "Görev",
     "Gls": "Gol", "Ast": "Asist", "Gls_p90": "Gol/90", "Ast_p90": "Asist/90",
+    "xG_p90": "xG/90", "xA_p90": "xA/90", "Chances_p90": "Şans/90", "Box_Touches_p90": "Ceza Sah. Temas/90",
+    "Line_Breaking_p90": "Çizgi Kıran Pas/90", "Recoveries_p90": "Top Kazanma/90",
+    "Poss_Won_Att3rd_p90": "Önde Top Kazanma/90", "Goals_Prevented_p90": "Önlenen Gol/90",
+    "Pass_Pct": "Pas %", "FotMob_Rating": "FotMob Puanı",
     "Def_Actions_p90": "Savunma Aks./90", "GA_non_pk_p90": "PS'siz G+A/90",
     "OptiScout_Score": "OptiScout", "Effective_Score": "Rol Skoru",
     "Similarity_Score": "Benzerlik", "Team_Style_Fit": "Takım Stili", "Style_Score": "Stil", "Level_Score": "Seviye", "Market_Value_M": "Piyasa Değeri",
@@ -159,6 +163,9 @@ AXIS_LABELS = {
     "Sh/90": "Şut/90", "SoT/90": "İsabetli Şut/90", "Gls_p90": "Gol/90", "Ast_p90": "Asist/90",
     "Crs_p90": "Orta/90", "TklW_p90": "Top Kapma/90", "Int_p90": "Araya Girme/90",
     "GA_non_pk_p90": "Penaltısız Gol+Asist/90", "Def_Actions_p90": "Savunma Aksiyonu/90",
+    "xG_p90": "xG/90", "xA_p90": "xA/90", "Chances_p90": "Yaratılan Şans/90",
+    "Box_Touches_p90": "Rakip Ceza Sahasında Topla Buluşma/90", "Line_Breaking_p90": "Çizgi Kıran Pas/90",
+    "Recoveries_p90": "Top Kazanma/90", "Poss_Won_Att3rd_p90": "Son Üçte Birde Top Kazanma/90",
 }
 
 
@@ -445,9 +452,11 @@ with tab1:
     with col3:
         # Alt skorlar rol içinde hesaplandığı için yalnızca tek bir rol seçiliyken
         # anlamlıdır; "Tümü" görünümünde genel skor ve ham per-90 değerler sunulur.
-        raw_metrics = ["Gls_p90", "Ast_p90", "GA_non_pk_p90", "Def_Actions_p90"]
+        raw_metrics = ["Gls_p90", "Ast_p90", "xG_p90", "xA_p90", "Chances_p90", "Box_Touches_p90",
+                       "Line_Breaking_p90", "Recoveries_p90", "Poss_Won_Att3rd_p90", "GA_non_pk_p90",
+                       "Def_Actions_p90"]
         if pos_filter == "GK":
-            raw_metrics = ["Saves_p90"]
+            raw_metrics = ["Goals_Prevented_p90", "Saves_p90"]
         sort_options = (
             ["OptiScout_Score"]
             + applicable_sub_scores("ALL" if pos_filter == "Tümü" else pos_filter)
@@ -471,7 +480,7 @@ with tab1:
     st.subheader(f"🏆 En Yüksek Performanslı Oyuncular ({role_title} | Yaş <= {max_age_tab1})")
     display_cols = [
         "Player", "Squad", "League", "Score_Group", "TM_Sub_Position", "Age", "Min",
-        "Gls", "Ast", "Gls_p90", "Ast_p90", "Def_Actions_p90", "OptiScout_Score"
+        "Gls", "Ast", "xG_p90", "xA_p90", "Def_Actions_p90", "OptiScout_Score"
     ] + (["Market_Value_M"] if has_values else [])
     show_table(view_df[display_cols].head(25), hide_index=True)
 
@@ -480,12 +489,14 @@ with tab1:
     c_x, c_y = st.columns(2)
     with c_x:
         x_axis_col = st.selectbox(
-            "X Ekseni", ["Sh/90", "Gls_p90", "Ast_p90", "Crs_p90", "TklW_p90"], index=0,
+            "X Ekseni", ["Sh/90", "xG_p90", "Gls_p90", "Ast_p90", "xA_p90", "Chances_p90", "Line_Breaking_p90",
+                         "Crs_p90", "TklW_p90", "Recoveries_p90"], index=0,
             format_func=lambda c: AXIS_LABELS.get(c, c),
         )
     with c_y:
         y_axis_col = st.selectbox(
-            "Y Ekseni", ["Gls_p90", "SoT/90", "GA_non_pk_p90", "Int_p90", "Def_Actions_p90"], index=0,
+            "Y Ekseni", ["Gls_p90", "xG_p90", "SoT/90", "Box_Touches_p90", "GA_non_pk_p90", "xA_p90",
+                         "Int_p90", "Def_Actions_p90", "Poss_Won_Att3rd_p90"], index=0,
             format_func=lambda c: AXIS_LABELS.get(c, c),
         )
 

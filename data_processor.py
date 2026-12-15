@@ -187,7 +187,26 @@ BIG5_LEAGUE_STRENGTH = {
 LEAGUE_SCALED_METRICS = [
     "Gls_adj", "Ast_adj", "GA_non_pk_adj", "Sh_adj", "SoT_adj", "Crs_adj", "TklW_adj",
     "Int_adj", "Def_Actions_adj", "Fld_adj", "G_Sh_adj", "PlusMinus_adj", "OnOff_adj",
+    # FotMob gelişmiş metrikleri (data/fotmob_players.csv)
+    "xG_adj", "xA_adj", "Chances_adj", "Box_Touches_adj", "Line_Breaking_adj",
+    "Recoveries_adj", "Poss_Won_Att3rd_adj", "Goals_Prevented_adj",
 ]
+
+# FotMob toplamları -> (_adj adı, _p90 görüntü adı). Kaynak: scripts/update_fotmob_players.py
+FOTMOB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "fotmob_players.csv")
+FOTMOB_METRICS = {
+    "FM_xG": ("xG_adj", "xG_p90"),
+    "FM_xA": ("xA_adj", "xA_p90"),
+    "FM_Chances": ("Chances_adj", "Chances_p90"),
+    "FM_Box_Touches": ("Box_Touches_adj", "Box_Touches_p90"),
+    "FM_Line_Breaking": ("Line_Breaking_adj", "Line_Breaking_p90"),
+    "FM_Recoveries": ("Recoveries_adj", "Recoveries_p90"),
+    "FM_Poss_Won_Att3rd": ("Poss_Won_Att3rd_adj", "Poss_Won_Att3rd_p90"),
+    "FM_Goals_Prevented": ("Goals_Prevented_adj", "Goals_Prevented_p90"),
+}
+# Oran/ortalama sütunları olduğu gibi gösterilir (skora girmez)
+FOTMOB_RATE_COLUMNS = {"FM_Pass_Pct": "Pass_Pct", "FM_Dribble_Pct": "Dribble_Pct",
+                       "FM_Rating": "FotMob_Rating", "FM_Acc_Pass_p90": "Acc_Pass_p90"}
 # "Düşük olması iyi" metrikler (katsayıya bölünür)
 LEAGUE_INVERSE_METRICS = ["GA90_adj", "OnGA_adj"]
 
@@ -417,6 +436,18 @@ class FootballDataProcessor:
             df["TM_Sub_Position"].map(SUB_POSITION_TO_ROLE_GROUP).fillna(df["Primary_Pos"])
         )
         k90 = SHRINK_MINUTES / 90.0
+
+        # 7a. FotMob gelişmiş metrikleri (xG, xA, ceza sahası teması, çizgi kıran pas...).
+        # Eşleşmeyen ya da FotMob'un listelemediği oyuncuda boş kalır; skorlamada o metrik
+        # atlanır ve ağırlığı diğerlerine dağıtılır.
+        df = self._attach_fotmob(df)
+        for src, (adj, p90) in FOTMOB_METRICS.items():
+            if src in df.columns:
+                df[adj] = self._shrink_rate(df, src, "FM_90s", k90)
+                df[p90] = (df[src] / df["FM_90s"].where(df["FM_90s"] > 0)).round(2)
+            else:
+                df[adj] = df[p90] = np.nan
+
         per90_map = {
             "Gls_adj": "Gls",
             "Ast_adj": "Ast",
@@ -615,6 +646,22 @@ class FootballDataProcessor:
         return df
 
     @staticmethod
+    def _attach_fotmob(df: pd.DataFrame) -> pd.DataFrame:
+        if not os.path.exists(FOTMOB_PATH):
+            df["FM_90s"] = np.nan
+            for col in FOTMOB_RATE_COLUMNS.values():
+                df[col] = np.nan
+            return df
+        fm = pd.read_csv(FOTMOB_PATH).drop_duplicates("Row_Key")
+        keep = ["Row_Key", "FM_Min"] + [c for c in FOTMOB_METRICS if c in fm.columns] \
+            + [c for c in FOTMOB_RATE_COLUMNS if c in fm.columns]
+        df = df.drop(columns=[c for c in keep if c != "Row_Key" and c in df.columns])
+        df = df.merge(fm[keep], on="Row_Key", how="left")
+        df["FM_90s"] = df["FM_Min"] / 90.0
+        df = df.rename(columns={k: v for k, v in FOTMOB_RATE_COLUMNS.items() if k in df.columns})
+        return df
+
+    @staticmethod
     def _possession_adjust(df: pd.DataFrame) -> pd.DataFrame:
         team = df.groupby("Squad").agg(def_act=("Def_Actions", "sum"), mins=("Min", "sum"),
                                        league=("League", "first"))
@@ -669,6 +716,7 @@ class FootballDataProcessor:
         # On bilgi yalnizca referans (Big-5) oyunculardan hesaplanir: ek lig eklemek
         # mevcut oyuncularin skorlarini degistirmez.
         ref = df[df["Is_Reference"]] if "Is_Reference" in df.columns else df
+        ref = ref[ref[num].notna() & ref[denom].notna()]  # eksik veri (ör. FotMob) on bilgiyi bozmasin
         sums = ref.groupby("Prior_Group")[[num, denom]].sum()
         prior_map = (sums[num] / sums[denom].replace(0, np.nan)).fillna(0.0)
         prior = df["Prior_Group"].map(prior_map).fillna(0.0)
@@ -760,13 +808,33 @@ class FootballDataProcessor:
 
         cre_w = CREATIVITY_WEIGHTS.get(group, CREATIVITY_WEIGHTS_DEFAULT)
 
+        def wavg(items) -> pd.Series:
+            """Ağırlıklı ortalama; değeri boş olan metrik (ör. FotMob verisi olmayan oyuncu)
+            atlanır ve ağırlığı o satırda diğer metriklere dağıtılır."""
+            num = pd.Series(0.0, index=sub.index)
+            den = pd.Series(0.0, index=sub.index)
+            for w, col, asc in items:
+                if col not in sub.columns:
+                    continue
+                v = pct(col, asc).where(sub[col].notna())
+                num += (w * v).fillna(0.0)
+                den += w * v.notna()
+            return (num / den.where(den > 0)).fillna(50.0)
+
         parts = {
-            "att": 0.40 * pct("GA_non_pk_adj") + 0.25 * pct("Gls_adj")
-                   + 0.20 * pct("SoT_adj") + 0.15 * pct("G_Sh_adj"),
-            "cre": sum(w * pct(col) for col, w in cre_w.items()),
-            "def": 0.50 * pct("Def_Actions_adj") + 0.25 * pct("TklW_adj") + 0.25 * pct("Int_adj"),
-            "gk": 0.40 * pct("SavePct_adj") + 0.30 * pct("CSPct_adj")
-                  + 0.20 * pct("GA90_adj", ascending=False) + 0.10 * pct("Saves_adj"),
+            # FotMob: xG (şut kalitesi) ve rakip ceza sahasında topla buluşma (tehlikeli bölge)
+            "att": wavg([(0.30, "GA_non_pk_adj", True), (0.15, "Gls_adj", True), (0.10, "SoT_adj", True),
+                         (0.05, "G_Sh_adj", True), (0.25, "xG_adj", True), (0.15, "Box_Touches_adj", True)]),
+            # FotMob: xA, yaratılan şans, çizgi kıran pas
+            "cre": wavg([(0.50 * w, col, True) for col, w in cre_w.items()]
+                        + [(0.20, "xA_adj", True), (0.15, "Chances_adj", True),
+                           (0.15, "Line_Breaking_adj", True)]),
+            # FotMob: top kazanma ve son üçte birde top kazanma (önde pres)
+            "def": wavg([(0.30, "Def_Actions_adj", True), (0.15, "TklW_adj", True), (0.15, "Int_adj", True),
+                         (0.20, "Recoveries_adj", True), (0.20, "Poss_Won_Att3rd_adj", True)]),
+            # FotMob: önlenen gol (xGOT'a göre kurtarılan fazladan gol)
+            "gk": wavg([(0.30, "SavePct_adj", True), (0.20, "CSPct_adj", True), (0.15, "GA90_adj", False),
+                        (0.05, "Saves_adj", True), (0.30, "Goals_Prevented_adj", True)]),
             "disc": pct("Discipline_adj"),
             "imp": 0.40 * pct("PlusMinus_adj") + 0.35 * pct("OnGA_adj", ascending=False)
                    + 0.25 * pct("OnOff_adj"),
