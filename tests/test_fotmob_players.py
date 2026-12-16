@@ -65,3 +65,18 @@ def test_missing_fotmob_metric_does_not_drag_score(df, monkeypatch):
     # Yildiz forvet, FotMob verisi olmasa da rolunun ust dilimindedir
     st = without[without["Score_Group"] == "ST"]["OptiScout_Score"]
     assert row["OptiScout_Score"] >= st.quantile(0.95)
+
+
+def test_similarity_uses_fotmob_metrics_and_neutral_fill(df):
+    from similarity_engine import PlayerSimilarityEngine
+    assert "xG_adj" in PlayerSimilarityEngine.POSITION_FEATURES["FW"]
+    eng = PlayerSimilarityEngine(df)
+    st = df[df["Score_Group"] == "ST"].sort_values("OptiScout_Score", ascending=False)
+    res = eng.find_similar_players(st["Row_Key"].iloc[0], top_n=10, max_age=40)
+    assert len(res) == 10 and (res["Similarity_Score"] > 0).all()
+    # FotMob verisi olmayan hedef de hata vermeden sonuc alir (eksik metrikler notr doldurulur)
+    df2 = df.copy()
+    key = st["Row_Key"].iloc[1]
+    df2.loc[df2["Row_Key"] == key, ["xG_adj", "xA_adj", "Box_Touches_adj", "Chances_adj"]] = np.nan
+    res2 = PlayerSimilarityEngine(df2).find_similar_players(key, top_n=5, max_age=40)
+    assert len(res2) == 5

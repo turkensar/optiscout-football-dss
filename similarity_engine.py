@@ -17,21 +17,28 @@ class PlayerSimilarityEngine:
     olup iki satırda görünen oyuncular bulunur.
     """
 
+    # FBref temel metrikleri + FotMob gelişmiş metrikleri (xG, xA, ceza sahası teması, çizgi
+    # kıran pas, top kazanma...). FotMob verisi olmayan oyuncuda bu metrikler aday havuzunun
+    # medyanıyla doldurulur (nötr), 0 sayılmaz.
     POSITION_FEATURES = {
         "FW": [
             "Gls_adj", "Ast_adj", "GA_non_pk_adj", "Sh_adj", "SoT_adj",
-            "G_Sh_adj", "Crs_adj", "Fld_adj", "Def_Actions_adj"
+            "G_Sh_adj", "Crs_adj", "Fld_adj", "Def_Actions_adj",
+            "xG_adj", "xA_adj", "Box_Touches_adj", "Chances_adj", "Poss_Won_Att3rd_adj",
         ],
         "MF": [
             "Gls_adj", "Ast_adj", "GA_non_pk_adj", "Sh_adj", "Crs_adj",
-            "Fld_adj", "TklW_adj", "Int_adj", "Def_Actions_adj"
+            "Fld_adj", "TklW_adj", "Int_adj", "Def_Actions_adj",
+            "xG_adj", "xA_adj", "Chances_adj", "Line_Breaking_adj", "Box_Touches_adj",
+            "Recoveries_adj", "Poss_Won_Att3rd_adj",
         ],
         "DF": [
             "TklW_adj", "Int_adj", "Def_Actions_adj", "Crs_adj",
-            "Ast_adj", "Gls_adj", "Fld_adj", "Fls_adj"
+            "Ast_adj", "Gls_adj", "Fld_adj", "Fls_adj",
+            "xA_adj", "Line_Breaking_adj", "Recoveries_adj",
         ],
         "GK": [
-            "SavePct_adj", "CSPct_adj", "GA90_adj", "Saves_adj"
+            "SavePct_adj", "CSPct_adj", "GA90_adj", "Saves_adj", "Goals_Prevented_adj",
         ],
     }
 
@@ -40,10 +47,13 @@ class PlayerSimilarityEngine:
     # birden çok kez çekmez:
     # - Bitiricilik/şut: Gls, GA_non_pk (gol+asist), Sh, SoT birbirine çok bağlı.
     # - Savunma: Def_Actions = TklW + Int; üçü tam ağırlıkta savunmayı 3 kez sayardı.
+    # - FotMob: xA ile asist, yaratılan şans ile xA, top kazanma ile savunma aksiyonu örtüşür.
     POSITION_WEIGHTS = {
-        "FW": {"Gls_adj": 0.50, "GA_non_pk_adj": 0.50, "Sh_adj": 0.50, "SoT_adj": 0.50},
-        "MF": {"Gls_adj": 0.50, "GA_non_pk_adj": 0.50, "Sh_adj": 0.50, "TklW_adj": 0.50, "Int_adj": 0.50},
-        "DF": {"TklW_adj": 0.50, "Int_adj": 0.50},
+        "FW": {"Gls_adj": 0.50, "GA_non_pk_adj": 0.50, "Sh_adj": 0.50, "SoT_adj": 0.50,
+               "Ast_adj": 0.50, "xA_adj": 0.75, "Chances_adj": 0.50},
+        "MF": {"Gls_adj": 0.50, "GA_non_pk_adj": 0.50, "Sh_adj": 0.50, "TklW_adj": 0.50, "Int_adj": 0.50,
+               "Ast_adj": 0.50, "xA_adj": 0.75, "Chances_adj": 0.50, "xG_adj": 0.75, "Recoveries_adj": 0.75},
+        "DF": {"TklW_adj": 0.50, "Int_adj": 0.50, "xA_adj": 0.50, "Recoveries_adj": 0.75},
         "GK": {},
     }
 
@@ -124,7 +134,8 @@ class PlayerSimilarityEngine:
 
         # 1. Z-Score (StandardScaler) ile tüm metrikleri aynı ölçeğe getir
         scaler = StandardScaler()
-        z_matrix = scaler.fit_transform(pos_df[features].fillna(0.0))
+        feat = pos_df[features]
+        z_matrix = scaler.fit_transform(feat.fillna(feat.median()).fillna(0.0))
 
         # 2. Çoklu doğrusal bağlantı (multicollinearity) ağırlıklarını uygula
         weights = self._get_feature_weights(pos_key, features)

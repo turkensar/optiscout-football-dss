@@ -178,3 +178,14 @@ def test_single_word_inside_longer_name_needs_same_club():
     assert out.loc["Arthur|2006|Palmeiras", "TM_Name"] == "Arthur Gabriel"
     assert out.loc["Benjamin Arthur|2006|Brentford", "Match_Method"] == "exact"
     assert "Ayoni Santos|2006|PSV" not in out.index
+
+
+def test_manual_exclusion_blocks_wrong_match():
+    fb = pd.DataFrame([dict(Player="Pedro Castro", Squad="RB New York", Born=2006, Nation="BRA")])
+    fb["norm_name"] = fb["Player"].map(normalize)
+    fb["Row_Key"] = fb["Player"] + "|" + fb["Born"].astype(str) + "|" + fb["Squad"]
+    tm = pd.DataFrame([dict(player_id=1004741, name="Pedro", current_club_name="Zenit",
+                            birth_year=2006, market_value_in_eur=20_000_000, sub_position="Left Winger",
+                            country_of_citizenship="Brazil")])
+    tm["norm_name"] = tm["name"].map(normalize)
+    assert match(fb, tm, exclusions={("Pedro Castro|2006|RB New York", 1004741)}).empty

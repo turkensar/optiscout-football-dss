@@ -129,6 +129,15 @@ def positions_compatible(fbref_pos: str, sub_position) -> bool:
 
 
 LIVE_PATH = os.path.join(BASE_DIR, "data", "tm_live_values.csv")
+# Elle bulunan yanlis eslesmeler: Row_Key + TM oyuncu numarasi (ör. "Pedro Castro" <-> Zenit'teki "Pedro")
+EXCLUSIONS_PATH = os.path.join(BASE_DIR, "data", "match_exclusions.csv")
+
+
+def load_exclusions(path: str = EXCLUSIONS_PATH) -> set:
+    if not path or not os.path.exists(path):
+        return set()
+    ex = pd.read_csv(path, comment="#")
+    return {(str(k), int(t)) for k, t in zip(ex["Row_Key"], ex["TM_Player_ID"])}
 
 
 def apply_live_values(tm: pd.DataFrame, live_path: str = LIVE_PATH) -> pd.DataFrame:
@@ -194,13 +203,14 @@ def load_fbref(paths) -> pd.DataFrame:
     return fb.drop_duplicates("Row_Key")
 
 
-def match(fb: pd.DataFrame, tm: pd.DataFrame) -> pd.DataFrame:
+def match(fb: pd.DataFrame, tm: pd.DataFrame, exclusions: set = None) -> pd.DataFrame:
     if "value_ok" not in tm.columns:
         tm = tm.assign(value_ok=tm["market_value_in_eur"].notna())
     if "Pos" not in fb.columns:
         fb = fb.assign(Pos="")
     if "Nation" not in fb.columns:
         fb = fb.assign(Nation="")
+    exclusions = load_exclusions() if exclusions is None else exclusions
     by_year = {year: grp for year, grp in tm.groupby("birth_year")}
     out = []
     for row in fb.itertuples(index=False):
@@ -209,6 +219,8 @@ def match(fb: pd.DataFrame, tm: pd.DataFrame) -> pd.DataFrame:
             continue
         scored = []
         for c in cands.itertuples(index=False):
+            if exclusions and (row.Row_Key, int(c.player_id)) in exclusions:
+                continue
             method, score = name_score(row.norm_name, c.norm_name)
             if not method:
                 continue

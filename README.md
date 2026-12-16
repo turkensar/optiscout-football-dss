@@ -3,7 +3,7 @@
 
 # ⚽ OptiScout: Data-Driven Football Scouting & Squad Optimization DSS
 
-Avrupa'nın 5 büyük ligi (Premier League, La Liga, Serie A, Bundesliga, Ligue 1) ile **Süper Lig, Primeira Liga, Eredivisie ve Belçika Pro League**'in **2026-2027 sezonu FBref** verileri üzerine inşa edilmiş; **Veri Mühendisliği**, **İstatistiksel Benzerlik Analizi (stil + seviye hibrit benzerliği)**, **Makine Öğrenmesi (piyasa değeri regresyonu)** ve **Yöneylem Araştırması (Mixed-Integer Linear Programming - MILP)** yöntemlerini birleştiren interaktif bir **Karar Destek Sistemi (Decision Support System - DSS)**.
+Avrupa'nın 5 büyük ligi (Premier League, La Liga, Serie A, Bundesliga, Ligue 1) ile **Süper Lig dahil 17 ek ligin** (toplam 22 lig, ~7.500 oyuncu) **2026-2027 sezonu FBref** verileri üzerine inşa edilmiş; **Veri Mühendisliği**, **İstatistiksel Benzerlik Analizi (stil + seviye hibrit benzerliği)**, **Makine Öğrenmesi (piyasa değeri regresyonu)** ve **Yöneylem Araştırması (Mixed-Integer Linear Programming - MILP)** yöntemlerini birleştiren interaktif bir **Karar Destek Sistemi (Decision Support System - DSS)**.
 
 ![OptiScout demo](images/demo.gif)
 
@@ -353,14 +353,17 @@ Per-90 metriklerde $k = 450$ dakikadır (5 maçlık sanal veri). Çok oynayan oy
 
 ## 🌍 Ek Ligler ve Lig Gücü Katsayısı
 
-Big-5'e ek olarak dört lig vardır. Her biri FBref'in oyuncu tablolarından gelir ve `scripts/add_league.py` ile ana veri biçimine çevrilir:
+Big-5'e ek olarak 17 lig vardır. Her biri FBref'in oyuncu tablolarından gelir ve `scripts/add_league.py` ile ana veri biçimine çevrilir. İlk dördü yerleşiktir; diğerleri `update_leagues.py --html-dir` ile kaydedilmiş sayfalardan **otomatik tanınır** (lig numarası ve adı sayfa adresinden, ülke "Governing Country" satırından okunur) ve `data/extra_leagues.json`'a kaydedilir.
 
-| Lig | Klasör | Katsayı ($f$) | Gerekçe (Opta kulüp ortalaması) |
-| :--- | :--- | :---: | :--- |
-| Primeira Liga | `data/primeira_liga` | 0.80 | ~80 |
-| Belçika Pro League | `data/belgian_pro_league` | 0.80 | Süper Lig'in biraz üstünde |
-| Süper Lig | `data/super_lig` | 0.75 | ~78 |
-| Eredivisie | `data/eredivisie` | 0.75 | ~79 |
+| Lig | Katsayı ($f$) | Lig | Katsayı ($f$) |
+| :--- | :---: | :--- | :---: |
+| Primeira Liga | 0.80 | Championship | 0.75 |
+| Belçika Pro League | 0.80 | Brasileirão | 0.75 |
+| Süper Lig | 0.75 | Avusturya Bundesliga | 0.72 |
+| Eredivisie | 0.75 | Arjantin, MLS, İsviçre, Yunanistan | 0.70 |
+| Danimarka, Çekya, Hırvatistan | 0.68 | İskoçya, Polonya, Sırbistan, Suudi | 0.65 |
+
+Ek liglerin katsayıları Opta kulüp ortalamaları ve UEFA ülke sıralamasına dayanan kaba varsayımlardır; kenar çubuğundan ayarlanabilir.
 
 ```bash
 # her lig klasöründe: stats.csv keepers.csv shooting.csv playingtime.csv misc.csv
@@ -395,9 +398,9 @@ Sezon ilerledikçe veriler iki yoldan güncellenir. Son güncelleme tarihleri (h
 | Piyasa değeri, sözleşme, mevki | Kaggle `davidcariboo/player-scores` (Transfermarkt) | GitHub Actions (`update-data.yml`) | Her pazartesi denenir; kaynak 6 Temmuz 2026'dan beri donuk (yukarıdaki not) |
 | Süper Lig, Portekiz, Hollanda, Belçika | FBref | Yerelde `python scripts/update_leagues.py` | İstendiğinde |
 
-**Otomatik iş (Big-5 + Transfermarkt):** `scripts/update_data.py` iki veri setini indirir, repodaki dosyayla aynı sütunları seçerek `players_data_light` dosyasını yeniden üretir, piyasa değerlerini yeniden eşleştirir ve testleri çalıştırır. Veri değiştiyse ve testler geçtiyse sonuç repoya commit'lenir. Yeni dosya bozuk görünürse (sütun eksik, oyuncu sayısı %20'den fazla düşmüş) hiçbir şey yazılmaz. Verinin tarihi indirme günü değil, kaynağın dosyayı Kaggle'da yayınladığı gündür; Transfermarkt dosyası bir önceki çalıştırmayla aynıysa tarih hiç ilerletilmez. Kaynak 45 günden uzun süredir yenilenmediyse iş sarı bir uyarı verir, uygulama da 60 günden eski Transfermarkt verisinde kenar çubuğunda uyarı gösterir. Kurulum için repo ayarlarında (*Settings → Secrets and variables → Actions*) Kaggle API anahtarından iki sır tanımlanır: `KAGGLE_USERNAME` ve `KAGGLE_KEY`. İş, *Actions → update-data → Run workflow* ile elle de başlatılabilir.
+**Otomatik iş (Big-5 + Transfermarkt + FotMob):** `scripts/update_data.py` iki veri setini indirir, repodaki dosyayla aynı sütunları seçerek `players_data_light` dosyasını yeniden üretir, piyasa değerlerini yeniden eşleştirir ve testleri çalıştırır. Veri değiştiyse ve testler geçtiyse sonuç repoya commit'lenir. Yeni dosya bozuk görünürse (sütun eksik, oyuncu sayısı %20'den fazla düşmüş) hiçbir şey yazılmaz. Verinin tarihi indirme günü değil, kaynağın dosyayı Kaggle'da yayınladığı gündür; Transfermarkt dosyası bir önceki çalıştırmayla aynıysa tarih hiç ilerletilmez. Kaynak 45 günden uzun süredir yenilenmediyse iş sarı bir uyarı verir, uygulama da 60 günden eski Transfermarkt verisinde kenar çubuğunda uyarı gösterir. Kurulum için repo ayarlarında (*Settings → Secrets and variables → Actions*) Kaggle API anahtarından iki sır tanımlanır: `KAGGLE_USERNAME` ve `KAGGLE_KEY`. İş, *Actions → update-data → Run workflow* ile elle de başlatılabilir.
 
-**Ek ligler (yerel):** FBref otomatik istekleri Cloudflare ile engellediği için ek ligler bulut yerine kendi bilgisayarında, gerçek bir tarayıcı penceresiyle çekilir. Doğrulama çıkarsa pencerede kullanıcı tamamlar; betik sayfalar arasında birkaç saniye bekleyerek 20 tabloyu (4 lig × 5 tablo) indirir, `add_league.py` ile birleştirir. Bir ligin tablolarından biri eksik gelirse o lig hiç değiştirilmez.
+**Ek ligler (yerel):** FBref otomatik istekleri Cloudflare ile engellediği için ek ligler bulut yerine kendi bilgisayarında, gerçek bir tarayıcı penceresiyle çekilir. Doğrulama çıkarsa pencerede kullanıcı tamamlar; betik sayfalar arasında birkaç saniye bekleyerek her lig için 5 tabloyu indirir, `add_league.py` ile birleştirir. Bir ligin tablolarından biri eksik gelirse o lig hiç değiştirilmez.
 
 ```bash
 pip install -r requirements-update.txt

@@ -34,7 +34,7 @@ VERSIONS_PATH = os.path.join(BASE_DIR, "data", "data_versions.json")
 TM_LEAGUES = {
     "GB1": "Premier League", "ES1": "La Liga", "L1": "Bundesliga", "IT1": "Serie A", "FR1": "Ligue 1",
     "TR1": "Süper Lig", "PO1": "Primeira Liga", "NL1": "Eredivisie", "BE1": "Belçika", "GB2": "Championship",
-    "BRA1": "Brasileirão", "AR1N": "Arjantin", "MLS1": "MLS", "A1": "Avusturya", "C1": "İsviçre",
+    "BRA1": "Brasileirão", "AR1N": "Arjantin", "ARG1": "Arjantin", "MLS1": "MLS", "A1": "Avusturya", "C1": "İsviçre",
     "DK1": "Danimarka", "SC1": "İskoçya", "TS1": "Çekya", "KR1": "Hırvatistan", "PL1": "Polonya",
     "GR1": "Yunanistan", "SER1": "Sırbistan",
 }
