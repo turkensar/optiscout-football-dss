@@ -14,6 +14,11 @@ from similarity_engine import PlayerSimilarityEngine
 import headtohead as h2h
 from squad_optimizer import SquadOptimizer
 from team_style import FEATURES as TEAM_STYLE_FEATURES, TeamStyle
+
+try:
+    from scripts.import_tm_live import TM_LEAGUES as TM_LEAGUE_NAMES
+except ImportError:  # betik yoksa adlar kod olarak gosterilir
+    TM_LEAGUE_NAMES = {}
 from value_model import MarketValueModel
 
 st.set_page_config(
@@ -347,13 +352,16 @@ if _versions:
         "Son güncelleme: Big-5 " + _versions.get("big5_updated", "—")
         + "".join(f" · {name} {_lg_dates[k]}" for k, name in _league_names.items() if k in _lg_dates)
         + " · Transfermarkt " + _versions.get("transfermarkt_snapshot", "—")
+        + "".join(f" · TM {TM_LEAGUE_NAMES.get(k, k)} {d}" for k, d in _versions.get("transfermarkt_live", {}).items())
     )
     _tm_date = _versions.get("transfermarkt_snapshot")
+    _tm_live = [TM_LEAGUE_NAMES.get(k, k) for k in _versions.get("transfermarkt_live", {})]
     if _tm_date and (pd.Timestamp.today().normalize() - pd.Timestamp(_tm_date)).days > 60:
         st.sidebar.warning(
             f"Transfermarkt verisi {_tm_date} tarihli: kaynak proje (transfermarkt-datasets) o tarihten beri "
             "güncellenmiyor. Piyasa değerleri ve sözleşmeler yaz transferlerini ve uzatmaları içermiyor; "
             "bedel ve transfer önerilerini buna göre yorumlayın."
+            + (f" Güncel değerler Transfermarkt'tan doğrudan alındı: {', '.join(_tm_live)}." if _tm_live else "")
         )
 if has_values:
     _moved = df[df["Moved_Since_Snapshot"] & (df["Contract_Status"] == "moved")

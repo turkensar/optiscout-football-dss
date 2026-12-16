@@ -176,6 +176,20 @@ Gerçekçilik kuralı olmadan model her kulübe skor/fiyat oranı en iyi birkaç
 
 Bu kurallarla aynı oyuncunun önerildiği en fazla kulüp sayısı 14'ten 5'e düştü. Kural arayüzden kapatılabilir; %50'lik eşik "Kulüp seviyesi toleransı" ayarıyla değiştirilebilir. Eşikler varsayımdır: maaş, oyuncunun isteği ve Avrupa kupası gibi etkenler modelde yoktur.
 
+## 💶 Güncel Transfermarkt Değerleri (elle çekim)
+
+Kaggle'daki Transfermarkt kopyası (`davidcariboo/player-scores`) Temmuz 2026'dan beri güncellenmiyor.
+Transfermarkt'ın kendi piyasa değeri güncellemeleri (ör. Aralık 2026) lig lig, kulüplerin kadro
+sayfalarından tarayıcıyla, yavaş (sayfa başına birkaç saniye) çekilir ve `scripts/import_tm_live.py`
+ile `data/tm_live_values.csv`'ye yazılır.
+
+- `build_market_values.py` bu dosyayı Kaggle verisinin üstüne yazar: aynı oyuncu numarasında kulüp, değer,
+  sözleşme, mevki ve ayak güncellenir; Kaggle'da olmayan yeni oyuncular eklenir. Bir lig yeniden
+  çekildiğinde o ligin eski satırları değiştirilir.
+- Çekilen ligler ve tarihleri `data_versions.json > transfermarkt_live`'da tutulur ve kenar çubuğunda görünür.
+- Transfermarkt'ın kullanım şartları otomatik çekmeyi yasaklar; yalnızca ticari olmayan kullanım için,
+  seyrek ve yavaş yapılır. Doğrulama ekranı çıkarsa çekim durdurulur.
+
 ## 📊 FotMob Gelişmiş Oyuncu Metrikleri
 
 FBref, Ocak 2026'da Opta verisi gidince xG, progresif pas gibi gelişmiş istatistikleri kaldırdı. Bu

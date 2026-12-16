@@ -128,8 +128,44 @@ def positions_compatible(fbref_pos: str, sub_position) -> bool:
     return True
 
 
-def load_transfermarkt(path: str) -> pd.DataFrame:
-    tm = pd.read_csv(path)
+LIVE_PATH = os.path.join(BASE_DIR, "data", "tm_live_values.csv")
+
+
+def apply_live_values(tm: pd.DataFrame, live_path: str = LIVE_PATH) -> pd.DataFrame:
+    """Transfermarkt'tan elle cekilen guncel kadro verisini (scripts/import_tm_live.py) Kaggle
+    kopyasinin ustune yazar: ayni oyuncuda kulup, deger, sozlesme, mevki ve ayak guncellenir;
+    Kaggle'da olmayan oyuncular (yaz transferiyle gelen yeni kayitlar) eklenir."""
+    if not live_path or not os.path.exists(live_path):
+        return tm
+    live = pd.read_csv(live_path, dtype={"player_id": "Int64"})
+    live = live[live["player_id"].notna()].drop_duplicates("player_id", keep="last")
+    if live.empty:
+        return tm
+    tm = tm.copy()
+    tm["player_id"] = pd.to_numeric(tm["player_id"], errors="coerce").astype("Int64")
+    cols = ["current_club_name", "market_value_in_eur", "contract_expiration_date", "sub_position", "foot"]
+    upd = live.set_index("player_id")
+    hit = tm["player_id"].isin(upd.index)
+    for col in cols:
+        if col not in tm.columns:
+            tm[col] = pd.NA
+        new_vals = tm.loc[hit, "player_id"].map(upd[col])
+        # Bos gelen alan (ör. sozlesmesi yazmayan oyuncu) eski degeri silmez; deger ise her zaman yenilenir
+        keep_old = new_vals.isna() & (col != "market_value_in_eur")
+        tm.loc[hit, col] = new_vals.where(~keep_old, tm.loc[hit, col]).to_numpy()
+    if "last_season" in tm.columns:
+        tm.loc[hit, "last_season"] = tm["last_season"].max()
+    extra = live[~live["player_id"].isin(tm["player_id"])]
+    if not extra.empty:
+        add = extra[["player_id", "name", "date_of_birth"] + cols].copy()
+        if "last_season" in tm.columns:
+            add["last_season"] = tm["last_season"].max()
+        tm = pd.concat([tm, add], ignore_index=True)
+    return tm
+
+
+def load_transfermarkt(path: str, live_path: str = LIVE_PATH) -> pd.DataFrame:
+    tm = apply_live_values(pd.read_csv(path), live_path)
     season_ok = tm["last_season"] >= VALUE_MIN_SEASON if "last_season" in tm.columns else True
     tm["value_ok"] = tm["market_value_in_eur"].notna() & season_ok
     tm["birth_year"] = pd.to_datetime(tm["date_of_birth"], errors="coerce").dt.year
