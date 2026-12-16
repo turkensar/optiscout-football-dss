@@ -145,6 +145,9 @@ COLUMN_LABELS = {
     "Line_Breaking_p90": "Çizgi Kıran Pas/90", "Recoveries_p90": "Top Kazanma/90",
     "Poss_Won_Att3rd_p90": "Önde Top Kazanma/90", "Goals_Prevented_p90": "Önlenen Gol/90",
     "Pass_Pct": "Pas %", "FotMob_Rating": "FotMob Puanı",
+    "Duels_Won_p90": "İkili Kazanma/90", "Aerials_Won_p90": "Hava Topu/90", "Poss_Lost_p90": "Top Kaybı/90",
+    "Final_Third_Passes_p90": "Son 1/3 Pas/90", "Duel_Pct": "İkili %", "Aerial_Pct": "Hava Topu %",
+    "Sofascore_Rating": "Sofascore Puanı",
     "Def_Actions_p90": "Savunma Aks./90", "GA_non_pk_p90": "PS'siz G+A/90",
     "OptiScout_Score": "OptiScout", "Effective_Score": "Rol Skoru",
     "Similarity_Score": "Benzerlik", "Team_Style_Fit": "Takım Stili", "Style_Score": "Stil", "Level_Score": "Seviye", "Market_Value_M": "Piyasa Değeri",
@@ -171,6 +174,8 @@ AXIS_LABELS = {
     "xG_p90": "xG/90", "xA_p90": "xA/90", "Chances_p90": "Yaratılan Şans/90",
     "Box_Touches_p90": "Rakip Ceza Sahasında Topla Buluşma/90", "Line_Breaking_p90": "Çizgi Kıran Pas/90",
     "Recoveries_p90": "Top Kazanma/90", "Poss_Won_Att3rd_p90": "Son Üçte Birde Top Kazanma/90",
+    "Duels_Won_p90": "Kazanılan İkili Mücadele/90", "Aerials_Won_p90": "Kazanılan Hava Topu/90",
+    "Final_Third_Passes_p90": "Son Üçte Birde İsabetli Pas/90",
 }
 
 
@@ -353,6 +358,7 @@ if _versions:
         + "".join(f" · {name} {_lg_dates[k]}" for k, name in _league_names.items() if k in _lg_dates)
         + " · Transfermarkt " + _versions.get("transfermarkt_snapshot", "—")
         + "".join(f" · TM {TM_LEAGUE_NAMES.get(k, k)} {d}" for k, d in _versions.get("transfermarkt_live", {}).items())
+        + (f" · Sofascore {_versions['sofascore_updated']}" if _versions.get("sofascore_updated") else "")
     )
     _tm_date = _versions.get("transfermarkt_snapshot")
     _tm_live = [TM_LEAGUE_NAMES.get(k, k) for k in _versions.get("transfermarkt_live", {})]
@@ -462,7 +468,8 @@ with tab1:
         # anlamlıdır; "Tümü" görünümünde genel skor ve ham per-90 değerler sunulur.
         raw_metrics = ["Gls_p90", "Ast_p90", "xG_p90", "xA_p90", "Chances_p90", "Box_Touches_p90",
                        "Line_Breaking_p90", "Recoveries_p90", "Poss_Won_Att3rd_p90", "GA_non_pk_p90",
-                       "Def_Actions_p90"]
+                       "Def_Actions_p90", "Duels_Won_p90", "Aerials_Won_p90", "Final_Third_Passes_p90",
+                       "Poss_Lost_p90"]
         if pos_filter == "GK":
             raw_metrics = ["Goals_Prevented_p90", "Saves_p90"]
         sort_options = (
@@ -498,13 +505,13 @@ with tab1:
     with c_x:
         x_axis_col = st.selectbox(
             "X Ekseni", ["Sh/90", "xG_p90", "Gls_p90", "Ast_p90", "xA_p90", "Chances_p90", "Line_Breaking_p90",
-                         "Crs_p90", "TklW_p90", "Recoveries_p90"], index=0,
+                         "Crs_p90", "TklW_p90", "Recoveries_p90", "Final_Third_Passes_p90"], index=0,
             format_func=lambda c: AXIS_LABELS.get(c, c),
         )
     with c_y:
         y_axis_col = st.selectbox(
             "Y Ekseni", ["Gls_p90", "xG_p90", "SoT/90", "Box_Touches_p90", "GA_non_pk_p90", "xA_p90",
-                         "Int_p90", "Def_Actions_p90", "Poss_Won_Att3rd_p90"], index=0,
+                         "Int_p90", "Def_Actions_p90", "Poss_Won_Att3rd_p90", "Duels_Won_p90", "Aerials_Won_p90"], index=0,
             format_func=lambda c: AXIS_LABELS.get(c, c),
         )
 

@@ -40,17 +40,20 @@ _BOX = ("Box_Touches_p90", "Rakip ceza sahasında topla buluşma /90", "{:.1f}",
 _LBP = ("Line_Breaking_p90", "Çizgi kıran pas /90", "{:.1f}", True)
 _REC = ("Recoveries_p90", "Top kazanma /90", "{:.1f}", True)
 _PAS = ("Pass_Pct", "Pas isabeti", "%{:.0f}", True)
+_AER = ("Aerial_Pct", "Hava topu kazanma", "%{:.0f}", True)
+_DUE = ("Duel_Pct", "İkili mücadele kazanma", "%{:.0f}", True)
+_LOS = ("Poss_Lost_p90", "Top kaybı /90", "{:.1f}", False)
 ROLE_STATS = {
     "GK": [("Save%", "Kurtarış yüzdesi", "%{:.1f}", True),
            ("Goals_Prevented_p90", "Önlenen gol /90", "{:.2f}", True),
            ("GA90", "Maç başı yenilen gol", "{:.2f}", False), ("CS%", "Gol yemeden biten maç", "%{:.0f}", True)],
-    "CB": [_DEF, _REC, _LBP, _PAS, ("Fls_p90", "Faul /90", "{:.2f}", False)],
-    "FB": [_DEF, _XA, _CHC, _CRS, _LBP],
-    "DM": [_DEF, _REC, _LBP, _PAS, ("Fls_p90", "Faul /90", "{:.2f}", False)],
-    "CM": [_XA, _LBP, _CHC, _REC, ("GA_non_pk_p90", "Penaltısız gol + asist /90", "{:.2f}", True)],
+    "CB": [_DEF, _AER, _DUE, _REC, _LBP, _PAS],
+    "FB": [_DEF, _DUE, _XA, _CHC, _CRS, _LBP],
+    "DM": [_DEF, _DUE, _REC, _LBP, _PAS, _LOS],
+    "CM": [_XA, _LBP, _CHC, _REC, _DUE, _LOS],
     "AM": [_XG, _XA, _CHC, _BOX, ("GA_non_pk_p90", "Penaltısız gol + asist /90", "{:.2f}", True)],
     "W": [_GLS, _XG, _XA, _BOX, _CHC],
-    "ST": [_GLS, _XG, _BOX, _SH, ("G/Sh", "Şut başına gol", "{:.2f}", True)],
+    "ST": [_GLS, _XG, _BOX, _SH, _AER, ("G/Sh", "Şut başına gol", "{:.2f}", True)],
 }
 ROLE_STATS["DF"], ROLE_STATS["MF"], ROLE_STATS["FW"] = ROLE_STATS["CB"], ROLE_STATS["CM"], ROLE_STATS["ST"]
 

@@ -37,5 +37,6 @@
     "TS1": "2026-12-16"
   },
   "transfermarkt_sha256": "b94216cf2ff8777b5eddd4fd91402c19e757b366fbdeb4f4437580c302ff2d66",
-  "transfermarkt_snapshot": "2026-07-06"
+  "transfermarkt_snapshot": "2026-07-06",
+  "sofascore_updated": "2026-12-16"
 }

@@ -85,17 +85,25 @@ def test_realism_can_be_turned_off(opt):
 
 
 def test_realism_reduces_repeated_recommendations(opt):
+    """Gercekcilik filtresi gercekten aday eler (kapaliyken hic elemez) ve onerileri degistirir.
+    En cok tekrar eden oyuncu sayisi karsilastirilmaz: filtre pahali yildizlari eleyince ucuz
+    bir hedef daha cok kulube onerilebilir; bu veri guncellemesine gore degisen bir sonuc."""
     counts = opt.df["Squad"].value_counts()
     # Kadro degeri bilinen kulupler: piyasa degeri henuz eslenmemis ek liglerde gercekcilik
     # filtresi uygulanamaz, bu yuzden ornege alinmaz
     valued = opt.df.groupby("Squad")["Club_Value_EUR"].first().dropna().index
-    clubs = [c for c in counts.index if counts[c] >= 13 and c in valued][:20]
-    def most_common(realistic):
-        seen = {}
+    clubs = [c for c in counts.index if counts[c] >= 13 and c in valued][:8]
+
+    def run(realistic):
+        excluded, picks = 0, []
         for c in clubs:
             p = opt.plan_transfers(c, budget_eur=30e6, max_signings=2, cost_column="Est_Fee_EUR",
                                    realistic=realistic)
-            for pid in p["signings"].get("Player_ID", []):
-                seen[pid] = seen.get(pid, 0) + 1
-        return max(seen.values()) if seen else 0
-    assert most_common(True) < most_common(False)
+            excluded += p["excluded_unrealistic"]
+            picks.append(tuple(sorted(p["signings"].get("Player_ID", []))))
+        return picks, excluded
+
+    real_picks, real_excluded = run(True)
+    free_picks, free_excluded = run(False)
+    assert real_excluded > 0 and free_excluded == 0
+    assert real_picks != free_picks

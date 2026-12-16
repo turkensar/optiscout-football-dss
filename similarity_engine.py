@@ -18,24 +18,26 @@ class PlayerSimilarityEngine:
     """
 
     # FBref temel metrikleri + FotMob gelişmiş metrikleri (xG, xA, ceza sahası teması, çizgi
-    # kıran pas, top kazanma...). FotMob verisi olmayan oyuncuda bu metrikler aday havuzunun
+    # kıran pas, top kazanma...) ve Sofascore metrikleri (ikili mücadele, hava topu, son üçte
+    # birde pas). FotMob verisi olmayan oyuncuda bu metrikler aday havuzunun
     # medyanıyla doldurulur (nötr), 0 sayılmaz.
     POSITION_FEATURES = {
         "FW": [
             "Gls_adj", "Ast_adj", "GA_non_pk_adj", "Sh_adj", "SoT_adj",
             "G_Sh_adj", "Crs_adj", "Fld_adj", "Def_Actions_adj",
             "xG_adj", "xA_adj", "Box_Touches_adj", "Chances_adj", "Poss_Won_Att3rd_adj",
+            "Aerials_Won_adj",
         ],
         "MF": [
             "Gls_adj", "Ast_adj", "GA_non_pk_adj", "Sh_adj", "Crs_adj",
             "Fld_adj", "TklW_adj", "Int_adj", "Def_Actions_adj",
             "xG_adj", "xA_adj", "Chances_adj", "Line_Breaking_adj", "Box_Touches_adj",
-            "Recoveries_adj", "Poss_Won_Att3rd_adj",
+            "Recoveries_adj", "Poss_Won_Att3rd_adj", "Duels_Won_adj", "Final_Third_Passes_adj",
         ],
         "DF": [
             "TklW_adj", "Int_adj", "Def_Actions_adj", "Crs_adj",
             "Ast_adj", "Gls_adj", "Fld_adj", "Fls_adj",
-            "xA_adj", "Line_Breaking_adj", "Recoveries_adj",
+            "xA_adj", "Line_Breaking_adj", "Recoveries_adj", "Duels_Won_adj", "Aerials_Won_adj",
         ],
         "GK": [
             "SavePct_adj", "CSPct_adj", "GA90_adj", "Saves_adj", "Goals_Prevented_adj",

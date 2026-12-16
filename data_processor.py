@@ -190,6 +190,8 @@ LEAGUE_SCALED_METRICS = [
     # FotMob gelişmiş metrikleri (data/fotmob_players.csv)
     "xG_adj", "xA_adj", "Chances_adj", "Box_Touches_adj", "Line_Breaking_adj",
     "Recoveries_adj", "Poss_Won_Att3rd_adj", "Goals_Prevented_adj",
+    # Sofascore metrikleri (data/sofascore_players.csv)
+    "Duels_Won_adj", "Aerials_Won_adj", "Final_Third_Passes_adj",
 ]
 
 # FotMob toplamları -> (_adj adı, _p90 görüntü adı). Kaynak: scripts/update_fotmob_players.py
@@ -207,8 +209,20 @@ FOTMOB_METRICS = {
 # Oran/ortalama sütunları olduğu gibi gösterilir (skora girmez)
 FOTMOB_RATE_COLUMNS = {"FM_Pass_Pct": "Pass_Pct", "FM_Dribble_Pct": "Dribble_Pct",
                        "FM_Rating": "FotMob_Rating", "FM_Acc_Pass_p90": "Acc_Pass_p90"}
+
+# Sofascore toplamları (scripts/import_sofascore.py): ikili mücadele, hava topu, top kaybı,
+# son üçte birde isabetli pas
+SOFASCORE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "sofascore_players.csv")
+SOFASCORE_METRICS = {
+    "SS_Duels_Won": ("Duels_Won_adj", "Duels_Won_p90"),
+    "SS_Aerials_Won": ("Aerials_Won_adj", "Aerials_Won_p90"),
+    "SS_Poss_Lost": ("Poss_Lost_adj", "Poss_Lost_p90"),
+    "SS_Final_Third_Passes": ("Final_Third_Passes_adj", "Final_Third_Passes_p90"),
+}
+SOFASCORE_RATE_COLUMNS = {"SS_Duel_Pct": "Duel_Pct", "SS_Aerial_Pct": "Aerial_Pct",
+                          "SS_Ground_Duel_Pct": "Ground_Duel_Pct", "SS_Rating": "Sofascore_Rating"}
 # "Düşük olması iyi" metrikler (katsayıya bölünür)
-LEAGUE_INVERSE_METRICS = ["GA90_adj", "OnGA_adj"]
+LEAGUE_INVERSE_METRICS = ["GA90_adj", "OnGA_adj", "Poss_Lost_adj"]
 
 # Bu sayidan az oyunculu rol grubunda yuzdelik dilim anlamsizlasir -> genis gruba dusulur
 MIN_ROLE_GROUP = 20
@@ -441,12 +455,14 @@ class FootballDataProcessor:
         # Eşleşmeyen ya da FotMob'un listelemediği oyuncuda boş kalır; skorlamada o metrik
         # atlanır ve ağırlığı diğerlerine dağıtılır.
         df = self._attach_fotmob(df)
-        for src, (adj, p90) in FOTMOB_METRICS.items():
-            if src in df.columns:
-                df[adj] = self._shrink_rate(df, src, "FM_90s", k90)
-                df[p90] = (df[src] / df["FM_90s"].where(df["FM_90s"] > 0)).round(2)
-            else:
-                df[adj] = df[p90] = np.nan
+        df = self._attach_sofascore(df)
+        for metrics, denom in ((FOTMOB_METRICS, "FM_90s"), (SOFASCORE_METRICS, "SS_90s")):
+            for src, (adj, p90) in metrics.items():
+                if src in df.columns:
+                    df[adj] = self._shrink_rate(df, src, denom, k90)
+                    df[p90] = (df[src] / df[denom].where(df[denom] > 0)).round(2)
+                else:
+                    df[adj] = df[p90] = np.nan
 
         per90_map = {
             "Gls_adj": "Gls",
@@ -662,6 +678,22 @@ class FootballDataProcessor:
         return df
 
     @staticmethod
+    def _attach_sofascore(df: pd.DataFrame) -> pd.DataFrame:
+        if not os.path.exists(SOFASCORE_PATH):
+            df["SS_90s"] = np.nan
+            for col in SOFASCORE_RATE_COLUMNS.values():
+                df[col] = np.nan
+            return df
+        ss = pd.read_csv(SOFASCORE_PATH).drop_duplicates("Row_Key")
+        keep = ["Row_Key", "SS_Min"] + [c for c in SOFASCORE_METRICS if c in ss.columns] \
+            + [c for c in SOFASCORE_RATE_COLUMNS if c in ss.columns]
+        df = df.drop(columns=[c for c in keep if c != "Row_Key" and c in df.columns])
+        df = df.merge(ss[keep], on="Row_Key", how="left")
+        df["SS_90s"] = df["SS_Min"] / 90.0
+        df = df.rename(columns={k: v for k, v in SOFASCORE_RATE_COLUMNS.items() if k in df.columns})
+        return df
+
+    @staticmethod
     def _possession_adjust(df: pd.DataFrame) -> pd.DataFrame:
         team = df.groupby("Squad").agg(def_act=("Def_Actions", "sum"), mins=("Min", "sum"),
                                        league=("League", "first"))
@@ -826,12 +858,16 @@ class FootballDataProcessor:
             "att": wavg([(0.30, "GA_non_pk_adj", True), (0.15, "Gls_adj", True), (0.10, "SoT_adj", True),
                          (0.05, "G_Sh_adj", True), (0.25, "xG_adj", True), (0.15, "Box_Touches_adj", True)]),
             # FotMob: xA, yaratılan şans, çizgi kıran pas
+            # Sofascore: son üçte birde isabetli pas ve top kaybı (az olan iyi)
             "cre": wavg([(0.50 * w, col, True) for col, w in cre_w.items()]
                         + [(0.20, "xA_adj", True), (0.15, "Chances_adj", True),
-                           (0.15, "Line_Breaking_adj", True)]),
+                           (0.15, "Line_Breaking_adj", True), (0.10, "Final_Third_Passes_adj", True),
+                           (0.10, "Poss_Lost_adj", False)]),
             # FotMob: top kazanma ve son üçte birde top kazanma (önde pres)
+            # Sofascore: kazanılan ikili mücadele ve hava topu
             "def": wavg([(0.30, "Def_Actions_adj", True), (0.15, "TklW_adj", True), (0.15, "Int_adj", True),
-                         (0.20, "Recoveries_adj", True), (0.20, "Poss_Won_Att3rd_adj", True)]),
+                         (0.20, "Recoveries_adj", True), (0.20, "Poss_Won_Att3rd_adj", True),
+                         (0.15, "Duels_Won_adj", True), (0.10, "Aerials_Won_adj", True)]),
             # FotMob: önlenen gol (xGOT'a göre kurtarılan fazladan gol)
             "gk": wavg([(0.30, "SavePct_adj", True), (0.20, "CSPct_adj", True), (0.15, "GA90_adj", False),
                         (0.05, "Saves_adj", True), (0.30, "Goals_Prevented_adj", True)]),

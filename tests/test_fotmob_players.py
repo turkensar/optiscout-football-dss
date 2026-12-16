@@ -80,3 +80,15 @@ def test_similarity_uses_fotmob_metrics_and_neutral_fill(df):
     df2.loc[df2["Row_Key"] == key, ["xG_adj", "xA_adj", "Box_Touches_adj", "Chances_adj"]] = np.nan
     res2 = PlayerSimilarityEngine(df2).find_similar_players(key, top_n=5, max_age=40)
     assert len(res2) == 5
+
+
+def test_sofascore_metrics_attached_and_poss_lost_inverse(df):
+    if not os.path.exists(dp.SOFASCORE_PATH):
+        pytest.skip("sofascore_players.csv yok")
+    assert df["Duels_Won_p90"].notna().mean() > 0.85
+    assert df["Aerial_Pct"].dropna().between(0, 100).all()
+    # Stoperler hava topunda forvet disindaki herkesten ustundur
+    cb = df[df["Score_Group"] == "CB"]["Aerials_Won_p90"].median()
+    w = df[df["Score_Group"] == "W"]["Aerials_Won_p90"].median()
+    assert cb > 2 * w
+    assert "Poss_Lost_adj" in dp.LEAGUE_INVERSE_METRICS

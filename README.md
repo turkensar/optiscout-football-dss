@@ -208,6 +208,20 @@ boşluk FotMob'un sezon istatistik dosyalarıyla doldurulur (`scripts/update_fot
   (50 sayılmaz). PPDA hiçbir ücretsiz kaynakta tüm ligler için yok; önde pres için "son üçte birde top
   kazanma" kullanılır.
 
+## 🥊 Sofascore Metrikleri (ikili mücadele, hava topu, top kaybı)
+
+FotMob'da olmayan birkaç metrik Sofascore'un sezon istatistiklerinden gelir. Sofascore otomatik
+istekleri engellediği için veri, turnuva sayfası tarayıcıda açıkken yavaşça çekilir, JSON olarak
+kaydedilir ve `scripts/import_sofascore.py` ile FBref oyuncularıyla eşleştirilip
+`data/sofascore_players.csv`'ye yazılır (22 lig; 90+ dakika oynayanların ligine göre %82-100'ü eşleşir).
+
+- **Metrikler:** kazanılan ikili mücadele ve hava topu (sayı ve yüzde), yerde ikili mücadele yüzdesi,
+  top kaybı, son üçte birde isabetli pas, kilit pas, Sofascore reytingi.
+- **Skora katkı:** savunmada kazanılan ikili mücadele (%15) ve hava topu (%10); yaratıcılıkta son üçte
+  birde pas (%10) ve top kaybı (%10, az olan iyi). Eksik veride metrik atlanır.
+- İkame aramasında da kullanılır; kafa kafaya kartları role göre hava topu, ikili mücadele yüzdesi ve
+  top kaybını gösterir. Veri haftalık işle yenilenmez; elle, seyrek yenilenir.
+
 ## 🎨 Takım Stili Uyumu
 
 Fenerbahçe ya da Galatasaray gibi topa sahip olan, rakiplerinin kapanıp az alan verdiği bir takım için,
