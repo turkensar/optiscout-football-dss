@@ -80,7 +80,7 @@ Emmanuel Agyemang|2004|RZ Pellets WAC,austrian_bundesliga,1357730,Emmanuel Agyem
 Emmanuel Chukwu|2006|Austria Lustenau,austrian_bundesliga,1789411,Emmanuel Chukwu,462.0,9.0,0.0,0.0,0.0,0.0,0.0,2.0,24.0,24.0,60.0,0.0,1.027,100.0,35.8,81.8,42.9,,6.53
 Emran Soglo|2005|Sturm Graz,austrian_bundesliga,1525418,Emran Soglo,504.0,9.0,0.3,1.6,0.8,12.0,2.0,14.0,51.0,31.0,42.0,2.24,8.96,56.3,31.3,73.8,16.7,,7.23
 Enrique Aguilar|2007|RB Salzburg,austrian_bundesliga,1667685,Enrique Aguilar,139.0,4.0,0.5,0.1,0.1,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Ercan Kara|1996|Rapid Wien,austrian_bundesliga,1072519,Ercan Kara,1106.0,16.0,9.9,1.6,10.3,8.0,3.0,76.0,9.0,19.0,35.0,6.144,4.916,35.7,6.3,71.6,25.0,0.0,7.47
+Ercan Kara|1996|Rapid Wien,austrian_bundesliga,1072519,Ercan Kara,1106.0,16.0,9.9,1.6,10.3,8.0,3.0,76.0,9.0,19.0,35.0,6.144,4.916,35.7,6.3,70.9,25.0,0.0,7.47
 Erkin Yalcin|2004|Rheindorf Altach,austrian_bundesliga,1695972,Erkin Yalcin,78.0,6.0,0.2,0.2,0.0,2.0,0.0,,,,,,,,,,,,
 Evan Aisowieren|2005|Ried,austrian_bundesliga,1561099,Evan Eghosa Aisowieren,673.0,16.0,3.7,0.2,4.0,5.0,1.0,41.0,11.0,17.0,18.0,2.243,5.234,41.7,10.3,70.6,75.0,,6.69
 Fabian Gmeiner|1997|Austria Lustenau,austrian_bundesliga,792751,Fabian Gmeiner,1177.0,14.0,0.6,1.3,1.0,12.0,2.0,13.0,74.0,37.0,81.0,1.308,11.77,75.0,18.4,71.7,37.3,0.0,6.26
@@ -294,7 +294,7 @@ Yann Massombo|2000|Rheindorf Altach,austrian_bundesliga,1697790,Yann Massombo,11
 Yannick Oberleitner|2002|Grazer AK,austrian_bundesliga,1146400,Yannick Oberleitner,1050.0,12.0,1.6,0.7,1.6,4.0,2.0,30.0,111.0,60.0,161.0,2.333,3.5,75.0,33.8,74.3,36.9,0.0,7.22
 Yorbe Vertessen|2001|RB Salzburg,austrian_bundesliga,940453,Yorbe Vertessen,818.0,16.0,6.0,3.3,5.5,25.0,5.0,51.0,31.0,30.0,20.0,5.453,5.453,25.0,21.6,75.7,58.3,0.0,7.17
 Youba Diarra|1998|Hartberg,austrian_bundesliga,923191,Youba Diarra,1027.0,16.0,0.7,0.9,0.3,8.0,0.0,11.0,90.0,80.0,70.0,5.706,10.27,52.6,35.8,77.2,54.3,0.0,6.99
-Yusuf Demir|2003|Rapid Wien,austrian_bundesliga,1114554,Yusuf Demir,1357.0,16.0,6.4,5.2,8.5,40.0,13.0,66.0,127.0,68.0,53.0,7.539,28.648,42.0,45.0,86.1,69.8,0.0,8.16
+Yusuf Demir|2003|Rapid Wien,austrian_bundesliga,1114554,Yusuf Demir,1357.0,16.0,6.4,5.2,8.5,39.0,13.0,66.0,127.0,68.0,53.0,7.539,28.648,42.0,45.0,86.1,69.8,0.0,8.16
 Yusuf Maart|1995|Ried,austrian_bundesliga,849991,Yusuf Maart,1353.0,16.0,1.0,1.8,0.2,25.0,0.0,6.0,186.0,104.0,66.0,4.51,13.53,50.0,46.0,85.3,58.3,0.0,7.21
 Ármin Pécsi|2005|Hartberg,austrian_bundesliga,1366340,Ármin Pécsi,1440.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,163.0,25.0,0.0,0.0,,25.9,75.3,,1.0,7.03
 Aaron Bibout|2004|Genk,belgian_pro_league,1463600,Aaron Bibout,284.0,14.0,2.9,0.3,3.6,3.0,0.0,25.0,7.0,13.0,9.0,3.156,5.049,71.4,24.1,75.2,75.0,,6.53
@@ -745,7 +745,7 @@ Ademir Santos|1995|Bahia,brasileirao,937552,Ademir,1144.0,31.0,2.5,1.9,2.4,15.0,
 Adonis Frías|1998|Santos,brasileirao,950270,Adonis Frías,765.0,9.0,0.3,0.1,0.8,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Adson|2000|Vasco da Gama,brasileirao,1255479,Adson,843.0,17.0,1.6,1.5,1.8,11.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Agustín Canobbio|1998|Fluminense,brasileirao,840212,Agustín Canobbio,2059.0,28.0,4.9,4.1,6.0,28.0,9.0,106.0,93.0,93.0,71.0,16.014,32.029,50.8,29.8,84.8,52.6,0.0,7.26
-Agustín Giay|2004|Palmeiras,brasileirao,1358345,Agustín Giay,1915.0,27.0,2.0,2.0,2.0,20.0,2.0,38.0,171.0,87.0,118.0,2.128,10.639,47.8,35.9,84.0,44.1,0.0,7.26
+Agustín Giay|2004|Palmeiras,brasileirao,1358345,Agustín Giay,1915.0,27.0,2.0,2.0,2.0,20.0,2.0,38.0,171.0,87.0,118.0,2.128,10.639,47.8,35.9,84.0,44.1,0.0,7.27
 Agustín Rossi|1995|Flamengo,brasileirao,616528,Agustín Rossi,3311.0,37.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,267.0,19.0,0.0,0.0,,20.1,79.9,,1.0,7.02
 Agustín Sant'Anna|1997|RB Bragantino,brasileirao,704019,Agustín Sant'Anna,1050.0,18.0,0.6,2.5,0.6,26.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Aitor Cantalapiedra|1996|Vitória,brasileirao,675600,Aitor Cantalapiedra,337.0,8.0,0.3,0.5,0.3,6.0,1.0,,,,,,,,,,,,
@@ -765,7 +765,7 @@ Alex Muralha|1989|Mirassol,brasileirao,467733,Alex Muralha,225.0,3.0,0.0,0.0,0.0
 Alex Sandro|1991|Flamengo,brasileirao,157865,Alex Sandro,1818.0,24.0,0.3,1.8,0.4,12.0,2.0,22.0,214.0,74.0,109.0,6.06,12.12,46.2,44.0,87.9,57.1,0.0,6.87
 Alex Santana|1995|Corinthians,brasileirao,494241,Alex Santana,23.0,2.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Alex Telles|1992|Botafogo–RJ,brasileirao,428672,Alex Telles,2682.0,35.0,3.3,6.0,3.4,61.0,9.0,14.0,235.0,99.0,165.0,2.98,8.94,50.0,28.6,83.8,47.6,0.0,6.95
-Alexander Barboza|1995|Palmeiras,brasileirao,657969,Alexander Barboza,2071.0,25.0,1.0,1.4,2.9,12.0,4.0,35.0,237.0,82.0,244.0,0.0,6.903,61.5,44.3,80.1,33.9,0.0,7.22
+Alexander Barboza|1995|Palmeiras,brasileirao,657969,Alexander Barboza,2071.0,25.0,1.0,1.4,2.9,12.0,4.0,35.0,237.0,82.0,244.0,0.0,6.903,61.5,44.3,80.1,33.9,0.0,7.23
 Alexandro Bernabei|2000|Internacional,brasileirao,1104156,Alexandro Bernabéi,2390.0,30.0,3.7,4.2,4.3,46.0,5.0,76.0,165.0,126.0,113.0,15.933,39.833,55.7,22.4,74.6,40.3,0.0,7.07
 Alexis Duarte|2000|Santos,brasileirao,887666,Alexis Duarte,90.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Alexsander|2003|Atlético Mineiro,brasileirao,1391210,Alexsander,715.0,17.0,0.5,0.8,0.5,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
@@ -773,12 +773,12 @@ Alisson|1993|Fluminense,brasileirao,449684,Alisson,254.0,8.0,0.0,0.2,0.0,2.0,0.0
 Alix Vinicius|1999|RB Bragantino,brasileirao,1231596,Alix,2027.0,28.0,0.8,0.4,0.8,6.0,0.0,23.0,175.0,87.0,211.0,0.0,9.009,60.0,39.2,84.6,56.3,0.0,6.97
 Allan|1991|Botafogo–RJ,brasileirao,188652,Allan,791.0,16.0,0.3,0.5,0.1,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Allan|1997|Corinthians,brasileirao,676625,Allan,1193.0,23.0,0.8,0.8,0.1,10.0,2.0,4.0,163.0,55.0,57.0,2.651,6.628,87.5,61.2,89.2,67.5,,6.62
-Allan|2004|Palmeiras,brasileirao,1721789,Allan,1553.0,21.0,2.4,1.2,3.4,22.0,2.0,56.0,69.0,62.0,48.0,5.177,48.316,58.5,21.4,85.5,46.2,,7.27
+Allan|2004|Palmeiras,brasileirao,1721789,Allan,1553.0,21.0,2.4,1.2,3.4,22.0,2.0,56.0,69.0,62.0,48.0,5.177,48.316,58.5,21.4,85.5,46.2,,7.28
 Allex|2006|Internacional,brasileirao,1804462,Allex,362.0,12.0,0.5,1.1,0.2,1.0,1.0,,,,,,,,,,,,
 Anderson|1998|Chapecoense,brasileirao,950459,Anderson,1710.0,19.0,0.1,0.0,0.0,1.0,0.0,1.0,0.0,136.0,21.0,0.0,0.0,,19.2,69.3,,1.0,6.75
 Anderson|2002|Vitória,brasileirao,1900654,Anderson Pato,82.0,5.0,0.3,0.0,0.0,3.0,0.0,,,,,,,,,,,,
 Andre Martins|2001|Grêmio,brasileirao,1459652,André,103.0,5.0,1.4,0.1,0.8,1.0,0.0,,,,,,,,,,,,
-Andreas Pereira|1996|Palmeiras,brasileirao,575779,Andreas Pereira,2812.0,35.0,3.4,5.9,2.9,76.0,7.0,26.0,343.0,106.0,85.0,9.373,12.498,50.0,43.9,87.0,59.5,0.0,7.28
+Andreas Pereira|1996|Palmeiras,brasileirao,575779,Andreas Pereira,2812.0,35.0,3.4,5.9,2.9,76.0,7.0,26.0,343.0,106.0,85.0,9.373,12.498,50.0,43.9,87.0,59.5,0.0,7.29
 Andrew|2001|Flamengo,brasileirao,958283,Andrew,90.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Andrey|2008|Vasco da Gama,brasileirao,1899336,Andrey Fernandes,47.0,2.0,0.1,0.1,0.6,1.0,0.0,,,,,,,,,,,,
 André Carrillo|1991|Corinthians,brasileirao,246414,André Carrillo,1248.0,26.0,0.8,1.3,0.0,7.0,0.0,18.0,157.0,55.0,58.0,5.547,18.027,69.2,49.9,91.5,77.0,,6.67
@@ -787,7 +787,7 @@ André Luis|1994|Mirassol,brasileirao,896485,André Luís,801.0,21.0,2.6,0.4,1.6
 André Ramalho|1992|Corinthians,brasileirao,251244,André Ramalho,1026.0,13.0,0.1,0.3,0.1,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 André Silva|1997|São Paulo,brasileirao,919919,André,467.0,16.0,0.3,0.1,0.4,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Andrés González|2006|Remo,brasileirao,1944619,Andrés González,1.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
-Andrés Gómez|2002|Vasco da Gama,brasileirao,1353421,Andrés Gómez,2593.0,32.0,5.7,6.9,7.3,44.0,9.0,189.0,87.0,127.0,83.0,34.573,66.266,40.5,15.7,76.1,31.8,0.0,7.12
+Andrés Gómez|2002|Vasco da Gama,brasileirao,1353421,Andrés Gómez,2593.0,32.0,5.7,6.9,7.3,44.0,9.0,189.0,87.0,127.0,83.0,34.573,66.266,40.5,15.7,76.1,31.8,0.0,7.13
 André|2006|Corinthians,brasileirao,1804815,André,1583.0,26.0,2.0,1.1,1.7,10.0,1.0,37.0,72.0,79.0,50.0,14.071,14.071,50.0,21.7,85.0,72.2,,6.63
 Anthoni|2002|Internacional,brasileirao,1260081,Anthoni,1093.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Anthony Valencia|2003|Flamengo,brasileirao,1353364,Anthony Valencia,38.0,2.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
@@ -797,14 +797,14 @@ Arthur Cabral|1998|Botafogo–RJ,brasileirao,670948,Arthur Cabral,2207.0,31.0,5.
 Arthur Chaves|2001|Botafogo–RJ,brasileirao,1355636,Arthur Chaves,360.0,5.0,0.1,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Arthur Dias|2007|Athletico–PR,brasileirao,1681911,Arthur Dias,2709.0,32.0,0.9,0.4,1.1,8.0,0.0,19.0,302.0,124.0,200.0,3.01,12.04,84.6,42.2,85.9,50.6,0.0,6.99
 Arthur Melo|1996|Santos,brasileirao,654044,Arthur,1357.0,19.0,0.1,1.2,0.0,14.0,1.0,10.0,208.0,91.0,52.0,3.016,6.031,46.2,69.9,91.8,68.8,,7.06
-Arthur|2005|Palmeiras,brasileirao,1787794,Arthur,1587.0,26.0,0.6,0.9,0.1,13.0,1.0,23.0,136.0,66.0,107.0,1.763,8.817,53.3,30.2,82.4,32.3,,6.91
+Arthur|2005|Palmeiras,brasileirao,1787794,Arthur,1587.0,26.0,0.6,0.9,0.1,13.0,1.0,23.0,136.0,66.0,107.0,1.763,8.817,53.3,30.2,82.4,32.3,,6.92
 Artur|1998|São Paulo,brasileirao,754504,Artur,2155.0,29.0,5.9,4.0,7.1,45.0,7.0,90.0,130.0,98.0,49.0,21.55,28.733,41.2,27.5,82.6,61.0,0.0,7.09
 Aurélio Buta|1997|São Paulo,brasileirao,767716,Aurélio Buta,71.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Avellar|2006|Vasco da Gama,brasileirao,1748487,Avellar,37.0,2.0,0.1,0.0,0.2,0.0,0.0,,,,,,,,,,,,
 Ayrton Lucas|1997|Flamengo,brasileirao,578391,Ayrton Lucas,1297.0,23.0,0.7,2.4,0.2,13.0,3.0,23.0,119.0,41.0,76.0,2.882,8.647,50.0,43.9,88.3,35.5,,6.97
 Bastos|1991|Botafogo–RJ,brasileirao,303799,Bastos,521.0,6.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Benjamin Arhin|2006|Internacional,brasileirao,1836585,Benjamin Arhin,1.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
-Benjamín Rollheiser|2000|Santos,brasileirao,1073365,Benjamín Rollheiser,1019.0,32.0,3.8,4.4,3.6,43.0,7.0,31.0,147.0,72.0,31.0,6.793,20.38,42.6,55.8,81.9,50.0,,6.97
+Benjamín Rollheiser|2000|Santos,brasileirao,1073365,Benjamín Rollheiser,1019.0,32.0,3.8,4.4,3.6,43.0,7.0,31.0,147.0,72.0,31.0,6.793,20.38,42.6,55.8,81.9,50.0,,6.98
 Bernardo Zortea|2007|Grêmio,brasileirao,1754229,Bernardo Zortea,95.0,5.0,0.1,0.0,0.0,2.0,0.0,,,,,,,,,,,,
 Bernard|1992|Atlético Mineiro,brasileirao,265116,Bernard,1793.0,31.0,3.6,3.4,3.9,42.0,8.0,55.0,126.0,81.0,44.0,9.961,21.914,45.8,31.2,85.0,70.2,0.0,6.89
 Bezerra|2007|São Paulo,brasileirao,1962182,Pedro Bezerra,7.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
@@ -844,7 +844,7 @@ Carlos Coronel|1996|São Paulo,brasileirao,658563,Carlos Coronel,270.0,3.0,0.0,0
 Carlos Cuesta|1999|Vasco da Gama,brasileirao,834032,Carlos Cuesta,1372.0,16.0,0.4,0.5,0.7,4.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Carlos Eduardo|1989|Mirassol,brasileirao,174062,Eduardo,1723.0,30.0,5.9,1.1,5.2,10.0,1.0,51.0,122.0,53.0,28.0,3.829,7.658,34.8,28.4,85.5,54.2,0.0,6.73
 Carlos Eduardo|1996|Mirassol,brasileirao,637580,Carlos Eduardo,862.0,24.0,1.9,0.4,0.9,9.0,2.0,24.0,24.0,43.0,24.0,9.578,14.367,43.8,14.3,79.2,60.0,,6.33
-Carlos Miguel|1998|Palmeiras,brasileirao,1043826,Carlos Miguel,3150.0,35.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,270.0,55.0,0.0,0.0,,15.2,69.6,,7.7,7.34
+Carlos Miguel|1998|Palmeiras,brasileirao,1043826,Carlos Miguel,3150.0,35.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,270.0,55.0,0.0,0.0,,15.2,69.6,,7.7,7.35
 Carlos Terán|2000|Athletico–PR,brasileirao,1053726,Carlos Terán,1106.0,17.0,0.8,0.3,0.4,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Carlos Vinícius|1995|Grêmio,brasileirao,866201,Carlos Vinícius,2740.0,36.0,10.2,0.9,11.5,12.0,3.0,96.0,15.0,33.0,34.0,12.178,6.089,26.3,6.7,72.5,42.9,0.0,6.69
 Cauan Barros|2004|Vasco da Gama,brasileirao,1459657,Cauan Barros,1304.0,19.0,1.7,0.6,1.0,10.0,3.0,20.0,122.0,67.0,102.0,0.0,4.347,35.7,50.2,89.3,55.8,,
@@ -1134,7 +1134,7 @@ Kayky Almeida|2005|Remo,brasileirao,1483507,Kayky Almeida,486.0,7.0,0.1,0.1,0.1,
 Kayky Chagas|2003|Internacional,brasileirao,1244631,Kayky,69.0,6.0,0.4,0.1,0.3,1.0,0.0,,,,,,,,,,,,
 Kenji|2006|Cruzeiro,brasileirao,1695248,Kenji,358.0,11.0,0.5,0.6,1.2,9.0,1.0,,,,,,,,,,,,
 Keno|1989|Coritiba,brasileirao,566112,Keno,124.0,7.0,0.7,0.0,0.0,1.0,0.0,,,,,,,,,,,,
-Keny Arroyo|2006|Cruzeiro,brasileirao,1626714,Keny Arroyo,1776.0,29.0,4.0,3.7,3.9,34.0,8.0,85.0,78.0,54.0,57.0,11.84,27.627,60.0,25.6,83.9,65.8,0.0,7.13
+Keny Arroyo|2006|Cruzeiro,brasileirao,1626714,Keny Arroyo,1776.0,29.0,4.0,3.7,3.9,34.0,8.0,85.0,78.0,54.0,57.0,11.84,27.627,60.0,25.6,83.9,65.8,0.0,7.14
 Kerwin Vargas|2002|Athletico–PR,brasileirao,1285541,Kerwin Vargas,722.0,13.0,1.6,1.0,2.2,13.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Kevin Castaño|2000|Atlético Mineiro,brasileirao,1434853,Kevin Castaño,608.0,13.0,0.1,0.4,0.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Kevin Ramírez|1994|Chapecoense,brasileirao,581723,Kevin Ramírez,281.0,8.0,1.2,0.6,0.2,2.0,2.0,,,,,,,,,,,,
@@ -1217,7 +1217,7 @@ Marcos Vinicius|1997|Chapecoense,brasileirao,950456,Marcos Vinícius,578.0,10.0,
 Marinho|1990|Vitória,brasileirao,339125,Marinho,432.0,17.0,0.7,0.5,0.2,6.0,1.0,,,,,,,,,,,,
 Marino Hinestroza|2002|Vasco da Gama,brasileirao,1205222,Marino Hinestroza,685.0,22.0,0.9,1.1,1.5,9.0,1.0,32.0,28.0,41.0,22.0,5.328,18.267,46.2,22.5,84.2,33.3,,6.59
 Marllon Borges|1992|Remo,brasileirao,319659,Marllon,2924.0,33.0,1.0,0.2,1.8,6.0,0.0,20.0,177.0,93.0,280.0,0.0,3.249,100.0,32.2,87.8,45.5,0.0,6.57
-Marlon Freitas|1995|Palmeiras,brasileirao,634868,Marlon Freitas,2724.0,33.0,2.5,4.4,2.0,45.0,7.0,32.0,394.0,139.0,137.0,3.027,3.027,40.0,57.8,89.7,72.0,0.0,7.25
+Marlon Freitas|1995|Palmeiras,brasileirao,634868,Marlon Freitas,2724.0,33.0,2.5,4.4,2.0,45.0,7.0,32.0,394.0,139.0,137.0,3.027,3.027,40.0,57.8,89.7,72.0,0.0,7.26
 Marlon|1994|Remo,brasileirao,670799,Marlon,1153.0,15.0,0.4,1.4,0.9,14.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Marlon|1997|Grêmio,brasileirao,863158,Marlon,1540.0,18.0,0.3,2.8,0.7,34.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Marquinhos|2003|Cruzeiro,brasileirao,1255210,Marquinhos,222.0,5.0,0.4,0.1,0.2,1.0,1.0,,,,,,,,,,,,
@@ -1903,7 +1903,7 @@ Airidas Golambeckis|2007|West Ham,championship,1675640,Airidas Golambeckis,283.0
 Akin Famewo|1998|Bolton,championship,780818,Akin Famewo,1111.0,16.0,0.3,0.1,0.0,3.0,0.0,7.0,119.0,47.0,101.0,1.234,2.469,50.0,42.9,84.7,43.7,0.0,6.85
 Alan Nwamba|2006|Charlton Athletic,championship,1798693,Alan Mwamba,417.0,11.0,1.3,0.1,0.0,4.0,1.0,5.0,16.0,22.0,24.0,2.78,4.17,44.4,22.9,86.2,20.0,,6.22
 Albert Eames|2005|Watford,championship,1623790,Albert Eames,133.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,,,,,,
-Alex Cochrane|2000|Birmingham City,championship,877690,Alexander Cochrane,1738.0,20.0,0.6,4.5,0.5,30.0,12.0,20.0,181.0,66.0,119.0,3.862,3.862,66.7,31.8,77.8,39.2,0.0,7.26
+Alex Cochrane|2000|Birmingham City,championship,877690,Alexander Cochrane,1738.0,20.0,0.5,4.5,0.5,30.0,12.0,20.0,181.0,66.0,119.0,3.862,3.862,66.7,31.8,77.8,39.2,0.0,7.26
 Alex Mowatt|1995|Derby County,championship,488624,Alex Mowatt,1283.0,18.0,0.2,1.3,0.4,12.0,0.0,6.0,104.0,89.0,102.0,5.702,0.0,,42.4,84.1,39.1,0.0,6.95
 Alex Robertson|2003|Cardiff City,championship,1118910,Alex Robertson,1681.0,20.0,0.9,3.1,1.4,32.0,5.0,3.0,219.0,93.0,113.0,5.603,5.603,66.7,62.2,89.1,56.5,0.0,7.2
 Alfie Devine|2004|Preston,championship,1178263,Alfie Devine,1553.0,20.0,3.8,3.3,2.7,38.0,4.0,45.0,93.0,84.0,46.0,13.804,10.353,62.5,23.1,77.7,49.1,0.0,7.12
@@ -1934,7 +1934,7 @@ Arne Engels|2003|West Ham,championship,1178443,Arne Engels,1717.0,20.0,1.2,4.4,1
 Arthur Okonkwo|2001|Charlton Athletic,championship,961994,Arthur Okonkwo,1440.0,16.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,121.0,17.0,0.0,0.0,,15.6,51.4,,1.2,6.97
 Ashley Phillips|2005|Middlesbrough,championship,1290962,Ashley Phillips,1321.0,17.0,1.0,0.7,1.2,3.0,0.0,16.0,59.0,61.0,116.0,0.0,1.468,100.0,54.6,89.7,24.4,0.0,7.07
 Atsuki Ito|1998|Bolton,championship,1227813,Atsuki Ito,645.0,15.0,1.1,0.4,1.2,7.0,0.0,17.0,23.0,16.0,25.0,0.0,2.15,50.0,21.5,83.2,60.0,,6.69
-August Priske|2004|Birmingham City,championship,1311533,August Priske,1367.0,17.0,6.9,1.1,8.3,3.0,1.0,61.0,12.0,18.0,14.0,4.557,4.557,33.3,5.8,48.6,25.0,0.0,6.98
+August Priske|2004|Birmingham City,championship,1311533,August Priske,1367.0,17.0,7.0,1.1,8.3,3.0,1.0,61.0,12.0,18.0,14.0,4.557,4.557,33.3,5.8,48.6,25.0,0.0,6.98
 Augustus Kargbo|1999|Blackburn,championship,1014981,Augustus Kargbo,329.0,12.0,0.2,0.4,0.2,3.0,0.0,22.0,18.0,16.0,12.0,2.924,9.87,37.0,14.2,67.5,100.0,,6.16
 Aune Heggebø|2001|West Brom,championship,935502,Aune Selland Heggebø,999.0,20.0,7.1,0.3,6.3,8.0,2.0,35.0,19.0,22.0,14.0,5.55,6.66,63.6,10.5,79.1,100.0,0.0,6.68
 Aynsley Pears|1998|Blackburn,championship,807752,Aynsley Pears,810.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
@@ -2143,7 +2143,7 @@ Japhet Tanganga|1999|Sheffield United,championship,873018,Japhet Tanganga,1780.0
 Jarrod Bowen|1996|West Ham,championship,523825,Jarrod Bowen,1530.0,18.0,7.2,6.3,7.5,53.0,17.0,130.0,89.0,69.0,35.0,17.0,25.5,46.3,23.9,76.1,41.5,0.0,7.67
 Jason Knight|2001|Bristol City,championship,1051415,Jason Knight,1820.0,21.0,1.2,1.7,1.9,15.0,2.0,31.0,131.0,89.0,97.0,2.022,14.156,60.9,32.3,79.2,33.8,0.0,6.82
 Jay Fulton|1994|Swansea City,championship,259809,Jay Fulton,1129.0,18.0,0.2,0.4,0.1,2.0,1.0,9.0,117.0,40.0,78.0,2.509,3.763,57.1,50.1,85.3,36.5,0.0,6.83
-Jay Stansfield|2002|Birmingham City,championship,1113816,Jay Stansfield,1791.0,21.0,5.3,1.5,4.8,16.0,4.0,73.0,62.0,85.0,48.0,13.93,15.92,37.5,14.1,70.8,42.2,0.0,7.13
+Jay Stansfield|2002|Birmingham City,championship,1113816,Jay Stansfield,1791.0,21.0,5.7,1.5,5.0,16.0,4.0,73.0,62.0,85.0,48.0,13.93,15.92,37.5,14.1,70.8,42.2,0.0,7.13
 Jayden Fevrier|2003|Blackburn,championship,1195742,Jayden Fevrier,903.0,21.0,1.8,2.7,0.6,18.0,3.0,50.0,33.0,43.0,28.0,4.013,19.063,44.2,18.6,76.6,25.0,0.0,6.46
 Jayden Meghoma|2006|Portsmouth,championship,1574106,Jayden Meghoma,899.0,11.0,0.2,0.3,0.1,6.0,1.0,7.0,70.0,26.0,50.0,0.0,0.999,20.0,24.8,79.7,41.5,0.0,6.91
 Jayden Nelson|2002|Bolton,championship,1082106,Jayden Nelson,121.0,6.0,0.2,0.3,0.1,3.0,0.0,,,,,,,,,,,,
@@ -2335,7 +2335,7 @@ Nathaniel Chalobah|1994|Charlton Athletic,championship,215658,Nathaniel Chalobah
 Nathaniel Phillips|1997|West Brom,championship,948567,Nathaniel Phillips,1151.0,17.0,0.9,0.2,0.8,3.0,1.0,16.0,97.0,39.0,144.0,0.0,3.837,80.0,56.5,89.4,43.8,0.0,7.11
 Neto Borges|1996|Middlesbrough,championship,917628,Neto Borges,1412.0,19.0,1.1,2.6,0.8,24.0,6.0,33.0,193.0,68.0,89.0,0.0,6.276,63.6,50.3,88.7,31.8,0.0,7.06
 Nicolas Madsen|2000|QPR,championship,917830,Nicolas Madsen,991.0,14.0,2.7,2.0,3.1,23.0,2.0,20.0,113.0,46.0,52.0,2.202,1.101,50.0,55.6,90.7,47.1,0.0,7.36
-Nicolas Schmid|1997|Portsmouth,championship,658770,Nicolas Schmid,1530.0,17.0,0.0,0.1,0.0,1.0,0.0,0.0,0.0,146.0,16.0,0.0,0.0,,27.9,58.9,,-1.3,6.65
+Nicolas Schmid|1997|Portsmouth,championship,658770,Nicolas Schmid,1530.0,17.0,0.0,0.1,0.0,1.0,0.0,0.0,0.0,146.0,16.0,0.0,0.0,,27.9,58.9,,-1.1,6.65
 Noah Eile|2002|Bristol City,championship,1231794,Noah Eile,457.0,7.0,0.2,0.2,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Nolan Galves|2003|West Brom,championship,1473605,Nolan Galves,464.0,6.0,0.0,0.5,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Odeluga Offiah|2002|Preston,championship,1190030,Odel Offiah,1378.0,18.0,0.0,0.3,0.0,1.0,0.0,6.0,74.0,70.0,140.0,1.531,4.593,71.4,19.3,71.5,25.7,0.0,6.84
@@ -3508,9 +3508,9 @@ Adam Zreľák|1994|Katowice,ekstraklasa,432828,Adam Zrelák,121.0,7.0,0.8,0.1,0.
 Adrian Żulewski|2007|Śląsk Wrocław,ekstraklasa,2094339,Adrian Żulewski,12.0,3.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Adrián Diéguez|1996|Radomiak,ekstraklasa,795370,Adrián Diéguez,381.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Afonso Silva|2004|Wisła Płock,ekstraklasa,1520923,Afonso Silva,1252.0,14.0,2.4,0.5,2.8,12.0,0.0,22.0,40.0,64.0,128.0,2.782,1.391,40.0,47.1,86.3,31.4,0.0,7.28
-Ajdin Hasić|2001|Cracovia,ekstraklasa,1130070,Ajdin Hasić,1509.0,18.0,6.2,5.4,7.1,48.0,8.0,59.0,32.0,74.0,53.0,20.12,26.827,43.3,30.2,76.6,47.2,0.0,7.67
+Ajdin Hasić|2001|Cracovia,ekstraklasa,1130070,Ajdin Hasić,1509.0,18.0,6.2,5.4,7.1,48.0,8.0,59.0,32.0,73.0,52.0,20.12,26.827,43.3,30.2,76.6,45.8,0.0,7.59
 Alan Czerwiński|1993|Katowice,ekstraklasa,433666,Alan Czerwiński,1032.0,16.0,0.3,1.4,0.0,9.0,2.0,8.0,44.0,45.0,50.0,3.44,2.293,100.0,43.1,83.7,47.9,0.0,6.72
-Alan Uryga|1994|Wisła Kraków,ekstraklasa,312585,Alan Uryga,1620.0,18.0,2.6,0.8,2.2,7.0,3.0,45.0,36.0,66.0,140.0,0.0,1.8,66.7,53.4,86.9,36.4,0.0,6.94
+Alan Uryga|1994|Wisła Kraków,ekstraklasa,312585,Alan Uryga,1620.0,18.0,2.4,0.8,2.2,7.0,3.0,45.0,36.0,66.0,140.0,0.0,1.8,66.7,53.4,86.9,37.0,0.0,6.94
 Aleks Ławniczak|1999|Zagłębie Lubin,ekstraklasa,1166967,Aleks Ławniczak,1567.0,18.0,2.7,0.6,2.4,6.0,1.0,39.0,26.0,47.0,169.0,0.0,1.741,16.7,29.2,81.7,52.9,0.0,7.04
 Aleksandar Ćirković|2001|Jagiellonia,ekstraklasa,1098041,Aleksandar Ćirković,147.0,6.0,0.1,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Aleksandar Đermanović|2002|Wieczysta,ekstraklasa,1748450,Aleksandar Đermanović,1016.0,12.0,0.3,0.1,0.2,0.0,0.0,4.0,11.0,53.0,109.0,1.129,2.258,100.0,48.5,88.5,30.2,0.0,6.8
@@ -3520,15 +3520,15 @@ Alioune Tall|2007|Motor Lublin,ekstraklasa,2068649,Alioune Oumar Tall,76.0,5.0,0
 Allahyar Sayyadmanesh|2001|Lech Poznań,ekstraklasa,887680,Allahyar Sayyadmanesh,625.0,11.0,2.2,0.4,2.7,5.0,0.0,27.0,7.0,21.0,21.0,2.778,9.722,55.6,17.3,69.4,40.0,,7.13
 Amir Al Ammari|1997|Cracovia,ekstraklasa,858340,Amir Al Ammari,1299.0,17.0,0.2,1.4,0.0,10.0,1.0,10.0,10.0,52.0,75.0,4.33,1.443,20.0,36.9,86.8,52.1,0.0,6.64
 Anastasios Donis|1996|Radomiak,ekstraklasa,614454,Anastasios Donis,109.0,4.0,0.4,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,,,,,,
-Anders Klynge|2000|Jagiellonia,ekstraklasa,1161870,Anders Klynge,898.0,15.0,0.9,1.7,0.9,18.0,0.0,27.0,61.0,50.0,45.0,7.982,5.987,50.0,32.4,76.7,50.0,,6.59
+Anders Klynge|2000|Jagiellonia,ekstraklasa,1161870,Anders Klynge,898.0,15.0,0.9,1.7,0.9,17.0,0.0,27.0,61.0,51.0,45.0,6.984,6.984,53.8,32.3,76.7,52.0,,6.6
 Andreas Katsantonis|2000|Piast Gliwice,ekstraklasa,843042,Andreas Katsantonis,624.0,18.0,4.9,0.4,6.0,6.0,3.0,29.0,2.0,20.0,28.0,4.16,4.853,38.5,11.7,67.5,57.1,,6.94
 Antoni Klukowski|2007|Widzew Łódź,ekstraklasa,1660359,Antoni Klukowski,27.0,4.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Antoni Kozubal|2004|Lech Poznań,ekstraklasa,1227397,Antoni Kozubal,887.0,12.0,1.8,1.0,2.0,9.0,1.0,33.0,27.0,28.0,47.0,3.942,1.971,33.3,30.5,82.0,40.0,,7.05
 Antoni Mikułko|2005|Wieczysta,ekstraklasa,1232072,Antoni Mikułko,360.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Antonio Milić|1994|Wieczysta,ekstraklasa,298941,Antonio Milić,1140.0,15.0,0.4,0.2,0.9,1.0,0.0,8.0,19.0,42.0,100.0,0.0,2.533,100.0,50.9,89.2,46.1,0.0,6.45
 Antonio Čolak|1993|Legia Warsaw,ekstraklasa,496045,Antonio Čolak,8.0,2.0,0.1,0.0,0.0,0.0,0.0,,,,,,,,,,,,
-Ariel Mosór|2003|Korona Kielce,ekstraklasa,1116781,Ariel Mosór,1412.0,17.0,0.7,0.6,0.1,8.0,0.0,29.0,20.0,42.0,143.0,0.0,1.569,50.0,46.5,89.8,67.5,0.0,6.83
-Arkadiusz Jędrych|1992|Katowice,ekstraklasa,620922,Arkadiusz Jędrych,940.0,14.0,3.3,0.2,4.1,2.0,0.0,25.0,11.0,33.0,94.0,1.044,2.089,100.0,39.4,87.1,41.9,,7.16
+Ariel Mosór|2003|Korona Kielce,ekstraklasa,1116781,Ariel Mosór,1412.0,17.0,0.6,0.6,0.1,8.0,0.0,29.0,20.0,42.0,143.0,0.0,1.569,50.0,46.5,89.9,68.8,0.0,6.83
+Arkadiusz Jędrych|1992|Katowice,ekstraklasa,620922,Arkadiusz Jędrych,940.0,14.0,3.2,0.2,4.1,2.0,0.0,25.0,11.0,33.0,95.0,1.044,2.089,100.0,39.4,87.3,42.9,,7.17
 Arkadiusz Reca|1995|Legia Warsaw,ekstraklasa,566118,Arkadiusz Reca,287.0,13.0,0.0,0.1,0.0,1.0,0.0,3.0,9.0,10.0,29.0,0.0,0.957,50.0,30.1,76.2,25.0,,
 Arkadiusz Woźniak|1990|Zagłębie Lubin,ekstraklasa,197560,Arkadiusz Woźniak,88.0,3.0,0.0,0.0,0.0,1.0,0.0,,,,,,,,,,,,
 Artur Jędrzejczyk|1987|Legia Warsaw,ekstraklasa,69611,Artur Jędrzejczyk,2.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
@@ -3539,15 +3539,15 @@ Bartlomiej Smolarczyk|2003|Korona Kielce,ekstraklasa,1396352,Bartłomiej Smolarc
 Bartosz Bereszyński|1992|Motor Lublin,ekstraklasa,198099,Bartosz Bereszyński,1355.0,16.0,0.2,0.9,0.2,7.0,0.0,20.0,135.0,73.0,87.0,4.517,1.506,25.0,53.1,87.9,43.4,0.0,6.79
 Bartosz Białek|2001|Wieczysta,ekstraklasa,1110703,Bartosz Białek,146.0,13.0,0.5,0.2,1.0,2.0,0.0,20.0,2.0,8.0,5.0,0.973,0.973,25.0,23.4,67.9,100.0,,
 Bartosz Kapustka|1996|Legia Warsaw,ekstraklasa,433675,Bartosz Kapustka,1464.0,17.0,1.1,2.4,0.4,23.0,6.0,20.0,48.0,70.0,75.0,3.253,16.267,61.5,39.1,84.4,63.5,0.0,7.33
-Bartosz Nowak|1993|Katowice,ekstraklasa,433535,Bartosz Nowak,1605.0,18.0,5.6,9.0,7.2,61.0,18.0,72.0,24.0,54.0,26.0,10.7,12.483,41.4,23.7,73.3,39.6,0.0,7.87
+Bartosz Nowak|1993|Katowice,ekstraklasa,433535,Bartosz Nowak,1605.0,18.0,5.6,9.0,7.2,61.0,18.0,73.0,24.0,54.0,25.0,10.7,12.483,41.4,23.7,73.3,40.4,0.0,7.87
 Bartosz Wolski|1997|Katowice,ekstraklasa,799487,Bartosz Wolski,666.0,13.0,0.0,1.7,0.0,13.0,2.0,2.0,24.0,26.0,38.0,0.74,0.74,33.3,45.3,85.9,55.3,,6.71
 Bartłomiej Drągowski|1997|Widzew Łódź,ekstraklasa,450742,Bartłomiej Drągowski,1620.0,18.0,0.0,0.1,0.0,0.0,0.0,0.0,0.0,163.0,31.0,0.0,0.0,,22.0,63.3,,6.0,7.08
 Bartłomiej Gradecki|1999|Radomiak,ekstraklasa,860923,Bartłomiej Gradecki,90.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
-Bartłomiej Wdowik|2000|Jagiellonia,ekstraklasa,1132121,Bartłomiej Wdowik,425.0,7.0,0.2,0.5,0.3,9.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
+Bartłomiej Wdowik|2000|Jagiellonia,ekstraklasa,1132121,Bartłomiej Wdowik,425.0,7.0,0.2,0.5,0.2,9.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Bastien Donio|2005|Górnik Zabrze,ekstraklasa,1668229,Bastien Donio,35.0,3.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Ben Lederman|2000|Wieczysta,ekstraklasa,1139809,Ben Lederman,514.0,11.0,0.8,0.5,0.2,3.0,0.0,9.0,24.0,20.0,26.0,3.998,2.856,50.0,36.4,82.5,59.1,,6.48
 Benjamin Mendy|1994|Pogoń Szczecin,ekstraklasa,280965,Benjamin Mendy,560.0,9.0,0.1,0.4,0.0,5.0,1.0,4.0,56.0,28.0,44.0,1.244,1.867,66.7,33.8,78.1,31.0,,7.08
-Beno Selan|2005|Cracovia,ekstraklasa,1636001,Beno Selan,446.0,8.0,0.3,0.1,0.1,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
+Beno Selan|2005|Cracovia,ekstraklasa,1636001,Beno Selan,446.0,8.0,0.4,0.1,0.1,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Bernardo Vital|2000|Jagiellonia,ekstraklasa,1184043,Bernardo Vital,898.0,10.0,0.7,0.6,0.9,6.0,0.0,13.0,89.0,46.0,87.0,0.0,4.989,83.3,64.5,86.4,40.6,,7.18
 Bogdan Mirčetić|2005|Raków,ekstraklasa,1521477,Bogdan Mirčetić,41.0,2.0,0.1,0.1,0.2,1.0,0.0,,,,,,,,,,,,
 Bogdan Racovitan|2000|Raków,ekstraklasa,1178266,Bogdan Racovițan,1440.0,16.0,0.5,0.2,1.0,2.0,0.0,12.0,30.0,54.0,126.0,1.6,3.2,60.0,51.7,92.0,45.6,0.0,6.69
@@ -3555,7 +3555,7 @@ Bohdan Viunnyk|2002|Legia Warsaw,ekstraklasa,1198355,Bogdan Vyunnyk,201.0,8.0,1.
 Borja Galán|1993|Katowice,ekstraklasa,429989,Borja Galán,701.0,16.0,0.7,1.0,0.4,11.0,1.0,35.0,18.0,39.0,27.0,3.894,10.904,57.9,26.7,75.1,46.7,,6.68
 Brahim Traoré|2004|Cracovia,ekstraklasa,1243568,Brahim Traoré,1619.0,18.0,1.3,0.3,0.7,7.0,1.0,15.0,19.0,72.0,179.0,1.799,3.598,60.0,41.4,89.6,41.9,0.0,7.1
 Bruno Durdov|2007|Górnik Zabrze,ekstraklasa,1642384,Bruno Durdov,12.0,2.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
-Camilo Mena|2002|Korona Kielce,ekstraklasa,1251671,Camilo Mena,893.0,12.0,1.3,0.9,2.1,17.0,0.0,57.0,7.0,57.0,29.0,8.93,27.782,58.3,29.9,82.0,45.5,,7.63
+Camilo Mena|2002|Korona Kielce,ekstraklasa,1251671,Camilo Mena,893.0,12.0,1.4,0.9,2.1,17.0,0.0,58.0,7.0,57.0,29.0,7.938,26.79,57.4,30.0,82.3,45.5,,7.62
 Cezary Polak|2003|Jagiellonia,ekstraklasa,1304445,Cezary Polak,274.0,5.0,0.0,0.1,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Christopher Cheng|2001|Widzew Łódź,ekstraklasa,1160062,Christopher Cheng,366.0,6.0,0.2,0.2,0.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Christopher Lungoyi|2000|Wieczysta,ekstraklasa,852048,Christopher Lungoyi,293.0,8.0,0.5,0.7,0.1,6.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
@@ -3567,14 +3567,14 @@ Cyprian Popielec|2007|Zagłębie Lubin,ekstraklasa,1532367,Cyprian Popielec,106.
 Damian Dąbrowski|1992|Zagłębie Lubin,ekstraklasa,196238,Damian Dąbrowski,1109.0,16.0,0.3,1.8,0.0,19.0,1.0,9.0,20.0,55.0,58.0,8.626,1.232,12.5,33.8,81.8,58.3,0.0,6.88
 Damian Michalski|1998|Zagłębie Lubin,ekstraklasa,964516,Damian Michalski,736.0,15.0,1.2,1.0,1.2,7.0,1.0,17.0,3.0,17.0,85.0,0.0,0.0,,22.3,80.9,24.0,,6.62
 Damian Szymański|1995|Legia Warsaw,ekstraklasa,465828,Damian Szymański,632.0,14.0,0.6,1.0,1.2,7.0,0.0,10.0,25.0,43.0,43.0,4.916,2.107,40.0,58.0,85.0,40.5,,6.93
-Daniel Bak|2005|Korona Kielce,ekstraklasa,1572734,Daniel Bąk,428.0,17.0,1.9,0.4,1.7,3.0,1.0,24.0,1.0,7.0,14.0,1.902,1.902,66.7,6.5,58.5,33.3,,6.17
-Daniel Håkans|2000|Lech Poznań,ekstraklasa,1031428,Daniel Håkans,325.0,10.0,0.2,1.1,0.6,8.0,2.0,14.0,2.0,13.0,9.0,2.889,2.889,60.0,13.8,86.2,,,6.73
+Daniel Bak|2005|Korona Kielce,ekstraklasa,1572734,Daniel Bąk,428.0,17.0,1.9,0.4,1.7,3.0,1.0,24.0,1.0,7.0,14.0,1.902,1.902,66.7,6.5,59.6,33.3,,6.17
+Daniel Håkans|2000|Lech Poznań,ekstraklasa,1031428,Daniel Håkans,325.0,10.0,0.2,1.1,0.6,8.0,2.0,14.0,2.0,13.0,9.0,2.889,2.889,60.0,13.8,86.2,100.0,,6.73
 Daniel Pacheco|1991|Wisła Płock,ekstraklasa,140248,Dani Pacheco,256.0,5.0,0.1,0.7,0.0,5.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Darian Males|2001|Widzew Łódź,ekstraklasa,1070908,Darian Males,435.0,9.0,1.0,0.9,0.7,8.0,2.0,24.0,5.0,11.0,5.0,0.0,0.967,14.3,15.7,76.0,25.0,,6.41
-Dario Grujcic|1999|Wisła Kraków,ekstraklasa,182642,Darijo Grujčić,1231.0,14.0,0.9,0.4,0.2,6.0,0.0,18.0,32.0,54.0,90.0,1.368,4.103,80.0,52.4,88.3,35.9,0.0,6.87
+Dario Grujcic|1999|Wisła Kraków,ekstraklasa,182642,Darijo Grujčić,1231.0,14.0,0.9,0.4,0.2,6.0,0.0,18.0,32.0,53.0,90.0,1.368,4.103,80.0,52.3,88.3,38.6,0.0,6.87
 Darko Churlinov|2000|Pogoń Szczecin,ekstraklasa,833697,Darko Churlinov,1148.0,16.0,5.0,2.0,5.4,14.0,4.0,54.0,41.0,37.0,24.0,8.929,30.613,60.0,19.1,77.7,40.0,0.0,7.14
 David Čolina|2000|Zagłębie Lubin,ekstraklasa,845557,David Čolina,896.0,14.0,0.2,0.7,0.0,15.0,1.0,10.0,25.0,50.0,75.0,2.987,4.978,62.5,24.4,74.3,38.9,,6.79
-Dawid Błanik|1997|Korona Kielce,ekstraklasa,686332,Dawid Błanik,442.0,9.0,1.7,1.6,2.4,12.0,2.0,23.0,1.0,10.0,9.0,1.964,0.982,7.7,21.0,79.2,44.4,,
+Dawid Błanik|1997|Korona Kielce,ekstraklasa,686332,Dawid Błanik,442.0,9.0,1.6,1.4,2.4,12.0,2.0,25.0,1.0,10.0,8.0,1.964,0.982,7.7,21.2,79.4,44.4,,
 Dawid Drachal|2005|Jagiellonia,ekstraklasa,1366619,Dawid Drachal,88.0,3.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Deni Jurić|1997|Wisła Płock,ekstraklasa,1187264,Deni Jurić,248.0,9.0,0.7,0.0,0.6,1.0,0.0,10.0,2.0,8.0,5.0,1.102,0.0,,11.3,77.5,100.0,,
 Dijon Kameri|2004|Cracovia,ekstraklasa,1276631,Dijon Kameri,377.0,6.0,0.9,0.2,0.1,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
@@ -3584,24 +3584,24 @@ Dion Gallapeni|2004|Wisła Płock,ekstraklasa,1729818,Dion Gallapeni,1062.0,16.0
 Domen Gril|2001|Piast Gliwice,ekstraklasa,1122644,Domen Gril,1620.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,152.0,24.0,0.0,1.8,100.0,30.9,71.8,,8.0,7.32
 Dominik Baumgartner|1996|Cracovia,ekstraklasa,459283,Dominik Baumgartner,121.0,5.0,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Dominik Gregorski|2006|Motor Lublin,ekstraklasa,1664809,Dominik Gregorski,21.0,3.0,0.0,0.0,0.0,2.0,0.0,,,,,,,,,,,,
-Dominik Piła|2001|Cracovia,ekstraklasa,1116699,Dominik Piła,750.0,14.0,2.9,0.6,5.4,11.0,1.0,36.0,4.0,32.0,43.0,4.167,4.167,30.8,18.7,69.0,28.6,,7.1
+Dominik Piła|2001|Cracovia,ekstraklasa,1116699,Dominik Piła,750.0,14.0,3.0,0.6,6.0,11.0,1.0,36.0,4.0,32.0,43.0,4.167,4.167,30.8,18.7,68.7,28.6,,7.12
 Dominik Szala|2006|Śląsk Wrocław,ekstraklasa,1479741,Dominik Szala,638.0,8.0,0.3,0.2,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Dorian Markowski|2007|Śląsk Wrocław,ekstraklasa,2090870,Dorian Markowski,128.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Duje Dujmović|2003|Wieczysta,ekstraklasa,1383973,Duje Dujmović,588.0,10.0,0.6,0.0,1.2,2.0,1.0,10.0,6.0,32.0,49.0,1.307,5.88,85.7,45.8,84.0,42.9,,6.69
-Dušan Stojinovič|2000|Jagiellonia,ekstraklasa,924935,Dušan Stojinović,519.0,6.0,0.3,0.3,0.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
+Dušan Stojinovič|2000|Jagiellonia,ekstraklasa,924935,Dušan Stojinović,519.0,6.0,0.3,0.4,0.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Efthimis Koulouris|1996|Wieczysta,ekstraklasa,521905,Efthimios Koulouris,1068.0,14.0,5.1,1.9,4.4,15.0,5.0,84.0,7.0,29.0,27.0,5.933,5.933,60.0,16.7,73.3,66.7,0.0,6.83
-Elie Youan|1999|Wisła Kraków,ekstraklasa,989959,Thody Élie Youan,557.0,14.0,3.7,0.7,3.6,8.0,0.0,48.0,6.0,40.0,19.0,8.046,19.186,63.3,26.5,78.1,83.3,,7.07
+Elie Youan|1999|Wisła Kraków,ekstraklasa,989959,Thody Élie Youan,557.0,14.0,3.7,0.7,3.4,8.0,0.0,49.0,6.0,40.0,19.0,8.046,19.186,61.3,26.5,78.1,83.3,,7.08
 Elton Fikaj|2005|Piast Gliwice,ekstraklasa,1577839,Elton Fikaj,73.0,3.0,0.1,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Elves Baldé|1999|Radomiak,ekstraklasa,783619,Elves,162.0,4.0,0.1,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Ema Twumasi|1997|Piast Gliwice,ekstraklasa,924451,Ema Twumasi,1317.0,18.0,0.1,0.9,0.0,12.0,1.0,14.0,19.0,55.0,70.0,1.463,4.39,62.5,34.0,83.8,23.1,0.0,7.0
-Eman Marković|1999|Katowice,ekstraklasa,740948,Eman Marković,819.0,14.0,3.1,1.0,4.0,11.0,1.0,46.0,11.0,33.0,22.0,6.37,13.65,45.2,18.8,79.2,22.2,,7.11
+Eman Marković|1999|Katowice,ekstraklasa,740948,Eman Marković,819.0,14.0,3.2,1.0,3.9,11.0,1.0,46.0,11.0,33.0,23.0,6.37,13.65,45.2,18.8,79.2,22.2,,7.11
 Emil Kornvig|2000|Widzew Łódź,ekstraklasa,945841,Emil Kornvig,968.0,18.0,2.3,0.9,0.4,10.0,2.0,30.0,15.0,43.0,61.0,8.604,1.076,11.1,28.6,83.2,63.6,,6.81
 Eniss Shabani|2003|Śląsk Wrocław,ekstraklasa,1338988,Eniss Shabani,728.0,15.0,0.4,1.2,0.9,11.0,1.0,16.0,14.0,53.0,44.0,7.28,8.898,45.0,31.3,79.6,31.6,,6.81
 Erik Janža|1993|Górnik Zabrze,ekstraklasa,274073,Erik Janža,969.0,12.0,0.4,3.3,0.2,26.0,3.0,17.0,17.0,35.0,76.0,6.46,3.23,75.0,37.8,81.1,48.0,,7.48
 Erik Jirka|1997|Katowice,ekstraklasa,589134,Erik Jirka,485.0,13.0,0.4,0.6,0.0,3.0,1.0,15.0,11.0,36.0,35.0,3.772,4.85,50.0,25.1,69.9,21.7,,6.47
 Erik Prekop|1997|Górnik Zabrze,ekstraklasa,766606,Erik Prekop,724.0,18.0,4.6,0.2,3.7,7.0,0.0,54.0,2.0,17.0,21.0,4.827,7.24,58.3,10.4,69.4,100.0,,6.76
 Ervin Omic|2003|Wisła Kraków,ekstraklasa,1343255,Ervin Omić,1.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
-Eryk Kozlowski|2006|Jagiellonia,ekstraklasa,1681526,Eryk Kozłowski,579.0,10.0,0.4,1.0,0.0,11.0,2.0,5.0,33.0,22.0,54.0,3.217,1.93,66.7,31.7,77.6,44.4,,
+Eryk Kozlowski|2006|Jagiellonia,ekstraklasa,1681526,Eryk Kozłowski,579.0,10.0,0.4,1.0,0.0,11.0,2.0,5.0,33.0,22.0,54.0,1.93,1.93,66.7,31.7,77.6,48.3,,
 Eryk Śledziński|2008|Lech Poznań,ekstraklasa,2240041,Eryk Sledzinski,22.0,2.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Fabian Hiszpański|1993|Wisła Płock,ekstraklasa,464994,Fabian Hiszpański,376.0,14.0,0.3,1.1,1.0,12.0,1.0,15.0,14.0,22.0,9.0,5.849,5.013,62.5,39.3,81.6,57.1,,6.41
 Fernand Gouré|2002|Radomiak,ekstraklasa,1230430,Fernand Goure,542.0,17.0,0.7,0.4,0.0,6.0,3.0,24.0,2.0,10.0,20.0,1.807,1.807,40.0,11.8,75.5,100.0,,6.13
@@ -3619,9 +3619,9 @@ Fran Tudor|1995|Raków,ekstraklasa,625528,Fran Tudor,1224.0,15.0,0.2,1.4,0.0,13.
 Fran Álvarez|1998|Widzew Łódź,ekstraklasa,1015285,Fran Álvarez,1283.0,18.0,2.3,2.6,3.0,18.0,4.0,39.0,27.0,63.0,41.0,8.553,12.83,46.4,26.4,77.6,60.5,0.0,6.94
 Francisco Sierralta|1997|Piast Gliwice,ekstraklasa,632305,Francisco Sierralta,360.0,5.0,0.1,0.2,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Franciszek Stepniewski|2010|Legia Warsaw,ekstraklasa,2155810,Franciszek Stępniewski,45.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
-Frederico Pires Duarte|1999|Wisła Kraków,ekstraklasa,1037498,Frederico Duarte,1093.0,15.0,1.1,2.5,1.6,19.0,4.0,43.0,11.0,58.0,25.0,9.716,25.503,54.3,26.3,83.7,66.7,0.0,7.03
+Frederico Pires Duarte|1999|Wisła Kraków,ekstraklasa,1037498,Frederico Duarte,1093.0,15.0,1.1,2.5,1.6,20.0,4.0,43.0,11.0,58.0,25.0,8.501,25.503,54.3,26.3,83.8,68.4,0.0,7.05
 Fredrik Ulvestad|1992|Pogoń Szczecin,ekstraklasa,180283,Fredrik Ulvestad,265.0,5.0,0.1,0.7,0.8,6.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Gabriel Kobylak|2002|Katowice,ekstraklasa,1116777,Gabriel Kobylak,1620.0,18.0,0.0,0.1,0.0,0.0,0.0,0.0,0.0,146.0,28.0,0.0,0.0,,19.2,60.8,,3.8,7.15
+Gabriel Kobylak|2002|Katowice,ekstraklasa,1116777,Gabriel Kobylak,1620.0,18.0,0.0,0.1,0.0,0.0,0.0,0.0,0.0,146.0,28.0,0.0,0.0,,19.2,60.8,,4.0,7.15
 Gašper Tratnik|2000|Motor Lublin,ekstraklasa,1512753,Gašper Tratnik,1170.0,13.0,0.0,0.1,0.0,0.0,0.0,0.0,0.0,107.0,18.0,0.0,0.0,,21.1,75.1,,-4.0,6.55
 Giannis Papanikolaou|1998|Widzew Łódź,ekstraklasa,784847,Giannis Papanikolaou,739.0,11.0,1.5,0.2,0.3,5.0,0.0,16.0,6.0,39.0,70.0,0.821,0.821,25.0,37.4,78.9,55.3,,6.92
 Grzegorz Tomasiewicz|1996|Śląsk Wrocław,ekstraklasa,555651,Grzegorz Tomasiewicz,1140.0,17.0,0.7,2.2,0.5,10.0,1.0,21.0,39.0,52.0,66.0,8.867,2.533,60.0,38.0,83.8,51.4,0.0,6.74
@@ -3639,7 +3639,7 @@ Ibrahima Camará|1999|Radomiak,ekstraklasa,955790,Ibrahima Camará,491.0,12.0,0.
 Ieltsin Camões|1999|Śląsk Wrocław,ekstraklasa,1448017,Ieltsin Camões,271.0,9.0,1.2,0.2,1.9,1.0,0.0,12.0,1.0,10.0,4.0,3.914,3.011,50.0,17.9,64.3,57.1,,6.27
 Igor Drapinski|2004|Piast Gliwice,ekstraklasa,1277126,Igor Drapiński,180.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Igor Orlikowski|2006|Zagłębie Lubin,ekstraklasa,1515034,Igor Orlikowski,476.0,8.0,0.2,0.3,0.3,5.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Ilya Shkurin|1999|Katowice,ekstraklasa,872440,Ilya Shkurin,1488.0,18.0,8.0,2.0,9.4,15.0,5.0,109.0,8.0,48.0,33.0,21.493,13.227,40.0,13.0,71.0,66.7,0.0,7.17
+Ilya Shkurin|1999|Katowice,ekstraklasa,872440,Ilya Shkurin,1488.0,18.0,8.0,2.0,9.5,15.0,5.0,109.0,8.0,48.0,33.0,19.84,13.227,40.0,13.0,71.0,69.2,0.0,7.17
 Ioan Vermeșan|2006|Widzew Łódź,ekstraklasa,1775258,Ioan Vermeșan,169.0,6.0,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Irodotos Christodoulou|2002|Śląsk Wrocław,ekstraklasa,1407077,Irodotos Christodoulou,405.0,5.0,0.5,0.3,0.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Isaiah Eichie|2007|Pogoń Szczecin,ekstraklasa,1830746,Isaiah Eichie,77.0,4.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
@@ -3651,7 +3651,7 @@ Jakub Czerwiński|1991|Piast Gliwice,ekstraklasa,309900,Jakub Czerwiński,1060.0
 Jakub Jendryka|2006|Raków,ekstraklasa,1807283,Jakub Jendryka,205.0,8.0,0.2,0.2,0.6,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Jakub Kokosiński|2007|Katowice,ekstraklasa,1842111,Jakub Kokosiński,29.0,4.0,0.2,0.0,0.8,0.0,0.0,,,,,,,,,,,,
 Jakub Kolan|2004|Zagłębie Lubin,ekstraklasa,1438357,Jakub Kolan,653.0,14.0,0.5,0.5,0.4,4.0,1.0,6.0,19.0,29.0,44.0,5.079,2.902,50.0,21.5,73.9,43.9,,6.66
-Jakub Krzyżanowski|2006|Wisła Kraków,ekstraklasa,1485174,Jakub Krzyżanowski,1616.0,18.0,1.6,1.7,0.5,29.0,1.0,36.0,21.0,65.0,116.0,3.591,12.569,50.0,23.5,79.2,34.7,0.0,7.0
+Jakub Krzyżanowski|2006|Wisła Kraków,ekstraklasa,1485174,Jakub Krzyżanowski,1616.0,18.0,1.6,1.7,0.5,29.0,1.0,36.0,21.0,65.0,116.0,3.591,12.569,50.0,23.6,79.2,34.7,0.0,7.0
 Jakub Kucharski|2008|Jagiellonia,ekstraklasa,1853352,Jakub Kucharski,1.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Jakub Lewicki|2005|Piast Gliwice,ekstraklasa,1385828,Jakub Lewicki,1425.0,17.0,0.3,1.2,0.2,13.0,2.0,23.0,35.0,71.0,116.0,3.167,7.917,44.4,38.1,82.7,34.2,0.0,7.01
 Jakub Ligocki|2008|Zagłębie Lubin,ekstraklasa,1899340,Jakub Ligocki,68.0,2.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
@@ -3671,8 +3671,8 @@ Jean Carlos Silva Rocha|1996|Raków,ekstraklasa,643670,Jean Carlos,1130.0,17.0,0
 Jean-Pierre Nsame|1993|Pogoń Szczecin,ekstraklasa,316558,Jean Pierre Nsame,189.0,5.0,0.7,0.2,1.7,3.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Jeremy Agbonifo|2005|Jagiellonia,ekstraklasa,1624587,Jeremy Agbonifo,384.0,12.0,0.5,0.8,0.1,4.0,2.0,22.0,14.0,20.0,8.0,0.0,12.8,41.9,13.6,63.0,37.5,,6.26
 Jerzy Napieraj|2005|Raków,ekstraklasa,1901807,Jerzy Napieraj,246.0,3.0,0.0,0.2,0.0,4.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Jesús Imaz|1990|Jagiellonia,ekstraklasa,573756,Jesús Imaz,1203.0,16.0,9.6,1.8,8.2,22.0,2.0,81.0,65.0,27.0,25.0,5.347,5.347,50.0,21.4,74.7,45.5,0.0,7.13
-Joel Pereira|1996|Lech Poznań,ekstraklasa,672803,Joel Pereira,1453.0,17.0,0.1,5.6,0.0,44.0,11.0,16.0,180.0,73.0,86.0,4.843,17.759,70.8,47.2,78.2,54.8,0.0,7.63
+Jesús Imaz|1990|Jagiellonia,ekstraklasa,573756,Jesús Imaz,1203.0,16.0,9.6,1.8,8.3,22.0,2.0,81.0,65.0,27.0,25.0,5.347,5.347,50.0,21.4,74.7,45.5,0.0,7.13
+Joel Pereira|1996|Lech Poznań,ekstraklasa,672803,Joel Pereira,1453.0,17.0,0.1,5.6,0.0,44.0,11.0,16.0,180.0,73.0,86.0,4.843,17.759,70.8,47.2,78.2,55.0,0.0,7.63
 Jordi Sánchez|1994|Pogoń Szczecin,ekstraklasa,813076,Jordi Sánchez,1528.0,18.0,10.4,2.6,10.0,18.0,7.0,96.0,16.0,26.0,32.0,8.489,13.582,58.3,8.5,66.1,40.0,0.0,7.57
 Jorge Félix|1991|Piast Gliwice,ekstraklasa,638080,Jorge Félix,152.0,10.0,0.0,0.1,0.0,3.0,0.0,7.0,0.0,10.0,7.0,2.027,2.027,66.7,30.8,74.3,,,
 Jorge Yriarte|2000|Śląsk Wrocław,ekstraklasa,1029799,Jorge Yriarte,532.0,12.0,0.3,0.3,0.0,4.0,0.0,4.0,6.0,32.0,39.0,1.182,2.956,50.0,38.4,85.7,63.6,,6.53
@@ -3691,16 +3691,16 @@ Jérémy Guillemenot|1998|Wisła Kraków,ekstraklasa,601785,Jérémy Guillemenot
 Kacper Chodyna|1999|Legia Warsaw,ekstraklasa,1132117,Kacper Chodyna,533.0,10.0,0.6,0.3,0.2,6.0,0.0,17.0,4.0,29.0,20.0,2.961,5.922,50.0,25.5,84.4,40.0,,
 Kacper Duda|2004|Wisła Kraków,ekstraklasa,1157440,Kacper Duda,1460.0,17.0,1.7,2.1,1.2,25.0,5.0,23.0,32.0,86.0,103.0,9.733,11.356,44.0,37.6,84.6,48.9,0.0,7.31
 Kacper Karasek|2002|Radomiak,ekstraklasa,1299637,Kacper Karasek,110.0,9.0,0.1,0.3,0.0,4.0,0.0,3.0,6.0,4.0,10.0,0.0,3.056,60.0,36.0,75.9,100.0,,
-Kacper Lukasiak|2003|Katowice,ekstraklasa,1277087,Kacper Łukasiak,1049.0,16.0,0.7,1.3,0.4,11.0,1.0,13.0,31.0,57.0,50.0,2.331,8.159,72.7,38.4,84.8,45.5,0.0,6.81
+Kacper Lukasiak|2003|Katowice,ekstraklasa,1277087,Kacper Łukasiak,1049.0,16.0,0.7,1.3,0.4,11.0,1.0,13.0,31.0,57.0,51.0,2.331,8.159,72.7,38.4,84.8,45.5,0.0,6.81
 Kacper Smiglewski|2005|Cracovia,ekstraklasa,1436164,Kacper Śmiglewski,16.0,3.0,0.2,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Kacper Trelowski|2003|Raków,ekstraklasa,1132116,Kacper Trelowski,990.0,11.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,100.0,19.0,0.0,1.1,100.0,20.2,67.3,,-2.0,6.8
 Kacper Urbanski|2004|Górnik Zabrze,ekstraklasa,1121295,Kacper Urbański,1386.0,18.0,5.5,3.0,6.0,17.0,6.0,43.0,14.0,77.0,64.0,13.86,15.4,51.6,39.9,86.4,54.2,0.0,7.5
 Kahveh Zahiroleslam|2002|Cracovia,ekstraklasa,1557028,Kahveh Zahiroleslam,441.0,14.0,1.7,0.4,1.6,5.0,0.0,33.0,2.0,6.0,13.0,1.96,0.0,,9.4,63.9,,,
-Kajetan Szmyt|2002|Jagiellonia,ekstraklasa,1177738,Kajetan Szmyt,1208.0,17.0,3.1,2.7,1.5,26.0,3.0,85.0,26.0,58.0,34.0,13.422,20.133,51.3,19.5,76.8,50.0,0.0,7.12
+Kajetan Szmyt|2002|Jagiellonia,ekstraklasa,1177738,Kajetan Szmyt,1208.0,17.0,3.1,2.7,1.7,26.0,3.0,85.0,26.0,57.0,35.0,13.422,20.133,51.3,19.5,76.8,50.0,0.0,7.12
 Kamil Dankowski|1996|Wieczysta,ekstraklasa,429914,Kamil Dankowski,457.0,8.0,0.2,0.8,0.1,9.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Kamil Glik|1988|Cracovia,ekstraklasa,150670,Kamil Glik,3.0,3.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Kamil Grosicki|1988|Pogoń Szczecin,ekstraklasa,69541,Kamil Grosicki,179.0,9.0,0.9,0.9,1.0,6.0,3.0,13.0,5.0,6.0,6.0,0.994,1.989,50.0,18.1,69.2,33.3,,
-Kamil Jakubczyk|2004|Korona Kielce,ekstraklasa,1782184,Kamil Jakubczyk,1298.0,18.0,1.1,1.2,0.5,16.0,2.0,29.0,20.0,58.0,57.0,8.653,11.538,57.9,30.0,89.6,56.0,0.0,6.85
+Kamil Jakubczyk|2004|Korona Kielce,ekstraklasa,1782184,Kamil Jakubczyk,1298.0,18.0,1.1,1.2,0.5,16.0,2.0,29.0,20.0,58.0,57.0,8.653,11.538,57.9,30.0,89.4,56.0,0.0,6.85
 Kamil Jakóbczyk|2007|Lech Poznań,ekstraklasa,1806512,Kamil Jakóbczyk,27.0,2.0,0.2,0.0,0.0,1.0,0.0,,,,,,,,,,,,
 Kamil Jóźwiak|1998|Jagiellonia,ekstraklasa,728478,Kamil Józwiak,362.0,9.0,0.8,0.4,0.0,5.0,1.0,11.0,12.0,21.0,23.0,2.816,10.056,71.4,26.9,80.6,100.0,,
 Kamil Lukoszek|2002|Motor Lublin,ekstraklasa,1169071,Kamil Lukoszek,874.0,16.0,0.9,3.2,0.8,25.0,5.0,19.0,94.0,39.0,49.0,3.884,3.884,33.3,41.0,87.9,56.8,,6.76
@@ -3710,23 +3710,23 @@ Kamil Piątkowski|2000|Legia Warsaw,ekstraklasa,1070813,Kamil Piątkowski,1528.0
 Karol Czubak|2000|Motor Lublin,ekstraklasa,1074799,Karol Czubak,1478.0,18.0,9.6,1.7,8.5,19.0,5.0,118.0,28.0,18.0,49.0,4.927,4.927,41.7,7.6,55.8,66.7,0.0,7.06
 Karol Delikat|2008|Lech Poznań,ekstraklasa,2092404,Karol Delikat,80.0,3.0,1.2,0.0,1.7,0.0,0.0,,,,,,,,,,,,
 Karol Fila|1998|Wieczysta,ekstraklasa,823122,Karol Fila,1220.0,17.0,0.6,2.1,0.0,17.0,3.0,22.0,47.0,47.0,71.0,4.067,10.844,61.1,46.1,87.0,33.3,0.0,6.9
-Karol Knap|2001|Cracovia,ekstraklasa,1229528,Karol Knap,990.0,12.0,1.6,1.2,1.8,12.0,2.0,26.0,12.0,46.0,45.0,5.5,4.4,50.0,22.5,74.8,29.0,0.0,6.92
+Karol Knap|2001|Cracovia,ekstraklasa,1229528,Karol Knap,990.0,12.0,1.7,1.3,1.8,12.0,2.0,26.0,12.0,46.0,44.0,5.5,4.4,50.0,22.4,74.8,29.0,0.0,6.92
 Karol Linetty|1995|Śląsk Wrocław,ekstraklasa,361403,Karol Linetty,910.0,12.0,0.3,1.5,0.7,16.0,2.0,13.0,37.0,60.0,47.0,6.067,7.078,53.8,39.3,83.9,60.0,,6.68
 Karol Niemczycki|1999|Śląsk Wrocław,ekstraklasa,867286,Karol Niemczycki,1530.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,130.0,20.0,0.0,0.0,,16.9,58.1,,3.0,6.94
 Karol Struski|2001|Raków,ekstraklasa,1070808,Karol Struski,627.0,12.0,0.3,0.8,0.5,6.0,1.0,17.0,22.0,26.0,23.0,4.18,2.09,28.6,35.7,87.1,54.5,,6.53
 Karol Świderski|1997|Widzew Łódź,ekstraklasa,558136,Karol Świderski,1319.0,18.0,5.3,1.3,4.7,12.0,2.0,62.0,16.0,30.0,42.0,5.862,7.328,46.7,16.1,68.2,70.6,0.0,7.0
 Kellyn Acosta|1995|Pogoń Szczecin,ekstraklasa,431948,Kellyn Acosta,646.0,15.0,0.5,0.2,0.8,4.0,0.0,7.0,37.0,27.0,27.0,0.718,0.718,50.0,27.3,78.7,34.6,,6.56
-Konrad Ciszek|2007|Korona Kielce,ekstraklasa,1714694,Konrad Ciszek,85.0,4.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
+Konrad Ciszek|2007|Korona Kielce,ekstraklasa,1714694,Konrad Ciszek,85.0,4.0,0.1,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Konrad Matuszewski|2001|Korona Kielce,ekstraklasa,1276661,Konrad Matuszewski,340.0,7.0,0.3,0.5,0.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Konstantinos Sotiriou|1996|Korona Kielce,ekstraklasa,872748,Konstantinos Soteriou,410.0,7.0,0.4,0.2,0.8,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
+Konstantinos Sotiriou|1996|Korona Kielce,ekstraklasa,872748,Konstantinos Soteriou,410.0,7.0,0.2,0.2,0.7,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Kryspin Szczesniak|2001|Radomiak,ekstraklasa,1138434,Kryspin Szcześniak,900.0,10.0,0.2,0.1,0.0,1.0,0.0,5.0,8.0,29.0,100.0,0.0,1.0,100.0,35.8,88.4,42.5,,6.33
 Krystian Pomorski|1995|Wisła Płock,ekstraklasa,465458,Krystian Pomorski,211.0,7.0,0.3,0.1,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Ksawery Semik|2008|Górnik Zabrze,ekstraklasa,1724541,Ksawery Semik,32.0,4.0,0.1,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Kyriakos Savvidis|1995|Wisła Płock,ekstraklasa,534669,Kyriakos Savvidīs,67.0,4.0,0.0,0.1,0.0,1.0,0.0,,,,,,,,,,,,
 Lamine Ba|1997|Śląsk Wrocław,ekstraklasa,833506,Lamine Ba,1415.0,16.0,0.3,0.2,0.0,2.0,0.0,8.0,24.0,74.0,156.0,1.572,4.717,66.7,34.4,88.1,47.4,0.0,6.6
-Lasse Nordås|2002|Cracovia,ekstraklasa,1137726,Lasse Nordås,892.0,12.0,4.6,0.8,4.0,10.0,1.0,47.0,2.0,19.0,25.0,10.902,6.938,33.3,10.2,66.9,100.0,,6.94
+Lasse Nordås|2002|Cracovia,ekstraklasa,1137726,Lasse Nordås,892.0,12.0,4.6,0.8,4.1,10.0,1.0,47.0,2.0,19.0,25.0,10.902,6.938,33.3,10.2,66.9,100.0,,6.94
 Leandro Sanca|2000|Piast Gliwice,ekstraklasa,1165261,Leandro Sanca,1320.0,18.0,4.1,2.0,4.9,20.0,4.0,77.0,17.0,57.0,38.0,11.733,22.0,52.4,19.8,74.2,57.7,0.0,7.25
-Leo Bengtsson|1998|Lech Poznań,ekstraklasa,822402,Leo Bengtsson,639.0,13.0,1.0,1.0,1.0,7.0,2.0,16.0,11.0,25.0,21.0,7.1,9.23,60.0,17.3,78.8,57.1,,6.81
+Leo Bengtsson|1998|Lech Poznań,ekstraklasa,822402,Leo Bengtsson,639.0,13.0,1.0,1.0,1.2,7.0,2.0,16.0,11.0,25.0,21.0,7.1,9.23,60.0,17.3,78.8,57.1,,6.81
 Leonardo Borges|2001|Pogoń Szczecin,ekstraklasa,1188767,Léo Borges,426.0,5.0,0.1,0.4,0.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Levente Szabo|1999|Zagłębie Lubin,ekstraklasa,1111074,Levente Szabó,388.0,7.0,0.7,0.1,1.4,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Levis Pitan|2005|Piast Gliwice,ekstraklasa,1677195,Levis Pitan,8.0,2.0,0.3,0.0,0.0,0.0,0.0,,,,,,,,,,,,
@@ -3734,14 +3734,14 @@ Lindon Selahi|1999|Widzew Łódź,ekstraklasa,916743,Lindon Selahi,568.0,12.0,0.
 Linus Wahlqvist|1996|Pogoń Szczecin,ekstraklasa,406506,Linus Wahlqvist Egnell,285.0,4.0,0.6,0.2,1.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Lisandro Semedo|1996|Wieczysta,ekstraklasa,805472,Lisandro Semedo,1225.0,18.0,5.1,3.9,5.1,27.0,8.0,77.0,12.0,34.0,24.0,8.167,14.972,46.9,21.7,80.4,75.0,0.0,7.05
 Lucas Piazon|1994|Wieczysta,ekstraklasa,267380,Lucas Piazón,1349.0,17.0,3.5,2.1,3.2,28.0,5.0,66.0,14.0,60.0,78.0,4.497,10.492,38.5,36.5,85.9,46.7,0.0,7.36
-Luis Enrique Palma|2000|Lech Poznań,ekstraklasa,881626,Luis Palma,738.0,15.0,3.2,3.2,4.6,17.0,4.0,27.0,32.0,19.0,16.0,3.28,8.2,47.1,23.3,71.5,65.8,,6.93
+Luis Enrique Palma|2000|Lech Poznań,ekstraklasa,881626,Luis Palma,738.0,15.0,3.2,3.2,4.6,17.0,4.0,27.0,32.0,19.0,16.0,3.28,8.2,47.1,23.3,71.5,66.7,,6.93
 Luka Marjanac|2003|Śląsk Wrocław,ekstraklasa,1358601,Luka Marjanac,790.0,17.0,3.9,1.0,2.0,8.0,1.0,64.0,9.0,27.0,14.0,5.267,7.022,28.0,17.7,75.6,100.0,,6.45
-Lukas Klemenz|1995|Katowice,ekstraklasa,617234,Lukas Klemenz,1409.0,17.0,2.5,0.4,0.9,11.0,0.0,27.0,37.0,42.0,131.0,0.0,1.566,100.0,38.9,83.9,33.3,0.0,7.0
+Lukas Klemenz|1995|Katowice,ekstraklasa,617234,Lukas Klemenz,1409.0,17.0,2.5,0.4,0.9,11.0,0.0,27.0,37.0,42.0,131.0,0.0,1.566,100.0,38.9,83.9,33.3,0.0,6.99
 Lukas Willen|2003|Pogoń Szczecin,ekstraklasa,1299888,Lukas Willen,782.0,11.0,0.3,0.1,0.0,1.0,0.0,1.0,82.0,36.0,58.0,1.738,4.344,50.0,44.4,88.3,33.3,,6.7
 Lukáš Sadílek|1996|Górnik Zabrze,ekstraklasa,541565,Lukás Sadílek,307.0,8.0,0.1,0.2,0.8,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Luquinhas|1996|Radomiak,ekstraklasa,776580,Luquinhas,1287.0,17.0,1.7,2.7,0.7,23.0,5.0,36.0,13.0,64.0,48.0,14.3,24.31,51.1,27.6,84.2,40.0,0.0,6.96
 Maciej Kucharski|2009|Piast Gliwice,ekstraklasa,2090857,Maciej Kucharski,15.0,4.0,0.6,0.0,0.0,1.0,0.0,,,,,,,,,,,,
-Maciej Kuziemka|2006|Wisła Kraków,ekstraklasa,1736973,Maciej Kuziemka,312.0,10.0,0.8,0.3,0.5,6.0,0.0,22.0,6.0,13.0,12.0,3.12,11.093,55.0,16.4,60.6,,,6.44
+Maciej Kuziemka|2006|Wisła Kraków,ekstraklasa,1736973,Maciej Kuziemka,312.0,10.0,0.9,0.3,0.5,6.0,0.0,22.0,6.0,13.0,12.0,3.12,11.093,55.0,16.2,59.6,,,6.44
 Maciej Wojciechowski|2007|Pogoń Szczecin,ekstraklasa,1667987,Maciej Wojciechowski,1272.0,16.0,0.8,1.1,0.9,7.0,4.0,16.0,56.0,47.0,48.0,8.48,21.2,70.0,30.3,84.3,58.1,0.0,6.99
 Mads Agger|1999|Pogoń Szczecin,ekstraklasa,1183326,Mads Agger,28.0,1.0,0.0,0.0,0.0,1.0,0.0,,,,,,,,,,,,
 Mahir Emreli|1997|Raków,ekstraklasa,464251,Mahir Emreli,1373.0,18.0,6.7,2.2,7.7,24.0,5.0,76.0,20.0,53.0,34.0,13.73,22.883,67.6,26.1,82.7,60.0,0.0,7.31
@@ -3751,17 +3751,17 @@ Maksymilian Stangret|2005|Śląsk Wrocław,ekstraklasa,1668158,Maksymilian Stang
 Malaly Dembélé|1997|Śląsk Wrocław,ekstraklasa,863994,Malaly Dembélé,1048.0,18.0,4.1,2.4,3.4,12.0,3.0,70.0,5.0,31.0,21.0,4.658,24.453,58.1,14.5,72.8,50.0,0.0,6.69
 Malthe Hojholt|2001|Górnik Zabrze,ekstraklasa,1014136,Malthe Højholt,846.0,11.0,0.1,0.8,0.0,5.0,0.0,10.0,14.0,49.0,49.0,3.76,3.76,80.0,48.0,91.5,39.1,,7.1
 Manú|2005|Radomiak,ekstraklasa,1677257,Manu,111.0,7.0,0.1,0.2,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Marc Carbó|1994|Wisła Kraków,ekstraklasa,802336,Marc Carbó,439.0,9.0,0.5,0.1,0.3,4.0,0.0,9.0,9.0,23.0,28.0,0.0,1.951,66.7,30.8,82.0,28.6,,
+Marc Carbó|1994|Wisła Kraków,ekstraklasa,802336,Marc Carbó,439.0,9.0,0.5,0.1,0.5,4.0,0.0,9.0,9.0,23.0,27.0,0.0,1.951,66.7,31.0,82.1,28.6,,
 Marc Llinares|1999|Śląsk Wrocław,ekstraklasa,1209419,Marc Llinares,1253.0,15.0,0.3,0.7,0.0,5.0,1.0,21.0,54.0,59.0,83.0,2.784,8.353,40.9,31.2,77.0,22.0,0.0,6.64
 Marcel Krajewski|2004|Widzew Łódź,ekstraklasa,1621121,Marcel Krajewski,984.0,14.0,0.5,0.8,0.1,7.0,0.0,19.0,22.0,37.0,92.0,2.187,5.467,29.4,27.7,77.7,43.6,,6.46
 Marcel Pięczek|2000|Korona Kielce,ekstraklasa,1229535,Marcel Pięczek,1210.0,15.0,0.1,0.9,0.0,15.0,1.0,9.0,43.0,40.0,67.0,1.344,2.689,50.0,34.7,85.2,32.7,0.0,6.64
 Marcel Reguła|2006|Zagłębie Lubin,ekstraklasa,1580955,Marcel Reguła,1236.0,14.0,5.2,1.0,3.7,11.0,1.0,74.0,12.0,65.0,46.0,13.733,23.347,42.9,11.7,67.1,42.9,0.0,7.32
 Marcel Wędrychowski|2002|Katowice,ekstraklasa,1083816,Marcel Wędrychowski,545.0,10.0,0.5,0.8,0.3,7.0,0.0,16.0,4.0,26.0,18.0,7.872,10.9,57.9,24.3,80.8,66.7,,6.54
-Marcel Łubik|2004|Wisła Kraków,ekstraklasa,1525382,Marcel Łubik,1620.0,18.0,0.0,0.0,0.0,5.0,1.0,0.0,0.0,174.0,11.0,0.0,0.0,,29.0,70.9,,3.7,7.05
+Marcel Łubik|2004|Wisła Kraków,ekstraklasa,1525382,Marcel Łubik,1620.0,18.0,0.0,0.0,0.0,5.0,1.0,0.0,0.0,174.0,11.0,0.0,0.0,,29.0,70.9,,3.7,7.06
 Marcin Flis|1994|Wisła Płock,ekstraklasa,429871,Marcin Flis,467.0,8.0,0.6,0.1,1.0,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Marcin Kamiński|1992|Wisła Płock,ekstraklasa,189190,Marcin Kamiński,1530.0,17.0,0.8,0.2,0.3,2.0,0.0,16.0,31.0,65.0,128.0,0.0,1.7,100.0,45.9,90.6,50.0,0.0,6.69
 Marcin Kościelecki|2006|Wisła Płock,ekstraklasa,2168479,Marcin Kościelecki,20.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
-Marcin Wasielewski|1994|Katowice,ekstraklasa,796782,Marcin Wasielewski,1061.0,16.0,1.3,1.4,0.9,8.0,1.0,16.0,13.0,38.0,69.0,3.537,3.537,75.0,25.3,81.6,35.5,0.0,6.77
+Marcin Wasielewski|1994|Katowice,ekstraklasa,796782,Marcin Wasielewski,1061.0,16.0,1.3,1.4,0.9,8.0,1.0,16.0,13.0,38.0,69.0,3.537,3.537,75.0,25.4,81.9,35.5,0.0,6.78
 Marcin Więckowski|2004|Wisła Płock,ekstraklasa,1782137,Marcin Więckowski,8.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Marcus Haglind-Sangré|1995|Wisła Płock,ekstraklasa,320377,Martin Haglind Sangré,1386.0,16.0,1.4,0.4,1.4,6.0,3.0,21.0,42.0,48.0,103.0,1.54,1.54,100.0,47.5,88.1,33.9,0.0,6.7
 Marek Bartoš|1996|Motor Lublin,ekstraklasa,949860,Marek Bartoš,863.0,13.0,1.5,0.4,1.5,7.0,3.0,27.0,62.0,33.0,85.0,0.959,0.0,,48.3,85.0,48.4,,6.82
@@ -3771,18 +3771,18 @@ Marius Olsen|2001|Katowice,ekstraklasa,1272907,Marius Berntsen Olsen,25.0,2.0,0.
 Mariusz Fornalczyk|2003|Widzew Łódź,ekstraklasa,1177725,Mariusz Fornalczyk,865.0,14.0,1.8,1.8,1.0,9.0,3.0,39.0,5.0,32.0,17.0,3.844,13.456,54.2,13.1,78.3,70.0,,6.72
 Mariusz Malec|1995|Śląsk Wrocław,ekstraklasa,686333,Mariusz Malec,929.0,14.0,0.0,0.2,0.0,2.0,0.0,3.0,34.0,37.0,81.0,1.032,0.0,,45.1,88.1,53.7,,6.55
 Mariusz Stępiński|1995|Korona Kielce,ekstraklasa,294490,Mariusz Stępiński,1181.0,18.0,7.4,1.6,7.3,16.0,1.0,69.0,7.0,31.0,48.0,10.498,9.186,45.0,10.7,65.7,47.4,0.0,6.75
-Marko Božič|1998|Wisła Kraków,ekstraklasa,1133793,Marko Božić,1154.0,17.0,4.3,1.6,3.5,21.0,4.0,56.0,15.0,40.0,36.0,3.847,26.927,54.0,20.0,80.3,42.9,0.0,7.17
+Marko Božič|1998|Wisła Kraków,ekstraklasa,1133793,Marko Božić,1154.0,17.0,4.2,1.6,3.5,21.0,4.0,55.0,15.0,40.0,36.0,3.847,26.927,54.0,19.8,79.9,42.9,0.0,7.17
 Marko Bulat|2001|Raków,ekstraklasa,1179319,Marko Bulat,456.0,9.0,0.7,1.1,1.1,13.0,0.0,13.0,12.0,20.0,17.0,2.027,9.12,69.2,30.2,80.1,53.3,,
 Marko Dijakovic|2002|Śląsk Wrocław,ekstraklasa,1185208,Marko Dijaković,450.0,5.0,0.5,0.2,0.7,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Marko Perović|2006|Raków,ekstraklasa,1382377,Marko Perović,119.0,6.0,0.0,0.1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Martin Minchev|2001|Cracovia,ekstraklasa,841180,Martin Minchev,1128.0,17.0,2.7,1.8,2.8,10.0,3.0,35.0,10.0,40.0,42.0,6.267,12.533,46.4,15.6,77.8,41.2,0.0,6.83
-Martin Remacle|1997|Korona Kielce,ekstraklasa,712814,Martin Remacle,1013.0,17.0,1.6,1.6,1.2,19.0,2.0,25.0,17.0,48.0,58.0,5.628,11.256,52.4,32.8,79.4,37.5,0.0,6.96
+Martin Minchev|2001|Cracovia,ekstraklasa,841180,Martin Minchev,1128.0,17.0,2.7,1.8,2.8,10.0,3.0,36.0,10.0,40.0,42.0,6.267,12.533,46.4,15.6,77.8,40.0,0.0,6.85
+Martin Remacle|1997|Korona Kielce,ekstraklasa,712814,Martin Remacle,1013.0,17.0,1.6,1.6,1.2,19.0,2.0,25.0,17.0,48.0,58.0,5.628,11.256,52.4,32.9,79.4,39.4,0.0,6.96
 Mateusz Dziewiatowski|2007|Zagłębie Lubin,ekstraklasa,1660450,Mateusz Dziewiatowski,437.0,10.0,0.4,0.6,0.1,5.0,3.0,5.0,4.0,32.0,44.0,4.856,1.942,40.0,18.1,68.2,28.6,,
 Mateusz Grzybek|1996|Zagłębie Lubin,ekstraklasa,505446,Mateusz Grzybek,598.0,11.0,0.5,1.0,1.1,8.0,4.0,13.0,10.0,14.0,45.0,0.0,3.322,60.0,16.1,66.9,34.8,,6.78
 Mateusz Klich|1990|Cracovia,ekstraklasa,159342,Mateusz Klich,985.0,13.0,1.1,3.5,0.4,35.0,5.0,17.0,13.0,42.0,47.0,5.472,2.189,100.0,37.6,80.3,46.6,,7.12
 Mateusz Kochalski|2000|Wieczysta,ekstraklasa,1154332,Mateusz Kochalski,1080.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,16.0,0.0,0.0,,19.2,66.1,,2.2,6.98
-Mateusz Kowalczyk|2004|Katowice,ekstraklasa,1355007,Mateusz Kowalczyk,1226.0,16.0,0.4,1.3,0.8,12.0,3.0,16.0,19.0,71.0,107.0,8.173,17.709,52.9,29.6,80.9,28.1,0.0,7.26
-Mateusz Lis|1997|Lech Poznań,ekstraklasa,630036,Mateusz Lis,1530.0,17.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,172.0,26.0,0.0,0.0,,25.0,77.7,,-0.4,7.14
+Mateusz Kowalczyk|2004|Katowice,ekstraklasa,1355007,Mateusz Kowalczyk,1226.0,16.0,0.4,1.3,0.8,12.0,3.0,16.0,19.0,72.0,106.0,8.173,17.709,52.9,29.5,80.9,27.3,0.0,7.26
+Mateusz Lis|1997|Lech Poznań,ekstraklasa,630036,Mateusz Lis,1530.0,17.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,172.0,26.0,0.0,0.0,,25.0,77.7,,0.3,7.17
 Mateusz Posmyk|2009|Motor Lublin,ekstraklasa,2190899,Mateusz Posmyk,9.0,3.0,0.5,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Mateusz Praszelik|2000|Cracovia,ekstraklasa,920851,Mateusz Praszelik,80.0,8.0,0.1,0.1,0.0,0.0,0.0,,,,,,,,,,,,
 Mateusz Skrzypczak|2000|Lech Poznań,ekstraklasa,1042022,Mateusz Skrzypczak,1305.0,15.0,0.4,0.3,0.7,5.0,0.0,11.0,87.0,54.0,88.0,1.45,1.45,40.0,59.9,94.7,62.2,0.0,6.97
@@ -3792,7 +3792,7 @@ Mateusz Wieteska|1997|Wieczysta,ekstraklasa,555646,Mateusz Wieteska,694.0,8.0,0.
 Mateusz Łęgowski|2003|Motor Lublin,ekstraklasa,1229761,Mateusz Łęgowski,762.0,16.0,1.2,0.8,0.9,11.0,3.0,23.0,46.0,40.0,30.0,5.08,1.693,28.6,24.1,75.3,46.7,,6.46
 Mateusz Żyro|1998|Widzew Łódź,ekstraklasa,860018,Mateusz Żyro,228.0,8.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Matúš Vojtko|2000|Wieczysta,ekstraklasa,862143,Matús Vojtko,849.0,15.0,0.8,1.4,0.8,12.0,3.0,26.0,34.0,30.0,65.0,1.887,6.603,53.8,31.7,77.9,29.5,,6.63
-Mauro Perkovic|2003|Cracovia,ekstraklasa,1298565,Mauro Perković,1112.0,14.0,1.1,1.8,1.4,6.0,2.0,31.0,19.0,48.0,104.0,1.236,3.707,80.0,32.3,79.3,36.5,0.0,7.16
+Mauro Perkovic|2003|Cracovia,ekstraklasa,1298565,Mauro Perković,1112.0,14.0,1.2,1.4,1.4,6.0,2.0,32.0,19.0,47.0,103.0,0.0,3.707,80.0,32.1,79.4,35.5,0.0,7.13
 Maxence Maisonneuve|1999|Wisła Kraków,ekstraklasa,1699067,Maxence Maisonneuve,389.0,6.0,0.2,0.1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Maximilian Dietz|2002|Górnik Zabrze,ekstraklasa,1281103,Maximilian Dietz,236.0,7.0,0.0,0.2,0.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Mbaye Jacques Ndiaye|2003|Motor Lublin,ekstraklasa,1643834,Mbaye Ndiaye,1489.0,17.0,6.4,3.2,3.5,23.0,6.0,113.0,59.0,54.0,26.0,13.236,26.471,41.3,16.7,77.5,55.6,0.0,7.08
@@ -3812,19 +3812,19 @@ Mikael Ishak|1993|Lech Poznań,ekstraklasa,200601,Mikael Ishak,533.0,10.0,5.4,1.
 Miki|1996|Wieczysta,ekstraklasa,1203605,Miki Villar,579.0,14.0,1.0,0.5,0.9,5.0,2.0,30.0,3.0,17.0,29.0,5.147,3.86,30.8,20.7,71.9,,,6.41
 Mikkel Maigaard|1995|Wieczysta,ekstraklasa,485911,Mikkel Maigaard,1620.0,18.0,1.0,1.7,0.6,16.0,1.0,7.0,53.0,120.0,92.0,10.8,7.2,72.7,60.3,87.6,59.5,0.0,7.16
 Mileta Rajovic|1999|Legia Warsaw,ekstraklasa,960491,Mileta Rajović,215.0,6.0,1.0,0.0,0.6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Mohamed Berte|2002|Cracovia,ekstraklasa,1257872,Mohamed Berte,576.0,14.0,2.2,0.8,1.8,14.0,3.0,27.0,2.0,24.0,14.0,5.76,0.0,,12.5,79.2,,,6.51
+Mohamed Berte|2002|Cracovia,ekstraklasa,1257872,Mohamed Berte,576.0,14.0,2.3,0.8,1.8,14.0,3.0,27.0,2.0,24.0,14.0,5.76,0.0,,12.5,79.2,,,6.51
 Mor Ndiaye|2000|Pogoń Szczecin,ekstraklasa,1080510,Mor Ndiaye,4.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Morgan Faßbender|1998|Korona Kielce,ekstraklasa,1179340,Morgan Faßbender,760.0,16.0,3.4,0.8,3.4,6.0,1.0,54.0,3.0,35.0,19.0,5.911,19.422,46.3,15.8,75.1,33.3,,6.77
 Musa Juwara|2001|Pogoń Szczecin,ekstraklasa,949336,Musa Juwara,259.0,9.0,0.4,0.4,0.8,4.0,2.0,9.0,11.0,14.0,15.0,0.863,4.029,66.7,20.2,73.4,25.0,,
 Natan Lawa|2009|Pogoń Szczecin,ekstraklasa,1786208,Natan Ława,232.0,7.0,0.5,0.3,0.4,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Nik Prelec|2001|Jagiellonia,ekstraklasa,1186446,Nik Prelec,1135.0,16.0,4.9,1.0,4.0,18.0,2.0,75.0,29.0,29.0,33.0,7.567,2.522,33.3,15.0,67.0,50.0,0.0,7.06
+Nik Prelec|2001|Jagiellonia,ekstraklasa,1186446,Nik Prelec,1135.0,16.0,4.9,0.9,4.0,18.0,2.0,75.0,29.0,29.0,33.0,7.567,2.522,33.3,14.9,66.7,50.0,0.0,7.06
 Nikola Knezevic|2003|Wieczysta,ekstraklasa,1475606,Nikola Knežević,58.0,3.0,0.2,0.2,0.0,2.0,0.0,,,,,,,,,,,,
 Nikola Čavlina|2002|Wieczysta,ekstraklasa,1179497,Nikola Čavlina,180.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Nikolaos Botis|2004|Pogoń Szczecin,ekstraklasa,1410436,Nikolaos Botis,90.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Nils Zätterström|2005|Raków,ekstraklasa,1612523,Nils Zätterström,137.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Nono|1991|Korona Kielce,ekstraklasa,364212,Nono,207.0,9.0,1.4,0.2,0.7,6.0,0.0,2.0,1.0,11.0,11.0,2.07,2.07,66.7,37.0,81.7,50.0,,
-Norbert Barczak|2005|Korona Kielce,ekstraklasa,1575218,Norbert Barczak,537.0,9.0,0.7,0.7,0.8,7.0,0.0,13.0,0.0,23.0,45.0,1.79,2.983,100.0,34.0,80.6,60.9,,
-Norbert Wojtuszek|2001|Jagiellonia,ekstraklasa,1156126,Norbert Wojtuszek,888.0,12.0,0.1,0.4,0.0,2.0,0.0,4.0,125.0,47.0,56.0,6.907,4.933,55.6,47.2,90.1,45.8,,6.89
+Nono|1991|Korona Kielce,ekstraklasa,364212,Nono,207.0,9.0,1.7,0.2,0.7,6.0,0.0,2.0,1.0,11.0,11.0,2.07,2.07,66.7,37.0,81.7,50.0,,
+Norbert Barczak|2005|Korona Kielce,ekstraklasa,1575218,Norbert Barczak,537.0,9.0,0.7,0.7,0.8,7.0,0.0,13.0,0.0,23.0,45.0,1.79,2.983,100.0,34.0,80.6,62.5,,
+Norbert Wojtuszek|2001|Jagiellonia,ekstraklasa,1156126,Norbert Wojtuszek,888.0,12.0,0.1,0.4,0.0,2.0,0.0,4.0,125.0,47.0,56.0,5.92,4.933,55.6,47.2,90.1,45.8,,6.91
 Olaf Kobacki|2001|Wisła Płock,ekstraklasa,1289121,Olaf Kobacki,801.0,16.0,2.4,1.5,1.1,10.0,4.0,34.0,9.0,34.0,45.0,7.12,8.9,39.1,12.9,71.9,60.0,,6.52
 Oliwier Kwiatkowski|2005|Raków,ekstraklasa,1735915,Oliwier Kwiatkowski,156.0,6.0,1.6,0.1,1.9,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Oliwier Maziarz|2006|Piast Gliwice,ekstraklasa,1900250,Oliwier Maziarz,61.0,9.0,0.1,0.0,0.2,1.0,0.0,,,,,,,,,,,,
@@ -3834,12 +3834,12 @@ Ondřej Zmrzlý|1999|Górnik Zabrze,ekstraklasa,954936,Ondřej Zmrzlý,997.0,16.
 Oscar Markiewicz|0|Radomiak,ekstraklasa,1915264,Oskar Markiewicz,11.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Oskar Lesniak|2004|Piast Gliwice,ekstraklasa,1393110,Oskar Leśniak,980.0,18.0,0.3,1.5,0.6,19.0,2.0,11.0,13.0,58.0,59.0,6.533,3.267,37.5,40.3,87.6,68.2,,6.66
 Oskar Repka|1999|Raków,ekstraklasa,948371,Oskar Repka,1485.0,17.0,1.8,0.8,1.7,12.0,2.0,25.0,38.0,66.0,66.0,4.95,8.25,66.7,37.2,82.4,44.6,0.0,6.96
-Otar Kakabadze|1995|Cracovia,ekstraklasa,463993,Otar Kakabadze,1236.0,17.0,0.5,1.2,0.1,18.0,2.0,21.0,23.0,68.0,104.0,8.24,19.227,51.4,33.6,79.4,40.6,0.0,7.04
+Otar Kakabadze|1995|Cracovia,ekstraklasa,463993,Otar Kakabadze,1236.0,17.0,0.5,1.2,0.1,18.0,2.0,21.0,23.0,68.0,104.0,8.24,19.227,52.8,33.6,79.4,42.3,0.0,7.04
 Otto Hindrich|2002|Legia Warsaw,ekstraklasa,1159532,Ottó Hindrich,1620.0,18.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,173.0,21.0,0.0,0.0,,18.2,63.6,,6.6,7.18
-Ousmane Sow|2000|Jagiellonia,ekstraklasa,1673762,Ousmane Sow,549.0,12.0,2.2,2.1,3.9,8.0,3.0,40.0,12.0,22.0,12.0,4.88,12.81,52.0,16.1,81.7,40.0,,6.91
-Pablo Rodríguez|2001|Lech Poznań,ekstraklasa,1100266,Pablo Rodríguez,980.0,13.0,3.7,2.2,3.0,31.0,8.0,57.0,27.0,43.0,37.0,8.711,16.333,59.3,22.4,75.1,38.2,,7.91
+Ousmane Sow|2000|Jagiellonia,ekstraklasa,1673762,Ousmane Sow,549.0,12.0,2.3,2.1,3.9,8.0,3.0,40.0,12.0,22.0,12.0,4.88,12.81,52.0,16.1,81.7,40.0,,6.91
+Pablo Rodríguez|2001|Lech Poznań,ekstraklasa,1100266,Pablo Rodríguez,980.0,13.0,3.6,2.2,3.0,31.0,8.0,56.0,27.0,43.0,37.0,8.711,16.333,57.1,22.4,75.1,38.2,,7.92
 Paskal Meyer|2005|Motor Lublin,ekstraklasa,1692474,Paskal Meyer,483.0,16.0,0.7,0.2,0.0,2.0,0.0,11.0,17.0,14.0,63.0,1.073,2.147,100.0,33.9,77.1,31.0,,6.38
-Patrik Hellebrand|1999|Korona Kielce,ekstraklasa,848346,Patrik Hellebrand,1595.0,18.0,0.9,1.0,0.3,15.0,0.0,3.0,41.0,125.0,98.0,8.861,12.406,85.7,66.3,94.1,83.2,0.0,7.59
+Patrik Hellebrand|1999|Korona Kielce,ekstraklasa,848346,Patrik Hellebrand,1595.0,18.0,0.9,1.0,0.3,15.0,0.0,3.0,41.0,125.0,97.0,8.861,12.406,85.7,66.3,94.1,83.3,0.0,7.58
 Patrik Wålemark|2001|Lech Poznań,ekstraklasa,1134825,Patrik Wålemark,981.0,15.0,6.3,2.8,6.3,20.0,5.0,104.0,13.0,37.0,18.0,7.63,21.8,41.5,16.8,70.9,42.9,,7.57
 Patryk Dziczek|1998|Pogoń Szczecin,ekstraklasa,558189,Patryk Dziczek,1440.0,16.0,0.3,2.5,0.1,23.0,3.0,12.0,179.0,85.0,115.0,6.4,4.8,50.0,41.5,81.2,61.0,0.0,7.53
 Patryk Kun|1995|Wisła Płock,ekstraklasa,433553,Patryk Kun,1221.0,15.0,1.1,2.0,0.8,18.0,6.0,32.0,11.0,50.0,48.0,5.427,4.07,21.1,23.0,80.8,31.8,0.0,6.88
@@ -3859,7 +3859,7 @@ Piotr Samiec-Talar|2001|Śląsk Wrocław,ekstraklasa,974202,Piotr Samiec-Talar,1
 Przemysław Banaszak|1997|Śląsk Wrocław,ekstraklasa,988801,Przemysław Banaszak,849.0,17.0,5.8,0.6,5.4,5.0,0.0,38.0,2.0,24.0,23.0,7.547,2.83,42.9,11.8,65.3,100.0,,6.58
 Przemysław Wiśniewski|1998|Widzew Łódź,ekstraklasa,934862,Przemysław Wiśniewski,1269.0,16.0,1.1,0.6,0.7,2.0,0.0,21.0,20.0,63.0,137.0,1.41,2.82,50.0,44.2,85.0,40.0,0.0,7.0
 Quentin Boisgard|1997|Piast Gliwice,ekstraklasa,708012,Quentin Boisgard,1253.0,16.0,3.3,1.5,2.7,22.0,5.0,27.0,33.0,87.0,85.0,6.961,12.53,42.9,45.4,87.9,60.7,0.0,7.52
-Radosław Murawski|1994|Lech Poznań,ekstraklasa,412981,Radosław Murawski,1271.0,17.0,0.5,1.0,1.0,10.0,1.0,6.0,81.0,81.0,76.0,8.473,1.412,40.0,46.5,87.0,60.5,0.0,7.12
+Radosław Murawski|1994|Lech Poznań,ekstraklasa,412981,Radosław Murawski,1271.0,17.0,0.5,1.0,1.0,10.0,1.0,6.0,81.0,81.0,76.0,8.473,1.412,40.0,46.5,87.0,61.5,0.0,7.13
 Rafal Mikulec|1997|Wisła Kraków,ekstraklasa,942798,Rafał Mikulec,102.0,9.0,0.3,0.1,0.1,1.0,0.0,4.0,,4.0,5.0,2.04,1.02,50.0,22.1,69.4,,,
 Rafał Adamski|2001|Legia Warsaw,ekstraklasa,1117093,Rafał Adamski,835.0,15.0,4.9,0.3,4.9,6.0,0.0,49.0,8.0,23.0,11.0,4.639,11.133,39.3,11.5,75.4,80.0,,6.71
 Rafał Augustyniak|1993|Legia Warsaw,ekstraklasa,463923,Rafał Augustyniak,1620.0,18.0,3.3,1.0,2.5,11.0,3.0,31.0,76.0,90.0,150.0,3.6,16.2,70.8,58.3,89.7,55.7,0.0,7.65
@@ -3867,25 +3867,25 @@ Rafał Janicki|1992|Górnik Zabrze,ekstraklasa,237620,Rafał Janicki,1394.0,16.0
 Rafał Leszczyński|1992|Wisła Płock,ekstraklasa,208302,Rafał Leszczyński,1530.0,17.0,0.0,0.1,0.0,0.0,0.0,0.0,0.0,167.0,20.0,0.0,0.0,,26.1,67.5,,-1.5,6.66
 Rafał Wolski|1992|Radomiak,ekstraklasa,206793,Rafał Wolski,997.0,16.0,2.9,3.1,3.2,27.0,7.0,26.0,11.0,35.0,39.0,5.539,12.186,46.2,27.1,76.7,58.1,0.0,6.87
 Rajmund Molnár|2002|Pogoń Szczecin,ekstraklasa,1050169,Rajmund Molnár,50.0,2.0,0.1,0.0,0.0,0.0,0.0,,,,,,,,,,,,
-Raoul Giger|1997|Wisła Kraków,ekstraklasa,746515,Raoul Giger,1384.0,16.0,0.0,1.1,0.0,9.0,2.0,6.0,56.0,80.0,117.0,1.538,9.227,69.2,46.4,86.1,32.1,0.0,7.19
+Raoul Giger|1997|Wisła Kraków,ekstraklasa,746515,Raoul Giger,1384.0,16.0,0.0,1.1,0.0,9.0,2.0,5.0,56.0,81.0,116.0,1.538,9.227,69.2,46.5,86.1,34.5,0.0,7.18
 Ricardo Visus|2001|Widzew Łódź,ekstraklasa,1169337,Ricardo Visus,575.0,9.0,0.5,0.3,0.0,2.0,0.0,5.0,22.0,36.0,77.0,0.0,3.833,100.0,52.9,86.0,52.7,,
 Robert Deziel|2005|Legia Warsaw,ekstraklasa,1584565,Robert Deziel Jr.,1421.0,17.0,0.5,0.7,0.8,6.0,1.0,11.0,62.0,72.0,120.0,0.0,3.158,75.0,49.1,87.4,28.2,0.0,7.17
 Robert Gumny|1998|Lech Poznań,ekstraklasa,731338,Robert Gumny,401.0,12.0,0.6,0.7,0.8,9.0,0.0,16.0,10.0,17.0,34.0,0.0,1.782,18.2,37.3,90.2,40.0,,
 Roberto Alves|1997|Radomiak,ekstraklasa,690186,Roberto Alves,803.0,11.0,1.9,1.4,1.7,18.0,2.0,14.0,32.0,43.0,43.0,3.569,2.677,42.9,44.8,85.1,64.7,,7.02
 Roberto Massimo|2000|Górnik Zabrze,ekstraklasa,899291,Roberto Massimo,45.0,1.0,0.1,0.0,0.3,0.0,0.0,,,,,,,,,,,,
-Rodrigo Conceição|2000|Jagiellonia,ekstraklasa,980264,Rodrigo Conceição,1029.0,17.0,0.5,1.3,0.2,10.0,1.0,26.0,63.0,53.0,71.0,3.43,17.15,48.6,30.2,85.0,60.0,0.0,6.77
+Rodrigo Conceição|2000|Jagiellonia,ekstraklasa,980264,Rodrigo Conceição,1029.0,17.0,0.5,1.3,0.2,10.0,1.0,26.0,63.0,53.0,71.0,3.43,17.15,48.6,30.2,85.0,57.7,0.0,6.77
 Roman Yakuba|2001|Zagłębie Lubin,ekstraklasa,1359458,Roman Yakuba,1125.0,14.0,0.6,1.4,0.0,8.0,4.0,28.0,28.0,27.0,104.0,0.0,2.5,100.0,24.4,73.5,45.8,0.0,6.98
 Romário Baró|2000|Radomiak,ekstraklasa,917008,Romário,337.0,9.0,0.3,0.2,0.0,4.0,1.0,11.0,13.0,15.0,20.0,1.123,4.119,50.0,35.3,84.1,50.0,,
 Rony Lopes|1995|Motor Lublin,ekstraklasa,435669,Rony Lopes,794.0,11.0,2.7,2.6,2.0,24.0,3.0,13.0,71.0,45.0,24.0,12.351,9.704,47.6,35.9,84.1,65.4,,7.4
 Rúben Vinagre|1999|Legia Warsaw,ekstraklasa,862467,Rúben Vinagre,1120.0,15.0,0.8,4.1,0.5,29.0,9.0,37.0,17.0,50.0,47.0,2.489,22.4,57.5,25.5,83.4,52.9,0.0,7.36
 Samuel Akere|2004|Wisła Płock,ekstraklasa,1381686,Samuel Akere,827.0,12.0,1.4,1.8,2.0,14.0,3.0,42.0,11.0,38.0,33.0,11.027,21.134,42.9,23.2,82.6,70.0,,7.09
 Samuel Ntamack|2001|Piast Gliwice,ekstraklasa,1435842,Samuel Ntamack,1056.0,18.0,3.0,0.7,2.8,13.0,2.0,33.0,8.0,20.0,18.0,7.04,3.52,57.1,14.7,76.8,66.7,0.0,6.65
-Sayfallah Ltaief|2000|Cracovia,ekstraklasa,1167610,Sayfallah Ltaief,485.0,11.0,0.9,1.0,0.9,4.0,2.0,38.0,3.0,26.0,16.0,3.233,23.172,51.1,18.9,71.8,75.0,,6.72
+Sayfallah Ltaief|2000|Cracovia,ekstraklasa,1167610,Sayfallah Ltaief,485.0,11.0,0.9,1.0,0.9,4.0,2.0,38.0,3.0,27.0,16.0,3.233,23.172,51.1,18.9,71.8,75.0,,6.72
 Saïd Hamulic|2000|Wisła Płock,ekstraklasa,1251670,Saïd Hamulić,559.0,12.0,3.7,0.1,2.0,4.0,0.0,37.0,0.0,11.0,12.0,3.106,6.832,46.7,8.5,62.4,25.0,,6.48
 Sebastian Bergier|1999|Widzew Łódź,ekstraklasa,902681,Sebastian Bergier,715.0,15.0,3.4,0.8,2.5,6.0,0.0,40.0,2.0,15.0,20.0,4.767,0.794,33.3,9.9,70.5,33.3,,6.47
 Sebastian Kerk|1994|Zagłębie Lubin,ekstraklasa,448806,Sebastian Kerk,773.0,16.0,2.2,1.6,2.5,25.0,0.0,16.0,10.0,33.0,33.0,1.718,0.859,25.0,22.8,72.3,59.1,,6.78
-Sebastian Madejski|1997|Cracovia,ekstraklasa,539585,Sebastian Madejski,1620.0,18.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,164.0,26.0,0.0,0.0,,16.9,59.9,,-4.9,6.7
-Sebastian Milewski|1998|Katowice,ekstraklasa,767232,Sebastian Milewski,264.0,9.0,0.0,0.2,0.0,2.0,0.0,1.0,8.0,19.0,24.0,2.053,0.88,100.0,36.1,86.2,25.0,,
+Sebastian Madejski|1997|Cracovia,ekstraklasa,539585,Sebastian Madejski,1620.0,18.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,164.0,26.0,0.0,0.0,,16.9,59.9,,-4.8,6.7
+Sebastian Milewski|1998|Katowice,ekstraklasa,767232,Sebastian Milewski,264.0,9.0,0.0,0.2,0.0,2.0,0.0,1.0,8.0,19.0,23.0,2.053,0.88,100.0,36.1,86.2,25.0,,
 Sergio Lozano|1999|Jagiellonia,ekstraklasa,906919,Sergio Lozano,609.0,14.0,3.5,1.4,1.6,15.0,2.0,29.0,56.0,40.0,28.0,2.03,6.767,70.0,35.8,78.6,60.7,,7.03
 Shinnosuke Fukuda|2000|Legia Warsaw,ekstraklasa,1437159,Shinnosuke Fukuda,36.0,3.0,0.0,0.1,0.0,0.0,0.0,,,,,,,,,,,,
 Sidnei Tavares|2001|Wisła Płock,ekstraklasa,982272,Sidnei Tavares,562.0,10.0,0.4,0.2,0.1,3.0,0.0,3.0,11.0,43.0,34.0,1.249,1.873,100.0,44.0,88.1,84.6,,6.77
@@ -3906,7 +3906,7 @@ Tamar Svetlin|2001|Korona Kielce,ekstraklasa,941535,Tamar Svetlin,84.0,1.0,0.2,0
 Taofeek Ismaheel|2000|Górnik Zabrze,ekstraklasa,1035291,Taofeek Ismaheel,46.0,2.0,0.1,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Taras Romanchuk|1991|Jagiellonia,ekstraklasa,560564,Taras Romanczuk,1040.0,13.0,0.9,0.9,0.0,11.0,0.0,17.0,117.0,63.0,130.0,3.467,5.778,66.7,44.7,81.9,42.2,0.0,7.34
 Tarik Karić|2005|Raków,ekstraklasa,1635485,Tarik Karić,540.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Terry Yegbe|2001|Lech Poznań,ekstraklasa,1375810,Terry Yegbe,808.0,10.0,0.1,0.1,0.0,1.0,0.0,2.0,29.0,41.0,69.0,0.0,0.0,,62.3,90.5,34.8,,6.94
+Terry Yegbe|2001|Lech Poznań,ekstraklasa,1375810,Terry Yegbe,808.0,10.0,0.1,0.1,0.0,1.0,0.0,2.0,29.0,41.0,69.0,0.0,0.0,,62.3,90.5,36.2,,6.94
 Thomas Santos|1998|Motor Lublin,ekstraklasa,863987,Thomas Santos,753.0,15.0,0.2,1.3,0.0,11.0,1.0,14.0,48.0,33.0,63.0,0.837,10.877,57.9,29.4,79.9,20.0,,6.7
 Tin Plavotic|1997|Motor Lublin,ekstraklasa,822495,Tin Plavotić,912.0,14.0,0.6,0.5,1.0,4.0,1.0,22.0,61.0,37.0,78.0,2.027,0.0,,57.9,86.1,40.8,,6.74
 Tobias Christensen|2000|Wieczysta,ekstraklasa,633093,Tobias Christensen,1327.0,18.0,3.2,3.9,4.1,33.0,5.0,66.0,36.0,84.0,57.0,13.27,20.642,61.8,45.6,85.8,65.9,0.0,7.25
@@ -3914,7 +3914,7 @@ Tobiasz Mras|2007|Wieczysta,ekstraklasa,1579492,Tobiasz Mras,184.0,5.0,0.2,0.0,0
 Tolis Konstantopoulos|2002|Jagiellonia,ekstraklasa,1161614,Apostolos Konstantopoulos,836.0,12.0,0.4,0.6,0.4,8.0,0.0,10.0,86.0,47.0,105.0,0.929,1.858,100.0,54.2,87.3,50.7,,7.23
 Tomasz Pieńko|2004|Raków,ekstraklasa,1277587,Tomasz Pieńko,1164.0,16.0,2.0,1.9,1.3,19.0,2.0,49.0,16.0,52.0,45.0,10.347,24.573,53.3,26.8,77.1,52.2,0.0,7.14
 Valentin Cojocaru|1995|Pogoń Szczecin,ekstraklasa,289211,Valentin Cojocaru,1440.0,16.0,0.0,0.1,0.0,0.0,0.0,0.0,0.0,143.0,17.0,0.0,0.0,,22.9,69.1,,2.6,7.28
-Vincent Burlet|2005|Cracovia,ekstraklasa,1640211,Vincent Burlet,928.0,13.0,0.5,0.8,0.2,9.0,4.0,19.0,31.0,67.0,83.0,5.156,9.28,56.3,34.6,80.6,48.5,,7.0
+Vincent Burlet|2005|Cracovia,ekstraklasa,1640211,Vincent Burlet,928.0,13.0,0.5,1.2,0.2,9.0,4.0,19.0,31.0,68.0,85.0,6.187,9.28,56.3,35.0,80.6,51.5,,7.03
 Vladyslav Kocherhin|1996|Raków,ekstraklasa,769350,Vladyslav Kochergin,904.0,15.0,1.4,2.6,1.0,26.0,3.0,8.0,28.0,51.0,36.0,9.04,6.027,54.5,42.8,82.1,41.9,,6.91
 Víctor Meseguer|1999|Wisła Kraków,ekstraklasa,1118479,Víctor Meseguer,120.0,8.0,0.1,0.1,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Wiktor Bogacz|2004|Cracovia,ekstraklasa,1461000,Wiktor Bogacz,23.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
@@ -3924,26 +3924,26 @@ Wiktor Żołneczko|2009|Raków,ekstraklasa,1904356,Wiktor Żołneczko,90.0,1.0,0
 Wojciech Mońka|2007|Lech Poznań,ekstraklasa,1641009,Wojciech Mońka,827.0,11.0,0.0,0.1,0.0,3.0,0.0,4.0,37.0,24.0,53.0,0.0,2.757,100.0,61.8,92.5,65.7,,7.16
 Wojciech Szymczak|2008|Lech Poznań,ekstraklasa,1903731,Wojciech Szymczak,42.0,4.0,0.2,0.0,0.0,1.0,0.0,,,,,,,,,,,,
 Wojciech Urbanski|2005|Legia Warsaw,ekstraklasa,1624099,Wojciech Urbański,1103.0,16.0,0.9,0.7,0.0,12.0,0.0,12.0,32.0,60.0,45.0,8.579,17.158,60.7,35.5,85.8,48.7,0.0,6.78
-Xavier Dziekonski|2003|Korona Kielce,ekstraklasa,1161563,Xavier Dziekoński,1620.0,18.0,0.0,0.2,0.0,0.0,0.0,0.0,0.0,148.0,9.0,0.0,0.0,,22.4,63.8,,-1.8,6.6
+Xavier Dziekonski|2003|Korona Kielce,ekstraklasa,1161563,Xavier Dziekoński,1620.0,18.0,0.0,0.2,0.0,0.0,0.0,0.0,0.0,148.0,9.0,0.0,0.0,,22.4,63.8,,-1.6,6.61
 Yacine Bourhane|1998|Motor Lublin,ekstraklasa,864153,Yacine Bourhane,1219.0,16.0,1.6,0.9,1.8,12.0,1.0,18.0,113.0,73.0,104.0,2.709,9.481,62.5,51.4,91.3,62.3,0.0,7.1
 Yannick Agnero|2003|Lech Poznań,ekstraklasa,1307326,Yannick Agnero,903.0,17.0,6.2,0.6,5.6,6.0,2.0,63.0,7.0,12.0,17.0,6.02,10.033,45.5,8.0,76.2,100.0,,6.71
 Yegor Matsenko|2002|Śląsk Wrocław,ekstraklasa,1270392,Yegor Matsenko,981.0,11.0,0.9,0.5,0.6,5.0,1.0,22.0,30.0,30.0,110.0,2.18,1.09,33.3,35.5,82.2,37.3,,6.65
 Youssuf Sylla|2002|Jagiellonia,ekstraklasa,1224181,Youssuf Sylla,161.0,5.0,0.2,0.0,0.3,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Yuki Kobayashi|2000|Jagiellonia,ekstraklasa,934952,Yuki Kobayashi,743.0,10.0,0.3,0.4,0.1,3.0,2.0,6.0,57.0,24.0,73.0,0.0,0.0,,57.9,88.2,34.4,,7.0
 Yvan Ikia Dimi|2004|Górnik Zabrze,ekstraklasa,1562396,Yvan Ikia Dimi,412.0,12.0,1.2,0.6,0.8,11.0,0.0,31.0,2.0,20.0,18.0,3.204,10.071,45.5,21.2,82.9,44.4,,6.69
-Zachary Zalewski|2009|Jagiellonia,ekstraklasa,1899615,Zachary Zalewski,66.0,2.0,0.2,0.1,0.0,1.0,0.0,,,,,,,,,,,,
+Zachary Zalewski|2009|Jagiellonia,ekstraklasa,1899615,Zachary Zalewski,66.0,2.0,0.1,0.1,0.0,1.0,0.0,,,,,,,,,,,,
 Zeidane Inoussa|2002|Górnik Zabrze,ekstraklasa,1184745,Zeidane Inoussa,268.0,7.0,0.3,0.1,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Zié Mohamed Ouattara|2000|Radomiak,ekstraklasa,960049,Zié Ouattara,1498.0,17.0,0.1,1.5,0.5,10.0,2.0,9.0,40.0,95.0,108.0,3.329,18.309,58.1,42.8,82.3,39.0,0.0,6.7
 Zlatan Alomerović|1991|Zagłębie Lubin,ekstraklasa,177711,Zlatan Alomerović,1530.0,17.0,0.0,0.1,0.0,0.0,0.0,0.0,0.0,161.0,21.0,0.0,0.0,,23.2,64.0,,5.3,7.31
 Zoran Arsenić|1994|Legia Warsaw,ekstraklasa,466216,Zoran Arsenić,180.0,4.0,0.4,0.6,0.9,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Ádin Molnár|2004|Raków,ekstraklasa,1405568,Ádin Molnár,277.0,13.0,0.5,0.8,0.0,11.0,1.0,20.0,2.0,18.0,7.0,0.923,9.849,58.8,17.2,70.7,,,6.31
-Ángel Rodado|1997|Wisła Kraków,ekstraklasa,792640,Ángel Rodado,1315.0,18.0,8.6,2.2,4.7,24.0,2.0,78.0,12.0,41.0,37.0,11.689,13.15,38.2,17.0,76.9,45.0,0.0,7.01
+Ángel Rodado|1997|Wisła Kraków,ekstraklasa,792640,Ángel Rodado,1315.0,18.0,8.6,2.2,4.7,24.0,2.0,78.0,12.0,41.0,37.0,11.689,13.15,38.2,17.1,77.2,45.0,0.0,7.01
 Łukasz Sekulski|1990|Wisła Płock,ekstraklasa,201041,Łukasz Sekulski,737.0,15.0,3.3,0.3,2.5,5.0,1.0,44.0,1.0,16.0,34.0,4.094,0.819,33.3,9.3,63.3,28.6,,6.55
 Łukasz Zjawiński|2001|Legia Warsaw,ekstraklasa,1084541,Łukasz Zjawiński,1309.0,17.0,6.9,0.4,4.1,12.0,2.0,73.0,6.0,21.0,21.0,5.818,5.818,60.0,8.0,64.8,100.0,0.0,6.84
 Žan Rogelj|1999|Wisła Płock,ekstraklasa,1168319,Žan Rogelj,1469.0,17.0,1.6,2.0,1.1,13.0,3.0,38.0,34.0,83.0,80.0,4.897,9.793,52.6,35.0,80.2,37.3,0.0,7.07
 Aaron Bouwman|2007|Ajax,eredivisie,1640681,Aaron Bouwman,1001.0,12.0,0.8,0.8,1.4,4.0,2.0,9.0,133.0,58.0,67.0,0.0,4.449,83.3,68.7,93.3,51.3,0.0,7.29
 Abdellah Ouazane|2009|Ajax,eredivisie,1795819,Abdellah Ouazane,487.0,14.0,2.1,2.7,2.3,9.0,4.0,71.0,29.0,27.0,15.0,2.164,16.774,44.7,33.1,85.2,40.0,,6.86
-Abdelnour Soualhia|2001|Telstar,eredivisie,1792483,Abdelnor Soualhia,1440.0,16.0,2.3,1.3,1.8,7.0,2.0,25.0,148.0,71.0,170.0,1.6,8.0,61.5,48.9,88.7,52.8,0.0,7.18
+Abdelnour Soualhia|2001|Telstar,eredivisie,1792483,Abdelnor Soualhia,1440.0,16.0,2.3,1.3,1.8,7.0,2.0,25.0,156.0,71.0,170.0,1.6,8.0,61.5,48.9,88.7,52.8,0.0,7.18
 Adam Tahaui|2005|NEC Nijmegen,eredivisie,1667708,Adam Tahaui,583.0,12.0,1.7,1.4,1.3,5.0,0.0,31.0,37.0,34.0,27.0,7.773,5.83,37.5,28.7,81.2,58.3,,6.8
 Adrian Blake|2005|Utrecht,eredivisie,1365253,Adrian Blake,413.0,14.0,1.7,0.5,1.7,6.0,1.0,23.0,22.0,30.0,12.0,4.13,11.931,63.2,26.8,79.9,71.4,,6.75
 Ahmetcan Kaplan|2003|NEC Nijmegen,eredivisie,1185294,Ahmetcan Kaplan,704.0,9.0,0.7,0.3,0.7,2.0,0.0,14.0,56.0,46.0,65.0,0.782,3.911,57.1,53.4,89.5,48.9,0.0,7.2
@@ -3963,7 +3963,7 @@ Andrej Kostić|2007|Sparta R.,eredivisie,1659858,Andrej Kostić,184.0,9.0,1.2,0.
 Anis Hadj Moussa|2002|Feyenoord,eredivisie,1576876,Anis Hadj Moussa,1246.0,14.0,2.5,5.3,5.6,41.0,8.0,128.0,88.0,36.0,20.0,11.076,37.38,41.1,29.8,81.6,69.2,0.0,7.93
 Anthony Descotte|2003|Fortuna Sittard,eredivisie,1116199,Anthony Descotte,1062.0,15.0,3.6,0.4,4.8,11.0,0.0,38.0,7.0,25.0,17.0,2.36,7.08,53.8,11.6,74.1,54.5,0.0,6.83
 Anton Gaaei|2002|Ajax,eredivisie,1329665,Anton Gaaei,478.0,6.0,0.5,1.3,0.1,8.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Ar'jany Martha|2003|Telstar,eredivisie,1180735,Arjany Martha,727.0,11.0,2.1,1.0,1.4,9.0,3.0,24.0,27.0,32.0,47.0,1.616,8.886,50.0,22.3,77.3,47.4,0.0,7.05
+Ar'jany Martha|2003|Telstar,eredivisie,1180735,Arjany Martha,727.0,11.0,2.1,1.0,1.4,9.0,3.0,24.0,28.0,32.0,47.0,1.616,8.886,50.0,22.3,77.3,47.4,0.0,7.05
 Armando Obispo|1999|PSV,eredivisie,794244,Armando Obispo,1222.0,14.0,0.7,0.6,0.0,6.0,1.0,14.0,124.0,40.0,96.0,0.0,1.358,50.0,58.6,90.4,64.2,0.0,7.18
 Armin Culum|2003|Willem II,eredivisie,1430319,Armin Ćulum,79.0,3.0,0.3,0.2,0.1,1.0,1.0,,,,,,,,,,,,
 Artem Stepanov|2007|Utrecht,eredivisie,1684420,Artem Stepanov,785.0,13.0,5.5,0.4,6.1,7.0,2.0,38.0,6.0,25.0,15.0,6.978,6.106,23.1,15.4,78.8,100.0,0.0,6.97
@@ -4036,7 +4036,7 @@ Emre Mor|1997|NEC Nijmegen,eredivisie,683333,Emre Mor,73.0,4.0,0.1,1.1,0.0,3.0,1
 Eric da Silva Moreira|2006|Excelsior,eredivisie,1487909,Eric da Silva Moreira,589.0,11.0,0.5,0.1,0.0,4.0,0.0,7.0,39.0,33.0,40.0,1.963,5.236,62.5,25.7,74.3,40.0,,6.63
 Erik Flataker|2004|Go Ahead Eagles,eredivisie,1255835,Erik Flataker,474.0,12.0,2.1,0.2,2.4,2.0,1.0,20.0,5.0,8.0,4.0,2.107,1.053,10.0,8.5,63.4,100.0,,6.32
 Eser Gürbüz|2007|Willem II,eredivisie,1708116,Eser Gürbüz,566.0,12.0,0.4,0.8,0.8,6.0,1.0,13.0,17.0,25.0,14.0,6.289,13.836,42.4,18.4,77.9,54.5,,6.42
-Esmir Bajraktarevic|2005|PSV,eredivisie,1346860,Esmir Bajraktarević,594.0,12.0,1.5,2.4,1.1,11.0,4.0,42.0,20.0,15.0,13.0,3.3,9.24,42.9,38.0,85.1,81.8,,7.2
+Esmir Bajraktarevic|2005|PSV,eredivisie,1346860,Esmir Bajraktarević,594.0,12.0,1.5,2.4,1.1,11.0,4.0,42.0,26.0,15.0,13.0,3.3,9.24,42.9,38.0,85.1,81.8,,7.2
 Ethan Apkakou|2006|Cambuur,eredivisie,1893952,Ethan Apkakou,178.0,7.0,0.1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Etienne Vaessen|1995|Groningen,eredivisie,665170,Etienne Vaessen,1348.0,15.0,0.0,0.3,0.0,6.0,2.0,0.0,0.0,191.0,23.0,0.0,1.498,100.0,27.7,57.3,,-4.2,6.56
 Eus Waayers|2006|Go Ahead Eagles,eredivisie,1458183,Eus Waayers,72.0,3.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
@@ -4046,7 +4046,7 @@ Fabian Kvam|2005|Cambuur,eredivisie,1685344,Fabian Kvam,392.0,10.0,0.4,0.4,0.4,4
 Fabiano Rust|2005|Telstar,eredivisie,1553366,Fabiano Rust,38.0,2.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Ferdinand Pohl|2007|Utrecht,eredivisie,1797101,Ferdinand Pohl,124.0,2.0,0.0,0.1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,,0.0,,,,,,
 Filip Bednarek|1992|Sparta R.,eredivisie,243490,Filip Bednarek,642.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,67.0,7.0,0.0,0.0,,26.1,60.8,,-4.1,5.94
-Filip Kostić|1992|PSV,eredivisie,281012,Filip Kostić,642.0,10.0,0.2,0.9,1.0,12.0,2.0,10.0,47.0,40.0,33.0,2.14,4.993,50.0,40.2,83.4,32.1,0.0,7.16
+Filip Kostić|1992|PSV,eredivisie,281012,Filip Kostić,642.0,10.0,0.2,0.9,1.0,12.0,2.0,10.0,65.0,40.0,33.0,2.14,4.993,50.0,40.2,83.4,32.1,0.0,7.16
 Filip Thorvaldsen|2006|Twente,eredivisie,1460786,Filip Thorvaldsen,177.0,6.0,0.9,0.4,1.4,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Finn Stam|2003|Willem II,eredivisie,1282595,Finn Stam,1166.0,14.0,0.2,0.2,0.0,1.0,0.0,8.0,81.0,49.0,144.0,0.0,1.296,20.0,37.1,81.5,38.6,0.0,6.22
 Finn de Bruin|2004|ADO Den Haag,eredivisie,1599289,Finn de Bruin,176.0,4.0,0.4,0.3,0.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
@@ -4057,7 +4057,7 @@ Gabriel Brás|2004|NEC Nijmegen,eredivisie,1525033,Gabriel Brás,454.0,7.0,0.1,0
 Gabriel Reiziger|2005|Zwolle,eredivisie,1701453,Gabriël Reiziger,148.0,8.0,0.1,0.3,0.1,1.0,1.0,6.0,8.0,10.0,9.0,1.973,0.987,20.0,18.9,72.1,,,
 Gani Büyükhan|2009|Fortuna Sittard,eredivisie,1981089,Gani Buyukhan,3.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Gaoussou Diarra|2002|Feyenoord,eredivisie,1675966,Gaoussou Diarra,429.0,10.0,2.5,0.5,2.0,3.0,1.0,31.0,13.0,12.0,22.0,0.953,9.057,50.0,23.5,88.2,60.0,,7.12
-Gerald Alders|2005|Telstar,eredivisie,1531392,Gerald Alders,892.0,12.0,0.2,1.4,0.4,7.0,2.0,16.0,53.0,52.0,64.0,3.964,3.964,33.3,25.8,84.5,52.6,0.0,6.59
+Gerald Alders|2005|Telstar,eredivisie,1531392,Gerald Alders,892.0,12.0,0.2,1.4,0.4,7.0,2.0,16.0,54.0,52.0,64.0,3.964,3.964,33.3,25.8,84.5,52.6,0.0,6.59
 Gerrit Nauber|1992|Go Ahead Eagles,eredivisie,664562,Gerrit Nauber,18.0,3.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Giannino Vianello|2007|Sparta R.,eredivisie,1605894,Giannino Vianello,98.0,3.0,0.0,0.3,0.0,1.0,0.0,0.0,0.0,0.0,0.0,,0.0,,,,,,
 Gijs Smal|1997|Feyenoord,eredivisie,883503,Gijs Smal,116.0,2.0,0.4,0.1,0.0,2.0,0.0,0.0,0.0,0.0,0.0,,0.0,,,,,,
@@ -4070,7 +4070,7 @@ Gonçalo Borges|2001|Feyenoord,eredivisie,1080520,Gonçalo Borges,80.0,3.0,0.1,0
 Guilherme Peixoto|2006|Twente,eredivisie,1671048,Guilherme Peixoto,26.0,2.0,0.0,0.2,0.0,3.0,0.0,,,,,,,,,,,,
 Guilliano Cairo|0|Excelsior,eredivisie,1667712,Guilliano Cairo,36.0,3.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Guus Offerhaus|2001|Utrecht,eredivisie,1604509,Guus Offerhaus,331.0,7.0,0.2,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Guus Til|1997|PSV,eredivisie,774947,Guus Til,1184.0,16.0,6.4,2.1,5.0,20.0,3.0,75.0,53.0,32.0,26.0,9.209,5.262,33.3,25.0,84.1,63.6,0.0,7.56
+Guus Til|1997|PSV,eredivisie,774947,Guus Til,1184.0,16.0,6.4,2.1,5.0,20.0,3.0,75.0,54.0,32.0,26.0,9.209,5.262,33.3,25.0,84.1,63.6,0.0,7.56
 Gyan de Regt|2003|Excelsior,eredivisie,1323311,Gyan de Regt,85.0,1.0,0.5,0.1,0.5,1.0,1.0,,,,,,,,,,,,
 Hans Hateboer|1994|Groningen,eredivisie,485047,Hans Hateboer,726.0,9.0,0.5,0.7,0.2,4.0,1.0,13.0,61.0,26.0,59.0,0.807,0.807,33.3,38.9,88.5,72.0,0.0,6.23
 Harry Kuster|2005|Telstar,eredivisie,1662353,Harrie Kuster,90.0,8.0,0.1,0.0,0.0,1.0,0.0,4.0,4.0,5.0,1.0,,1.0,50.0,16.0,80.0,,,
@@ -4083,7 +4083,7 @@ Illaijh de Ruijter|2006|ADO Den Haag,eredivisie,1690581,Illaijh de Ruijter,269.0
 Ilyes Hamache|2003|Cambuur,eredivisie,1280182,Ilyès Hamache,1181.0,15.0,3.6,2.7,4.6,22.0,7.0,66.0,45.0,64.0,34.0,11.81,35.43,52.2,20.3,78.7,57.1,0.0,7.67
 Irakli Yegoian|2004|Excelsior,eredivisie,1434603,Irakli Yegoian,1308.0,15.0,3.3,3.9,3.9,33.0,9.0,57.0,88.0,80.0,59.0,10.173,29.067,51.8,34.4,84.2,71.2,0.0,7.63
 Isaac Babadi|2005|Sparta R.,eredivisie,1252642,Isaac Babadi,623.0,10.0,0.8,1.9,0.6,17.0,4.0,15.0,50.0,36.0,21.0,4.153,9.691,62.5,32.2,81.1,62.5,,7.23
-Isaiah Ahmed|2005|Telstar,eredivisie,1668214,Isaiah Ahmed,492.0,8.0,0.3,0.2,0.0,1.0,0.0,7.0,23.0,29.0,33.0,2.733,3.827,80.0,30.7,81.2,50.0,,
+Isaiah Ahmed|2005|Telstar,eredivisie,1668214,Isaiah Ahmed,492.0,8.0,0.3,0.2,0.0,1.0,0.0,7.0,30.0,29.0,33.0,2.733,3.827,80.0,30.7,81.2,50.0,,
 Isak Hansen-Aarøen|2004|NEC Nijmegen,eredivisie,1162969,Isak Hansen-Aarøen,156.0,3.0,0.0,0.3,0.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Ismael Baouf|2006|Cambuur,eredivisie,1572671,Ismaël Baouf,1378.0,16.0,2.7,0.3,3.8,3.0,0.0,24.0,80.0,64.0,153.0,1.531,4.593,66.7,44.5,89.0,40.0,0.0,6.73
 Ismael Mouhoul|2006|Willem II,eredivisie,2130410,Ismael Mouhoul,1.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
@@ -4109,7 +4109,7 @@ Jasper Cillessen|1989|Go Ahead Eagles,eredivisie,212512,Jasper Cillessen,532.0,6
 Jasper Dahlhaus|2001|Fortuna Sittard,eredivisie,1184695,Jasper Dahlhaus,1067.0,14.0,0.1,0.3,0.0,7.0,0.0,5.0,63.0,47.0,87.0,1.186,3.557,33.3,21.8,73.3,35.8,0.0,6.89
 Jasper Schendelaar|2000|Zwolle,eredivisie,873529,Jasper Schendelaar,1440.0,16.0,0.0,0.1,0.0,0.0,0.0,0.0,0.0,153.0,13.0,0.0,1.6,100.0,22.3,60.8,,2.9,7.02
 Javi López|2002|Feyenoord,eredivisie,1159181,Javi López,642.0,11.0,0.6,0.5,0.6,5.0,0.0,12.0,68.0,26.0,32.0,0.713,4.28,50.0,42.2,87.0,37.0,0.0,6.51
-Jeff Hardeveld|1995|Telstar,eredivisie,521195,Jeff Hardeveld,751.0,13.0,0.5,1.3,0.3,8.0,2.0,8.0,52.0,13.0,34.0,1.669,0.0,,18.6,67.4,40.0,0.0,6.26
+Jeff Hardeveld|1995|Telstar,eredivisie,521195,Jeff Hardeveld,751.0,13.0,0.5,1.3,0.3,8.0,2.0,8.0,55.0,13.0,34.0,1.669,0.0,,18.6,67.4,40.0,0.0,6.26
 Jelani Seedorf|0|Telstar,eredivisie,1393996,Jelani Seedorf,507.0,11.0,0.8,0.6,0.1,3.0,1.0,29.0,4.0,18.0,16.0,6.76,3.943,25.0,9.6,71.1,,,6.21
 Jens Toornstra|1989|Sparta R.,eredivisie,188557,Jens Toornstra,487.0,10.0,1.4,1.4,1.7,4.0,1.0,10.0,23.0,26.0,26.0,0.0,7.034,70.0,21.1,71.3,35.9,,6.85
 Jerayno Schaken|2009|Feyenoord,eredivisie,1876640,Jerayno Schaken,128.0,4.0,0.1,0.1,0.7,1.0,0.0,0.0,0.0,0.0,0.0,,0.0,,,,,,
@@ -4152,7 +4152,7 @@ Kevin Paredes|2003|Utrecht,eredivisie,1136099,Kevin Paredes,97.0,5.0,0.1,0.1,0.0
 Kilian Nikiema|2003|ADO Den Haag,eredivisie,1313190,Kilian Nikièma,1350.0,15.0,0.0,0.1,0.0,1.0,0.0,0.0,0.0,180.0,19.0,0.0,0.0,,30.8,70.2,,-4.0,6.54
 Kiliann Sildillia|2002|PSV,eredivisie,1124533,Kilian Sildillia,116.0,7.0,0.6,0.1,1.0,2.0,1.0,0.0,0.0,0.0,0.0,,0.0,,,,,,
 Kjetil Haug|1998|Go Ahead Eagles,eredivisie,760747,Kjetil Haug,900.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,91.0,6.0,0.0,2.0,66.7,30.4,69.7,,-8.7,5.88
-Kodai Sano|2003|PSV,eredivisie,1337282,Kodai Sano,1258.0,15.0,1.8,2.4,1.7,15.0,2.0,33.0,130.0,56.0,59.0,5.591,15.376,50.0,50.4,88.8,66.2,0.0,7.48
+Kodai Sano|2003|PSV,eredivisie,1337282,Kodai Sano,1258.0,15.0,1.8,2.4,1.7,15.0,2.0,33.0,143.0,56.0,59.0,5.591,15.376,50.0,50.4,88.8,66.2,0.0,7.48
 Koen Kostons|1999|Zwolle,eredivisie,782561,Koen Kostons,711.0,11.0,2.7,0.6,3.7,6.0,0.0,45.0,19.0,24.0,7.0,7.11,7.11,53.8,15.1,68.0,30.0,0.0,6.72
 Kristian Nökkvi Hlynsson|2004|Twente,eredivisie,1098086,Kristian Hlynsson,226.0,7.0,0.7,0.5,0.1,3.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Kristoffer Peterson|1994|Fortuna Sittard,eredivisie,510399,Kristoffer Peterson,461.0,10.0,1.1,0.5,0.5,5.0,1.0,24.0,6.0,17.0,17.0,1.024,7.171,31.8,12.3,68.5,100.0,,6.47
@@ -4172,7 +4172,7 @@ Lucas Vennegoor of Hesselink|2006|Twente,eredivisie,1607488,Lucas Vennegoor of H
 Luciano Valente|2003|Feyenoord,eredivisie,1256180,Luciano Valente,1279.0,16.0,4.6,4.7,5.5,35.0,9.0,59.0,127.0,58.0,27.0,9.948,8.527,29.6,48.6,87.1,70.3,0.0,7.56
 Luka Reischl|2004|ADO Den Haag,eredivisie,1189519,Luka Reischl,57.0,2.0,0.0,0.0,0.0,1.0,0.0,,,,,,,,,,,,
 Lushendry Martes|2008|Sparta R.,eredivisie,1804213,Lushendry Martes,1157.0,14.0,1.3,2.1,2.0,14.0,3.0,15.0,94.0,56.0,91.0,5.142,3.857,30.8,27.0,81.1,46.3,0.0,6.73
-Lutsharel Geertruida|2000|PSV,eredivisie,881640,Lutsharel Geertruida,974.0,12.0,0.8,1.3,1.2,4.0,2.0,14.0,96.0,45.0,61.0,1.082,6.493,75.0,69.2,93.2,62.0,0.0,7.46
+Lutsharel Geertruida|2000|PSV,eredivisie,881640,Lutsharel Geertruida,974.0,12.0,0.8,1.3,1.2,4.0,2.0,14.0,114.0,45.0,61.0,1.082,6.493,75.0,69.2,93.2,62.0,0.0,7.46
 Luuk Brouwers|1998|Heerenveen,eredivisie,630495,Luuk Brouwers,31.0,2.0,0.3,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Luuk Koopmans|1993|Fortuna Sittard,eredivisie,213802,Luuk Koopmans,360.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Maarten Paes|1998|Ajax,eredivisie,805463,Maarten Paes,450.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
@@ -4185,7 +4185,7 @@ Mario Dominguez|2004|Excelsior,eredivisie,1358338,Mario Domínguez,419.0,10.0,2.
 Marius Broholm|2004|Utrecht,eredivisie,1276934,Marius Broholm,407.0,9.0,0.3,0.5,0.0,5.0,1.0,12.0,22.0,21.0,8.0,1.809,8.14,57.1,31.8,83.2,60.0,,6.5
 Marko Farji|2004|Heerenveen,eredivisie,1162514,Marko Lawk Farji,77.0,8.0,0.5,0.3,0.8,2.0,1.0,,,,,,,,,,,,
 Marko Pjaca|1995|Twente,eredivisie,307235,Marko Pjaca,635.0,15.0,1.2,1.7,2.8,11.0,0.0,48.0,36.0,17.0,18.0,2.822,7.761,53.3,33.4,85.8,61.5,,6.97
-Marvin Peersman|1991|Telstar,eredivisie,180784,Marvin Peersman,1365.0,16.0,1.0,1.3,0.4,13.0,2.0,25.0,119.0,69.0,104.0,4.55,12.133,54.5,31.8,81.3,48.3,0.0,6.64
+Marvin Peersman|1991|Telstar,eredivisie,180784,Marvin Peersman,1365.0,16.0,1.0,1.3,0.4,13.0,2.0,25.0,125.0,69.0,104.0,4.55,12.133,54.5,31.8,81.3,48.3,0.0,6.64
 Marvin Young|2005|Sparta R.,eredivisie,1668089,Marvin Young,1333.0,15.0,2.2,0.7,1.4,5.0,1.0,13.0,141.0,63.0,130.0,1.481,4.443,40.0,42.8,89.0,55.7,0.0,6.57
 Matej Kovar|2000|PSV,eredivisie,1077903,Matěj Kovár,1440.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,160.0,11.0,0.0,0.0,,29.9,73.1,,3.8,7.09
 Matej Sin|2004|ADO Den Haag,eredivisie,1335046,Matěj Sín,366.0,7.0,0.5,0.4,0.4,3.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
@@ -4239,15 +4239,15 @@ Nikolas Brandis|2005|Groningen,eredivisie,1645652,Nikolas Brandis,46.0,3.0,0.0,0
 Nikolas Panayiotou|2000|Utrecht,eredivisie,988798,Nikolas Panayiotou,1048.0,12.0,0.4,0.2,0.0,4.0,0.0,6.0,87.0,36.0,81.0,1.164,1.164,25.0,46.3,86.0,36.8,0.0,6.23
 Nikolas Polster|2002|NEC Nijmegen,eredivisie,1184793,Nikolas Polster,225.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Nils Eggens|2005|Groningen,eredivisie,1595608,Nils Eggens,79.0,10.0,0.6,0.1,1.4,2.0,1.0,,,,,,,,,,,,
-Nils Rossen|2005|Telstar,eredivisie,1329268,Nils Rossen,1379.0,16.0,0.5,0.6,1.0,6.0,1.0,11.0,92.0,67.0,57.0,4.597,10.726,76.9,46.9,90.8,59.3,0.0,6.82
-Noach Shenkman|2006|Telstar,eredivisie,1825940,Noach Shenkman,479.0,11.0,0.4,0.1,0.3,5.0,0.0,9.0,18.0,13.0,27.0,3.193,4.79,83.3,34.9,87.7,53.8,,6.66
-Noah Fernandez|2008|PSV,eredivisie,1699551,Noah Fernandez,449.0,10.0,1.5,0.8,0.5,6.0,0.0,14.0,60.0,41.0,31.0,3.991,9.978,52.6,54.9,88.1,53.3,,7.11
+Nils Rossen|2005|Telstar,eredivisie,1329268,Nils Rossen,1379.0,16.0,0.5,0.6,1.0,6.0,1.0,11.0,95.0,67.0,57.0,4.597,10.726,76.9,46.9,90.8,59.3,0.0,6.82
+Noach Shenkman|2006|Telstar,eredivisie,1825940,Noach Shenkman,479.0,11.0,0.4,0.1,0.3,5.0,0.0,9.0,19.0,13.0,27.0,3.193,4.79,83.3,34.9,87.7,53.8,,6.66
+Noah Fernandez|2008|PSV,eredivisie,1699551,Noah Fernandez,449.0,10.0,1.5,0.8,0.5,6.0,0.0,14.0,61.0,41.0,31.0,3.991,9.978,52.6,54.9,88.1,53.3,,7.11
 Noah Naujoks|2002|Excelsior,eredivisie,1276314,Noah Naujoks,470.0,7.0,0.9,0.3,1.5,5.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Nolan Martens|2004|Excelsior,eredivisie,1587680,Nolan Martens,120.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,,,,,,
 Nolhan Courtens|2006|Heerenveen,eredivisie,1553437,Nolhan Courtens,1049.0,14.0,2.3,0.5,2.8,12.0,1.0,18.0,56.0,58.0,58.0,3.497,10.49,50.0,32.3,87.9,63.6,0.0,7.15
 Nordin Amrabat|1987|Utrecht,eredivisie,46120,Nordin Amrabat,301.0,7.0,0.2,0.7,0.1,6.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Noé Lebreton|2004|NEC Nijmegen,eredivisie,1366049,Noé Lebreton,1224.0,16.0,2.9,1.4,2.1,11.0,1.0,61.0,67.0,83.0,70.0,9.52,12.24,70.6,30.5,84.3,30.4,0.0,7.06
-Nökkvi Þórisson|1999|Telstar,eredivisie,1044472,Nökkvi Thorisson,933.0,15.0,3.7,0.4,4.2,5.0,3.0,51.0,9.0,20.0,15.0,5.183,3.11,17.6,8.9,64.3,50.0,0.0,6.33
+Nökkvi Þórisson|1999|Telstar,eredivisie,1044472,Nökkvi Thorisson,933.0,15.0,3.7,0.4,4.2,5.0,3.0,51.0,10.0,20.0,15.0,5.183,3.11,17.6,8.9,64.3,50.0,0.0,6.33
 Odysseus Velanas|1998|Zwolle,eredivisie,775666,Odysseus Velanas,108.0,6.0,0.2,0.0,0.1,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,,,,,,
 Ole Romeny|2000|Fortuna Sittard,eredivisie,915365,Ole Romeny,360.0,6.0,1.1,0.1,1.5,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Oliver Braude|2004|Heerenveen,eredivisie,1526603,Oliver Braude,1307.0,15.0,0.7,3.9,1.3,27.0,5.0,50.0,182.0,79.0,80.0,2.904,4.357,50.0,45.4,80.6,40.0,0.0,7.42
@@ -4262,8 +4262,8 @@ Oualid Agougil|2005|Utrecht,eredivisie,1426165,Oualid Agougil,365.0,7.0,0.3,0.8,
 Oussama Targhalline|2002|Feyenoord,eredivisie,1228273,Oussama Targhalline,906.0,14.0,0.2,2.9,0.0,14.0,4.0,12.0,101.0,56.0,47.0,4.027,8.053,47.1,57.9,90.0,63.6,0.0,7.21
 Owen Wijndal|1999|Ajax,eredivisie,798062,Owen Wijndal,675.0,9.0,0.1,1.3,0.0,8.0,1.0,24.0,52.0,18.0,40.0,0.0,5.25,50.0,39.9,89.8,53.3,0.0,7.11
 Pascal Mulder|1999|ADO Den Haag,eredivisie,1585703,Pascal Mulder,1216.0,15.0,0.6,0.4,0.5,6.0,0.0,19.0,107.0,48.0,161.0,0.0,4.053,80.0,46.1,86.9,52.7,0.0,6.63
-Patrick Brouwer|2001|Telstar,eredivisie,1294800,Patrick Brouwer,1308.0,15.0,2.0,3.0,1.8,27.0,2.0,42.0,41.0,28.0,33.0,4.36,8.72,47.4,18.5,72.1,36.4,0.0,6.97
-Paul Wanner|2005|PSV,eredivisie,1327149,Paul Wanner,654.0,10.0,1.1,1.4,1.2,10.0,1.0,22.0,38.0,34.0,35.0,4.36,5.087,41.7,43.9,90.9,57.1,0.0,7.29
+Patrick Brouwer|2001|Telstar,eredivisie,1294800,Patrick Brouwer,1308.0,15.0,2.0,3.0,1.8,27.0,2.0,42.0,42.0,28.0,33.0,4.36,8.72,47.4,18.5,72.1,36.4,0.0,6.97
+Paul Wanner|2005|PSV,eredivisie,1327149,Paul Wanner,654.0,10.0,1.1,1.4,1.2,10.0,1.0,22.0,48.0,34.0,35.0,4.36,5.087,41.7,43.9,90.9,57.1,0.0,7.29
 Peer Koopmeiners|2000|AZ Alkmaar,eredivisie,915415,Peer Koopmeiners,1435.0,16.0,2.3,3.3,1.7,28.0,7.0,16.0,224.0,87.0,101.0,6.378,4.783,50.0,62.2,88.8,58.0,0.0,7.59
 Pelle Clement|1996|Groningen,eredivisie,637741,Pelle Clement,1365.0,16.0,0.8,2.5,0.5,18.0,4.0,21.0,106.0,57.0,59.0,4.55,10.617,40.7,34.8,82.1,42.1,0.0,7.13
 Per Kloosterboer|2005|Utrecht,eredivisie,1522707,Per Kloosterboer,429.0,8.0,0.5,0.3,0.0,3.0,1.0,6.0,16.0,15.0,29.0,0.0,0.953,50.0,29.0,84.7,35.7,,6.28
@@ -4271,12 +4271,12 @@ Per Van Loon|0|Willem II,eredivisie,1667951,Per van Loon,402.0,9.0,0.2,0.1,0.0,3
 Perr Schuurs|1999|NEC Nijmegen,eredivisie,726127,Perr Schuurs,306.0,8.0,0.9,0.4,1.3,2.0,1.0,9.0,19.0,13.0,30.0,1.02,1.02,100.0,46.8,89.8,22.2,,
 Philip Brittijn|2004|Fortuna Sittard,eredivisie,1285451,Philip Brittijn,1196.0,14.0,1.1,0.4,1.1,1.0,1.0,9.0,49.0,40.0,85.0,3.987,2.658,40.0,24.7,83.0,44.0,0.0,6.72
 Philippe Sandler|1997|NEC Nijmegen,eredivisie,773831,Philippe Sandler,142.0,4.0,0.0,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,,,,,,
-Prince Adu-Addae Aning|2004|Telstar,eredivisie,1381588,Prince Aning,120.0,8.0,0.0,0.1,0.0,1.0,0.0,2.0,1.0,5.0,5.0,,1.067,25.0,18.0,68.6,50.0,,
+Prince Adu-Addae Aning|2004|Telstar,eredivisie,1381588,Prince Aning,120.0,8.0,0.0,0.1,0.0,1.0,0.0,2.0,2.0,5.0,5.0,,1.067,25.0,18.0,68.6,50.0,,
 Rafik el Arguioui|2005|Cambuur,eredivisie,1344244,Rafik El Arguioui,1384.0,16.0,6.0,3.8,6.1,31.0,8.0,73.0,38.0,36.0,36.0,10.764,23.067,60.5,14.7,74.8,46.7,0.0,7.36
 Ramiz Zerrouki|1998|Twente,eredivisie,1074967,Ramiz Zerrouki,1337.0,15.0,2.2,1.9,2.1,28.0,1.0,19.0,234.0,76.0,74.0,7.428,2.971,30.0,62.9,88.1,63.3,0.0,7.75
 Rayane Bounida|2006|Ajax,eredivisie,1699296,Rayane Bounida,228.0,6.0,0.8,0.4,0.4,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Reiss Nelson|1999|Feyenoord,eredivisie,748382,Reiss Nelson,126.0,4.0,0.2,0.2,0.1,1.0,0.0,0.0,0.0,0.0,0.0,,0.0,,,,,,
-Ricardo Pepi|2003|PSV,eredivisie,1036401,Ricardo Pepi,750.0,13.0,7.2,0.3,6.7,10.0,1.0,59.0,2.0,17.0,8.0,4.167,0.833,11.1,13.2,82.1,83.3,0.0,7.11
+Ricardo Pepi|2003|PSV,eredivisie,1036401,Ricardo Pepi,750.0,13.0,7.2,0.3,6.7,10.0,1.0,59.0,4.0,17.0,8.0,4.167,0.833,11.1,13.2,82.1,83.3,0.0,7.11
 Richonell Margaret|2000|Go Ahead Eagles,eredivisie,1014841,Richonell Margaret,55.0,4.0,0.2,0.2,0.2,3.0,0.0,,,,,,,,,,,,
 Rick Meissen|2002|Excelsior,eredivisie,1217654,Rick Meissen,1289.0,15.0,1.0,0.4,0.8,2.0,0.0,10.0,118.0,49.0,129.0,1.432,0.0,,33.9,79.5,57.1,0.0,6.76
 Rik Mulders|2000|Cambuur,eredivisie,1082599,Rik Mulders,191.0,7.0,0.0,0.1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
@@ -4290,7 +4290,7 @@ Robin van Cruijsen|0|Sparta R.,eredivisie,1797591,Robin van Cruijsen,510.0,12.0,
 Rodrigo Guth|2000|Fortuna Sittard,eredivisie,1166329,Rodrigo Guth,1026.0,13.0,0.7,0.5,0.8,5.0,2.0,9.0,76.0,27.0,150.0,2.28,2.28,100.0,37.0,83.9,41.6,0.0,6.91
 Rojendro Oudsten|2007|Telstar,eredivisie,1797839,Rojendro Oudsten,178.0,7.0,0.0,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Ronald Koeman Jr.|1995|Telstar,eredivisie,369295,Ronald Koeman,1440.0,16.0,1.6,0.1,1.6,2.0,0.0,2.0,0.0,164.0,10.0,0.0,1.6,100.0,28.1,64.6,,3.6,7.02
-Ruben van Bommel|2004|PSV,eredivisie,1359970,Ruben van Bommel,1036.0,15.0,3.8,3.1,3.7,22.0,5.0,78.0,55.0,50.0,35.0,5.756,12.662,35.1,34.2,79.6,65.0,0.0,7.69
+Ruben van Bommel|2004|PSV,eredivisie,1359970,Ruben van Bommel,1036.0,15.0,3.8,3.1,3.7,22.0,5.0,78.0,59.0,50.0,35.0,5.756,12.662,35.1,34.2,79.6,65.0,0.0,7.69
 Rui Mendes|1999|Telstar,eredivisie,953929,Rui Mendes,631.0,13.0,1.8,0.6,2.6,5.0,0.0,33.0,15.0,18.0,6.0,2.804,2.103,20.0,13.1,74.8,25.0,,6.45
 Ruud Nijstad|2008|Twente,eredivisie,1709029,Ruud Nijstad,1125.0,13.0,1.4,0.6,0.2,4.0,0.0,21.0,141.0,62.0,59.0,2.5,5.0,100.0,61.4,91.4,40.4,0.0,7.21
 Ryan Flamingo|2002|PSV,eredivisie,1386551,Ryan Flamingo,535.0,10.0,0.4,0.3,0.9,2.0,1.0,8.0,74.0,16.0,54.0,1.783,0.0,,62.7,89.0,54.3,,7.07
@@ -4306,7 +4306,7 @@ Sem Steijn|2001|Feyenoord,eredivisie,947898,Sem Steijn,368.0,9.0,5.2,1.1,5.6,14.
 Sem Valk|2002|Telstar,eredivisie,1257074,Sem Valk,1170.0,13.0,0.7,1.0,0.6,8.0,2.0,14.0,91.0,42.0,108.0,1.3,0.0,,43.8,85.1,28.4,0.0,6.69
 Sem van Duijn|2004|Utrecht,eredivisie,1370090,Sem van Duijn,322.0,12.0,0.4,0.1,0.5,3.0,0.0,10.0,6.0,6.0,14.0,2.147,3.936,44.4,14.0,58.8,25.0,,6.4
 Sergio Padt|1990|Utrecht,eredivisie,156553,Sergio Padt,270.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Sergiño Dest|2000|PSV,eredivisie,892816,Sergiño Dest,1270.0,15.0,1.9,2.3,2.6,20.0,4.0,40.0,119.0,71.0,49.0,7.056,15.522,55.6,52.9,93.7,85.7,0.0,7.52
+Sergiño Dest|2000|PSV,eredivisie,892816,Sergiño Dest,1270.0,15.0,1.9,2.3,2.6,20.0,4.0,40.0,139.0,71.0,49.0,7.056,15.522,55.6,52.9,93.7,85.7,0.0,7.52
 Shaqueel Van Persie|2006|Feyenoord,eredivisie,1553365,Shaqueel van Persie,220.0,11.0,1.3,0.2,0.8,4.0,1.0,15.0,6.0,4.0,9.0,0.0,1.956,50.0,15.1,62.7,62.5,,6.2
 Sherel Floranus|1998|Zwolle,eredivisie,671327,Sherel Floranus,505.0,8.0,0.0,0.2,0.0,2.0,0.0,1.0,48.0,20.0,41.0,0.0,0.0,,35.1,80.7,52.0,,6.34
 Shiloh 't Zand|2003|Fortuna Sittard,eredivisie,1522438,Shiloh Zand,1209.0,15.0,1.7,1.9,2.3,23.0,3.0,16.0,57.0,59.0,40.0,6.717,5.373,35.7,23.9,84.5,42.9,0.0,7.11
@@ -9152,7 +9152,7 @@ Zé Pedro Figueiredo|1997|Cagliari,serie_a,957107,Zé Pedro,1220.0,15.0,0.7,0.4,
 Aaron Leya Iseka|1997|OFI Crete,super_league_greece,559072,Aaron Iseka,59.0,2.0,0.2,0.0,0.1,0.0,0.0,,,,,,,,,,,,
 Aarón Martin|2006|Kalamata,super_league_greece,1649316,Aarón Martín,23.0,2.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Abdul Rahman Baba|1994|PAOK,super_league_greece,324910,Abdul Rahman Baba,619.0,11.0,0.7,0.6,0.0,4.0,1.0,16.0,67.0,24.0,44.0,4.127,10.317,76.9,29.7,80.6,40.9,0.0,6.8
-Aboubakary Koita|1998|AEK Athens,super_league_greece,725695,Aboubakary Koïta,666.0,10.0,2.0,1.4,1.5,9.0,5.0,61.0,24.0,27.0,25.0,3.7,22.94,46.9,23.6,76.8,57.1,0.0,7.42
+Aboubakary Koita|1998|AEK Athens,super_league_greece,725695,Aboubakary Koïta,666.0,10.0,2.1,1.4,1.5,9.0,5.0,62.0,24.0,29.0,25.0,3.7,25.16,47.2,25.0,76.4,57.1,0.0,7.28
 Achilleas Poungouras|1995|OFI Crete,super_league_greece,604348,Achilleas Poungouras,838.0,11.0,0.0,0.2,0.0,0.0,0.0,0.0,107.0,32.0,52.0,0.0,0.0,,48.0,88.9,46.3,0.0,6.48
 Adam Zulevic|2007|Iraklis,super_league_greece,1670284,Adam Žulevič,291.0,6.0,3.0,0.1,4.1,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Adrian Șut|1999|Levadiakos,super_league_greece,1025630,Adrian Șut,487.0,12.0,0.4,0.8,0.0,4.0,1.0,13.0,29.0,16.0,35.0,2.164,2.164,50.0,32.3,81.8,55.6,,6.41
@@ -9216,7 +9216,7 @@ Chrysanthos Gezos|2005|Asteras Tripoli,super_league_greece,1814189,Chrysanthos G
 Clément Jolibois|1997|AE Kifisia,super_league_greece,1668201,Clément Jolibois,1143.0,13.0,0.5,0.1,1.1,2.0,0.0,12.0,95.0,38.0,140.0,2.54,1.27,33.3,46.3,88.2,54.8,0.0,6.79
 Cristopher Núñez|1997|Atromitos,super_league_greece,848335,Cristopher Núnez,318.0,6.0,0.5,0.3,0.8,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Cyriel Dessers|1994|Panathinaikos,super_league_greece,526230,Cyriel Dessers,721.0,13.0,7.9,0.7,7.4,7.0,1.0,62.0,3.0,6.0,7.0,1.602,5.608,75.0,8.5,76.4,100.0,0.0,7.17
-Dani García|1990|Atromitos,super_league_greece,433311,Dani García,403.0,6.0,0.1,0.2,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
+Dani García|1990|Atromitos,super_league_greece,433311,Dani García,403.0,6.0,0.1,0.2,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,6.64
 Daniel Muñoz|2006|Iraklis,super_league_greece,1668178,Daniel Muñoz,13.0,2.0,0.1,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 David Carmo|1999|Olympiacos,super_league_greece,954962,David Carmo,231.0,4.0,0.1,0.0,0.8,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 David Galiatsos|2006|Panetolikos,super_league_greece,1670587,David Galiatsos,77.0,2.0,0.0,0.0,0.0,1.0,0.0,,,,,,,,,,,,
@@ -9254,7 +9254,7 @@ Evangelos Nikolaou|2004|Panetolikos,super_league_greece,1428047,Vangelis Nikolao
 Fabiano Leismann|1991|Aris,super_league_greece,498313,Fabiano Leismann,1170.0,13.0,2.6,0.5,4.0,7.0,1.0,31.0,122.0,52.0,113.0,2.6,3.9,100.0,46.2,83.9,56.5,0.0,7.65
 Facundo Pellistri|2001|Panathinaikos,super_league_greece,1073402,Facundo Pellistri,127.0,3.0,0.0,0.2,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,,
 Federico Macheda|1991|Asteras Tripoli,super_league_greece,165709,Federico Macheda,967.0,14.0,3.9,0.6,2.5,6.0,3.0,42.0,14.0,28.0,18.0,7.521,4.298,50.0,15.9,79.9,57.1,0.0,6.65
-Filipe Relvas|1999|AEK Athens,super_league_greece,1285815,Filipe Relvas,1080.0,12.0,0.5,0.4,0.6,2.0,0.0,10.0,123.0,58.0,89.0,0.0,0.0,,71.2,92.4,63.6,0.0,7.47
+Filipe Relvas|1999|AEK Athens,super_league_greece,1285815,Filipe Relvas,1080.0,12.0,0.5,0.5,0.6,2.0,0.0,10.0,123.0,60.0,92.0,0.0,0.0,,73.7,92.1,61.3,0.0,7.39
 Franco Orozco|2002|Asteras Tripoli,super_league_greece,1109039,Franco Orozco,742.0,11.0,0.4,1.7,0.1,11.0,5.0,18.0,23.0,37.0,35.0,1.649,9.069,47.4,22.3,75.1,30.0,0.0,6.71
 Franz Brorsson|1996|Asteras Tripoli,super_league_greece,614193,Franz Brorsson,722.0,9.0,0.2,0.3,0.0,2.0,2.0,4.0,18.0,10.0,65.0,0.0,0.0,,31.9,86.8,30.3,0.0,6.14
 Fredrik Jensen|1997|Aris,super_league_greece,774625,Fredrik Jensen,860.0,13.0,0.2,0.4,0.2,2.0,1.0,5.0,54.0,38.0,65.0,1.911,0.956,50.0,38.7,83.5,50.8,0.0,6.47
@@ -9265,7 +9265,7 @@ Georgios Kosidis|2007|PAOK,super_league_greece,1838872,Giorgos Kosidis,1.0,1.0,0
 Georgios Kyriopoulos|2004|AE Kifisia,super_league_greece,1418919,Georgios Kyriopoulos,221.0,9.0,0.1,0.7,0.1,5.0,2.0,8.0,7.0,9.0,7.0,0.982,3.929,40.0,20.4,75.8,60.0,,
 Georgios Marios Katris|2005|Panathinaikos,super_league_greece,1613657,Georgios Katris,1.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Georgios Mygas|1994|Volos,super_league_greece,474502,Georgios Mygas,826.0,11.0,0.1,0.9,0.2,7.0,1.0,6.0,59.0,21.0,65.0,0.0,0.918,20.0,19.8,70.8,39.7,0.0,6.34
-Georgios Papadopoulos|2002|Atromitos,super_league_greece,1289351,Georgios Papadopoulos,611.0,8.0,0.0,0.5,0.0,4.0,0.0,0.0,46.0,32.0,40.0,0.0,4.752,45.5,27.5,80.6,28.6,0.0,6.59
+Georgios Papadopoulos|2002|Atromitos,super_league_greece,1289351,Georgios Papadopoulos,611.0,8.0,0.0,0.5,0.0,4.0,0.0,0.0,46.0,33.0,41.0,0.0,4.752,45.5,29.3,79.9,26.1,0.0,6.55
 Georgios Vrakas|2001|Levadiakos,super_league_greece,1187008,Georgios Vrakas,215.0,5.0,0.1,0.1,0.2,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Gerasimos Mitoglou|1999|Atromitos,super_league_greece,1085343,Gerasimos Mitoglou,407.0,6.0,0.1,0.1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Gerson Sousa|2002|AE Kifisia,super_league_greece,1050830,Gerson Sousa,394.0,11.0,0.7,0.4,1.0,7.0,1.0,12.0,13.0,16.0,10.0,0.876,4.816,38.5,16.9,80.4,20.0,,6.43
@@ -9293,10 +9293,10 @@ Gustavo Furtado|2001|Volos,super_league_greece,1077671,Gustavo Furtado,453.0,9.0
 Gustavo Puerta|2003|Olympiacos,super_league_greece,1331597,Gustavo Puerta,491.0,7.0,0.6,0.5,0.4,10.0,1.0,3.0,58.0,35.0,23.0,7.092,6.001,85.7,58.5,89.9,75.0,,7.3
 Gustavo sá|2004|Olympiacos,super_league_greece,1395482,Gustavo Sá,363.0,11.0,0.8,0.8,0.6,13.0,2.0,27.0,21.0,23.0,19.0,4.84,0.807,33.3,33.0,77.8,66.7,,6.89
 Hamza Mendyl|1997|Volos,super_league_greece,782154,Hamza Mendyl,582.0,9.0,0.0,0.2,0.0,3.0,0.0,4.0,34.0,12.0,42.0,1.94,1.293,12.5,23.7,80.1,24.0,0.0,6.34
-Harold Moukoudi|1997|AEK Athens,super_league_greece,637737,Harold Moukoudi,1080.0,12.0,1.0,0.3,0.7,3.0,0.0,10.0,89.0,39.0,62.0,0.0,0.0,,55.6,94.5,51.5,0.0,7.21
+Harold Moukoudi|1997|AEK Athens,super_league_greece,637737,Harold Moukoudi,1080.0,12.0,1.1,0.3,0.7,3.0,0.0,11.0,89.0,40.0,65.0,0.0,0.0,,57.3,94.2,50.0,0.0,7.15
 Hatim Es-Saoubi|2000|Volos,super_league_greece,1434534,Hatim Essaoubi,429.0,7.0,0.7,0.0,0.0,0.0,0.0,6.0,20.0,14.0,53.0,0.0,0.953,100.0,29.2,84.8,33.3,,
 Hugo Sousa|1992|AE Kifisia,super_league_greece,276261,Hugo Sousa,450.0,9.0,0.1,0.0,0.0,1.0,0.0,5.0,23.0,14.0,27.0,0.0,0.0,,39.2,89.9,38.9,,
-Hörður Magnússon|1993|Atromitos,super_league_greece,179759,Hördur Magnússon,680.0,9.0,0.1,0.1,0.0,3.0,0.0,3.0,60.0,22.0,70.0,0.0,0.0,,45.7,83.1,48.9,0.0,6.6
+Hörður Magnússon|1993|Atromitos,super_league_greece,179759,Hördur Magnússon,680.0,9.0,0.1,0.1,0.0,3.0,0.0,3.0,60.0,23.0,70.0,0.0,0.0,,48.2,83.5,48.9,0.0,6.52
 Ilias Chatzitheodoridis|1997|Kalamata,super_league_greece,796451,Ilias Chatzitheodoridis,341.0,9.0,0.0,0.7,0.1,1.0,0.0,2.0,22.0,8.0,19.0,1.894,4.168,44.4,23.0,83.7,36.4,,6.24
 Imran Louza|1999|Panathinaikos,super_league_greece,993022,Imrân Louza,560.0,13.0,0.7,2.3,0.5,20.0,5.0,6.0,73.0,31.0,26.0,0.0,3.733,57.1,75.4,90.0,71.4,0.0,7.13
 Ioannis Gelios|1992|Kalamata,super_league_greece,215645,Ioannis Gelios,900.0,10.0,0.0,0.1,0.0,0.0,0.0,0.0,0.0,70.0,7.0,0.0,0.0,,20.1,66.1,,-2.6,6.45
@@ -9325,7 +9325,7 @@ Jovanny Bolívar|2001|Kalamata,super_league_greece,1138511,Jovanny Bolívar,726.
 João Mário|1993|AEK Athens,super_league_greece,300916,João Mário,134.0,3.0,0.0,0.4,0.0,7.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Juan Bauza|1996|Levadiakos,super_league_greece,798149,Juan Bauza,157.0,9.0,0.1,0.2,0.0,2.0,0.0,1.0,11.0,6.0,8.0,1.919,1.047,20.0,45.3,96.3,100.0,,6.21
 Juan Cataldi|1998|Kalamata,super_league_greece,955212,Juan Cataldi,415.0,10.0,0.3,0.8,0.3,4.0,1.0,5.0,29.0,16.0,15.0,1.844,1.844,40.0,28.0,76.8,54.2,,6.23
-Juan Perea|2000|Atromitos,super_league_greece,1087743,Juan Perea,797.0,10.0,2.9,1.1,2.8,9.0,3.0,51.0,7.0,12.0,16.0,1.771,12.398,66.7,10.6,73.4,75.0,0.0,7.11
+Juan Perea|2000|Atromitos,super_league_greece,1087743,Juan Perea,797.0,10.0,2.9,1.1,2.8,11.0,3.0,52.0,7.0,13.0,17.0,2.657,12.398,63.2,11.0,74.0,75.0,0.0,7.02
 Julio Alonso|1998|Kalamata,super_league_greece,882068,Julio Alonso,969.0,13.0,0.4,0.8,0.0,12.0,1.0,7.0,78.0,45.0,66.0,2.153,2.153,22.2,20.6,71.4,30.9,0.0,6.8
 Julián Bartolo|1996|Asteras Tripoli,super_league_greece,908534,Julián Bartolo,585.0,8.0,1.5,1.2,2.3,15.0,5.0,23.0,33.0,24.0,12.0,5.85,13.0,39.4,19.4,71.2,57.1,0.0,7.14
 Julián Bonetto|1994|Kalamata,super_league_greece,839891,Julián Bonetto,361.0,10.0,0.4,1.7,0.2,6.0,3.0,16.0,9.0,13.0,15.0,4.011,4.011,44.4,20.4,73.9,66.7,,6.6
@@ -9360,19 +9360,19 @@ Kylian Kaïboué|1998|Iraklis,super_league_greece,980424,Kylian Kaïboué,229.0,
 Lampros Smyrlis|2004|Panetolikos,super_league_greece,1338387,Lampros Smyrlis,234.0,7.0,0.1,0.4,0.2,2.0,1.0,6.0,9.0,11.0,3.0,0.0,2.08,33.3,20.0,80.0,50.0,,
 Lazar Kojić|1999|Panetolikos,super_league_greece,919741,Lazar Kojić,618.0,8.0,0.3,0.4,0.0,4.0,0.0,4.0,36.0,24.0,36.0,0.687,6.18,66.7,37.3,85.6,45.0,0.0,6.54
 Lazaros Lamprou|1997|Volos,super_league_greece,560847,Lazaros Lamprou,830.0,12.0,1.5,1.0,0.5,9.0,1.0,28.0,37.0,23.0,21.0,4.611,18.444,54.5,19.5,77.6,46.2,0.0,6.61
-Lefteris Choutesiotis|1994|Atromitos,super_league_greece,574217,Lefteris Choutesiotis,1170.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,106.0,16.0,0.0,0.0,,22.5,73.7,,-1.3,6.69
-Leftheris Lyratzis|2000|Atromitos,super_league_greece,914839,Lefteris Lyratzis,406.0,8.0,0.1,0.2,0.1,4.0,0.0,8.0,14.0,9.0,24.0,0.0,1.804,28.6,17.5,73.8,52.9,,6.41
+Lefteris Choutesiotis|1994|Atromitos,super_league_greece,574217,Lefteris Choutesiotis,1170.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,110.0,16.0,0.0,0.0,,23.4,73.8,,-1.2,6.67
+Leftheris Lyratzis|2000|Atromitos,super_league_greece,914839,Lefteris Lyratzis,406.0,8.0,0.1,0.2,0.1,4.0,0.0,8.0,14.0,10.0,25.0,0.0,1.804,28.6,19.3,73.1,52.9,,6.39
 Leon Bailey|1997|Olympiacos,super_league_greece,671331,Leon Bailey,111.0,3.0,1.5,0.8,1.5,4.0,2.0,0.0,0.0,0.0,0.0,0.0,,,,,,,
 Leroy Abanda|2000|AE Kifisia,super_league_greece,1133599,Leroy Abanda,1069.0,13.0,0.3,2.0,0.3,16.0,4.0,19.0,91.0,35.0,52.0,3.563,2.376,28.6,26.9,77.5,36.4,0.0,6.71
 Levi Garcia|1997|Panathinaikos,super_league_greece,717557,Levi García,948.0,14.0,3.3,1.0,2.7,12.0,2.0,69.0,21.0,33.0,18.0,9.48,15.8,53.3,22.1,81.8,71.4,0.0,7.2
-Llazaros Rota|1997|AEK Athens,super_league_greece,949866,Lazaros Rota,852.0,10.0,0.6,1.1,0.4,8.0,2.0,24.0,70.0,46.0,40.0,4.733,2.84,50.0,42.0,91.7,55.6,0.0,7.15
+Llazaros Rota|1997|AEK Athens,super_league_greece,949866,Lazaros Rota,852.0,10.0,0.6,1.1,0.4,8.0,2.0,24.0,70.0,48.0,44.0,5.68,2.84,50.0,44.2,91.7,54.5,0.0,7.07
 Loren Morón|1993|Aris,super_league_greece,676536,Loren Morón,202.0,6.0,0.9,0.0,0.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Lorenzo Dickmann|1996|OFI Crete,super_league_greece,543172,Lorenzo Dickmann,720.0,11.0,0.6,0.8,0.0,11.0,1.0,16.0,29.0,36.0,32.0,4.0,0.8,16.7,25.5,76.1,17.9,0.0,6.64
 Lorenzo Pirola|2002|Olympiacos,super_league_greece,1050165,Lorenzo Pirola,939.0,12.0,0.6,0.1,0.0,2.0,0.0,13.0,71.0,25.0,88.0,0.0,0.0,,61.0,89.5,53.1,0.0,7.14
 Lorenzo Scipioni|2004|Olympiacos,super_league_greece,1358378,Lorenzo Scipioni,333.0,5.0,0.1,0.1,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Lovro Majer|1998|AEK Athens,super_league_greece,762721,Lovro Majer,723.0,11.0,1.2,2.5,0.5,25.0,6.0,28.0,88.0,42.0,25.0,7.23,8.033,50.0,46.4,84.8,42.9,0.0,7.35
+Lovro Majer|1998|AEK Athens,super_league_greece,762721,Lovro Majer,723.0,11.0,1.2,2.5,0.5,27.0,6.0,28.0,88.0,44.0,27.0,7.23,8.033,50.0,47.8,84.4,41.4,0.0,7.25
 Lucas Anacker|1996|Levadiakos,super_league_greece,1045800,Lucas Anacker,180.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Luka Jović|1997|AEK Athens,super_league_greece,463291,Luka Jović,953.0,12.0,5.1,0.8,6.3,15.0,1.0,59.0,28.0,11.0,11.0,2.118,5.294,38.5,13.8,77.2,50.0,0.0,7.27
+Luka Jović|1997|AEK Athens,super_league_greece,463291,Luka Jović,953.0,12.0,5.1,0.8,6.3,15.0,1.0,59.0,28.0,11.0,12.0,2.118,5.294,38.5,14.0,76.7,50.0,0.0,7.17
 Mahamadou Balde|2007|Levadiakos,super_league_greece,1792870,Mahamadou Balde,295.0,8.0,0.6,0.2,0.5,2.0,0.0,12.0,12.0,14.0,15.0,2.95,8.85,52.9,23.8,82.1,100.0,,6.74
 Mamadou Gning|2006|Aris,super_league_greece,1478007,Mamadou Gning,110.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,,
 Manolis Saliakas|1996|Olympiacos,super_league_greece,530197,Manolis Saliakas,514.0,7.0,0.4,0.8,0.5,9.0,2.0,9.0,52.0,31.0,28.0,1.142,2.284,66.7,36.6,81.6,46.9,,7.22
@@ -9388,13 +9388,13 @@ Martin Hongla|1998|Aris,super_league_greece,797758,Martin Hongla,879.0,12.0,0.5,
 Marvelous Nakamba|1994|Panetolikos,super_league_greece,541330,Marvelous Nakamba,390.0,11.0,0.0,0.1,0.0,1.0,0.0,0.0,30.0,16.0,24.0,0.0,2.167,50.0,40.2,88.8,30.8,,6.13
 Mateo Mejía|2003|Panetolikos,super_league_greece,1457935,Mateo Mejía,463.0,9.0,1.4,1.3,0.4,5.0,3.0,29.0,4.0,8.0,4.0,2.058,3.087,25.0,9.1,58.8,100.0,,6.25
 Matias Zogu|2009|Asteras Tripoli,super_league_greece,2209521,Matias Zogu,1.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
-Mattheos Mountes|2003|Atromitos,super_league_greece,1428562,Mattheos Mountes,719.0,10.0,0.0,0.1,0.0,2.0,0.0,7.0,62.0,32.0,62.0,0.799,10.386,52.6,29.3,77.2,38.7,0.0,6.82
+Mattheos Mountes|2003|Atromitos,super_league_greece,1428562,Mattheos Mountes,719.0,10.0,0.0,0.1,0.0,2.0,0.0,8.0,62.0,36.0,66.0,0.799,10.386,50.0,31.8,77.0,37.8,0.0,6.8
 Matías González|2002|Volos,super_league_greece,1200040,Matías González,723.0,13.0,1.1,1.5,2.2,14.0,4.0,16.0,36.0,28.0,16.0,1.607,8.837,32.1,19.0,76.1,44.4,0.0,6.53
 Maximiliano Comba|1994|Volos,super_league_greece,890242,Maximiliano Comba,1062.0,13.0,0.7,0.4,1.5,5.0,1.0,10.0,65.0,70.0,49.0,5.9,9.44,50.0,19.9,71.0,47.5,0.0,6.63
 Messemo Junior Bakayoko|1994|Kalamata,super_league_greece,1081232,Messemo Junior Bakayoko,152.0,8.0,0.0,0.0,0.0,0.0,0.0,2.0,16.0,11.0,21.0,0.0,1.013,50.0,40.9,92.0,85.7,,
 Migouel Alfarela|1997|Aris,super_league_greece,1195276,Migouel Alfarela,39.0,2.0,0.1,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Mijat Gaćinović|1995|AEK Athens,super_league_greece,448859,Mijat Gaćinović,437.0,9.0,1.5,1.4,1.2,7.0,3.0,19.0,30.0,21.0,20.0,0.971,7.769,47.1,31.7,84.2,80.0,,
-Milán Vitális|2002|AEK Athens,super_league_greece,1197823,Milán Vitális,634.0,10.0,0.4,0.6,0.7,11.0,1.0,1.0,51.0,21.0,36.0,4.227,2.818,37.5,48.0,93.6,90.9,0.0,7.39
+Milán Vitális|2002|AEK Athens,super_league_greece,1197823,Milán Vitális,634.0,10.0,0.4,0.6,0.7,11.0,1.0,2.0,51.0,21.0,37.0,4.227,2.818,37.5,49.8,93.1,84.0,0.0,7.23
 Mohamed Camara|1997|PAOK,super_league_greece,819696,Mohamed Mady Camara,127.0,8.0,0.5,0.0,0.3,0.0,0.0,8.0,4.0,4.0,10.0,0.0,,,28.3,71.4,,,
 Mohamed Elneny|1992|Levadiakos,super_league_greece,339992,Mohamed Elneny,366.0,5.0,0.2,0.4,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Mohamed Ndiaye|2007|Levadiakos,super_league_greece,2130618,Mohamed Ndiaye,207.0,5.0,0.1,0.1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
@@ -9446,14 +9446,14 @@ Roman Yaremchuk|1995|Olympiacos,super_league_greece,643690,Roman Yaremchuk,194.0
 Ronaël Pierre-Gabriel|1998|Volos,super_league_greece,699362,Ronaël Pierre-Gabriel,165.0,5.0,0.1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Roshon van Eijma|1998|AE Kifisia,super_league_greece,924844,Roshon van Eijma,739.0,9.0,0.3,0.1,0.7,0.0,0.0,2.0,29.0,24.0,52.0,0.821,1.642,66.7,51.4,94.4,42.9,0.0,6.41
 Rémy Cabella|1990|Volos,super_league_greece,199834,Rémy Cabella,328.0,6.0,0.3,0.4,0.1,3.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Răzvan Marin|1996|AEK Athens,super_league_greece,574844,Răzvan Marin,829.0,11.0,1.4,2.5,0.9,24.0,3.0,20.0,96.0,39.0,28.0,4.606,8.29,53.3,61.3,88.7,57.8,0.0,7.4
+Răzvan Marin|1996|AEK Athens,super_league_greece,574844,Răzvan Marin,829.0,11.0,1.4,2.6,0.9,25.0,3.0,20.0,96.0,42.0,29.0,4.606,8.29,53.3,63.7,88.3,56.5,0.0,7.32
 Salifou Soumah|2003|Panetolikos,super_league_greece,1388477,Salifou Soumah,162.0,7.0,0.2,0.1,0.9,0.0,0.0,6.0,6.0,11.0,3.0,1.08,1.08,100.0,15.6,70.0,50.0,,
 Samuel Moutoussamy|1996|Atromitos,super_league_greece,866108,Samuel Moutoussamy,1043.0,12.0,0.8,1.5,1.2,10.0,1.0,14.0,92.0,56.0,35.0,4.636,5.794,60.0,39.0,82.9,33.3,0.0,6.96
 Santiago Hezze|2001|Olympiacos,super_league_greece,1131349,Santiago Hezze,426.0,10.0,0.5,0.2,0.1,1.0,0.0,9.0,37.0,21.0,21.0,1.893,0.0,,51.3,85.6,61.5,,6.64
 Santino Andino|2005|Panathinaikos,super_league_greece,1680164,Santino Andino Valencia,817.0,11.0,0.7,1.9,0.9,15.0,5.0,41.0,42.0,40.0,33.0,7.262,31.772,50.8,28.9,82.4,50.0,0.0,7.62
 Sarafianos Papasarafianos|2009|Aris,super_league_greece,1817325,Sarafianos Papasarafianos,45.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Sebastián Palacios|1992|Aris,super_league_greece,432949,Sebastián Palacios,187.0,7.0,0.0,0.1,0.0,2.0,2.0,2.0,9.0,5.0,6.0,2.078,2.078,50.0,16.4,73.9,,,
-Serginho|1995|Atromitos,super_league_greece,891748,Serginho,561.0,10.0,1.2,0.9,1.8,7.0,2.0,19.0,18.0,16.0,10.0,3.117,3.74,40.0,16.4,80.3,42.9,0.0,6.98
+Serginho|1995|Atromitos,super_league_greece,891748,Serginho,561.0,10.0,1.3,1.0,1.8,8.0,2.0,20.0,18.0,18.0,11.0,3.117,3.74,36.4,17.8,81.0,50.0,0.0,6.91
 Shola Shoretire|2004|PAOK,super_league_greece,1189627,Shola Shoretire,219.0,6.0,0.8,0.3,1.8,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Simon Banza|1996|PAOK,super_league_greece,696932,Simon Banza,430.0,8.0,2.1,0.1,2.2,1.0,0.0,22.0,3.0,10.0,16.0,2.867,8.122,66.7,9.2,77.2,50.0,,6.94
 Sofian Chakla|1993|Iraklis,super_league_greece,559577,Soufiane Chakla,348.0,9.0,0.2,0.1,0.6,3.0,0.0,5.0,21.0,14.0,34.0,0.0,0.0,,27.2,76.1,60.0,,6.32
@@ -9461,22 +9461,22 @@ Sotiris Kontouris|2005|Panathinaikos,super_league_greece,1526975,Sotiris Kontour
 Sotiris Tsiloulis|1995|Atromitos,super_league_greece,612027,Sotiris Tsiloulis,397.0,10.0,0.9,0.1,0.6,2.0,0.0,19.0,9.0,11.0,12.0,3.088,4.852,41.7,14.3,80.8,100.0,,6.39
 Spyros Christakopoulos|2006|AEK Athens,super_league_greece,2135145,Spyros Christakopoulos,45.0,1.0,0.0,0.0,0.0,2.0,0.0,,,,,,,,,,,,
 Stavros Angelis|1999|Kalamata,super_league_greece,2164027,Stavros Angelis,28.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
-Stavros Pilios|2000|AEK Athens,super_league_greece,1015750,Stavros Pilios,1060.0,12.0,0.9,1.7,0.2,15.0,4.0,25.0,81.0,63.0,59.0,3.533,9.422,62.5,33.8,85.0,45.2,0.0,7.6
+Stavros Pilios|2000|AEK Athens,super_league_greece,1015750,Stavros Pilios,1060.0,12.0,0.9,1.8,0.2,16.0,4.0,25.0,81.0,65.0,62.0,3.533,9.422,62.5,34.2,84.5,45.2,0.0,7.5
 Stavros Pnevmonidis|2006|Atromitos,super_league_greece,1561233,Stavros Pnevmonidis,427.0,10.0,0.8,1.4,0.0,12.0,1.0,20.0,12.0,23.0,18.0,0.949,1.898,28.6,17.7,67.2,23.1,,6.49
 Stefan Ortega|1992|Olympiacos,super_league_greece,276729,Stefan Ortega,1170.0,13.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,89.0,12.0,0.0,0.0,,24.7,78.1,,1.9,7.12
 Stefan de Vrij|1992|Panathinaikos,super_league_greece,188555,Stefan de Vrij,1260.0,14.0,1.3,0.4,0.9,4.0,0.0,18.0,107.0,43.0,102.0,1.4,1.4,100.0,52.6,90.1,46.8,0.0,7.56
 Stefanos Katsikas|2002|Volos,super_league_greece,1288474,Stefanos Katsikas,380.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Stefanos Stroungis|1997|Kalamata,super_league_greece,900344,Stefanos Stroungis,1207.0,14.0,2.1,0.6,1.6,2.0,0.0,9.0,103.0,41.0,136.0,1.341,0.0,,40.3,84.9,57.0,0.0,6.87
-Steven Zuber|1991|Atromitos,super_league_greece,140819,Steven Zuber,1127.0,13.0,1.6,2.0,0.5,12.0,2.0,44.0,48.0,44.0,27.0,8.766,10.018,43.5,21.6,78.6,50.0,0.0,6.73
+Steven Zuber|1991|Atromitos,super_league_greece,140819,Steven Zuber,1127.0,13.0,1.6,2.0,0.7,12.0,2.0,45.0,48.0,46.0,27.0,10.018,10.018,43.5,22.0,78.0,50.0,0.0,6.68
 Taha Ali|1998|PAOK,super_league_greece,1135782,Taha Abdi Ali,194.0,4.0,0.4,0.4,0.6,7.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Taison|1988|PAOK,super_league_greece,130589,Taison,349.0,6.0,0.6,1.2,0.1,8.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Taxiarchis Fountas|1995|OFI Crete,super_league_greece,307446,Taxiarchis Fountas,870.0,12.0,4.2,0.6,3.8,5.0,1.0,33.0,22.0,20.0,18.0,2.9,3.867,33.3,21.7,82.4,71.4,0.0,6.71
 Thanasis Androutsos|1997|OFI Crete,super_league_greece,784493,Thanasis Androutsos,950.0,13.0,1.4,0.6,1.3,9.0,1.0,10.0,72.0,42.0,39.0,3.167,7.389,43.8,41.0,87.1,69.0,0.0,6.86
 Thanasis Sitmalidis|2008|OFI Crete,super_league_greece,1782716,Athanasios Sitmalidis,1.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
-Theocharis Tsingaras|2000|Atromitos,super_league_greece,1076940,Theocharis Tsingaras,618.0,10.0,0.0,0.7,0.0,5.0,0.0,4.0,41.0,38.0,32.0,2.747,2.06,33.3,37.0,86.4,30.8,0.0,6.69
+Theocharis Tsingaras|2000|Atromitos,super_league_greece,1076940,Theocharis Tsingaras,618.0,10.0,0.0,0.7,0.0,5.0,0.0,4.0,41.0,40.0,34.0,2.747,2.06,33.3,39.6,86.9,28.6,0.0,6.64
 Thiago Nuss|2001|OFI Crete,super_league_greece,1033314,Thiago Nuss,907.0,13.0,3.5,0.6,4.8,6.0,2.0,62.0,16.0,37.0,21.0,4.031,13.101,26.5,14.4,72.9,54.5,0.0,6.8
 Thiago Romano|2006|OFI Crete,super_league_greece,1668460,Thiago Romano,4.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
-Thomas Strakosha|1995|AEK Athens,super_league_greece,403049,Thomas Strakosha,540.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,0.0,
+Thomas Strakosha|1995|AEK Athens,super_league_greece,403049,Thomas Strakosha,540.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,0.0,6.87
 Tiago Manso|1999|AE Kifisia,super_league_greece,1525157,Tiago Manso,990.0,12.0,0.6,0.5,0.9,10.0,0.0,12.0,72.0,43.0,71.0,1.1,5.5,66.7,30.0,81.5,51.9,0.0,7.04
 Tino Kadewere|1996|Aris,super_league_greece,666860,Tino Kadewere,825.0,12.0,4.7,0.3,3.8,11.0,0.0,37.0,21.0,25.0,10.0,10.083,9.167,56.3,17.8,78.4,80.0,0.0,6.81
 Tom Dele-Bashiru|1999|Aris,super_league_greece,872963,Tom Dele-Bashiru,316.0,7.0,0.1,0.0,0.0,2.0,0.0,3.0,12.0,11.0,12.0,0.0,0.0,,38.4,87.7,77.8,,
@@ -9948,13 +9948,13 @@ Alexander Hack|1993|Zürich,swiss_super_league,459000,Alexander Hack,761.0,11.0,
 Alexis Blin|1996|Lausanne-Sport,swiss_super_league,605848,Alexis Blin,604.0,8.0,0.3,0.4,0.0,5.0,2.0,9.0,34.0,35.0,33.0,2.684,0.0,,35.3,81.7,53.6,,6.58
 Ali Kabacalman|1995|Sion,swiss_super_league,682539,Ali Kabacalman,1401.0,17.0,0.6,2.0,0.4,18.0,0.0,11.0,283.0,93.0,56.0,4.67,6.227,50.0,73.9,89.9,70.9,0.0,7.31
 Alieu Conateh|2006|Grasshopper,swiss_super_league,1795740,Alieu Conateh,53.0,3.0,0.0,0.0,0.1,1.0,0.0,,,,,,,,,,,,
-Aliou Badara Baldé|2002|St. Gallen,swiss_super_league,1107289,Aliou Baldé,1055.0,17.0,6.1,1.5,5.7,20.0,2.0,102.0,24.0,37.0,16.0,10.55,23.444,41.4,10.8,75.1,66.7,0.0,6.93
+Aliou Badara Baldé|2002|St. Gallen,swiss_super_league,1107289,Aliou Baldé,1055.0,17.0,6.4,1.5,6.0,20.0,2.0,103.0,24.0,37.0,16.0,10.55,23.444,41.4,10.8,75.1,80.0,0.0,6.92
 Allan Arigoni|1998|Grasshopper,swiss_super_league,924873,Allan Arigoni,154.0,5.0,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Alvyn Sanches|2003|Young Boys,swiss_super_league,1203528,Alvyn Sanches,1441.0,17.0,5.3,5.9,5.0,64.0,8.0,72.0,139.0,85.0,51.0,16.011,33.623,58.6,32.9,83.2,63.9,0.0,8.22
 Amir Abrashi|1990|Grasshopper,swiss_super_league,127224,Amir Abrashi,1347.0,17.0,1.6,1.3,1.9,15.0,1.0,15.0,86.0,96.0,57.0,8.98,4.49,55.6,29.9,79.8,39.4,0.0,6.98
 Andrej Bačanin|2007|Basel,swiss_super_league,1760251,Andrej Bacanin,231.0,3.0,0.2,0.6,0.1,5.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Andrejs Ciganiks|1997|Luzern,swiss_super_league,839642,Andrejs Cigaņiks,1131.0,15.0,1.7,2.5,1.4,29.0,4.0,25.0,117.0,52.0,84.0,2.513,5.027,50.0,31.3,76.2,44.2,0.0,7.28
-Andrin Hunziker|2003|St. Gallen,swiss_super_league,1233720,Andrin Hunziker,905.0,14.0,6.8,0.9,7.8,19.0,1.0,85.0,18.0,25.0,20.0,6.033,13.072,50.0,9.9,52.4,60.0,0.0,7.24
+Andrin Hunziker|2003|St. Gallen,swiss_super_league,1233720,Andrin Hunziker,905.0,14.0,6.8,0.9,8.0,19.0,1.0,86.0,18.0,25.0,21.0,6.033,13.072,50.0,9.8,51.8,60.0,0.0,7.25
 Anthony Racioppi|1998|Sion,swiss_super_league,938531,Anthony Racioppi,1530.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,152.0,23.0,0.0,0.0,,24.5,71.5,,2.6,7.01
 Anto Grgić|1996|Lugano,swiss_super_league,656668,Anto Grgic,1377.0,16.0,0.6,3.1,0.8,32.0,7.0,4.0,201.0,65.0,70.0,4.59,4.59,71.4,61.1,90.3,75.0,0.0,7.6
 Antonios Papadopoulos|1999|Lugano,swiss_super_league,892068,Antonios Papadopoulos,1366.0,16.0,1.4,1.1,1.7,10.0,2.0,25.0,101.0,70.0,121.0,3.036,6.071,66.7,40.5,89.9,60.2,0.0,7.43
@@ -9980,16 +9980,16 @@ Brighton Labeau|1996|Thun,swiss_super_league,769932,Brighton Labeau,1197.0,16.0,
 Bujar Pllana|2001|Grasshopper,swiss_super_league,1510878,Bujar Pllana,1208.0,14.0,1.4,0.2,0.7,1.0,0.0,12.0,75.0,42.0,134.0,1.342,2.684,75.0,27.1,83.3,42.3,0.0,6.6
 Bung Freimann|2004|Luzern,swiss_super_league,1664713,Bung Hua Freimann,786.0,13.0,0.7,0.1,0.0,2.0,1.0,11.0,59.0,45.0,95.0,0.873,1.747,33.3,30.3,77.3,50.0,0.0,6.87
 Bung Meng Freimann|2005|Luzern,swiss_super_league,1662707,Bung Meng Freimann,1260.0,14.0,1.2,0.4,1.5,2.0,0.0,11.0,111.0,69.0,171.0,1.4,8.4,69.2,41.6,85.7,53.7,0.0,6.99
-Carlo Boukhalfa|1999|St. Gallen,swiss_super_league,1093255,Carlo Boukhalfa,769.0,14.0,2.5,0.9,1.1,13.0,1.0,41.0,38.0,35.0,29.0,5.981,9.399,42.9,18.5,71.8,50.0,0.0,6.81
+Carlo Boukhalfa|1999|St. Gallen,swiss_super_league,1093255,Carlo Boukhalfa,769.0,14.0,2.5,0.9,1.1,13.0,1.0,41.0,41.0,35.0,29.0,5.981,9.399,42.9,18.5,71.8,46.7,0.0,6.81
 Cedric Zesiger|1998|Young Boys,swiss_super_league,658240,Cédric Zesiger,976.0,11.0,0.8,0.9,0.7,3.0,1.0,16.0,95.0,38.0,108.0,1.084,0.0,,46.0,83.3,48.5,0.0,7.31
-Chima Okoroji|1997|St. Gallen,swiss_super_league,664528,Chima Okoroji,1380.0,16.0,1.2,2.2,0.8,25.0,3.0,23.0,78.0,77.0,106.0,7.667,4.6,41.7,30.0,75.8,34.7,0.0,7.21
+Chima Okoroji|1997|St. Gallen,swiss_super_league,664528,Chima Okoroji,1380.0,16.0,1.2,2.5,0.8,25.0,3.0,23.0,87.0,78.0,106.0,7.667,4.6,41.7,29.9,75.7,34.3,0.0,7.21
 Chris Kablan|1994|Zürich,swiss_super_league,802450,Chris Kablan,44.0,2.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Christian Fassnacht|1993|Young Boys,swiss_super_league,618774,Christian Fassnacht,860.0,15.0,4.7,1.2,5.3,15.0,5.0,39.0,24.0,32.0,24.0,1.911,2.867,42.9,17.8,74.9,50.0,0.0,7.06
-Christian Witzig|2001|St. Gallen,swiss_super_league,1273733,Christian Witzig,798.0,12.0,1.8,1.4,0.8,17.0,2.0,31.0,38.0,29.0,15.0,4.433,8.867,33.3,18.8,74.2,52.4,0.0,6.71
+Christian Witzig|2001|St. Gallen,swiss_super_league,1273733,Christian Witzig,798.0,12.0,1.8,1.4,0.8,17.0,2.0,34.0,39.0,30.0,14.0,4.433,9.753,35.7,18.8,73.9,52.4,0.0,6.72
 Clément Michelin|1997|Basel,swiss_super_league,766935,Clément Michelin,483.0,8.0,0.0,0.5,0.0,4.0,0.0,4.0,36.0,20.0,25.0,3.22,1.073,20.0,39.9,85.6,64.0,,6.55
 Coleen Louis|2005|Basel,swiss_super_league,1603751,Coleen Louis,216.0,6.0,0.1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Colin Kleine-Bekel|2003|St. Gallen,swiss_super_league,1282581,Colin Kleine-Bekel,556.0,11.0,0.4,0.7,0.5,6.0,0.0,11.0,59.0,31.0,66.0,1.853,1.236,50.0,37.7,82.9,39.5,,6.79
-Corsin Konietzke|2006|Vaduz,swiss_super_league,1607482,Corsin Konietzke,282.0,8.0,0.9,0.5,0.4,5.0,1.0,7.0,20.0,20.0,20.0,0.94,5.013,55.6,32.2,74.8,35.0,,6.74
+Corsin Konietzke|2006|Vaduz,swiss_super_league,1607482,Corsin Konietzke,282.0,8.0,1.0,0.5,0.4,5.0,1.0,7.0,21.0,20.0,21.0,0.94,5.013,55.6,32.2,74.8,33.3,,6.75
 Damian Kelvin|2002|Lugano,swiss_super_league,1697796,Damian Kelvin,181.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Damien Möschinger|2008|Sion,swiss_super_league,2092863,Damien Moeschinger,6.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Damienus Reverson|2003|Zürich,swiss_super_league,1282599,Damienus Reverson,215.0,7.0,2.5,0.8,1.3,6.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
@@ -9999,7 +9999,7 @@ Daniel Mikołajewski|2006|Luzern,swiss_super_league,1485180,Daniel Mikołajewski
 David Datro Fofana|2002|Servette FC,swiss_super_league,1207581,David Datro Fofana,427.0,9.0,1.4,0.1,1.5,7.0,1.0,16.0,12.0,9.0,14.0,0.0,10.912,61.1,19.6,76.9,66.7,,6.61
 David Douline|1993|Servette FC,swiss_super_league,423047,David Douline,677.0,16.0,0.5,0.2,0.2,3.0,0.0,11.0,58.0,44.0,42.0,5.266,0.752,25.0,31.8,82.1,63.6,0.0,6.45
 David von Ballmoos|1994|Lugano,swiss_super_league,338299,David von Ballmoos,1241.0,15.0,0.0,0.0,0.0,2.0,2.0,0.0,0.0,127.0,11.0,0.0,0.0,,24.4,73.6,,2.7,7.11
-Dejan Djokic|2000|Vaduz,swiss_super_league,1161158,Dejan Djokic,421.0,14.0,1.6,0.4,0.7,5.0,3.0,30.0,6.0,11.0,10.0,4.21,4.21,50.0,11.3,65.4,60.0,,6.25
+Dejan Djokic|2000|Vaduz,swiss_super_league,1161158,Dejan Djokic,421.0,14.0,1.7,0.4,0.7,5.0,3.0,30.0,7.0,11.0,10.0,4.21,4.21,50.0,11.3,66.3,60.0,,6.25
 Dejan Sorgić|1989|Vaduz,swiss_super_league,149010,Dejan Sorgić,125.0,4.0,0.5,0.1,0.1,2.0,0.0,,,,,,,,,,,,
 Denis Sahin|2008|Grasshopper,swiss_super_league,1970906,Denis Sahin,307.0,10.0,0.9,0.2,0.9,8.0,0.0,13.0,19.0,22.0,17.0,2.047,4.093,66.7,28.7,79.7,33.3,,6.7
 Denis Simani|1991|Vaduz,swiss_super_league,189980,Denis Simani,1243.0,14.0,0.6,0.4,0.4,4.0,0.0,12.0,164.0,68.0,209.0,1.381,1.381,33.3,57.1,90.4,44.9,0.0,7.07
@@ -10040,7 +10040,7 @@ Hamza Abdallah|2003|Lausanne-Sport,swiss_super_league,1576743,Hamza Abdallah,7.0
 Hannes Delcroix|1999|Lugano,swiss_super_league,822716,Hannes Delcroix,688.0,10.0,1.2,0.6,2.4,4.0,2.0,11.0,106.0,24.0,61.0,0.0,2.293,66.7,65.3,92.6,56.8,0.0,7.77
 Heinz Lindner|1990|Zürich,swiss_super_league,120900,Heinz Lindner,360.0,4.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Houboulang Mendes|1998|Servette FC,swiss_super_league,764841,Houboulang Mendes,1007.0,17.0,0.4,0.6,0.7,6.0,2.0,10.0,105.0,33.0,73.0,1.119,1.119,33.3,24.8,84.0,47.1,0.0,6.63
-Hugo Vandermersch|1999|St. Gallen,swiss_super_league,1074444,Hugo Vandermersch,1192.0,17.0,0.7,1.5,0.6,17.0,0.0,46.0,88.0,64.0,57.0,10.596,10.596,36.7,23.1,68.9,31.4,0.0,6.84
+Hugo Vandermersch|1999|St. Gallen,swiss_super_league,1074444,Hugo Vandermersch,1192.0,17.0,0.8,1.5,0.6,17.0,0.0,46.0,95.0,65.0,56.0,10.596,10.596,36.7,23.1,68.9,30.4,0.0,6.82
 Ibrahim Bah Mendes|2005|Lausanne-Sport,swiss_super_league,1819433,Ibrahim Bah Mendes,589.0,12.0,1.2,1.4,1.9,12.0,5.0,43.0,20.0,24.0,14.0,1.963,18.324,32.7,12.4,74.3,33.3,,6.93
 Ilan Sauter|2001|Zürich,swiss_super_league,1070478,Ilan Sauter,284.0,4.0,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Ilija Despotovic|2008|Lausanne-Sport,swiss_super_league,2100492,Ilija Despotovic,11.0,2.0,0.0,0.0,0.0,1.0,0.0,,,,,,,,,,,,
@@ -10063,12 +10063,12 @@ Jonas Harder|2005|Basel,swiss_super_league,1667018,Jonas Harder,328.0,12.0,0.4,0
 Jonas Omlin|1994|Basel,swiss_super_league,557342,Jonas Omlin,675.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,54.0,5.0,0.0,0.0,,21.2,78.7,,1.2,6.42
 Jorge Segura|1997|Zürich,swiss_super_league,787092,Jorge Segura,3.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Josias Lukembila|1999|Sion,swiss_super_league,1107422,Josias Lukembila,419.0,15.0,2.8,1.7,3.0,15.0,6.0,30.0,20.0,23.0,6.0,2.793,7.914,38.1,24.7,76.7,66.7,,6.84
-Jozo Stanić|1999|St. Gallen,swiss_super_league,957753,Jozo Stanić,1377.0,17.0,0.8,0.4,0.4,5.0,1.0,13.0,87.0,64.0,160.0,1.53,1.53,100.0,34.6,80.8,37.4,0.0,6.92
+Jozo Stanić|1999|St. Gallen,swiss_super_league,957753,Jozo Stanić,1377.0,17.0,0.8,0.4,0.4,5.0,1.0,14.0,90.0,64.0,161.0,1.53,1.53,100.0,34.6,80.9,37.7,0.0,6.92
 João Carbone|2005|Lugano,swiss_super_league,1671354,Carbone,2.0,2.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Joël Mall|1991|Young Boys,swiss_super_league,132814,Joël Mall,90.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
-Juan Ignacio Cabrera|2003|Vaduz,swiss_super_league,1576553,Juan Cabrera,1096.0,16.0,4.0,1.6,5.8,14.0,3.0,42.0,64.0,31.0,47.0,4.871,17.049,48.6,27.2,78.6,36.7,0.0,6.86
+Juan Ignacio Cabrera|2003|Vaduz,swiss_super_league,1576553,Juan Cabrera,1096.0,16.0,4.0,1.6,5.8,14.0,3.0,42.0,68.0,31.0,47.0,4.871,17.049,47.2,27.0,78.5,38.7,0.0,6.86
 Juan Perea|2000|Zürich,swiss_super_league,1087743,Juan Perea,69.0,2.0,0.2,0.5,0.0,1.0,1.0,,,,,,,,,,,,
-Julian Stark|2001|Vaduz,swiss_super_league,1140914,Julian Stark,1335.0,16.0,2.2,0.7,2.1,9.0,2.0,14.0,119.0,79.0,99.0,7.417,4.45,50.0,40.6,81.5,51.5,0.0,7.08
+Julian Stark|2001|Vaduz,swiss_super_league,1140914,Julian Stark,1335.0,16.0,2.2,0.7,2.0,9.0,2.0,14.0,131.0,79.0,99.0,7.417,4.45,50.0,40.7,81.4,51.0,0.0,7.07
 Julian von Moos|2001|Grasshopper,swiss_super_league,945926,Julian von Moos,131.0,6.0,0.3,0.4,0.3,6.0,3.0,0.0,0.0,0.0,0.0,,0.0,,,,,,
 Justin Hammel|2000|Grasshopper,swiss_super_league,1308464,Justin Hammel,914.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,89.0,19.0,0.0,0.0,,20.7,61.4,,-1.9,6.33
 Justin Roth|2000|Thun,swiss_super_league,924878,Justin Roth,1129.0,16.0,0.4,0.7,0.1,8.0,0.0,11.0,72.0,48.0,61.0,3.763,5.018,62.5,33.7,82.9,48.1,0.0,6.57
@@ -10086,15 +10086,15 @@ Kingstone Mutandwa|2003|Servette FC,swiss_super_league,1498718,Kingstone Mutandw
 Koba Koindredi|2001|Lausanne-Sport,swiss_super_league,1091973,Koba Koindredi,158.0,4.0,0.1,0.1,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Konrad De La Fuente|2001|Lausanne-Sport,swiss_super_league,1054033,Konrad de la Fuente,31.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Kreshnik Hajrizi|1999|Sion,swiss_super_league,1219288,Kreshnik Hajrizi,601.0,7.0,0.1,0.1,0.1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Lado Akhalaia|2002|Vaduz,swiss_super_league,1355557,Lado Akhalaia,228.0,6.0,1.3,0.0,0.7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
+Lado Akhalaia|2002|Vaduz,swiss_super_league,1355557,Lado Akhalaia,228.0,6.0,1.4,0.0,0.7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Lamine Fomba|1998|Servette FC,swiss_super_league,764775,Lamine Fomba,1.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Lars Lukas Mai|2000|Lugano,swiss_super_league,844430,Lars Lukas Mai,1360.0,16.0,0.4,0.5,0.5,6.0,5.0,8.0,164.0,64.0,172.0,0.0,3.022,42.9,56.5,87.9,48.6,0.0,7.33
 Lars Villiger|2003|Luzern,swiss_super_league,1457851,Lars Villiger,322.0,9.0,2.2,1.3,4.8,7.0,4.0,48.0,7.0,7.0,9.0,1.073,2.862,50.0,12.6,53.6,,,
 Lawrence Ati-Zigi|1996|St. Gallen,swiss_super_league,615411,Lawrence Ati-Zigi,1260.0,14.0,0.0,0.1,0.0,0.0,0.0,0.0,0.0,134.0,16.0,0.0,1.4,100.0,17.8,62.7,,-2.7,6.65
 Layton Stewart|2002|Thun,swiss_super_league,1096694,Layton Stewart,244.0,3.0,0.6,0.0,1.5,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Leandro Schödler|2006|Zürich,swiss_super_league,1983240,Leandro Schoedler,1329.0,16.0,0.9,0.5,0.4,8.0,0.0,19.0,73.0,80.0,129.0,7.383,2.953,37.5,34.7,84.6,50.0,0.0,7.15
-Leon Frokaj|2005|St. Gallen,swiss_super_league,1596350,Leon Frokaj,534.0,12.0,1.9,0.9,2.5,10.0,0.0,36.0,22.0,20.0,20.0,4.153,7.12,28.0,19.2,77.0,26.7,,6.64
-Leon Schaffran|1998|Vaduz,swiss_super_league,951906,Leon Schaffran,1342.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,157.0,20.0,0.0,1.491,100.0,28.3,76.9,,0.1,6.85
+Leon Frokaj|2005|St. Gallen,swiss_super_league,1596350,Leon Frokaj,534.0,12.0,1.9,0.9,2.4,10.0,0.0,36.0,23.0,20.0,20.0,4.153,7.12,29.2,19.2,77.0,26.7,,6.63
+Leon Schaffran|1998|Vaduz,swiss_super_league,951906,Leon Schaffran,1342.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,157.0,20.0,0.0,1.491,100.0,28.3,76.9,,0.8,6.87
 Leonardo Bertone|1994|Luzern,swiss_super_league,320184,Leonardo Bertone,969.0,14.0,0.8,0.5,0.5,8.0,0.0,5.0,89.0,49.0,48.0,3.23,2.153,50.0,28.9,75.3,43.6,0.0,6.64
 Levin Winkler|2003|Luzern,swiss_super_league,1592430,Levin Winkler,573.0,10.0,0.5,0.6,0.3,7.0,2.0,10.0,33.0,38.0,34.0,0.0,3.82,36.4,27.6,81.9,41.2,,6.52
 Levy Nene|2006|Lausanne-Sport,swiss_super_league,1656197,Levy Nene,325.0,7.0,0.5,0.4,0.5,3.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
@@ -10102,7 +10102,7 @@ Lewin Blum|2001|Young Boys,swiss_super_league,1270001,Lewin Blum,1220.0,16.0,1.3
 Liam Chipperfield|2004|Sion,swiss_super_league,1291567,Liam Chipperfield,235.0,9.0,0.5,0.5,0.6,8.0,1.0,11.0,18.0,18.0,7.0,1.044,3.917,36.4,29.1,80.9,41.7,,
 Lilian Njoh|2001|Servette FC,swiss_super_league,1523252,Lilian Njoh,984.0,16.0,0.1,2.1,0.0,25.0,3.0,23.0,81.0,64.0,59.0,5.467,9.84,41.7,38.7,81.3,47.2,0.0,6.9
 Lindrit Kamberi|1999|Zürich,swiss_super_league,929861,Lindrit Kamberi,1530.0,17.0,1.5,0.4,1.8,2.0,1.0,21.0,84.0,66.0,238.0,0.0,0.0,,36.1,83.9,48.5,0.0,7.23
-Liridon Berisha|1997|Vaduz,swiss_super_league,1026769,Liridon Berisha,1263.0,16.0,0.4,0.6,1.1,2.0,0.0,11.0,157.0,70.0,165.0,0.0,1.403,25.0,56.7,82.6,40.5,0.0,6.84
+Liridon Berisha|1997|Vaduz,swiss_super_league,1026769,Liridon Berisha,1263.0,16.0,0.4,0.6,1.1,2.0,0.0,11.0,170.0,70.0,166.0,0.0,1.403,25.0,56.7,82.6,40.5,0.0,6.85
 Livano Comenencia|2004|Zürich,swiss_super_league,1243246,Livano Comenencia,1003.0,13.0,1.9,0.6,1.4,8.0,1.0,31.0,38.0,60.0,48.0,5.572,15.602,64.0,20.4,73.7,57.9,0.0,7.02
 Loris Benito|1992|Young Boys,swiss_super_league,176680,Loris Benito,571.0,9.0,0.0,0.2,0.0,3.0,0.0,4.0,62.0,30.0,57.0,1.269,0.0,,59.6,90.4,51.2,,6.78
 Loris Giandomenico|2005|Grasshopper,swiss_super_league,1765924,Loris Giandomenico,4.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
@@ -10113,18 +10113,18 @@ Luca Mack|2000|Vaduz,swiss_super_league,1080770,Luca Mack,956.0,12.0,0.1,0.8,0.0
 Lucien Dähler|2001|Thun,swiss_super_league,1436393,Lucien Dähler,617.0,9.0,0.7,0.7,0.0,7.0,2.0,10.0,39.0,24.0,48.0,2.742,0.686,20.0,22.0,72.6,43.8,,6.26
 Ludwig Małachowski Thorell|2005|Basel,swiss_super_league,1338075,Ludwig Malachowski Thorell,616.0,16.0,0.4,1.2,0.0,14.0,3.0,4.0,42.0,26.0,19.0,0.684,4.107,57.1,31.3,87.0,61.1,,6.45
 Luka Mikulić|2005|Grasshopper,swiss_super_league,1819492,Luka Mikulić,455.0,8.0,0.1,0.0,0.0,0.0,0.0,3.0,34.0,30.0,55.0,0.0,0.0,,40.2,87.5,44.0,,
-Lukas Daschner|1998|St. Gallen,swiss_super_league,836786,Lukas Daschner,1357.0,17.0,4.2,5.3,4.0,47.0,9.0,47.0,104.0,74.0,62.0,10.554,10.554,34.4,26.5,74.1,40.0,0.0,7.46
-Lukas Görtler|1994|St. Gallen,swiss_super_league,627039,Lukas Görtler,1045.0,13.0,3.8,3.3,3.9,20.0,7.0,57.0,111.0,76.0,46.0,8.128,10.45,47.6,34.3,72.5,43.9,0.0,7.64
+Lukas Daschner|1998|St. Gallen,swiss_super_league,836786,Lukas Daschner,1357.0,17.0,4.2,5.7,4.0,47.0,9.0,48.0,108.0,74.0,62.0,10.554,10.554,34.4,26.5,74.1,40.0,0.0,7.46
+Lukas Görtler|1994|St. Gallen,swiss_super_league,627039,Lukas Görtler,1045.0,13.0,3.8,3.3,4.0,20.0,8.0,57.0,122.0,76.0,46.0,8.128,10.45,47.6,34.3,72.4,43.9,0.0,7.64
 Lukas Watkowiak|1996|St. Gallen,swiss_super_league,638084,Lukas Watkowiak,270.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Luke Plange|2002|Grasshopper,swiss_super_league,1113891,Luke Plange,254.0,7.0,2.9,0.1,1.2,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Lutfi Dalipi|2006|Vaduz,swiss_super_league,1738032,Lutfi Dalipi,1516.0,17.0,2.9,6.3,6.2,42.0,12.0,83.0,113.0,86.0,44.0,13.476,55.587,45.5,30.5,81.0,60.5,0.0,7.95
+Lutfi Dalipi|2006|Vaduz,swiss_super_league,1738032,Lutfi Dalipi,1516.0,17.0,2.9,6.3,6.3,42.0,12.0,85.0,123.0,86.0,45.0,13.476,55.587,46.3,30.5,81.0,59.5,0.0,7.95
 Léo Besson|2002|Servette FC,swiss_super_league,1284338,Léo Besson,540.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Léo Leroy|2000|Basel,swiss_super_league,1022688,Léo Leroy,156.0,3.0,0.2,0.4,0.0,4.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Malik Sawadogo|2003|Vaduz,swiss_super_league,1270012,Malik Sawadogo,590.0,12.0,0.4,1.8,0.4,17.0,3.0,9.0,80.0,47.0,39.0,3.278,5.244,50.0,40.1,75.8,47.9,,6.75
+Malik Sawadogo|2003|Vaduz,swiss_super_league,1270012,Malik Sawadogo,590.0,12.0,0.4,1.9,0.4,17.0,3.0,9.0,88.0,47.0,40.0,3.278,5.244,50.0,40.1,75.6,46.0,,6.77
 Mamadou Kaly Sene|2001|Young Boys,swiss_super_league,1178350,Kaly Sène,414.0,14.0,2.3,1.2,2.8,9.0,5.0,40.0,10.0,18.0,15.0,5.06,11.96,54.5,16.7,68.8,60.0,,7.11
 Manex Gibelalde|2004|Grasshopper,swiss_super_league,1455604,Manex Guibelalde,1043.0,14.0,0.9,0.9,1.4,5.0,3.0,17.0,88.0,63.0,101.0,1.159,5.794,75.0,32.9,80.0,47.5,0.0,7.05
 Marc Gutbub|2003|Thun,swiss_super_league,1557502,Marc Gutbub,172.0,5.0,0.4,0.3,0.1,5.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Marcel Monsberger|2001|Vaduz,swiss_super_league,856035,Marcel Monsberger,1296.0,16.0,8.4,0.2,6.5,8.0,2.0,85.0,6.0,28.0,23.0,5.76,1.44,18.2,9.9,69.1,44.4,0.0,6.9
+Marcel Monsberger|2001|Vaduz,swiss_super_league,856035,Marcel Monsberger,1296.0,16.0,8.6,0.2,6.5,8.0,2.0,86.0,8.0,28.0,22.0,5.76,1.44,18.2,9.9,69.1,44.4,0.0,6.9
 Marco Burch|2000|Servette FC,swiss_super_league,1114359,Marco Burch,1440.0,16.0,1.2,0.2,1.4,6.0,0.0,18.0,146.0,59.0,198.0,0.0,3.2,60.0,51.4,87.2,43.5,0.0,7.4
 Marco Bürki|1993|Thun,swiss_super_league,320183,Marco Bürki,624.0,8.0,0.1,0.1,0.8,0.0,0.0,7.0,55.0,19.0,49.0,0.693,2.08,50.0,40.2,78.8,38.9,,6.07
 Mario Greco|2006|Zürich,swiss_super_league,2429413,Mario Greco,3.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
@@ -10133,7 +10133,7 @@ Martim Marques|2004|Lugano,swiss_super_league,1520468,Martim Marques,465.0,9.0,0
 Marvin Hübel|2003|Grasshopper,swiss_super_league,1698176,Marvin Hübel,616.0,7.0,0.0,0.1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Marvin Keller|2002|Young Boys,swiss_super_league,1107298,Marvin Keller,1440.0,16.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,119.0,7.0,0.0,0.0,,24.8,78.9,,-0.6,7.03
 Mathis Lambourde|2006|Servette FC,swiss_super_league,1485169,Mathis Lambourde,994.0,15.0,3.8,1.4,2.8,20.0,1.0,55.0,45.0,53.0,47.0,5.522,22.089,39.3,17.8,69.4,52.4,0.0,7.09
-Mats Hammerich|1998|Vaduz,swiss_super_league,725692,Mats Hammerich,240.0,8.0,0.1,0.7,0.0,3.0,1.0,2.0,19.0,9.0,12.0,2.133,0.0,,36.0,87.3,75.0,,
+Mats Hammerich|1998|Vaduz,swiss_super_league,725692,Mats Hammerich,240.0,8.0,0.1,0.7,0.0,3.0,1.0,2.0,19.0,10.0,12.0,2.133,0.0,,36.0,87.3,75.0,,
 Matteo Di Giusto|2000|Luzern,swiss_super_league,1085706,Matteo Di Giusto,1489.0,17.0,9.2,5.7,8.6,53.0,7.0,89.0,93.0,73.0,21.0,11.581,21.508,58.3,26.3,77.4,62.0,0.0,7.72
 Matthew Wood|2009|Servette FC,swiss_super_league,2487920,Matthew Wood,49.0,2.0,0.1,0.1,0.0,1.0,1.0,,,,,,,,,,,,
 Mattia Walker|2005|Vaduz,swiss_super_league,1691827,Mattia Walker,192.0,11.0,0.2,0.0,0.0,0.0,0.0,3.0,9.0,8.0,19.0,0.0,0.0,,39.8,84.2,66.7,,
@@ -10143,8 +10143,8 @@ Melvin Mastil|2000|Lausanne-Sport,swiss_super_league,1285492,Melvin Mastil,1530.
 Metinho|2003|Basel,swiss_super_league,1256694,Metinho,1221.0,15.0,1.1,0.7,1.5,11.0,3.0,21.0,86.0,78.0,45.0,5.427,4.07,26.7,35.3,86.5,81.3,0.0,6.81
 Michael Heule|2001|Thun,swiss_super_league,1188619,Michael Heule,89.0,3.0,0.0,0.1,0.0,1.0,0.0,,,,,,,,,,,,
 Miguel Reichmuth|2003|Zürich,swiss_super_league,1367494,Miguel Reichmuth,1160.0,15.0,1.8,2.4,1.6,26.0,3.0,33.0,89.0,81.0,30.0,11.6,20.622,64.5,23.0,76.1,48.3,0.0,7.26
-Mihailo Stevanovic|2002|St. Gallen,swiss_super_league,1161214,Mihailo Stevanović,1320.0,17.0,0.2,0.9,0.0,11.0,0.0,9.0,84.0,72.0,82.0,5.867,11.733,66.7,30.7,82.3,42.6,0.0,6.98
-Milos Cocic|2003|Vaduz,swiss_super_league,1295918,Milos Cocic,1212.0,17.0,2.9,2.8,2.4,23.0,6.0,39.0,61.0,56.0,50.0,5.387,2.693,15.0,23.8,81.0,65.9,0.0,7.05
+Mihailo Stevanovic|2002|St. Gallen,swiss_super_league,1161214,Mihailo Stevanović,1320.0,17.0,0.2,0.9,0.0,11.0,0.0,9.0,87.0,72.0,82.0,5.867,11.733,66.7,30.8,82.3,43.8,0.0,6.98
+Milos Cocic|2003|Vaduz,swiss_super_league,1295918,Milos Cocic,1212.0,17.0,2.8,2.3,2.2,23.0,7.0,39.0,65.0,56.0,50.0,5.387,2.693,15.0,23.7,81.0,65.9,0.0,7.05
 Mio Zimmermann|2007|Luzern,swiss_super_league,1788653,Mio Zimmermann,719.0,13.0,0.5,0.3,0.7,6.0,1.0,14.0,44.0,49.0,58.0,7.19,8.788,47.4,29.2,80.3,40.9,0.0,6.83
 Mirko Salvi|1994|Basel,swiss_super_league,330458,Mirko Salvi,855.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,55.0,6.0,0.0,0.0,,24.6,76.7,,-2.6,6.38
 Miroslav Stevanović|1990|Servette FC,swiss_super_league,198607,Miroslav Stevanović,799.0,9.0,1.6,2.0,0.9,18.0,2.0,48.0,40.0,28.0,27.0,6.214,2.663,42.9,19.7,70.3,37.5,0.0,6.92
@@ -10153,23 +10153,23 @@ Mischa Eberhard|2002|Vaduz,swiss_super_league,1269520,Mischa Eberhard,87.0,6.0,0
 Mohamed Bangoura|2006|Zürich,swiss_super_league,1678877,Mohamed Bangoura,149.0,12.0,1.0,0.0,1.1,0.0,0.0,2.0,11.0,5.0,13.0,0.993,0.0,,21.7,70.6,28.6,,6.1
 Morgan Poaty|1997|Lausanne-Sport,swiss_super_league,792754,Morgan Poaty,1225.0,14.0,0.3,1.1,0.4,9.0,2.0,10.0,96.0,53.0,81.0,2.722,4.083,33.3,27.7,75.6,26.1,0.0,6.78
 Moritz Jenz|1999|Young Boys,swiss_super_league,894802,Moritz Jenz,567.0,8.0,1.3,0.2,1.4,2.0,1.0,7.0,39.0,24.0,61.0,0.0,0.0,,44.3,85.3,44.7,,
-Mostafa Heydari|2007|St. Gallen,swiss_super_league,2097467,Mostafa Heydari,574.0,8.0,0.9,0.8,0.6,3.0,1.0,11.0,32.0,23.0,49.0,1.276,1.913,40.0,35.7,77.0,24.1,,
+Mostafa Heydari|2007|St. Gallen,swiss_super_league,2097467,Mostafa Heydari,574.0,8.0,0.9,0.9,0.6,3.0,1.0,11.0,33.0,23.0,49.0,1.276,1.913,40.0,35.7,77.0,23.6,,
 Moussa Cissé|2003|Basel,swiss_super_league,1604028,Moussa Cissé,776.0,12.0,0.2,0.5,0.0,3.0,1.0,9.0,88.0,29.0,44.0,0.862,4.311,36.4,36.1,84.5,24.0,0.0,6.31
 Nando Toggenburger|2004|Luzern,swiss_super_league,1402201,Nando Toggenburger,220.0,11.0,1.5,0.4,0.8,4.0,1.0,25.0,9.0,8.0,7.0,1.956,7.089,87.5,18.0,61.1,16.7,,6.45
 Nassim Zoukit|2001|Thun,swiss_super_league,1308521,Nassim Zoukit,1086.0,16.0,1.1,0.6,0.7,6.0,1.0,13.0,109.0,83.0,100.0,6.033,3.62,33.3,42.6,79.6,48.5,0.0,6.92
 Nathan Butler-Oyedeji|2003|Lausanne-Sport,swiss_super_league,1098816,Nathan Butler-Oyedeji,797.0,13.0,0.3,1.2,0.7,10.0,4.0,38.0,32.0,32.0,39.0,4.428,15.054,45.5,18.6,75.3,40.0,0.0,6.8
 Neil Volken|2007|Zürich,swiss_super_league,1713595,Neil Volken,512.0,6.0,0.0,0.6,0.0,8.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Nevio Di Giusto|2005|Zürich,swiss_super_league,1614814,Nevio Di Giusto,178.0,8.0,0.4,0.2,0.4,4.0,0.0,15.0,10.0,9.0,7.0,0.989,0.989,14.3,20.7,80.4,100.0,,6.15
-Nevio Scherrer|2008|St. Gallen,swiss_super_league,1846561,Nevio Scherrer,346.0,12.0,1.7,0.4,3.0,3.0,0.0,32.0,5.0,17.0,7.0,4.998,1.922,40.0,15.9,83.6,,,6.15
+Nevio Scherrer|2008|St. Gallen,swiss_super_league,1846561,Nevio Scherrer,346.0,12.0,1.7,0.4,3.0,3.0,0.0,33.0,5.0,16.0,7.0,4.998,1.153,25.0,15.9,84.7,,,6.13
 Nias Hefti|1999|Sion,swiss_super_league,919942,Nias Hefti,833.0,11.0,0.3,1.5,0.1,12.0,4.0,19.0,68.0,52.0,57.0,0.0,2.777,30.0,32.3,77.3,39.5,0.0,7.14
 Nicky Beloko|2000|Lausanne-Sport,swiss_super_league,892410,Nicky Beloko,30.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Nico Maier|2000|Thun,swiss_super_league,1062761,Nico Maier,808.0,17.0,2.9,1.2,2.7,18.0,4.0,27.0,40.0,52.0,44.0,5.387,17.956,52.9,19.4,71.3,40.9,0.0,6.91
 Nico Rissi|2004|Grasshopper,swiss_super_league,1859293,Nico Rissi,1393.0,17.0,0.0,0.7,0.0,10.0,1.0,2.0,153.0,72.0,107.0,6.191,4.643,44.4,24.2,72.4,33.0,0.0,6.59
 Nicolas Bürgy|1995|Thun,swiss_super_league,558707,Nicolas Bürgy,977.0,11.0,1.1,0.3,1.3,7.0,0.0,11.0,86.0,35.0,97.0,0.0,0.0,,43.1,81.1,42.6,0.0,6.25
 Nicolas Cozza|1999|Lausanne-Sport,swiss_super_league,865010,Nicolas Cozza,973.0,12.0,0.5,0.5,0.0,8.0,0.0,13.0,87.0,40.0,120.0,0.0,4.324,80.0,30.7,76.9,36.4,0.0,6.73
-Nicolas Hasler|1991|Vaduz,swiss_super_league,214344,Nicolas Hasler,1295.0,17.0,0.5,1.7,1.5,14.0,1.0,11.0,151.0,82.0,89.0,1.439,11.511,61.1,37.5,79.9,35.0,0.0,6.96
+Nicolas Hasler|1991|Vaduz,swiss_super_league,214344,Nicolas Hasler,1295.0,17.0,0.5,1.7,1.5,14.0,1.0,10.0,161.0,82.0,89.0,1.439,11.511,61.1,37.5,79.9,35.0,0.0,6.96
 Nicolas Vouilloz|2001|Basel,swiss_super_league,1161220,Nicolas Vouilloz,541.0,8.0,0.1,0.7,0.2,4.0,1.0,7.0,66.0,23.0,45.0,1.803,1.202,33.3,48.7,85.4,54.8,,
-Niklas Lang|2002|Vaduz,swiss_super_league,1121301,Niklas Lang,395.0,10.0,1.2,0.0,0.0,0.0,0.0,6.0,36.0,10.0,60.0,0.0,0.0,,49.4,87.1,41.7,,
+Niklas Lang|2002|Vaduz,swiss_super_league,1121301,Niklas Lang,395.0,10.0,1.2,0.0,0.0,0.0,0.0,6.0,36.0,10.0,60.0,0.0,0.0,,49.2,87.1,41.7,,
 Niklas Steffen|2001|Thun,swiss_super_league,1161221,Niklas Steffen,1440.0,16.0,0.0,0.1,0.0,0.0,0.0,0.0,0.0,158.0,25.0,0.0,0.0,,23.2,70.5,,-7.1,6.4
 Nikolas Muci|2003|Grasshopper,swiss_super_league,1257646,Nikolas Muci,772.0,17.0,3.5,0.5,2.7,13.0,4.0,63.0,29.0,27.0,31.0,5.147,6.862,35.0,15.2,65.7,44.4,0.0,6.62
 Nils Reichmuth|2002|Thun,swiss_super_league,1159063,Nils Reichmuth,1079.0,17.0,3.1,3.6,3.1,29.0,4.0,55.0,53.0,60.0,43.0,15.586,32.37,71.1,15.7,63.1,43.2,0.0,7.21
@@ -10220,7 +10220,7 @@ Théo Berdayes|2002|Sion,swiss_super_league,1226911,Théo Berdayes,838.0,16.0,2.
 Tiemoko Ouattara|2005|Servette FC,swiss_super_league,1503595,Tiemoko Ouattara,417.0,12.0,0.8,0.1,0.5,1.0,0.0,27.0,17.0,20.0,19.0,5.097,6.95,28.0,14.2,63.5,42.9,,6.32
 Tim Meyer|2004|Grasshopper,swiss_super_league,1515927,Tim Meyer,420.0,6.0,0.2,0.2,0.6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
 Timothé Cognat|1998|Servette FC,swiss_super_league,674515,Timothé Cognat,494.0,6.0,0.2,2.5,0.0,13.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,
-Tom Gaal|2001|St. Gallen,swiss_super_league,1322555,Tom Gaal,769.0,10.0,0.7,1.0,1.1,7.0,2.0,18.0,54.0,40.0,79.0,0.854,0.0,,29.4,70.9,30.5,0.0,7.29
+Tom Gaal|2001|St. Gallen,swiss_super_league,1322555,Tom Gaal,769.0,10.0,0.7,1.0,1.1,7.0,2.0,18.0,72.0,40.0,80.0,0.854,0.0,,29.5,71.0,30.5,0.0,7.29
 Tom Strannegard|2002|Thun,swiss_super_league,1104342,Tom Strannegård,750.0,11.0,0.5,0.8,0.0,8.0,3.0,4.0,55.0,32.0,62.0,1.667,10.0,52.6,18.8,73.0,36.5,0.0,6.64
 Tristan Nunez|2009|Servette FC,swiss_super_league,1980891,Tristan Nunez,11.0,2.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
 Tyler Fredricson|2005|Lausanne-Sport,swiss_super_league,1403351,Tyler Fredricson,99.0,2.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,
