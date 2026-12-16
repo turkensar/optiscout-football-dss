@@ -1,6 +1,7 @@
 name: update-data
 
-# Her pazartesi Big-5 istatistiklerini ve Transfermarkt verisini Kaggle'dan indirir,
+# Her pazartesi Big-5 istatistiklerini ve Transfermarkt verisini Kaggle'dan, takim stili ve
+# oyuncu metriklerini FotMob'dan indirir,
 # testler gecerse degisen veri dosyalarini repoya commit'ler.
 # Elle calistirmak icin: Actions -> update-data -> Run workflow.
 #
@@ -21,7 +22,8 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # Veri ~15 dk, testler ~20 dk surer (22 lig + FotMob)
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
 
@@ -56,8 +58,9 @@ jobs:
 
       - name: Degisiklik varsa commit'le
         run: |
-          git add data/players_data_light-2026_2027.csv data/market_values.csv data/data_versions.json data/history
-          if git diff --cached --quiet -- data/players_data_light-2026_2027.csv data/market_values.csv data/history; then
+          FILES="data/players_data_light-2026_2027.csv data/market_values.csv data/team_style.csv data/fotmob_players.csv data/history"
+          git add $FILES data/data_versions.json
+          if git diff --cached --quiet -- $FILES; then
             echo "Veride degisiklik yok; commit atilmadi."
             exit 0
           fi

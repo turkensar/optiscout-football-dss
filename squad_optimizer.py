@@ -527,7 +527,8 @@ class SquadOptimizer:
 
         # Takım stili uyumu (yalnızca dış adaylar; verisi olmayan kulüp nötr)
         style_fit = style_fit or {}
-        ext = ext.assign(Team_Style_Fit=ext["Squad"].map(style_fit))
+        # float'a zorla: bos sozlukle map, pandas 3'te metin (str) sutunu dondurebilir
+        ext = ext.assign(Team_Style_Fit=pd.to_numeric(ext["Squad"].map(style_fit), errors="coerce"))
         style_mult_ext = (1.0 + style_weight * (ext["Team_Style_Fit"].fillna(0.5) - 0.5)).to_numpy(dtype=float)
 
         # 1) Mevcut 11

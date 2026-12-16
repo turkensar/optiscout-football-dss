@@ -67,8 +67,8 @@ def test_style_weight_changes_only_ranking_not_scores():
         assert (s["Effective_Score"] == (s["Decision_Score"] * s["Role_Fit"]).round(1)).all()
     assert "Team_Style_Fit" in p1["plan"]["squad"].columns
     # Guclu agirlikta tercih edilen kulupten en az bir oyuncu secilir (yoksa en azindan uyum artar)
-    mean0 = p0["signings"]["Squad"].map(fit).fillna(0).sum()
-    mean1 = p1["signings"]["Squad"].map(fit).fillna(0).sum()
+    mean0 = pd.to_numeric(p0["signings"]["Squad"].map(fit), errors="coerce").fillna(0).sum()
+    mean1 = pd.to_numeric(p1["signings"]["Squad"].map(fit), errors="coerce").fillna(0).sum()
     assert mean1 >= mean0
 
 

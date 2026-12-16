@@ -166,7 +166,7 @@ class PlayerSimilarityEngine:
         if exclude_same_squad:
             results = results[results["Squad"] != target_row["Squad"]]
 
-        results["Team_Style_Fit"] = results["Squad"].map(style_fit or {})
+        results["Team_Style_Fit"] = pd.to_numeric(results["Squad"].map(style_fit or {}), errors="coerce")
         mult = 1.0 + team_style_weight * (results["Team_Style_Fit"].fillna(0.5) - 0.5)
         results["_rank"] = np.where(results["Similarity_Score"] > 0,
                                     results["Similarity_Score"] * mult, results["Similarity_Score"])
