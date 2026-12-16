@@ -1,5 +1,5 @@
 {
-  "big5_updated": "2026-12-07",
+  "big5_updated": "2026-12-14",
   "leagues": {
     "austrian_bundesliga": "2026-12-11",
     "belgian_pro_league": "2026-12-11",
@@ -19,8 +19,6 @@
     "super_lig": "2026-12-11",
     "swiss_super_league": "2026-12-11"
   },
-  "transfermarkt_sha256": "b94216cf2ff8777b5eddd4fd91402c19e757b366fbdeb4f4437580c302ff2d66",
-  "transfermarkt_snapshot": "2026-07-06",
   "transfermarkt_live": {
     "A1": "2026-12-16",
     "BRA1": "2026-12-16",
@@ -29,5 +27,7 @@
     "L1": "2026-12-16",
     "NL1": "2026-12-16",
     "PO1": "2026-12-16"
-  }
+  },
+  "transfermarkt_sha256": "b94216cf2ff8777b5eddd4fd91402c19e757b366fbdeb4f4437580c302ff2d66",
+  "transfermarkt_snapshot": "2026-07-06"
 }
