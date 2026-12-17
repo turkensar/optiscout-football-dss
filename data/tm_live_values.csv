@@ -3256,6 +3256,556 @@ player_id,name,current_club_name,tm_league,sub_position,date_of_birth,foot,contr
 557613,Quentin Merlin,Stade Rennais FC,FR1,Left-Back,2002-05-16,left,2029-06-30,10000000.0,2026-12-16
 320748,Sebastian Szymański,Stade Rennais FC,FR1,Attacking Midfield,1999-05-10,left,2029-06-30,15000000.0,2026-12-16
 332889,Valentin Rongier,Stade Rennais FC,FR1,Defensive Midfield,1994-12-07,right,2028-06-30,7000000.0,2026-12-16
+61841,Adam Smith,AFC Bournemouth,GB1,Right-Back,1991-04-29,right,2027-06-30,300000.0,2026-12-17
+654539,Adrien Truffert,AFC Bournemouth,GB1,Left-Back,2001-11-20,left,2030-06-30,40000000.0,2026-12-17
+855256,Alex Scott,AFC Bournemouth,GB1,Central Midfield,2003-08-21,right,2028-06-30,80000000.0,2026-12-17
+998101,Alex Tóth,AFC Bournemouth,GB1,Central Midfield,2005-10-23,right,2031-06-30,12000000.0,2026-12-17
+532776,Amine Adli,AFC Bournemouth,GB1,Left Winger,2000-05-10,left,2030-06-30,20000000.0,2026-12-17
+650568,António Silva,AFC Bournemouth,GB1,Centre-Back,2003-10-30,right,2031-06-30,40000000.0,2026-12-17
+463605,Bafodé Diakité,AFC Bournemouth,GB1,Centre-Back,2001-01-06,right,2030-06-30,20000000.0,2026-12-17
+719673,Ben Gannon-Doak,AFC Bournemouth,GB1,Right Winger,2005-11-11,right,2030-06-30,15000000.0,2026-12-17
+746740,Daniel Jebbison,AFC Bournemouth,GB1,Centre-Forward,2003-08-13,right,2028-06-30,8000000.0,2026-12-17
+277033,David Brooks,AFC Bournemouth,GB1,Right Winger,1997-07-08,left,2029-06-30,10000000.0,2026-12-17
+711337,Evanilson,AFC Bournemouth,GB1,Centre-Forward,1999-10-06,both,2029-06-30,45000000.0,2026-12-17
+52570,Fraser Forster,AFC Bournemouth,GB1,Goalkeeper,1988-03-17,right,2027-06-30,300000.0,2026-12-17
+611793,James Hill,AFC Bournemouth,GB1,Centre-Back,2002-01-10,right,2029-06-30,40000000.0,2026-12-17
+676042,Juanlu Sánchez,AFC Bournemouth,GB1,Right-Back,2003-08-15,right,2031-06-30,10000000.0,2026-12-17
+1009658,Julio Soler,AFC Bournemouth,GB1,Left-Back,2005-02-16,left,2029-06-30,6000000.0,2026-12-17
+513970,Julián Araujo,AFC Bournemouth,GB1,Right-Back,2001-08-13,right,2029-06-30,5000000.0,2026-12-17
+955357,Junior Kroupi,AFC Bournemouth,GB1,Centre-Forward,2006-06-23,right,2030-06-30,80000000.0,2026-12-17
+330659,Justin Kluivert,AFC Bournemouth,GB1,Attacking Midfield,1999-05-05,both,2028-06-30,30000000.0,2026-12-17
+249089,Lewis Cook,AFC Bournemouth,GB1,Central Midfield,1997-02-03,right,2028-06-30,10000000.0,2026-12-17
+399434,Marcus Tavernier,AFC Bournemouth,GB1,Left Winger,1999-03-22,left,2029-06-30,40000000.0,2026-12-17
+471690,Max Aarons,AFC Bournemouth,GB1,Right-Back,2000-01-04,right,2029-06-30,2000000.0,2026-12-17
+301238,Michele Di Gregorio,AFC Bournemouth,GB1,Goalkeeper,1997-07-27,right,2027-06-30,7000000.0,2026-12-17
+1012564,Rayan,AFC Bournemouth,GB1,Right Winger,2006-08-03,left,2031-06-30,75000000.0,2026-12-17
+188077,Ryan Christie,AFC Bournemouth,GB1,Central Midfield,1995-02-22,left,2029-06-30,7000000.0,2026-12-17
+332705,Tyler Adams,AFC Bournemouth,GB1,Defensive Midfield,1999-02-14,right,2028-06-30,35000000.0,2026-12-17
+989112,Veljko Milosavljević,AFC Bournemouth,GB1,Centre-Back,2007-06-28,right,2030-06-30,18000000.0,2026-12-17
+948275,Álvaro Rodríguez,AFC Bournemouth,GB1,Centre-Forward,2004-07-14,left,2031-06-30,20000000.0,2026-12-17
+465555,Đorđe Petrović,AFC Bournemouth,GB1,Goalkeeper,1999-10-08,right,2030-06-30,28000000.0,2026-12-17
+335721,Ben White,Arsenal FC,GB1,Right-Back,1997-10-08,right,2028-06-30,32000000.0,2026-12-17
+520624,Bruno Guimarães,Arsenal FC,GB1,Central Midfield,1997-11-16,right,2030-06-30,65000000.0,2026-12-17
+433177,Bukayo Saka,Arsenal FC,GB1,Right Winger,2001-09-05,left,2030-06-30,100000000.0,2026-12-17
+451677,Christos Tzolis,Arsenal FC,GB1,Left Winger,2002-01-30,right,2031-06-30,40000000.0,2026-12-17
+646750,Cristhian Mosquera,Arsenal FC,GB1,Centre-Back,2004-06-27,right,2030-06-30,35000000.0,2026-12-17
+262749,David Raya,Arsenal FC,GB1,Goalkeeper,1995-09-15,right,2028-06-30,28000000.0,2026-12-17
+357662,Declan Rice,Arsenal FC,GB1,Central Midfield,1999-01-14,right,2031-06-30,120000000.0,2026-12-17
+479999,Eberechi Eze,Arsenal FC,GB1,Attacking Midfield,1998-06-29,right,2029-06-30,50000000.0,2026-12-17
+413403,Ezri Konsa,Arsenal FC,GB1,Centre-Back,1997-10-23,right,2030-06-30,50000000.0,2026-12-17
+435338,Gabriel,Arsenal FC,GB1,Centre-Back,1997-12-19,left,2029-06-30,75000000.0,2026-12-17
+542586,Illan Meslier,Arsenal FC,GB1,Goalkeeper,2000-03-02,left,2028-06-30,4000000.0,2026-12-17
+420243,Jurriën Timber,Arsenal FC,GB1,Right-Back,2001-06-17,right,2031-06-30,70000000.0,2026-12-17
+309400,Kai Havertz,Arsenal FC,GB1,Centre-Forward,1999-06-11,left,2028-06-30,60000000.0,2026-12-17
+192279,Kepa Arrizabalaga,Arsenal FC,GB1,Goalkeeper,1994-10-03,right,2028-06-30,4000000.0,2026-12-17
+316264,Martin Ødegaard,Arsenal FC,GB1,Attacking Midfield,1998-12-17,left,2028-06-30,80000000.0,2026-12-17
+423440,Martín Zubimendi,Arsenal FC,GB1,Defensive Midfield,1999-02-02,right,2030-06-30,60000000.0,2026-12-17
+1187629,Max Dowman,Arsenal FC,GB1,Right Winger,2009-12-31,left,,50000000.0,2026-12-17
+338424,Mikel Merino,Arsenal FC,GB1,Central Midfield,1996-06-22,left,2028-06-30,20000000.0,2026-12-17
+890721,Myles Lewis-Skelly,Arsenal FC,GB1,Defensive Midfield,2006-09-26,left,2030-06-30,70000000.0,2026-12-17
+503987,Noni Madueke,Arsenal FC,GB1,Right Winger,2002-03-10,left,2030-06-30,50000000.0,2026-12-17
+659813,Piero Hincapié,Arsenal FC,GB1,Centre-Back,2002-01-09,left,2031-06-30,50000000.0,2026-12-17
+502821,Riccardo Calafiori,Arsenal FC,GB1,Left-Back,2002-05-19,left,2029-06-30,70000000.0,2026-12-17
+325443,Viktor Gyökeres,Arsenal FC,GB1,Centre-Forward,1998-06-04,right,2030-06-30,50000000.0,2026-12-17
+495666,William Saliba,Arsenal FC,GB1,Centre-Back,2001-03-24,right,2030-06-30,100000000.0,2026-12-17
+477758,Aaron Wan-Bissaka,Aston Villa,GB1,Right-Back,1997-11-26,right,2027-06-30,15000000.0,2026-12-17
+811779,Alejandro Garnacho,Aston Villa,GB1,Left Winger,2004-07-01,right,2027-06-30,15000000.0,2026-12-17
+1005583,Alysson,Aston Villa,GB1,Right Winger,2006-05-05,left,2031-06-30,30000000.0,2026-12-17
+485706,Amadou Onana,Aston Villa,GB1,Defensive Midfield,2001-08-16,right,2031-06-30,40000000.0,2026-12-17
+394327,Boubacar Kamara,Aston Villa,GB1,Defensive Midfield,1999-11-23,right,2030-06-30,60000000.0,2026-12-17
+1226357,Brian Madjo,Aston Villa,GB1,Centre-Forward,2009-01-12,right,2032-06-30,35000000.0,2026-12-17
+321247,Emiliano Buendía,Aston Villa,GB1,Attacking Midfield,1996-12-25,right,2027-06-30,15000000.0,2026-12-17
+1023191,George Hemmings,Aston Villa,GB1,Left Winger,2007-03-04,both,2031-06-30,15000000.0,2026-12-17
+485585,Ian Maatsen,Aston Villa,GB1,Left-Back,2002-03-10,left,2032-06-30,40000000.0,2026-12-17
+1185888,Ibrahim Mbaye,Aston Villa,GB1,Right Winger,2008-01-24,right,2031-06-30,50000000.0,2026-12-17
+712181,James Wright,Aston Villa,GB1,Goalkeeper,2004-12-02,right,2029-06-30,200000.0,2026-12-17
+927353,Johan Manzambi,Aston Villa,GB1,Attacking Midfield,2005-10-14,right,2031-06-30,65000000.0,2026-12-17
+193116,John McGinn,Aston Villa,GB1,Right Midfield,1994-10-18,left,2028-06-30,12000000.0,2026-12-17
+735570,João Gomes,Aston Villa,GB1,Central Midfield,2001-02-12,right,2031-06-30,40000000.0,2026-12-17
+645686,Lamare Bogarde,Aston Villa,GB1,Defensive Midfield,2004-01-05,right,2028-06-30,15000000.0,2026-12-17
+153084,Leon Goretzka,Aston Villa,GB1,Central Midfield,1995-02-06,right,2028-06-30,8000000.0,2026-12-17
+124884,Marco Bizot,Aston Villa,GB1,Goalkeeper,1991-03-10,right,2027-06-30,1000000.0,2026-12-17
+616631,Matteo Ruggeri,Aston Villa,GB1,Left-Back,2002-07-11,left,2031-06-30,23000000.0,2026-12-17
+425334,Matty Cash,Aston Villa,GB1,Right-Back,1997-08-07,right,2029-06-30,20000000.0,2026-12-17
+1282860,Modou Kéba Cissé,Aston Villa,GB1,Centre-Back,2005-08-04,,2029-06-30,6000000.0,2026-12-17
+776890,Nicolas Jackson,Aston Villa,GB1,Centre-Forward,2001-06-20,right,2031-06-30,55000000.0,2026-12-17
+399776,Pau Torres,Aston Villa,GB1,Centre-Back,1997-01-16,left,2028-06-30,17000000.0,2026-12-17
+131978,Ross Barkley,Aston Villa,GB1,Central Midfield,1993-12-05,right,2027-06-30,3500000.0,2026-12-17
+331726,Tammy Abraham,Aston Villa,GB1,Centre-Forward,1997-10-02,right,2030-06-30,16000000.0,2026-12-17
+503977,Taylor Harwood-Bellis,Aston Villa,GB1,Centre-Back,2002-01-30,right,2031-06-30,25000000.0,2026-12-17
+253677,Tyrone Mings,Aston Villa,GB1,Centre-Back,1993-03-13,left,2027-06-30,2500000.0,2026-12-17
+184573,Victor Lindelöf,Aston Villa,GB1,Centre-Back,1994-07-17,right,2028-06-30,5000000.0,2026-12-17
+432298,Zion Suzuki,Aston Villa,GB1,Goalkeeper,2002-08-21,right,2031-06-30,35000000.0,2026-12-17
+591949,Aaron Hickey,Brentford FC,GB1,Right-Back,2002-06-10,both,2028-06-30,20000000.0,2026-12-17
+683620,Antoni Milambo,Brentford FC,GB1,Attacking Midfield,2005-04-03,right,2030-06-30,12000000.0,2026-12-17
+1071138,Benjamin Fredrick,Brentford FC,GB1,Centre-Back,2005-05-28,right,2030-06-30,1200000.0,2026-12-17
+123682,Callum Wilson,Brentford FC,GB1,Centre-Forward,1992-02-27,right,2027-06-30,3500000.0,2026-12-17
+340918,Caoimhín Kelleher,Brentford FC,GB1,Goalkeeper,1998-11-23,right,2030-06-30,32000000.0,2026-12-17
+823231,Dango Ouattara,Brentford FC,GB1,Right Winger,2002-02-11,left,2030-06-30,35000000.0,2026-12-17
+1111589,El Hadji Malick Diouf,Brentford FC,GB1,Left-Back,2004-12-29,left,2031-06-30,35000000.0,2026-12-17
+456292,Ellery Balcombe,Brentford FC,GB1,Goalkeeper,1999-10-15,right,2029-06-30,400000.0,2026-12-17
+559263,Fábio Carvalho,Brentford FC,GB1,Attacking Midfield,2002-08-30,right,2029-06-30,8000000.0,2026-12-17
+1086375,Gustavo Nunes,Brentford FC,GB1,Left Winger,2005-11-20,right,2030-06-30,5000000.0,2026-12-17
+488935,Hákon Valdimarsson,Brentford FC,GB1,Goalkeeper,2001-10-13,right,2030-06-30,2500000.0,2026-12-17
+739443,Igor Thiago,Brentford FC,GB1,Centre-Forward,2001-06-26,right,2031-06-30,60000000.0,2026-12-17
+684210,Jaidon Anthony,Brentford FC,GB1,Left Winger,1999-12-01,right,2030-06-30,22000000.0,2026-12-17
+915418,Jannik Schuster,Brentford FC,GB1,Centre-Back,2006-05-16,right,2031-06-30,22000000.0,2026-12-17
+709767,Ji-soo Kim,Brentford FC,GB1,Centre-Back,2004-12-24,both,2027-06-30,1800000.0,2026-12-17
+340321,Josh Dasilva,Brentford FC,GB1,Central Midfield,1998-10-23,left,2027-06-30,1000000.0,2026-12-17
+1011936,Kaye Furo,Brentford FC,GB1,Centre-Forward,2007-02-06,right,2031-06-30,8000000.0,2026-12-17
+644401,Keane Lewis-Potter,Brentford FC,GB1,Left-Back,2001-02-22,right,2032-06-30,40000000.0,2026-12-17
+473050,Kevin Schade,Brentford FC,GB1,Left Winger,2001-11-27,right,2028-06-30,55000000.0,2026-12-17
+328658,Kristoffer Ajer,Brentford FC,GB1,Centre-Back,1998-04-17,right,2030-06-30,25000000.0,2026-12-17
+808348,Mamadou Sangaré,Brentford FC,GB1,Central Midfield,2002-06-26,left,2031-06-30,50000000.0,2026-12-17
+319859,Mathias Jensen,Brentford FC,GB1,Central Midfield,1996-01-01,right,2027-06-30,6500000.0,2026-12-17
+823486,Michael Kayode,Brentford FC,GB1,Right-Back,2004-07-10,right,2032-06-30,50000000.0,2026-12-17
+540941,Mikkel Damsgaard,Brentford FC,GB1,Attacking Midfield,2000-07-03,right,2030-06-30,30000000.0,2026-12-17
+469050,Nathan Collins,Brentford FC,GB1,Centre-Back,2001-04-30,right,2029-06-30,30000000.0,2026-12-17
+339556,Rico Henry,Brentford FC,GB1,Left-Back,1997-07-08,left,2027-06-30,8000000.0,2026-12-17
+541231,Sepp van den Berg,Brentford FC,GB1,Centre-Back,2001-12-20,right,2029-06-30,30000000.0,2026-12-17
+270171,Vitaly Janelt,Brentford FC,GB1,Defensive Midfield,1998-05-10,left,2030-06-30,25000000.0,2026-12-17
+717411,Yegor Yarmolyuk,Brentford FC,GB1,Central Midfield,2004-03-01,right,2033-06-30,35000000.0,2026-12-17
+565093,Bart Verbruggen,Brighton & Hove Albion,GB1,Goalkeeper,2002-08-18,right,2028-06-30,45000000.0,2026-12-17
+1060087,Charalampos Kostoulas,Brighton & Hove Albion,GB1,Centre-Forward,2007-05-30,right,2030-06-30,50000000.0,2026-12-17
+948279,Chema Andrés,Brighton & Hove Albion,GB1,Defensive Midfield,2005-04-25,right,2031-06-30,30000000.0,2026-12-17
+539252,Costinha,Brighton & Hove Albion,GB1,Right-Back,2000-03-26,right,2031-06-30,15000000.0,2026-12-17
+996897,Diego Gómez,Brighton & Hove Albion,GB1,Right Midfield,2003-03-27,right,2031-06-30,40000000.0,2026-12-17
+648046,Evan Ferguson,Brighton & Hove Albion,GB1,Centre-Forward,2004-10-19,right,2029-06-30,10000000.0,2026-12-17
+703408,Femi Azeez,Brighton & Hove Albion,GB1,Right Winger,2001-06-05,left,2030-06-30,13000000.0,2026-12-17
+369316,Ferdi Kadıoğlu,Brighton & Hove Albion,GB1,Left-Back,1999-10-07,right,2028-06-30,40000000.0,2026-12-17
+538977,Georginio Rutter,Brighton & Hove Albion,GB1,Centre-Forward,2002-04-20,left,2028-06-30,30000000.0,2026-12-17
+1110406,Ibrahim Osman,Brighton & Hove Albion,GB1,Left Winger,2004-11-29,right,2029-06-30,15000000.0,2026-12-17
+867688,Jack Hinshelwood,Brighton & Hove Albion,GB1,Attacking Midfield,2005-04-11,right,2029-06-30,35000000.0,2026-12-17
+750903,Jaouen Hadjam,Brighton & Hove Albion,GB1,Left-Back,2003-03-26,left,2031-06-30,12000000.0,2026-12-17
+73564,Jason Steele,Brighton & Hove Albion,GB1,Goalkeeper,1990-08-18,right,2027-06-30,300000.0,2026-12-17
+504849,Kaoru Mitoma,Brighton & Hove Albion,GB1,Left Winger,1997-05-20,right,2027-06-30,20000000.0,2026-12-17
+148153,Lewis Dunk,Brighton & Hove Albion,GB1,Centre-Back,1991-11-21,right,2027-06-30,3000000.0,2026-12-17
+892160,Luka Vušković,Brighton & Hove Albion,GB1,Centre-Back,2007-02-24,right,2031-06-30,75000000.0,2026-12-17
+1178758,Malick Yalcouyé,Brighton & Hove Albion,GB1,Central Midfield,2005-11-18,right,2029-06-30,25000000.0,2026-12-17
+415381,Mats Wieffer,Brighton & Hove Albion,GB1,Right-Back,1999-11-16,right,2029-06-30,20000000.0,2026-12-17
+406634,Matt O'Riley,Brighton & Hove Albion,GB1,Central Midfield,2000-11-21,left,2029-06-30,15000000.0,2026-12-17
+429915,Maxim De Cuyper,Brighton & Hove Albion,GB1,Left Midfield,2000-12-22,left,2030-06-30,40000000.0,2026-12-17
+438961,Michael Svoboda,Brighton & Hove Albion,GB1,Centre-Back,1998-10-15,right,2030-06-30,5000000.0,2026-12-17
+318508,Olivier Boscagli,Brighton & Hove Albion,GB1,Centre-Back,1997-11-18,left,2030-06-30,20000000.0,2026-12-17
+82873,Pascal Groß,Brighton & Hove Albion,GB1,Central Midfield,1991-06-15,right,2028-06-30,3000000.0,2026-12-17
+410708,Pascal Struijk,Brighton & Hove Albion,GB1,Centre-Back,1999-08-11,left,2031-06-30,22000000.0,2026-12-17
+888785,Promise David,Brighton & Hove Albion,GB1,Centre-Forward,2001-07-03,right,2027-06-30,20000000.0,2026-12-17
+950091,Stefanos Tzimas,Brighton & Hove Albion,GB1,Centre-Forward,2006-01-06,both,2030-06-30,15000000.0,2026-12-17
+406556,Tom McGill,Brighton & Hove Albion,GB1,Goalkeeper,2000-03-25,right,2027-06-30,500000.0,2026-12-17
+1012534,Yankuba Minteh,Brighton & Hove Albion,GB1,Right Winger,2004-07-22,left,2029-06-30,60000000.0,2026-12-17
+667287,Yasin Ayari,Brighton & Hove Albion,GB1,Central Midfield,2003-10-06,right,2027-06-30,50000000.0,2026-12-17
+1421433,Zadok Yohanna,Brighton & Hove Albion,GB1,Right Winger,2007-06-29,left,2031-06-30,25000000.0,2026-12-17
+1145504,Aarón Anselmino,Chelsea FC,GB1,Centre-Back,2005-04-29,right,2031-06-30,10000000.0,2026-12-17
+568177,Cole Palmer,Chelsea FC,GB1,Attacking Midfield,2002-05-06,left,2034-06-30,100000000.0,2026-12-17
+67063,Danny Welbeck,Chelsea FC,GB1,Centre-Forward,1990-11-26,right,2028-06-30,3000000.0,2026-12-17
+111873,Emiliano Martínez,Chelsea FC,GB1,Goalkeeper,1992-09-02,right,2029-06-30,8000000.0,2026-12-17
+559328,Emmanuel Emegha,Chelsea FC,GB1,Centre-Forward,2003-02-03,right,2033-06-30,30000000.0,2026-12-17
+1056993,Estêvão,Chelsea FC,GB1,Right Winger,2007-04-24,left,2033-06-30,75000000.0,2026-12-17
+656316,Gabriel Slonina,Chelsea FC,GB1,Goalkeeper,2004-05-15,right,2028-06-30,2500000.0,2026-12-17
+1138758,Geovany Quenda,Chelsea FC,GB1,Right Winger,2007-04-30,left,2034-06-30,40000000.0,2026-12-17
+670882,Jamie Gittens,Chelsea FC,GB1,Left Winger,2004-08-08,right,2032-06-30,22000000.0,2026-12-17
+61651,Jordan Henderson,Chelsea FC,GB1,Central Midfield,1990-06-17,right,2028-06-30,1000000.0,2026-12-17
+904802,Jorrel Hato,Chelsea FC,GB1,Left-Back,2006-03-07,left,2032-06-30,45000000.0,2026-12-17
+1004708,Josh Acheampong,Chelsea FC,GB1,Centre-Back,2006-05-05,right,2029-06-30,40000000.0,2026-12-17
+626724,João Pedro,Chelsea FC,GB1,Centre-Forward,2001-09-26,right,2034-06-30,100000000.0,2026-12-17
+614258,Levi Colwill,Chelsea FC,GB1,Centre-Back,2003-02-26,left,2029-06-30,50000000.0,2026-12-17
+1353008,Mahdi Nicoll-Jazuli,Chelsea FC,GB1,Central Midfield,2010-01-06,,2028-06-30,4000000.0,2026-12-17
+620322,Malo Gusto,Chelsea FC,GB1,Right-Back,2003-05-19,right,2030-06-30,32000000.0,2026-12-17
+895937,Marco Palestra,Chelsea FC,GB1,Right-Back,2005-03-03,both,2033-06-30,40000000.0,2026-12-17
+434224,Maxence Lacroix,Chelsea FC,GB1,Centre-Back,2000-04-06,right,2032-06-30,60000000.0,2026-12-17
+834397,Mike Penders,Chelsea FC,GB1,Goalkeeper,2005-07-31,left,2032-06-30,25000000.0,2026-12-17
+687626,Moisés Caicedo,Chelsea FC,GB1,Defensive Midfield,2001-11-02,right,2033-06-30,100000000.0,2026-12-17
+503743,Morgan Rogers,Chelsea FC,GB1,Left Winger,2002-07-26,right,2033-06-30,120000000.0,2026-12-17
+487465,Pedro Neto,Chelsea FC,GB1,Right Winger,2000-03-09,left,2032-06-30,60000000.0,2026-12-17
+596122,Pep Chavarría,Chelsea FC,GB1,Left-Back,1998-04-10,left,2031-06-30,18000000.0,2026-12-17
+472423,Reece James,Chelsea FC,GB1,Right-Back,1999-12-08,right,2032-06-30,50000000.0,2026-12-17
+628451,Roméo Lavia,Chelsea FC,GB1,Defensive Midfield,2004-01-06,right,2030-06-30,35000000.0,2026-12-17
+731466,Teddy Sharman-Lowe,Chelsea FC,GB1,Goalkeeper,2003-03-30,right,2028-06-30,500000.0,2026-12-17
+849410,Valentín Barco,Chelsea FC,GB1,Central Midfield,2004-07-23,left,2033-06-30,40000000.0,2026-12-17
+475411,Wesley Fofana,Chelsea FC,GB1,Centre-Back,2000-12-17,right,2029-06-30,30000000.0,2026-12-17
+635645,Aurèle Amenda,Coventry City,GB1,Centre-Back,2003-07-31,right,2030-06-30,15000000.0,2026-12-17
+121352,Ben Wilson,Coventry City,GB1,Goalkeeper,1992-08-09,right,2027-06-30,200000.0,2026-12-17
+788283,Bobby Thomas,Coventry City,GB1,Centre-Back,2001-01-30,right,2029-06-30,25000000.0,2026-12-17
+451747,Brandon Thomas-Asante,Coventry City,GB1,Centre-Forward,1998-12-29,right,2028-06-30,16000000.0,2026-12-17
+1240763,Caleb Yirenkyi,Coventry City,GB1,Central Midfield,2006-01-15,right,,22000000.0,2026-12-17
+646353,Carl Rushworth,Coventry City,GB1,Goalkeeper,2001-07-02,left,,24000000.0,2026-12-17
+136401,Dan Bentley,Coventry City,GB1,Goalkeeper,1993-07-13,right,2028-06-30,600000.0,2026-12-17
+511550,Ellis Simms,Coventry City,GB1,Centre-Forward,2001-01-05,right,2027-06-30,12000000.0,2026-12-17
+466637,Ephron Mason-Clark,Coventry City,GB1,Left Winger,1999-08-25,right,2028-06-30,14000000.0,2026-12-17
+442248,Ethan Pinnock,Coventry City,GB1,Centre-Back,1993-05-29,left,,3000000.0,2026-12-17
+421637,Frank Onyeka,Coventry City,GB1,Central Midfield,1998-01-01,right,2030-06-30,8000000.0,2026-12-17
+322985,Gustavo Hamer,Coventry City,GB1,Central Midfield,1997-06-24,right,,8000000.0,2026-12-17
+315291,Haji Wright,Coventry City,GB1,Centre-Forward,1998-03-27,right,2027-06-30,14000000.0,2026-12-17
+662476,Jack Rudoni,Coventry City,GB1,Attacking Midfield,2001-06-14,left,2028-06-30,25000000.0,2026-12-17
+121250,Jake Bidwell,Coventry City,GB1,Left-Back,1993-03-21,left,2027-06-30,500000.0,2026-12-17
+258915,Jay Dasilva,Coventry City,GB1,Left-Back,1998-04-22,left,2027-06-30,12000000.0,2026-12-17
+412823,Joel Latibeaudiere,Coventry City,GB1,Centre-Back,2000-01-06,right,2027-06-30,2500000.0,2026-12-17
+618903,Josh Eccles,Coventry City,GB1,Central Midfield,2000-04-06,right,2028-06-30,8000000.0,2026-12-17
+626888,Kaine Kesler-Hayden,Coventry City,GB1,Right-Back,2002-10-23,right,2029-06-30,2500000.0,2026-12-17
+607226,Loum Tchaouna,Coventry City,GB1,Right Winger,2003-09-08,left,2031-06-30,16000000.0,2026-12-17
+527425,Luke Woolfenden,Coventry City,GB1,Centre-Back,1998-10-21,right,2028-06-30,1200000.0,2026-12-17
+265471,Matt Grimes,Coventry City,GB1,Defensive Midfield,1995-07-15,left,2028-06-30,5000000.0,2026-12-17
+587335,Milan van Ewijk,Coventry City,GB1,Right-Back,2000-09-08,right,2027-06-30,22000000.0,2026-12-17
+986288,Sidiki Chérif,Coventry City,GB1,Centre-Forward,2006-12-15,right,,22000000.0,2026-12-17
+1049020,Stephen Mfuni,Coventry City,GB1,Centre-Back,2008-02-12,left,2027-06-30,15000000.0,2026-12-17
+295313,Taiwo Awoniyi,Coventry City,GB1,Centre-Forward,1997-08-12,right,,8000000.0,2026-12-17
+617408,Tatsuhiro Sakamoto,Coventry City,GB1,Right Winger,1996-10-22,left,2027-06-30,5000000.0,2026-12-17
+403692,Victor Torp,Coventry City,GB1,Central Midfield,1999-07-30,right,,14000000.0,2026-12-17
+463613,Yann Gboho,Coventry City,GB1,Left Winger,2001-01-14,right,,12000000.0,2026-12-17
+744149,Adam Wharton,Crystal Palace,GB1,Defensive Midfield,2004-02-06,left,2029-06-30,70000000.0,2026-12-17
+945021,Anan Khalaili,Crystal Palace,GB1,Right-Back,2004-09-03,right,2031-06-30,23000000.0,2026-12-17
+386047,Axel Disasi,Crystal Palace,GB1,Centre-Back,1998-03-11,right,2027-06-30,15000000.0,2026-12-17
+316125,Ben Chilwell,Crystal Palace,GB1,Left-Back,1996-12-21,left,,5000000.0,2026-12-17
+689637,Chadi Riad,Crystal Palace,GB1,Centre-Back,2003-06-17,left,2029-06-30,8000000.0,2026-12-17
+543387,Cheick Doucouré,Crystal Palace,GB1,Defensive Midfield,2000-01-08,right,2029-06-30,5000000.0,2026-12-17
+578539,Chris Richards,Crystal Palace,GB1,Centre-Back,2000-03-28,right,2027-06-30,28000000.0,2026-12-17
+356141,Daichi Kamada,Crystal Palace,GB1,Central Midfield,1996-08-05,right,2027-06-30,8000000.0,2026-12-17
+881116,Darío Osorio,Crystal Palace,GB1,Right Winger,2004-01-24,left,2027-06-30,20000000.0,2026-12-17
+258919,Dean Henderson,Crystal Palace,GB1,Goalkeeper,1997-03-12,right,2030-06-30,25000000.0,2026-12-17
+584769,Dwight McNeil,Crystal Palace,GB1,Left Winger,1999-11-22,left,2030-06-30,18000000.0,2026-12-17
+340324,Eddie Nketiah,Crystal Palace,GB1,Centre-Forward,1999-05-30,right,2029-06-30,13000000.0,2026-12-17
+500689,Evann Guessand,Crystal Palace,GB1,Right Winger,2001-07-01,right,2027-06-30,15000000.0,2026-12-17
+1077175,Honest Ahanor,Crystal Palace,GB1,Centre-Back,2008-02-23,left,2027-06-30,40000000.0,2026-12-17
+410225,Ismaïla Sarr,Crystal Palace,GB1,Right Winger,1998-02-25,right,2029-06-30,40000000.0,2026-12-17
+1006411,Jaydee Canvot,Crystal Palace,GB1,Centre-Back,2006-07-29,right,2029-06-30,35000000.0,2026-12-17
+420002,Jean-Philippe Mateta,Crystal Palace,GB1,Centre-Forward,1997-06-28,right,2027-06-30,23000000.0,2026-12-17
+262980,Jefferson Lerma,Crystal Palace,GB1,Defensive Midfield,1994-10-25,right,2027-06-30,5000000.0,2026-12-17
+429983,Jørgen Strand Larsen,Crystal Palace,GB1,Centre-Forward,2000-02-06,right,2030-06-30,35000000.0,2026-12-17
+420213,Quinten Timber,Crystal Palace,GB1,Central Midfield,2001-06-17,right,2031-06-30,25000000.0,2026-12-17
+196722,Remi Matthews,Crystal Palace,GB1,Goalkeeper,1994-02-10,right,2027-06-30,200000.0,2026-12-17
+331560,Takehiro Tomiyasu,Crystal Palace,GB1,Centre-Back,1998-11-05,right,,4000000.0,2026-12-17
+730893,Tyrick Mitchell,Crystal Palace,GB1,Left-Back,1999-09-01,left,2027-06-30,25000000.0,2026-12-17
+296802,Walter Benítez,Crystal Palace,GB1,Goalkeeper,1993-01-19,right,2028-06-30,2500000.0,2026-12-17
+207014,Will Hughes,Crystal Palace,GB1,Central Midfield,1995-04-17,left,2027-06-30,4000000.0,2026-12-17
+568157,Yéremy Pino,Crystal Palace,GB1,Left Winger,2002-10-20,right,2030-06-30,35000000.0,2026-12-17
+1007383,Zavier Gozo,Crystal Palace,GB1,Right Winger,2007-03-22,right,2031-06-30,12000000.0,2026-12-17
+331505,Óscar Mingueza,Crystal Palace,GB1,Right-Back,1999-05-13,right,2030-06-30,12000000.0,2026-12-17
+285845,Ainsley Maitland-Niles,Everton FC,GB1,Right-Back,1997-08-29,right,2029-06-30,7000000.0,2026-12-17
+1122712,Braiden Graham,Everton FC,GB1,Centre-Forward,2007-11-07,right,2027-06-30,1000000.0,2026-12-17
+470607,Brennan Johnson,Everton FC,GB1,Right Winger,2001-05-23,right,2030-06-30,20000000.0,2026-12-17
+748319,Charly Alcaraz,Everton FC,GB1,Central Midfield,2002-11-30,right,2027-06-30,13000000.0,2026-12-17
+148367,Christian Nørgaard,Everton FC,GB1,Defensive Midfield,1994-03-10,right,2028-06-30,4000000.0,2026-12-17
+1107733,Harrison Armstrong,Everton FC,GB1,Central Midfield,2007-01-19,right,2028-06-30,40000000.0,2026-12-17
+538216,Hayden Hackney,Everton FC,GB1,Defensive Midfield,2002-06-26,right,2031-06-30,30000000.0,2026-12-17
+203460,Jack Grealish,Everton FC,GB1,Left Winger,1995-09-10,right,2027-06-30,13000000.0,2026-12-17
+711544,Jake O'Brien,Everton FC,GB1,Centre-Back,2001-05-15,right,2028-06-30,20000000.0,2026-12-17
+505219,James Garner,Everton FC,GB1,Defensive Midfield,2001-03-13,right,2030-06-30,50000000.0,2026-12-17
+173504,James Tarkowski,Everton FC,GB1,Centre-Back,1992-11-19,right,2028-06-30,4000000.0,2026-12-17
+661053,Jarrad Branthwaite,Everton FC,GB1,Centre-Back,2002-06-27,left,2030-06-30,55000000.0,2026-12-17
+130164,Jordan Pickford,Everton FC,GB1,Goalkeeper,1994-03-07,left,2029-06-30,12000000.0,2026-12-17
+475188,Kiernan Dewsbury-Hall,Everton FC,GB1,Attacking Midfield,1998-09-06,left,2030-06-30,40000000.0,2026-12-17
+357658,Mark Travers,Everton FC,GB1,Goalkeeper,1999-05-18,right,2029-06-30,3000000.0,2026-12-17
+608832,Merlin Röhl,Everton FC,GB1,Central Midfield,2002-07-05,right,2029-06-30,22000000.0,2026-12-17
+118534,Michael Keane,Everton FC,GB1,Centre-Back,1993-01-11,right,2027-06-30,2500000.0,2026-12-17
+937941,Thierno Barry,Everton FC,GB1,Centre-Forward,2002-10-21,right,2029-06-30,40000000.0,2026-12-17
+215810,Tom King,Everton FC,GB1,Goalkeeper,1995-03-09,right,2027-06-30,100000.0,2026-12-17
+866655,Tyler Dibling,Everton FC,GB1,Right Winger,2006-02-17,left,2029-06-30,17000000.0,2026-12-17
+936874,Tyrique George,Everton FC,GB1,Left Winger,2006-02-04,right,2030-06-30,28000000.0,2026-12-17
+404842,Vitaliy Mykolenko,Everton FC,GB1,Left-Back,1999-05-29,left,2029-06-30,27000000.0,2026-12-17
+817613,Alex Borto,Fulham FC,GB1,Goalkeeper,2003-11-06,right,2027-06-30,,2026-12-17
+242631,Alex Iwobi,Fulham FC,GB1,Defensive Midfield,1996-05-03,right,2028-06-30,17000000.0,2026-12-17
+349701,Antonee Robinson,Fulham FC,GB1,Left-Back,1997-08-08,left,2028-06-30,20000000.0,2026-12-17
+127181,Benjamin Lecomte,Fulham FC,GB1,Goalkeeper,1991-04-26,left,2028-06-30,500000.0,2026-12-17
+72476,Bernd Leno,Fulham FC,GB1,Goalkeeper,1992-03-04,right,2027-06-30,4000000.0,2026-12-17
+461883,Calvin Bassey,Fulham FC,GB1,Centre-Back,1999-12-31,left,2027-06-30,40000000.0,2026-12-17
+948272,César Palacios,Fulham FC,GB1,Attacking Midfield,2004-11-11,right,2031-06-30,10000000.0,2026-12-17
+452483,David Affengruber,Fulham FC,GB1,Centre-Back,2001-03-19,right,2030-06-30,25000000.0,2026-12-17
+392765,Emile Smith Rowe,Fulham FC,GB1,Attacking Midfield,2000-07-28,right,2029-06-30,13000000.0,2026-12-17
+935230,Gonzalo García,Fulham FC,GB1,Centre-Forward,2004-03-24,both,2031-06-30,32000000.0,2026-12-17
+226973,Harrison Reed,Fulham FC,GB1,Central Midfield,1995-01-27,right,2027-06-30,1000000.0,2026-12-17
+931838,Hugo Larsson,Fulham FC,GB1,Central Midfield,2004-06-27,right,2027-06-30,20000000.0,2026-12-17
+260827,Joachim Andersen,Fulham FC,GB1,Centre-Back,1996-05-31,right,2029-06-30,13000000.0,2026-12-17
+1069512,Jonah Kusi-Asare,Fulham FC,GB1,Centre-Forward,2007-07-04,right,2031-06-30,4000000.0,2026-12-17
+494880,Jorge Cuenca,Fulham FC,GB1,Centre-Back,1999-11-17,left,2028-06-30,6000000.0,2026-12-17
+1011131,Josh King,Fulham FC,GB1,Attacking Midfield,2007-01-03,right,2029-06-30,50000000.0,2026-12-17
+206746,Kenny Tete,Fulham FC,GB1,Right-Back,1995-10-09,right,2028-06-30,4000000.0,2026-12-17
+900195,Kevin,Fulham FC,GB1,Left Winger,2003-01-04,right,2030-06-30,20000000.0,2026-12-17
+646824,Manuel Ángel,Fulham FC,GB1,Central Midfield,2004-03-15,right,2029-06-30,4000000.0,2026-12-17
+661207,Oscar Bobb,Fulham FC,GB1,Right Winger,2003-07-12,left,2031-06-30,35000000.0,2026-12-17
+735571,Rodrigo Muniz,Fulham FC,GB1,Centre-Forward,2001-05-04,right,2030-06-30,25000000.0,2026-12-17
+392775,Ryan Sessegnon,Fulham FC,GB1,Left-Back,2000-05-18,left,2027-06-30,20000000.0,2026-12-17
+333014,Sander Berge,Fulham FC,GB1,Defensive Midfield,1998-02-14,right,2029-06-30,25000000.0,2026-12-17
+747951,Shea Charles,Fulham FC,GB1,Defensive Midfield,2003-11-05,right,2031-06-30,30000000.0,2026-12-17
+262226,Timothy Castagne,Fulham FC,GB1,Right-Back,1995-12-05,right,2027-06-30,7000000.0,2026-12-17
+123275,Tom Cairney,Fulham FC,GB1,Central Midfield,1991-01-20,left,2027-06-30,300000.0,2026-12-17
+271495,Abdülkadir Ömür,Hull City,GB1,Right Winger,1999-06-25,left,2027-06-30,1000000.0,2026-12-17
+728733,Brooke Norton-Cuffy,Hull City,GB1,Right-Back,2004-01-12,right,2031-06-30,15000000.0,2026-12-17
+746357,Charlie Hughes,Hull City,GB1,Centre-Back,2003-10-16,right,2029-06-30,10000000.0,2026-12-17
+964426,Christos Mouzakitis,Hull City,GB1,Central Midfield,2006-12-25,left,2031-06-30,18000000.0,2026-12-17
+663264,Darko Gyabi,Hull City,GB1,Central Midfield,2004-02-18,right,2028-06-30,1500000.0,2026-12-17
+308431,Dillon Phillips,Hull City,GB1,Goalkeeper,1995-06-11,right,2028-06-30,150000.0,2026-12-17
+535834,Eliot Matazo,Hull City,GB1,Central Midfield,2002-02-15,right,2028-06-30,1000000.0,2026-12-17
+687622,Elliot Stroud,Hull City,GB1,Left Winger,2002-06-22,left,2030-06-30,10000000.0,2026-12-17
+524315,Hidemasa Morita,Hull City,GB1,Central Midfield,1995-05-10,right,2028-06-30,4000000.0,2026-12-17
+1035765,Ilyas Ansah,Hull City,GB1,Centre-Forward,2004-11-08,right,2031-06-30,15000000.0,2026-12-17
+128899,Jack Butland,Hull City,GB1,Goalkeeper,1993-03-10,right,2028-06-30,1200000.0,2026-12-17
+923535,Jens Hjertø-Dahl,Hull City,GB1,Central Midfield,2005-10-31,both,2031-06-30,10000000.0,2026-12-17
+503980,Joe Gelhardt,Hull City,GB1,Centre-Forward,2002-05-04,left,2030-06-30,10000000.0,2026-12-17
+121324,John Egan,Hull City,GB1,Centre-Back,1992-10-20,right,2028-06-30,1500000.0,2026-12-17
+258916,Kieran Dowell,Hull City,GB1,Attacking Midfield,1997-10-10,left,2027-06-30,500000.0,2026-12-17
+554389,Konstantinos Tzolakis,Hull City,GB1,Goalkeeper,2002-11-08,both,2031-06-30,30000000.0,2026-12-17
+413402,Lewie Coyle,Hull City,GB1,Right-Back,1995-10-15,right,2029-06-30,2500000.0,2026-12-17
+620313,Lucas Gourna-Douath,Hull City,GB1,Defensive Midfield,2003-08-05,right,2031-06-30,10000000.0,2026-12-17
+1279984,Lucas Herrington,Hull City,GB1,Centre-Back,2007-09-05,right,2031-06-30,18000000.0,2026-12-17
+169416,Matt Crooks,Hull City,GB1,Central Midfield,1994-01-20,right,2028-06-30,1000000.0,2026-12-17
+250478,Matt Targett,Hull City,GB1,Left-Back,1995-09-18,left,2028-06-30,2000000.0,2026-12-17
+857079,Mohamed Belloumi,Hull City,GB1,Right Winger,2002-06-01,left,2029-06-30,25000000.0,2026-12-17
+670847,Mohamed-Ali Cho,Hull City,GB1,Right Winger,2004-01-19,left,2031-06-30,15000000.0,2026-12-17
+1034853,Nobel Mendy,Hull City,GB1,Centre-Back,2004-09-03,left,2031-06-30,25000000.0,2026-12-17
+298477,Oli McBurnie,Hull City,GB1,Centre-Forward,1996-06-04,right,2029-06-30,10000000.0,2026-12-17
+167268,Paddy McNair,Hull City,GB1,Centre-Back,1995-04-27,right,2027-06-30,1000000.0,2026-12-17
+473080,Regan Slater,Hull City,GB1,Defensive Midfield,1999-09-11,right,2029-06-30,13000000.0,2026-12-17
+1131161,Robinio Vaz,Hull City,GB1,Centre-Forward,2007-02-17,right,2027-06-30,15000000.0,2026-12-17
+504581,Ryan Giles,Hull City,GB1,Left-Back,2000-01-26,left,2027-06-30,18000000.0,2026-12-17
+251912,Semi Ajayi,Hull City,GB1,Centre-Back,1993-11-09,right,2027-06-30,1500000.0,2026-12-17
+475416,Sorba Thomas,Hull City,GB1,Left Winger,1999-01-25,right,2030-06-30,12000000.0,2026-12-17
+696589,Tim Iroegbunam,Hull City,GB1,Central Midfield,2003-06-30,right,2031-06-30,15000000.0,2026-12-17
+893658,Óscar Zambrano,Hull City,GB1,Defensive Midfield,2004-04-20,right,2030-06-30,1500000.0,2026-12-17
+991487,Abdoul Ouattara,Ipswich Town,GB1,Right-Back,2005-10-22,right,2031-06-30,23000000.0,2026-12-17
+864121,Abdul Fatawu,Ipswich Town,GB1,Right Winger,2004-03-08,left,2031-06-30,20000000.0,2026-12-17
+245625,Alex Palmer,Ipswich Town,GB1,Goalkeeper,1996-08-10,right,2028-06-30,800000.0,2026-12-17
+530813,Anis Mehmeti,Ipswich Town,GB1,Attacking Midfield,2001-01-09,right,2029-06-30,10000000.0,2026-12-17
+315145,Azor Matusiwa,Ipswich Town,GB1,Defensive Midfield,1998-04-28,right,2029-06-30,9000000.0,2026-12-17
+208379,Christian Walton,Ipswich Town,GB1,Goalkeeper,1995-11-09,left,2029-06-30,3000000.0,2026-12-17
+197642,Chuba Akpom,Ipswich Town,GB1,Centre-Forward,1995-10-09,right,2029-06-30,3000000.0,2026-12-17
+364827,Cédric Kipré,Ipswich Town,GB1,Centre-Back,1996-12-09,right,2028-06-30,2500000.0,2026-12-17
+420931,Daizen Maeda,Ipswich Town,GB1,Left Winger,1997-10-20,right,2029-06-30,9000000.0,2026-12-17
+401320,Dara O'Shea,Ipswich Town,GB1,Centre-Back,1999-03-04,right,2030-06-30,20000000.0,2026-12-17
+351755,Darnell Furlong,Ipswich Town,GB1,Right-Back,1995-10-31,right,2028-06-30,2000000.0,2026-12-17
+61814,David Button,Ipswich Town,GB1,Goalkeeper,1989-02-27,right,2027-06-30,50000.0,2026-12-17
+743599,Emersonn,Ipswich Town,GB1,Centre-Forward,2004-07-16,right,2031-06-30,25000000.0,2026-12-17
+401578,Exequiel Palacios,Ipswich Town,GB1,Central Midfield,1998-10-05,right,2030-06-30,25000000.0,2026-12-17
+357162,Florentino,Ipswich Town,GB1,Defensive Midfield,1999-08-19,right,2031-06-30,16000000.0,2026-12-17
+272622,Issa Diop,Ipswich Town,GB1,Centre-Back,1997-01-09,right,2030-06-30,10000000.0,2026-12-17
+559794,Jack Clarke,Ipswich Town,GB1,Left Winger,2000-11-23,right,2029-06-30,20000000.0,2026-12-17
+458178,Jack Taylor,Ipswich Town,GB1,Central Midfield,1998-06-23,right,2028-06-30,1500000.0,2026-12-17
+693095,Jacob Greaves,Ipswich Town,GB1,Centre-Back,2000-09-12,left,2029-06-30,15000000.0,2026-12-17
+665390,Jaden Philogene,Ipswich Town,GB1,Left Winger,2002-02-08,right,2029-06-30,18000000.0,2026-12-17
+660867,Julio Enciso,Ipswich Town,GB1,Attacking Midfield,2004-01-23,right,2031-06-30,35000000.0,2026-12-17
+621193,Kasey McAteer,Ipswich Town,GB1,Right Winger,2001-11-22,right,2029-06-30,8000000.0,2026-12-17
+463527,Kjell Scherpen,Ipswich Town,GB1,Goalkeeper,2000-01-23,right,2030-06-30,10000000.0,2026-12-17
+596446,Leif Davis,Ipswich Town,GB1,Left-Back,1999-12-31,left,2029-06-30,25000000.0,2026-12-17
+715558,Marcelino Núñez,Ipswich Town,GB1,Central Midfield,2000-03-01,right,2029-06-30,12000000.0,2026-12-17
+245056,Saša Lukić,Ipswich Town,GB1,Central Midfield,1996-08-13,right,2030-06-30,9000000.0,2026-12-17
+923504,Sindre Walle Egeli,Ipswich Town,GB1,Right Winger,2006-06-21,left,2030-06-30,13000000.0,2026-12-17
+411537,Zian Flemming,Ipswich Town,GB1,Centre-Forward,1998-08-01,right,2030-06-30,16000000.0,2026-12-17
+194386,Alex Cairns,Leeds United,GB1,Goalkeeper,1993-01-04,right,2028-06-30,50000.0,2026-12-17
+344069,Anton Stach,Leeds United,GB1,Defensive Midfield,1998-11-15,right,2029-06-30,30000000.0,2026-12-17
+489359,Ao Tanaka,Leeds United,GB1,Central Midfield,1998-09-10,right,2029-06-30,18000000.0,2026-12-17
+393323,Brenden Aaronson,Leeds United,GB1,Attacking Midfield,2000-10-22,right,2029-06-30,20000000.0,2026-12-17
+319301,Daniel James,Leeds United,GB1,Right Winger,1997-11-10,right,2029-06-30,8000000.0,2026-12-17
+306024,Dominic Calvert-Lewin,Leeds United,GB1,Centre-Forward,1997-03-16,right,2029-06-30,27000000.0,2026-12-17
+392771,Ethan Ampadu,Leeds United,GB1,Defensive Midfield,2000-09-14,right,2030-06-30,40000000.0,2026-12-17
+362108,Gabriel Gudmundsson,Leeds United,GB1,Left-Back,1999-04-29,left,2029-06-30,30000000.0,2026-12-17
+279455,Harry Wilson,Leeds United,GB1,Right Winger,1997-03-22,left,2030-06-30,18000000.0,2026-12-17
+381753,Ilia Gruev,Leeds United,GB1,Defensive Midfield,2000-05-06,left,2027-06-30,10000000.0,2026-12-17
+371851,Jaka Bijol,Leeds United,GB1,Centre-Back,1999-02-05,right,2030-06-30,18000000.0,2026-12-17
+413220,James Justin,Leeds United,GB1,Right-Back,1998-02-23,both,2029-06-30,20000000.0,2026-12-17
+566799,James Trafford,Leeds United,GB1,Goalkeeper,2002-10-10,right,2031-06-30,40000000.0,2026-12-17
+465717,Jayden Bogle,Leeds United,GB1,Right-Back,2000-07-27,right,2030-06-30,22000000.0,2026-12-17
+939964,Jean-Mattéo Bahoya,Leeds United,GB1,Left Winger,2005-05-07,right,2027-06-30,22000000.0,2026-12-17
+297212,Joe Rodon,Leeds United,GB1,Centre-Back,1997-10-22,right,2030-06-30,16000000.0,2026-12-17
+314288,Lukas Nmecha,Leeds United,GB1,Centre-Forward,1998-12-14,right,2028-06-30,10000000.0,2026-12-17
+834742,Mateo Joseph,Leeds United,GB1,Centre-Forward,2003-10-19,right,2028-06-30,2500000.0,2026-12-17
+532775,Melvin Bard,Leeds United,GB1,Left-Back,2000-11-06,left,2027-06-30,10000000.0,2026-12-17
+196813,Michael Zetterer,Leeds United,GB1,Goalkeeper,1995-07-12,both,2029-06-30,3000000.0,2026-12-17
+192635,Nico Elvedi,Leeds United,GB1,Centre-Back,1996-09-30,right,2029-06-30,10000000.0,2026-12-17
+346890,Noah Okafor,Leeds United,GB1,Left Winger,2000-05-24,right,2029-06-30,40000000.0,2026-12-17
+346707,Sean Longstaff,Leeds United,GB1,Central Midfield,1997-10-30,right,2029-06-30,12000000.0,2026-12-17
+679423,Tarik Muharemović,Leeds United,GB1,Centre-Back,2003-02-28,left,2031-06-30,55000000.0,2026-12-17
+349066,Alexander Isak,Liverpool FC,GB1,Centre-Forward,1999-09-21,right,2031-06-30,100000000.0,2026-12-17
+534033,Alexis Mac Allister,Liverpool FC,GB1,Central Midfield,1998-12-24,right,2028-06-30,70000000.0,2026-12-17
+105470,Alisson,Liverpool FC,GB1,Goalkeeper,1992-10-02,right,2027-06-30,12000000.0,2026-12-17
+708265,Bradley Barcola,Liverpool FC,GB1,Left Winger,2002-09-02,right,2031-06-30,100000000.0,2026-12-17
+434675,Cody Gakpo,Liverpool FC,GB1,Left Winger,1999-05-07,right,2030-06-30,75000000.0,2026-12-17
+624258,Conor Bradley,Liverpool FC,GB1,Right-Back,2003-07-09,right,2029-06-30,17000000.0,2026-12-17
+451276,Dominik Szoboszlai,Liverpool FC,GB1,Central Midfield,2000-10-25,right,2031-06-30,100000000.0,2026-12-17
+341092,Federico Chiesa,Liverpool FC,GB1,Right Winger,1997-10-25,right,2028-06-30,8000000.0,2026-12-17
+598577,Florian Wirtz,Liverpool FC,GB1,Attacking Midfield,2003-05-03,right,2030-06-30,100000000.0,2026-12-17
+226049,Freddie Woodman,Liverpool FC,GB1,Goalkeeper,1997-03-04,right,2029-06-30,2500000.0,2026-12-17
+502676,Giorgi Mamardashvili,Liverpool FC,GB1,Goalkeeper,2000-09-29,left,2031-06-30,25000000.0,2026-12-17
+1086619,Giovanni Leoni,Liverpool FC,GB1,Centre-Back,2006-12-21,right,2031-06-30,25000000.0,2026-12-17
+706815,Harvey Davies,Liverpool FC,GB1,Goalkeeper,2003-09-03,left,2027-06-30,400000.0,2026-12-17
+709726,Hugo Ekitiké,Liverpool FC,GB1,Centre-Forward,2002-06-20,right,2031-06-30,75000000.0,2026-12-17
+845289,James McConnell,Liverpool FC,GB1,Central Midfield,2004-09-13,right,2030-06-30,1500000.0,2026-12-17
+939290,Jayden Danns,Liverpool FC,GB1,Centre-Forward,2006-01-16,right,,800000.0,2026-12-17
+484547,Jeremie Frimpong,Liverpool FC,GB1,Right-Back,2000-12-10,right,2030-06-30,25000000.0,2026-12-17
+256178,Joe Gomez,Liverpool FC,GB1,Centre-Back,1997-05-23,right,2027-06-30,10000000.0,2026-12-17
+1004301,Jérémy Jacquet,Liverpool FC,GB1,Centre-Back,2005-07-13,right,2031-06-30,75000000.0,2026-12-17
+338070,Konstantinos Tsimikas,Liverpool FC,GB1,Left-Back,1996-05-12,left,2027-06-30,3500000.0,2026-12-17
+922462,Lewis Koumas,Liverpool FC,GB1,Centre-Forward,2005-09-19,right,2029-06-30,15000000.0,2026-12-17
+670861,Luke Chambers,Liverpool FC,GB1,Left-Back,2004-06-24,left,,1000000.0,2026-12-17
+730861,Milos Kerkez,Liverpool FC,GB1,Left-Back,2003-11-07,left,2030-06-30,40000000.0,2026-12-17
+1108466,Rio Ngumoha,Liverpool FC,GB1,Left Winger,2008-08-29,right,2028-06-30,75000000.0,2026-12-17
+480267,Ronald Araújo,Liverpool FC,GB1,Centre-Back,1999-03-07,right,2027-06-30,35000000.0,2026-12-17
+478573,Ryan Gravenberch,Liverpool FC,GB1,Defensive Midfield,2002-05-16,right,2032-06-30,65000000.0,2026-12-17
+1045123,Trey Nyoni,Liverpool FC,GB1,Central Midfield,2007-06-30,right,2032-06-30,35000000.0,2026-12-17
+139208,Virgil van Dijk,Liverpool FC,GB1,Centre-Back,1991-07-08,right,2027-06-30,12000000.0,2026-12-17
+935231,Víctor Muñoz,Liverpool FC,GB1,Left Winger,2003-07-13,right,2032-06-30,45000000.0,2026-12-17
+486604,Vítězslav Jaroš,Liverpool FC,GB1,Goalkeeper,2001-07-23,right,2028-06-30,4000000.0,2026-12-17
+146310,Wataru Endo,Liverpool FC,GB1,Defensive Midfield,1993-02-09,right,2027-06-30,2000000.0,2026-12-17
+763079,Abdukodir Khusanov,Manchester City,GB1,Centre-Back,2004-02-29,right,2031-06-30,60000000.0,2026-12-17
+1082631,Allan,Manchester City,GB1,Right Winger,2004-04-19,left,2031-06-30,30000000.0,2026-12-17
+583255,Antoine Semenyo,Manchester City,GB1,Right Winger,2000-01-07,both,2031-06-30,80000000.0,2026-12-17
+1097139,Ayyoub Bouaddi,Manchester City,GB1,Defensive Midfield,2007-10-02,right,2031-06-30,100000000.0,2026-12-17
+567576,Elliot Anderson,Manchester City,GB1,Defensive Midfield,2002-11-06,right,2031-06-30,120000000.0,2026-12-17
+648195,Enzo Fernández,Manchester City,GB1,Central Midfield,2001-01-17,right,2031-06-30,120000000.0,2026-12-17
+418560,Erling Haaland,Manchester City,GB1,Centre-Forward,2000-07-21,left,2034-06-30,220000000.0,2026-12-17
+1263739,Floyd Samba,Manchester City,GB1,Central Midfield,2009-01-15,right,2029-06-30,4000000.0,2026-12-17
+229604,Gerónimo Rulli,Manchester City,GB1,Goalkeeper,1992-05-20,right,2028-06-30,3500000.0,2026-12-17
+315858,Gianluigi Donnarumma,Manchester City,GB1,Goalkeeper,1999-02-25,right,2030-06-30,40000000.0,2026-12-17
+623570,Iliman Ndiaye,Manchester City,GB1,Left Winger,2000-03-06,right,2031-06-30,65000000.0,2026-12-17
+475959,Josko Gvardiol,Manchester City,GB1,Left-Back,2002-01-23,left,2031-06-30,75000000.0,2026-12-17
+486049,Jérémy Doku,Manchester City,GB1,Left Winger,2002-05-27,right,2031-06-30,75000000.0,2026-12-17
+1078156,Kaden Braithwaite,Manchester City,GB1,Centre-Back,2008-02-08,left,,5000000.0,2026-12-17
+392757,Marc Guéhi,Manchester City,GB1,Centre-Back,2000-07-13,right,2031-06-30,70000000.0,2026-12-17
+116648,Marcus Bettinelli,Manchester City,GB1,Goalkeeper,1992-05-24,right,2027-06-30,200000.0,2026-12-17
+51471,Mateo Kovacic,Manchester City,GB1,Central Midfield,1994-05-06,right,2027-06-30,8000000.0,2026-12-17
+601883,Matheus Nunes,Manchester City,GB1,Right-Back,1998-08-27,right,2028-06-30,40000000.0,2026-12-17
+743413,Nico O'Reilly,Manchester City,GB1,Left-Back,2005-03-21,left,2030-06-30,65000000.0,2026-12-17
+406635,Phil Foden,Manchester City,GB1,Attacking Midfield,2000-05-28,left,2030-06-30,60000000.0,2026-12-17
+578391,Rayan Aït-Nouri,Manchester City,GB1,Left-Back,2001-06-06,left,2030-06-30,30000000.0,2026-12-17
+607223,Rayan Cherki,Manchester City,GB1,Attacking Midfield,2003-08-17,both,2030-06-30,110000000.0,2026-12-17
+701057,Rico Lewis,Manchester City,GB1,Right-Back,2004-11-21,right,2030-06-30,25000000.0,2026-12-17
+1187640,Ryan McAidoo,Manchester City,GB1,Right Winger,2008-06-24,left,,8000000.0,2026-12-17
+258004,Rúben Dias,Manchester City,GB1,Centre-Back,1997-05-14,right,2029-06-30,45000000.0,2026-12-17
+1005575,Vitor Reis,Manchester City,GB1,Centre-Back,2006-01-12,right,2029-06-30,35000000.0,2026-12-17
+536835,Amad Diallo,Manchester United,GB1,Right Winger,2002-07-11,left,2030-06-30,40000000.0,2026-12-17
+743600,Andrey Santos,Manchester United,GB1,Defensive Midfield,2004-05-03,right,2031-06-30,40000000.0,2026-12-17
+1078163,Ayden Heaven,Manchester United,GB1,Centre-Back,2006-09-22,left,2029-06-30,22000000.0,2026-12-17
+627442,Benjamin Šeško,Manchester United,GB1,Centre-Forward,2003-05-31,right,2030-06-30,65000000.0,2026-12-17
+240306,Bruno Fernandes,Manchester United,GB1,Attacking Midfield,1994-09-08,right,2028-06-30,30000000.0,2026-12-17
+413039,Bryan Mbeumo,Manchester United,GB1,Right Winger,1999-08-07,left,2030-06-30,65000000.0,2026-12-17
+973085,Carlos Baleba,Manchester United,GB1,Defensive Midfield,2004-01-03,left,2031-06-30,60000000.0,2026-12-17
+620362,Dermot Mee,Manchester United,GB1,Goalkeeper,2002-11-20,right,2028-06-30,,2026-12-17
+357147,Diogo Dalot,Manchester United,GB1,Right-Back,1999-03-18,right,2028-06-30,23000000.0,2026-12-17
+1011738,Harry Amass,Manchester United,GB1,Left-Back,2007-03-16,left,2027-06-30,3500000.0,2026-12-17
+177907,Harry Maguire,Manchester United,GB1,Centre-Back,1993-03-05,right,2027-06-30,6000000.0,2026-12-17
+435648,Joshua Zirkzee,Manchester United,GB1,Centre-Forward,2001-05-22,right,2029-06-30,18000000.0,2026-12-17
+99397,Karl Darlow,Manchester United,GB1,Goalkeeper,1990-10-08,right,2028-06-30,200000.0,2026-12-17
+820374,Kobbie Mainoo,Manchester United,GB1,Central Midfield,2005-04-19,right,2031-06-30,70000000.0,2026-12-17
+923831,Leny Yoro,Manchester United,GB1,Centre-Back,2005-11-13,right,2029-06-30,40000000.0,2026-12-17
+480762,Lisandro Martínez,Manchester United,GB1,Centre-Back,1998-01-18,left,2027-06-30,35000000.0,2026-12-17
+183288,Luke Shaw,Manchester United,GB1,Left-Back,1995-07-12,left,2027-06-30,6500000.0,2026-12-17
+476701,Manuel Ugarte,Manchester United,GB1,Defensive Midfield,2001-04-11,right,2029-06-30,18000000.0,2026-12-17
+258923,Marcus Rashford,Manchester United,GB1,Left Winger,1997-10-31,right,2028-06-30,25000000.0,2026-12-17
+346483,Mason Mount,Manchester United,GB1,Attacking Midfield,1999-01-10,right,2028-06-30,20000000.0,2026-12-17
+517894,Matheus Cunha,Manchester United,GB1,Left Winger,1999-05-27,right,2030-06-30,65000000.0,2026-12-17
+326031,Matthijs de Ligt,Manchester United,GB1,Centre-Back,1999-08-12,right,2029-06-30,20000000.0,2026-12-17
+340456,Noussair Mazraoui,Manchester United,GB1,Right-Back,1997-11-14,right,2028-06-30,15000000.0,2026-12-17
+926952,Patrick Dorgu,Manchester United,GB1,Left Winger,2004-10-26,left,2030-06-30,35000000.0,2026-12-17
+503883,Senne Lammens,Manchester United,GB1,Goalkeeper,2002-07-07,right,2030-06-30,30000000.0,2026-12-17
+926309,Shea Lacey,Manchester United,GB1,Right Winger,2007-04-14,left,2029-06-30,15000000.0,2026-12-17
+34130,Tom Heaton,Manchester United,GB1,Goalkeeper,1986-04-15,right,2027-06-30,75000.0,2026-12-17
+1049911,Tyler Fletcher,Manchester United,GB1,Central Midfield,2007-03-19,right,2028-06-30,2500000.0,2026-12-17
+249565,Youri Tielemans,Manchester United,GB1,Central Midfield,1997-05-07,right,2031-06-30,35000000.0,2026-12-17
+975347,Aladji Bamba,Newcastle United,GB1,Defensive Midfield,2006-07-14,right,2031-06-30,22000000.0,2026-12-17
+519184,Amar Dedić,Newcastle United,GB1,Right-Back,2002-08-18,right,2031-06-30,32000000.0,2026-12-17
+583189,Anthony Elanga,Newcastle United,GB1,Right Winger,2002-04-27,both,2030-06-30,30000000.0,2026-12-17
+1067904,Bazoumana Touré,Newcastle United,GB1,Left Winger,2006-03-02,left,2031-06-30,40000000.0,2026-12-17
+134270,Dan Burn,Newcastle United,GB1,Centre-Back,1992-05-09,left,2028-06-30,3500000.0,2026-12-17
+923757,Ewen Jaouen,Newcastle United,GB1,Goalkeeper,2005-12-29,right,2030-06-30,18000000.0,2026-12-17
+135343,Fabian Schär,Newcastle United,GB1,Centre-Back,1991-12-20,right,2027-06-30,2500000.0,2026-12-17
+398065,Harvey Barnes,Newcastle United,GB1,Left Winger,1997-12-09,right,,35000000.0,2026-12-17
+199527,Jacob Murphy,Newcastle United,GB1,Right Winger,1995-02-24,right,2028-06-30,8000000.0,2026-12-17
+503749,Jacob Ramsey,Newcastle United,GB1,Central Midfield,2001-05-28,right,2030-06-30,30000000.0,2026-12-17
+340329,Joe Willock,Newcastle United,GB1,Central Midfield,1999-08-20,right,2027-06-30,20000000.0,2026-12-17
+333241,Joelinton,Newcastle United,GB1,Central Midfield,1996-08-14,right,2028-06-30,17000000.0,2026-12-17
+670858,Lewis Hall,Newcastle United,GB1,Left-Back,2004-09-08,left,2031-06-30,65000000.0,2026-12-17
+922769,Lewis Miley,Newcastle United,GB1,Central Midfield,2006-05-01,right,2032-06-30,35000000.0,2026-12-17
+629773,Lukáš Horníček,Newcastle United,GB1,Goalkeeper,2002-07-13,right,2031-06-30,25000000.0,2026-12-17
+521964,Malick Thiaw,Newcastle United,GB1,Centre-Back,2001-08-08,right,2029-06-30,50000000.0,2026-12-17
+142389,Mark Gillespie,Newcastle United,GB1,Goalkeeper,1992-03-27,right,2027-06-30,100000.0,2026-12-17
+724129,Matias Fernandez-Pardo,Newcastle United,GB1,Centre-Forward,2005-02-03,right,2031-06-30,45000000.0,2026-12-17
+192080,Nick Pope,Newcastle United,GB1,Goalkeeper,1992-04-19,right,2027-06-30,2000000.0,2026-12-17
+466805,Nico González,Newcastle United,GB1,Defensive Midfield,2002-01-03,right,2031-06-30,45000000.0,2026-12-17
+1111063,Sean Steur,Newcastle United,GB1,Central Midfield,2008-01-11,both,2031-06-30,25000000.0,2026-12-17
+361093,Sven Botman,Newcastle United,GB1,Centre-Back,2000-01-12,left,2030-06-30,30000000.0,2026-12-17
+503981,Tino Livramento,Newcastle United,GB1,Right-Back,2002-11-12,right,2028-06-30,40000000.0,2026-12-17
+609556,William Osula,Newcastle United,GB1,Centre-Forward,2003-08-04,right,2029-06-30,35000000.0,2026-12-17
+388165,Yoane Wissa,Newcastle United,GB1,Centre-Forward,1996-09-03,right,2029-06-30,18000000.0,2026-12-17
+585959,Arnaud Kalimuendo,Nottingham Forest,GB1,Centre-Forward,2002-01-20,right,2030-06-30,17000000.0,2026-12-17
+392768,Callum Hudson-Odoi,Nottingham Forest,GB1,Left Winger,2000-11-07,right,2028-06-30,22000000.0,2026-12-17
+108725,Chris Wood,Nottingham Forest,GB1,Centre-Forward,1991-12-07,right,2027-06-30,2500000.0,2026-12-17
+365108,Dan Ndoye,Nottingham Forest,GB1,Right Winger,2000-10-25,right,2030-06-30,32000000.0,2026-12-17
+493003,Daniel Muñoz,Nottingham Forest,GB1,Right-Back,1996-05-26,right,2029-06-30,20000000.0,2026-12-17
+375885,Ibrahim Sangaré,Nottingham Forest,GB1,Defensive Midfield,1997-12-02,right,2029-06-30,18000000.0,2026-12-17
+432164,Igor Jesus,Nottingham Forest,GB1,Centre-Forward,2001-02-25,right,2029-06-30,25000000.0,2026-12-17
+984096,Jair Cunha,Nottingham Forest,GB1,Centre-Back,2005-03-07,both,2030-06-30,45000000.0,2026-12-17
+583199,James McAtee,Nottingham Forest,GB1,Central Midfield,2002-10-18,left,2030-06-30,30000000.0,2026-12-17
+432914,John Victor,Nottingham Forest,GB1,Goalkeeper,1996-02-13,right,2028-06-30,2500000.0,2026-12-17
+610849,Liam Delap,Nottingham Forest,GB1,Centre-Forward,2003-02-08,right,2031-06-30,40000000.0,2026-12-17
+524285,Luca Netz,Nottingham Forest,GB1,Left-Back,2003-05-15,left,2030-06-30,7000000.0,2026-12-17
+127202,Matz Sels,Nottingham Forest,GB1,Goalkeeper,1992-02-26,right,2028-06-30,3000000.0,2026-12-17
+429014,Morgan Gibbs-White,Nottingham Forest,GB1,Attacking Midfield,2000-01-27,right,2028-06-30,80000000.0,2026-12-17
+1005649,Murillo,Nottingham Forest,GB1,Centre-Back,2002-07-04,left,2030-06-30,55000000.0,2026-12-17
+503680,Neco Williams,Nottingham Forest,GB1,Left-Back,2001-04-13,right,2030-06-30,35000000.0,2026-12-17
+497291,Nicolás Domínguez,Nottingham Forest,GB1,Central Midfield,1998-06-28,right,2028-06-30,11000000.0,2026-12-17
+708072,Nicolò Savona,Nottingham Forest,GB1,Right-Back,2003-03-19,right,2030-06-30,13000000.0,2026-12-17
+413507,Nikola Milenković,Nottingham Forest,GB1,Centre-Back,1997-10-12,right,2029-06-30,23000000.0,2026-12-17
+236490,Ola Aina,Nottingham Forest,GB1,Right-Back,1996-10-08,right,2028-06-30,14000000.0,2026-12-17
+974982,Ousmane Diomande,Nottingham Forest,GB1,Centre-Back,2003-12-04,right,2030-06-30,40000000.0,2026-12-17
+425902,Ryan Yates,Nottingham Forest,GB1,Central Midfield,1997-11-21,right,2028-06-30,6000000.0,2026-12-17
+381469,Steven Benda,Nottingham Forest,GB1,Goalkeeper,1998-10-01,right,2027-06-30,800000.0,2026-12-17
+223979,Xaver Schlager,Nottingham Forest,GB1,Central Midfield,1997-09-28,left,2028-06-30,18000000.0,2026-12-17
+654412,Abdoullah Ba,Sunderland AFC,GB1,Right Winger,2003-07-31,right,2027-06-30,1000000.0,2026-12-17
+502065,Aji Alese,Sunderland AFC,GB1,Centre-Back,2001-01-17,left,2027-06-30,700000.0,2026-12-17
+277697,Alan Browne,Sunderland AFC,GB1,Central Midfield,1995-04-15,right,2027-06-30,1000000.0,2026-12-17
+473169,Brian Brobbey,Sunderland AFC,GB1,Centre-Forward,2002-02-01,right,2031-06-30,50000000.0,2026-12-17
+743384,Chemsdine Talbi,Sunderland AFC,GB1,Right Winger,2005-05-09,right,2030-06-30,25000000.0,2026-12-17
+947411,Chris Rigg,Sunderland AFC,GB1,Attacking Midfield,2007-06-18,left,2030-06-30,25000000.0,2026-12-17
+503686,Dan Ballard,Sunderland AFC,GB1,Centre-Back,1999-09-22,right,2029-06-30,25000000.0,2026-12-17
+1191444,Dayann Méthalie,Sunderland AFC,GB1,Left-Back,2006-02-15,left,2031-06-30,25000000.0,2026-12-17
+633992,Enzo Le Fée,Sunderland AFC,GB1,Central Midfield,2000-02-03,right,2031-06-30,32000000.0,2026-12-17
+111455,Granit Xhaka,Sunderland AFC,GB1,Defensive Midfield,1992-09-27,left,2028-06-30,7000000.0,2026-12-17
+876631,Habib Diarra,Sunderland AFC,GB1,Central Midfield,2004-01-03,right,2030-06-30,32000000.0,2026-12-17
+1322090,Jocelin Ta Bi,Sunderland AFC,GB1,Right Winger,2005-02-09,left,2030-06-30,3000000.0,2026-12-17
+1401779,Jules Ahoka,Sunderland AFC,GB1,Defensive Midfield,2006-05-08,right,2031-06-30,15000000.0,2026-12-17
+263236,Kevin Danso,Sunderland AFC,GB1,Centre-Back,1998-09-19,right,2027-06-30,18000000.0,2026-12-17
+282939,Luke O'Nien,Sunderland AFC,GB1,Centre-Back,1994-11-21,right,2027-06-30,1000000.0,2026-12-17
+743386,Malick Fofana,Sunderland AFC,GB1,Left Winger,2005-03-31,right,2031-06-30,27000000.0,2026-12-17
+605426,Melker Ellborg,Sunderland AFC,GB1,Goalkeeper,2003-05-22,right,2030-06-30,3000000.0,2026-12-17
+903611,Nilson Angulo,Sunderland AFC,GB1,Left Winger,2003-06-19,right,2030-06-30,20000000.0,2026-12-17
+727089,Noah Sadiki,Sunderland AFC,GB1,Central Midfield,2004-12-17,right,2030-06-30,40000000.0,2026-12-17
+348026,Nordi Mukiele,Sunderland AFC,GB1,Right-Back,1997-11-01,right,2029-06-30,18000000.0,2026-12-17
+353032,Omar Alderete,Sunderland AFC,GB1,Centre-Back,1996-12-26,left,2029-06-30,9000000.0,2026-12-17
+240692,Reinildo Mandava,Sunderland AFC,GB1,Left-Back,1994-01-21,left,2027-06-30,4000000.0,2026-12-17
+646991,Robin Roefs,Sunderland AFC,GB1,Goalkeeper,2003-01-17,left,2031-06-30,30000000.0,2026-12-17
+696181,Romaine Mundle,Sunderland AFC,GB1,Left Winger,2003-04-24,right,2030-06-30,4000000.0,2026-12-17
+123536,Simon Moore,Sunderland AFC,GB1,Goalkeeper,1990-05-19,right,2027-06-30,75000.0,2026-12-17
+100986,Thomas Meunier,Sunderland AFC,GB1,Right-Back,1991-09-12,right,2028-06-30,1200000.0,2026-12-17
+1079078,Timur Tuterov,Sunderland AFC,GB1,Left Winger,2005-06-11,right,2028-06-30,4000000.0,2026-12-17
+515544,Trai Hume,Sunderland AFC,GB1,Right-Back,2002-03-18,right,2030-06-30,28000000.0,2026-12-17
+494237,Wilson Isidor,Sunderland AFC,GB1,Centre-Forward,2000-08-27,right,2030-06-30,18000000.0,2026-12-17
+234803,Andrew Robertson,Tottenham Hotspur,GB1,Left-Back,1994-03-11,left,2030-06-30,6000000.0,2026-12-17
+725912,Antonín Kinský,Tottenham Hotspur,GB1,Goalkeeper,2003-03-13,right,2031-06-30,27000000.0,2026-12-17
+922693,Archie Gray,Tottenham Hotspur,GB1,Right-Back,2006-03-12,right,2030-06-30,40000000.0,2026-12-17
+192765,Ben Davies,Tottenham Hotspur,GB1,Centre-Back,1993-04-24,left,2027-06-30,2500000.0,2026-12-17
+428016,Brandon Austin,Tottenham Hotspur,GB1,Goalkeeper,1999-01-08,right,2029-06-30,500000.0,2026-12-17
+488362,Conor Gallagher,Tottenham Hotspur,GB1,Central Midfield,2000-02-06,right,2031-06-30,30000000.0,2026-12-17
+431755,Dejan Kulusevski,Tottenham Hotspur,GB1,Attacking Midfield,2000-04-25,left,2028-06-30,13000000.0,2026-12-17
+556385,Destiny Udogie,Tottenham Hotspur,GB1,Left-Back,2002-11-28,left,2030-06-30,23000000.0,2026-12-17
+258889,Dominic Solanke,Tottenham Hotspur,GB1,Centre-Forward,1997-09-14,right,2030-06-30,22000000.0,2026-12-17
+294057,James Maddison,Tottenham Hotspur,GB1,Attacking Midfield,1996-11-23,right,2028-06-30,17000000.0,2026-12-17
+576314,Jan Paul van Hecke,Tottenham Hotspur,GB1,Centre-Back,2000-06-08,right,,60000000.0,2026-12-17
+1108475,Luca Williams-Barnett,Tottenham Hotspur,GB1,Attacking Midfield,2008-10-01,both,2031-06-30,25000000.0,2026-12-17
+866246,Lucas Bergvall,Tottenham Hotspur,GB1,Central Midfield,2006-02-02,right,2031-06-30,40000000.0,2026-12-17
+469781,Marcos Senesi,Tottenham Hotspur,GB1,Centre-Back,1997-05-10,left,2030-06-30,18000000.0,2026-12-17
+74960,Martin Dúbravka,Tottenham Hotspur,GB1,Goalkeeper,1989-01-15,right,2027-06-30,400000.0,2026-12-17
+880245,Mateus Fernandes,Tottenham Hotspur,GB1,Central Midfield,2004-07-10,right,2031-06-30,70000000.0,2026-12-17
+801734,Mathys Tel,Tottenham Hotspur,GB1,Left Winger,2005-04-27,right,2031-06-30,20000000.0,2026-12-17
+557459,Micky van de Ven,Tottenham Hotspur,GB1,Centre-Back,2001-04-19,left,2031-06-30,55000000.0,2026-12-17
+543499,Mohammed Kudus,Tottenham Hotspur,GB1,Right Winger,2000-08-02,left,2031-06-30,45000000.0,2026-12-17
+537860,Mykhaylo Mudryk,Tottenham Hotspur,GB1,Left Winger,2001-01-05,right,2027-06-30,10000000.0,2026-12-17
+445939,Omar Marmoush,Tottenham Hotspur,GB1,Centre-Forward,1999-02-07,right,2027-06-30,45000000.0,2026-12-17
+553875,Pedro Porro,Tottenham Hotspur,GB1,Right-Back,1999-09-13,right,2031-06-30,50000000.0,2026-12-17
+378710,Richarlison,Tottenham Hotspur,GB1,Centre-Forward,1997-05-10,right,2027-06-30,10000000.0,2026-12-17
+354362,Rodrigo Bentancur,Tottenham Hotspur,GB1,Defensive Midfield,1997-06-25,right,2029-06-30,15000000.0,2026-12-17
+397033,Sandro Tonali,Tottenham Hotspur,GB1,Defensive Midfield,2000-05-08,right,2032-06-30,90000000.0,2026-12-17
+743591,Sávio,Tottenham Hotspur,GB1,Left Winger,2004-04-10,left,2031-06-30,40000000.0,2026-12-17
+258878,Tosin Adarabioyo,Tottenham Hotspur,GB1,Centre-Back,1997-09-24,right,2029-06-30,10000000.0,2026-12-17
+743498,Wilson Odobert,Tottenham Hotspur,GB1,Left Winger,2004-11-28,right,2029-06-30,18000000.0,2026-12-17
+566931,Xavi Simons,Tottenham Hotspur,GB1,Attacking Midfield,2003-04-21,right,2030-06-30,40000000.0,2026-12-17
 392773,Alex Cochrane,Birmingham City,GB2,Left-Back,2000-04-21,left,2028-06-30,4000000.0,2026-12-16
 664808,August Priske,Birmingham City,GB2,Centre-Forward,2004-03-23,right,2031-06-30,12000000.0,2026-12-16
 927953,Bradley Mayo,Birmingham City,GB2,Goalkeeper,2004-09-15,,2028-06-30,50000.0,2026-12-16
