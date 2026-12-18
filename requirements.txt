@@ -7,3 +7,4 @@ scipy>=1.11.0,<2
 plotly>=5.18.0,<8
 streamlit>=1.50.0,<2
 pillow>=10.0.0,<14
+rapidfuzz>=3.0.0,<5

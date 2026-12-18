@@ -90,16 +90,30 @@ def kaggle_file_date(dataset: str, file_name: str):
     return None
 
 
-def warn_if_stale(label: str, date_str, today: dt.date) -> None:
-    """Kaynak dosya uzun suredir yenilenmediyse uyari yazar (GitHub Actions'ta sari uyari olur)."""
+def warn_if_stale(label: str, date_str, today: dt.date, live_dates: dict = None) -> None:
+    """Kaynak dosya uzun suredir yenilenmediyse uyari yazar (GitHub Actions'ta sari uyari olur).
+
+    live_dates: elle (tarayicidan) guncellenen ligler -> cekim tarihi (data_versions.json >
+    transfermarkt_live). Bu ligler taze ise mesaj sari uyari yerine bilgi notu olur ve hangi
+    liglerin guncel oldugunu soyler; boylece "her sey eski" izlenimi vermez.
+    """
     if not date_str:
         return
     age = (today - dt.date.fromisoformat(date_str)).days
-    if age > STALE_AFTER_DAYS:
-        msg = (f"{label} kaynagi {age} gundur guncellenmedi (son: {date_str}). "
-               "Veri eski kalabilir; README > Veri Guncelleme'deki alternatiflere bakin.")
-        prefix = "::warning::" if os.environ.get("GITHUB_ACTIONS") else "UYARI: "
-        print(prefix + msg)
+    if age <= STALE_AFTER_DAYS:
+        return
+    msg = f"{label} kaynagi {age} gundur guncellenmedi (son: {date_str})."
+    level = "warning"
+    if live_dates:
+        oldest = min(live_dates.values())
+        fresh = (today - dt.date.fromisoformat(oldest)).days <= STALE_AFTER_DAYS
+        msg += (f" {len(live_dates)} ligin degerleri Transfermarkt'tan elle guncellendi "
+                f"(en eskisi {oldest}: {', '.join(sorted(live_dates))}); diger liglerde degerler eski.")
+        level = "notice" if fresh else "warning"
+    else:
+        msg += " Veri eski kalabilir; README > Veri Guncelleme'deki alternatiflere bakin."
+    prefix = f"::{level}::" if os.environ.get("GITHUB_ACTIONS") else ("UYARI: " if level == "warning" else "BILGI: ")
+    print(prefix + msg)
 
 
 def find_file(root: str, name: str) -> str:
@@ -239,7 +253,8 @@ def main(argv=None) -> int:
             versions = read_versions()
             tm_snapshot = (transfermarkt_date(tm_info["sha256"], file_date(args.tm_file, tm_date), versions)
                            if tm_info else None)
-            warn_if_stale("Transfermarkt", tm_snapshot, today_d)
+            warn_if_stale("Transfermarkt (Kaggle)", tm_snapshot, today_d,
+                          live_dates=versions.get("transfermarkt_live"))
             write_versions(
                 big5_updated=file_date(args.big5_file, big5_date) if big5_info else None,
                 transfermarkt_snapshot=tm_snapshot,

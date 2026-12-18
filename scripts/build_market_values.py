@@ -34,7 +34,13 @@ import re
 import sys
 import unicodedata
 
+import numpy as np
 import pandas as pd
+
+try:  # isteğe bağlı hızlandırma (bkz. _YearIndex); yoksa eski tam tarama kullanılır
+    from rapidfuzz import fuzz as _rf_fuzz, process as _rf_process
+except ImportError:  # pragma: no cover
+    _rf_fuzz = _rf_process = None
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -203,6 +209,93 @@ def load_fbref(paths) -> pd.DataFrame:
     return fb.drop_duplicates("Row_Key")
 
 
+class _YearIndex:
+    """Ayni dogum yilindaki Transfermarkt kayitlari ve hizli aday arama.
+
+    name_score yalnizca su durumlarda eslesme dondurur: isimler ayni, bir kelime ortak
+    (tokens), soyad ayni (surname) ya da difflib benzerligi >= 0.85 (fuzzy). difflib orani,
+    rapidfuzz'un Indel oranindan hicbir zaman buyuk olamaz; bu yuzden rapidfuzz ile >= 0.85
+    olmayan, ortak kelimesi ve ortak soyadi olmayan kayitlar hic denenmeden elenir. Sonuc eski
+    tam taramayla birebir aynidir, yalnizca cok daha hizlidir. rapidfuzz kurulu degilse bu
+    yilin butun kayitlari aday sayilir (eski davranis).
+    """
+
+    def __init__(self, grp: pd.DataFrame):
+        self.rows = list(grp.itertuples(index=False))
+        self.names = [r.norm_name for r in self.rows]
+        self.by_token = {}
+        for i, name in enumerate(self.names):
+            for tok in set(name.split()):
+                self.by_token.setdefault(tok, []).append(i)
+
+    def candidates(self, fb_names: list) -> list:
+        if _rf_process is None:
+            all_ids = list(range(len(self.rows)))
+            return [all_ids for _ in fb_names]
+        # Yuvarlama payi icin esik 84: kesin eleme yine name_score'da (difflib) yapilir
+        sim = _rf_process.cdist(fb_names, self.names, scorer=_rf_fuzz.ratio, score_cutoff=84,
+                                dtype=np.uint8, workers=-1)
+        out = []
+        for k, name in enumerate(fb_names):
+            ids = set(np.flatnonzero(sim[k]).tolist())
+            for tok in set(name.split()):
+                ids.update(self.by_token.get(tok, ()))
+            out.append(sorted(ids))
+        return out
+
+
+def _match_row(row, cands, exclusions) -> list:
+    """Tek bir FBref satiri icin aday Transfermarkt kayitlari arasindan en iyi eslesmeyi secer."""
+    scored = []
+    for c in cands:
+        if exclusions and (row.Row_Key, int(c.player_id)) in exclusions:
+            continue
+        method, score = name_score(row.norm_name, c.norm_name)
+        if not method:
+            continue
+        # Degeri olmayan / eski kayit: yalnizca birebir isim eslesmesinde (mevki icin) kabul
+        if not c.value_ok and method != "exact":
+            continue
+        # Mevki acikca celisiyorsa bu baska bir kisidir
+        if not positions_compatible(row.Pos, getattr(c, "sub_position", None)):
+            continue
+        # Guncel degeri olan kayit, ayni isimli eski kayda tercih edilir
+        score = score + (0.001 if c.value_ok else 0.0)
+        scored.append((score, club_similarity(row.Squad, c.current_club_name), method, c))
+    if not scored:
+        return []
+    best_name = max(s[0] for s in scored)
+    top = [s for s in scored if s[0] == best_name]
+    if len(top) > 1:
+        top.sort(key=lambda s: s[1], reverse=True)
+        # Kulup de ayirt etmiyorsa belirsiz -> eslestirme
+        if top[0][1] - top[1][1] < 0.2:
+            return []
+    score, club_sim, method, c = top[0]
+    if method in ("fuzzy", "surname", "tokens_inner") and club_sim < 0.5:
+        return []  # zayif isim benzerligi + farkli kulup: guvenilmez
+    return [{
+        "Row_Key": row.Row_Key,
+        "Player": row.Player,
+        "Squad": row.Squad,
+        "TM_Player_ID": c.player_id,
+        "TM_Name": c.name,
+        "TM_Club": c.current_club_name,
+        "TM_Sub_Position": getattr(c, "sub_position", None),
+        # Eski kayitta sozlesme ve deger guncel degildir -> bos birakilir
+        "TM_Contract_Expiry": getattr(c, "contract_expiration_date", None) if c.value_ok else None,
+        "TM_Foot": getattr(c, "foot", None),
+        "TM_Height_cm": getattr(c, "height_in_cm", None),
+        "Market_Value_EUR": int(c.market_value_in_eur) if c.value_ok else None,
+        "Match_Method": method if c.value_ok else f"{method}_position_only",
+        "_score": score,
+        "_needs_nation": method == "tokens_first" and club_sim < 0.5,
+        "_nation": row.Nation,
+        "_tm_country": getattr(c, "country_of_citizenship", None),
+        "_ord": row.fb_order,
+    }]
+
+
 def match(fb: pd.DataFrame, tm: pd.DataFrame, exclusions: set = None) -> pd.DataFrame:
     if "value_ok" not in tm.columns:
         tm = tm.assign(value_ok=tm["market_value_in_eur"].notna())
@@ -211,62 +304,21 @@ def match(fb: pd.DataFrame, tm: pd.DataFrame, exclusions: set = None) -> pd.Data
     if "Nation" not in fb.columns:
         fb = fb.assign(Nation="")
     exclusions = load_exclusions() if exclusions is None else exclusions
-    by_year = {year: grp for year, grp in tm.groupby("birth_year")}
+    by_year = {year: _YearIndex(grp) for year, grp in tm.groupby("birth_year")}
+    fb = fb.assign(fb_order=np.arange(len(fb)))
+    fb_by_year = {year: grp for year, grp in fb.groupby("Born")}
     out = []
-    for row in fb.itertuples(index=False):
-        cands = by_year.get(row.Born)
-        if cands is None:
+    for year, fb_year in fb_by_year.items():
+        idx = by_year.get(year)
+        if idx is None:
             continue
-        scored = []
-        for c in cands.itertuples(index=False):
-            if exclusions and (row.Row_Key, int(c.player_id)) in exclusions:
-                continue
-            method, score = name_score(row.norm_name, c.norm_name)
-            if not method:
-                continue
-            # Degeri olmayan / eski kayit: yalnizca birebir isim eslesmesinde (mevki icin) kabul
-            if not c.value_ok and method != "exact":
-                continue
-            # Mevki acikca celisiyorsa bu baska bir kisidir
-            if not positions_compatible(row.Pos, getattr(c, "sub_position", None)):
-                continue
-            # Guncel degeri olan kayit, ayni isimli eski kayda tercih edilir
-            score = score + (0.001 if c.value_ok else 0.0)
-            scored.append((score, club_similarity(row.Squad, c.current_club_name), method, c))
-        if not scored:
-            continue
-        best_name = max(s[0] for s in scored)
-        top = [s for s in scored if s[0] == best_name]
-        if len(top) > 1:
-            top.sort(key=lambda s: s[1], reverse=True)
-            # Kulup de ayirt etmiyorsa belirsiz -> eslestirme
-            if top[0][1] - top[1][1] < 0.2:
-                continue
-        score, club_sim, method, c = top[0]
-        if method in ("fuzzy", "surname", "tokens_inner") and club_sim < 0.5:
-            continue  # zayif isim benzerligi + farkli kulup: guvenilmez
-        out.append({
-            "Row_Key": row.Row_Key,
-            "Player": row.Player,
-            "Squad": row.Squad,
-            "TM_Player_ID": c.player_id,
-            "TM_Name": c.name,
-            "TM_Club": c.current_club_name,
-            "TM_Sub_Position": getattr(c, "sub_position", None),
-            # Eski kayitta sozlesme ve deger guncel degildir -> bos birakilir
-            "TM_Contract_Expiry": getattr(c, "contract_expiration_date", None) if c.value_ok else None,
-            "TM_Foot": getattr(c, "foot", None),
-            "TM_Height_cm": getattr(c, "height_in_cm", None),
-            "Market_Value_EUR": int(c.market_value_in_eur) if c.value_ok else None,
-            "Match_Method": method if c.value_ok else f"{method}_position_only",
-            "_score": score,
-            "_needs_nation": method == "tokens_first" and club_sim < 0.5,
-            "_nation": row.Nation,
-            "_tm_country": getattr(c, "country_of_citizenship", None),
-        })
+        cand_lists = idx.candidates(fb_year["norm_name"].tolist())
+        for row, cand_ids in zip(fb_year.itertuples(index=False), cand_lists):
+            out.extend(_match_row(row, [idx.rows[i] for i in cand_ids], exclusions))
     res = pd.DataFrame(out)
     if res.empty:
         return res
+    res = res.sort_values("_ord").drop(columns="_ord").reset_index(drop=True)  # FBref sirasi korunur
     # 1) Yalnizca ilk isim ortak ve kulup farkli: uyruk da tutmali. FBref uyruk kodu (BRA) ile
     #    Transfermarkt ulke adi (Brazil) eslemesi, birebir isim eslesmelerinden ogrenilir.
     exact = res[res["Match_Method"].str.startswith("exact") & res["_tm_country"].notna() & (res["_nation"] != "")]

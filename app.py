@@ -1,5 +1,7 @@
 import json
 import os
+import re
+
 import numpy as np
 import pandas as pd
 import plotly.express as px
@@ -225,10 +227,103 @@ def fmt_value(v) -> str:
     return f"€{v:,.0f}M" if v >= 1 else f"€{v * 1000:,.0f}K"
 
 
+# Saha çizimi için yaklaşık ölçek (sahanın 1 x / y birimi kaç piksel): etiket kutularının
+# çakışmasını tahmin etmek için. Gerçek genişlik ekrana göre değişir; tam genişlik ve yan yana
+# iki saha (dar) için tipik masaüstü değerleri varsayılır.
+_PX_PER_Y = 3.9
+_PX_PER_X = {False: 8.2, True: 4.2}
+
+
+def _label_box(x, y, text, below, dx, px_x):
+    """Etiket kutusunun saha birimlerinde yaklaşık sınırları (x0, x1, y0, y1)."""
+    lines = text.split("<br>")
+    plain = [re.sub(r"<[^>]+>", "", ln) for ln in lines]
+    w = (max(len(ln) for ln in plain) * 6.0 + 8) / px_x
+    h = (len(lines) * 14 + 6) / _PX_PER_Y
+    off = 16 / _PX_PER_Y
+    y0, y1 = (y - off - h, y - off) if below else (y + off, y + off + h)
+    cx = x + dx * w
+    return cx - w / 2, cx + w / 2, y0, y1
+
+
+def _overlap(a, b):
+    w = max(0.0, min(a[1], b[1]) - max(a[0], b[0]))
+    h = max(0.0, min(a[3], b[3]) - max(a[2], b[2]))
+    return w * h
+
+
+def _place_pitch_labels(fig, placements, three_cb, narrow=False):
+    """Etiketleri koyu zeminli kutularla yazar (saha çizgileri yazının üstünden geçip okunmayı
+    zorlaştırmasın). Her etiket için sırayla oyuncunun üstü, altı ve iki yana kaydırılmış halleri
+    denenir; başka bir oyuncunun yuvarlağını ya da önceki etiketleri en az kapatan yer seçilir.
+    Kaleci 3'lü savunmada ortadaki stoperin etiketiyle çakışmasın diye önce altta denenir."""
+    px_x = _PX_PER_X[narrow]
+    marker_r = 15
+    markers = [(x - marker_r / px_x, x + marker_r / px_x,
+                y - marker_r / _PX_PER_Y, y + marker_r / _PX_PER_Y) for x, y, _, _ in placements]
+    placed = []
+    for i, (x, y, text, group) in enumerate(placements):
+        sides = [True, False] if (group == "GK" and three_cb) else [False, True]
+        options = [(below, dx) for dx in (0.0, -0.4, 0.4) for below in sides]
+        best = None
+        for rank, (below, dx) in enumerate(options):
+            box = _label_box(x, y, text, below, dx, px_x)
+            cost = sum(_overlap(box, m) for j, m in enumerate(markers) if j != i) * 3
+            cost += sum(_overlap(box, p) for p in placed)
+            cost += max(0.0, box[3] - 114) * 50 + max(0.0, -5 - box[2]) * 50  # sahanın dışına taşma
+            cost += max(0.0, box[1] - 106) * 50 + max(0.0, -16 - box[0]) * 50
+            cost += rank * 0.01  # eşitlikte doğal sıra (üst, alt, kaydırılmış)
+            if best is None or cost < best[0]:
+                best = (cost, below, dx, box)
+            if cost < 0.05:
+                break
+        _, below, dx, box = best
+        placed.append(box)
+        fig.add_annotation(
+            x=x, y=y, text=text, showarrow=False,
+            yanchor="top" if below else "bottom", yshift=-16 if below else 16,
+            xshift=dx * (box[1] - box[0]) * px_x,
+            font=dict(color="white", size=11),
+            bgcolor="rgba(17, 24, 39, 0.78)", borderpad=3,
+        )
+
+
+
+def _add_point_labels(fig, frame, x_col, y_col, label_col, max_labels=15, width_px=900, height_px=430):
+    """Dağılım grafiğinde isimleri birbirinin üstüne binmeyecek şekilde yazar. En yüksek skorlu
+    oyuncudan başlayarak her isim noktanın üstüne, altına, sağına ya da soluna denenir; hiçbir yere
+    çakışmadan sığmıyorsa (ör. aynı noktada toplanmış kaleciler) yazılmaz, fareyle görülür."""
+    xs = frame[x_col].astype(float)
+    ys = frame[y_col].astype(float)
+    if xs.empty:
+        return
+    x0, x1 = xs.min(), xs.max()
+    y0, y1 = ys.min(), ys.max()
+    sx = width_px / ((x1 - x0) or 1.0)
+    sy = height_px / ((y1 - y0) or 1.0)
+    placed = []
+    for _, r in frame.head(max_labels).iterrows():
+        name = r[label_col]
+        px_, py_ = (r[x_col] - x0) * sx, (r[y_col] - y0) * sy
+        w, h = len(name) * 6.2 + 6, 15
+        for dx, dy, xa, ya in ((0, 14, "center", "bottom"), (0, -14, "center", "top"),
+                               (12, 0, "left", "middle"), (-12, 0, "right", "middle")):
+            cx = px_ + dx + {"left": w / 2, "right": -w / 2}.get(xa, 0)
+            cy = py_ + dy + {"bottom": h / 2, "top": -h / 2}.get(ya, 0)
+            box = (cx - w / 2, cx + w / 2, cy - h / 2, cy + h / 2)
+            if all(box[1] <= b[0] or box[0] >= b[1] or box[3] <= b[2] or box[2] >= b[3] for b in placed):
+                placed.append(box)
+                fig.add_annotation(x=r[x_col], y=r[y_col], text=name, showarrow=False,
+                                   xshift=dx, yshift=dy, xanchor=xa, yanchor=ya,
+                                   font=dict(size=11, color="white"))
+                break
+
+
 def draw_tactical_pitch(xi_df, has_values: bool = False,
                         title: str = "⚽ Optimum İlk 11 Saha Dizilişi (Taktik Tahtası)",
-                        home_club: str = None) -> go.Figure:
-    """home_club verilirse o kulübün oyuncularında kulüp adı yazılmaz (dar sahada etiketler kısalır)."""
+                        home_club: str = None, narrow: bool = False) -> go.Figure:
+    """home_club verilirse o kulübün oyuncularında kulüp adı yazılmaz (dar sahada etiketler kısalır).
+    narrow: saha yan yana iki sütundan birinde çiziliyor; etiket yerleşimi dar genişliğe göre yapılır."""
     fig = go.Figure()
 
     pitch_shapes = [
@@ -254,6 +349,7 @@ def draw_tactical_pitch(xi_df, has_values: bool = False,
     group_colors = {"GK": "#f59e0b", "DF": "#3b82f6", "MF": "#10b981", "FW": "#ef4444"}
 
     three_cb = int((xi_df["Assigned_Role"] == "CB").sum()) >= 3
+    placements = []
     for group in ["GK", "DF", "MF", "FW"]:
         xs, ys, labels, ring_colors, ring_widths = [], [], [], [], []
         group_df = xi_df[xi_df["Assigned_Pos"] == group]
@@ -283,21 +379,22 @@ def draw_tactical_pitch(xi_df, has_values: bool = False,
             go.Scatter(
                 x=xs,
                 y=ys,
-                mode="markers+text",
+                mode="markers",
                 marker=dict(size=26, color=group_colors[group], line=dict(width=ring_widths, color=ring_colors)),
-                text=labels,
-                # Kaleci etiketi: 3'lü savunmada ortadaki stoperin etiketiyle çakışmasın diye
-                # altta, 4'lü savunmada stoper etiketleriyle çakışmasın diye üstte
-                textposition=("bottom center" if three_cb else "top center") if group == "GK" else "top center",
-                textfont=dict(color="white", size=11),
+                hovertext=labels,
+                hoverinfo="text",
                 name=group,
                 cliponaxis=False,
             )
         )
+        placements.extend(zip(xs, ys, labels, [group] * len(xs)))
+
+    _place_pitch_labels(fig, placements, three_cb, narrow)
 
     # Kalecinin etiketi sahanın sol çizgisine yakın: kesilmemesi için solda ek boşluk
     fig.update_xaxes(range=[-16, 106], visible=False)
-    fig.update_yaxes(range=[-5, 105], visible=False)
+    # Üstte ek boşluk: sol bek / sol kanadın 3 satırlık etiketi sahanın üst çizgisinden taşmasın
+    fig.update_yaxes(range=[-5, 114], visible=False)
     fig.update_layout(
         height=520,
         margin=dict(l=10, r=10, t=40, b=10),
@@ -518,8 +615,6 @@ with tab1:
     # Okunabilirlik: yalnızca en yüksek skorlu oyuncuların adı yazılır, diğerleri fareyle görülür
     plot_df = view_df.head(150).copy()
     plot_df["Rol"] = plot_df["Score_Group"].map(lambda g: ROLE_GROUP_LABELS.get(g, g))
-    top_keys = set(plot_df.nlargest(15, "OptiScout_Score")["Row_Key"])
-    plot_df["Etiket"] = plot_df.apply(lambda r: r["Player"] if r["Row_Key"] in top_keys else "", axis=1)
     x_label, y_label = AXIS_LABELS.get(x_axis_col, x_axis_col), AXIS_LABELS.get(y_axis_col, y_axis_col)
 
     fig_scatter = px.scatter(
@@ -530,14 +625,14 @@ with tab1:
         size="OptiScout_Score",
         hover_name="Player",
         hover_data={"Squad": True, "League": True, "Age": True, "Min": True,
-                    "OptiScout_Score": True, "Rol": False, "Etiket": False},
-        text="Etiket",
+                    "OptiScout_Score": True, "Rol": False},
         labels={x_axis_col: x_label, y_axis_col: y_label, **COLUMN_LABELS},
         template="plotly_dark",
         height=550,
-        title=f"{x_label} vs {y_label} · ilk {len(plot_df)} oyuncu (en iyi 15'in adı gösteriliyor)",
+        title=f"{x_label} vs {y_label} · ilk {len(plot_df)} oyuncu (en iyilerin adı gösteriliyor)",
     )
-    fig_scatter.update_traces(textposition="top center", textfont_size=11)
+    _add_point_labels(fig_scatter, plot_df.sort_values("OptiScout_Score", ascending=False).dropna(
+        subset=[x_axis_col, y_axis_col]), x_axis_col, y_axis_col, "Player")
     fig_scatter.add_vline(x=view_df[x_axis_col].median(), line_dash="dash", line_color="gray")
     fig_scatter.add_hline(y=view_df[y_axis_col].median(), line_dash="dash", line_color="gray")
     st.plotly_chart(fig_scatter)
@@ -972,10 +1067,11 @@ with tab4:
 
             pc1, pc2 = st.columns(2)
             with pc1:
-                st.plotly_chart(draw_tactical_pitch(base["squad"], True, f"Mevcut 11 · {club}", home_club=club))
+                st.plotly_chart(draw_tactical_pitch(base["squad"], True, f"Mevcut 11 · {club}", home_club=club, narrow=True))
             with pc2:
                 if after["status"] == "Optimal":
-                    st.plotly_chart(draw_tactical_pitch(after["squad"], True, "Transfer Sonrası 11 (★ = yeni)", home_club=club))
+                    st.plotly_chart(draw_tactical_pitch(after["squad"], True, "Transfer Sonrası 11 (★ = yeni)", home_club=club,
+                                                        narrow=True))
 
             deltas = plan.get("deltas", pd.DataFrame())
             if after["status"] == "Optimal" and not deltas.empty and deltas["Changed"].any():

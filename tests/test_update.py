@@ -145,6 +145,20 @@ def test_stale_source_warning(capsys):
     assert capsys.readouterr().out == ""
 
 
+def test_stale_warning_mentions_live_leagues(capsys, monkeypatch):
+    """Kaggle eski ama ligler elle guncellenmis: sari uyari yerine bilgi notu, ligler sayilir."""
+    import datetime as dt
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    today = dt.date(2026, 12, 18)
+    update_data.warn_if_stale("Transfermarkt (Kaggle)", "2026-07-06", today,
+                              live_dates={"GB1": "2026-12-17", "ES1": "2026-12-16"})
+    out = capsys.readouterr().out
+    assert out.startswith("::notice::") and "2 ligin" in out and "ES1, GB1" in out
+    # Elle cekilen degerler de eskidiyse yine sari uyari
+    update_data.warn_if_stale("Transfermarkt (Kaggle)", "2026-07-06", today, live_dates={"GB1": "2026-08-01"})
+    assert capsys.readouterr().out.startswith("::warning::")
+
+
 def test_mhtml_saved_page_is_read_as_utf8(tmp_path):
     """Chrome'un 'Web sayfasi, tek dosya' (.mhtml) kaydi: quoted-printable, karakter kumesi yazilmamis."""
     pytest.importorskip("bs4")

@@ -76,3 +76,22 @@ def test_reported_players_have_correct_roles():
         return rows.iloc[0]["TM_Sub_Position"]
     assert sub("Levent Mercan") == "Left-Back"
     assert sub("Ilhan Fakili") in ("Left Winger", "Right Winger")
+
+
+def test_fast_candidate_search_keeps_every_name_match():
+    """Hızlı aday araması (rapidfuzz ön elemesi + ortak kelime dizini), name_score'un eşleştirdiği
+    hiçbir adayı kaçırmaz: sonuç eski tam taramayla aynı kalır."""
+    pytest.importorskip("rapidfuzz")
+    from scripts.build_market_values import _YearIndex, name_score, normalize
+    tm_names = ["Alejandro Grimaldo", "Pedro", "Pedro Perotti", "Kylian Mbappe", "Vinicius Junior",
+                "Jhon Duran", "Joao Pedro", "Mohamed Salah", "Alex Baena", "Lamine Yamal", "Ousmane Dembele",
+                "Arda Guler", "Kerem Akturkoglu", "Mateo Retegui", "Marcos Llorente"]
+    fb_names = ["Alex Grimaldo", "Pedro", "Kylian Mbappé", "Vinícius Júnior", "Jhon Durán", "João Pedro",
+                "Mo Salah", "Álex Baena", "Lamine Yamal", "Ousmane Dembélé", "Arda Güler",
+                "Kerem Aktürkoğlu", "Mateo Retegui", "Marcos Llorente", "Hakan Calhanoglu"]
+    tm = pd.DataFrame({"norm_name": [normalize(n) for n in tm_names], "player_id": range(len(tm_names))})
+    fb = [normalize(n) for n in fb_names]
+    idx = _YearIndex(tm)
+    for name, cands in zip(fb, idx.candidates(fb)):
+        expected = {i for i, t in enumerate(idx.names) if name_score(name, t)[0]}
+        assert expected <= set(cands), name
