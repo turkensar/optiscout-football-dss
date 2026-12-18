@@ -1,5 +1,6 @@
 ﻿import numpy as np
 import pandas as pd
+from scipy.sparse import coo_array
 from scipy.optimize import Bounds, LinearConstraint, milp
 
 
@@ -308,62 +309,70 @@ class SquadOptimizer:
         if cost is not None:
             c = c + 1e-12 * cost[var_player]
 
-        def player_row(mask_per_player: np.ndarray) -> np.ndarray:
-            """Oyuncu bazlı 0/1 maskesini değişken uzayına taşır."""
-            return np.asarray(mask_per_player)[var_player].astype(float)
+        # Kısıt matrisi seyrek (sparse) kurulur: satır sayısı ~ oyuncu sayısı, sütun sayısı ~ oyuncu x
+        # rol; yoğun (dense) matris tüm havuzda ~1 GB yer tutup Streamlit Cloud'un bellek sınırını
+        # aşıyordu (uygulama kendi kendine kapanıyordu). Satırların sırası ve değerleri eskisiyle aynı.
+        all_vars = np.arange(n_vars)
+        coo_r, coo_c, coo_v = [], [], []
+        lb_list, ub_list = [], []
 
-        A_rows, lb_list, ub_list = [], [], []
+        def add_row(cols, vals, lb, ub) -> int:
+            row = len(lb_list)
+            cols = np.asarray(cols, dtype=np.int64)
+            coo_r.append(np.full(len(cols), row, dtype=np.int64))
+            coo_c.append(cols)
+            coo_v.append(np.broadcast_to(np.asarray(vals, dtype=float), cols.shape).copy())
+            lb_list.append(float(lb))
+            ub_list.append(float(ub))
+            return row
+
+        def player_cols(mask_per_player) -> np.ndarray:
+            """Oyuncu bazlı 0/1 maskesindeki oyuncuların değişken (sütun) numaraları."""
+            return all_vars[np.asarray(mask_per_player, dtype=bool)[var_player]]
 
         # Kisit 1: Formasyon Rol Kisitlari (toplam 11'i de garanti eder)
         for role, count in req_roles.items():
-            A_rows.append((var_role == role).astype(float))
-            lb_list.append(float(count))
-            ub_list.append(float(count))
+            add_row(all_vars[var_role == role], 1.0, count, count)
 
         # Kisit 2: Ayni kisi en fazla bir kez secilir (birden fazla rol degiskeni
         # veya sezon icinde transfer nedeniyle iki kulup satiri olsa bile)
         # Kilitli kişide alt sınır 1: kişi (hangi kulüp satırıyla olursa olsun) mutlaka oynar
         person_rows = {}  # oyuncu satırı -> kişi kısıtı satır numarası (satış değişkeni için)
+        required_arr = np.asarray(required_mask, dtype=bool) if required_mask is not None else None
+        player_person_row = np.full(len(pool), -1, dtype=np.int64)
         for _, idx in pool.groupby("Player_ID").groups.items():
-            mask = np.zeros(len(pool), dtype=bool)
-            mask[list(idx)] = True
-            for i in idx:
-                person_rows[int(i)] = len(A_rows)
-            A_rows.append(player_row(mask))
-            required = required_mask is not None and bool(np.asarray(required_mask)[list(idx)].any())
+            idx = [int(i) for i in idx]
+            required = required_arr is not None and bool(required_arr[idx].any())
+            row = len(lb_list)
             lb_list.append(1.0 if required else 0.0)
             ub_list.append(1.0)
+            for i in idx:
+                person_rows[i] = row
+                player_person_row[i] = row
+        coo_r.append(player_person_row[var_player])
+        coo_c.append(all_vars.astype(np.int64))
+        coo_v.append(np.ones(n_vars))
 
         # Kisit 3: Ayni Kulupten Maksimum Oyuncu Kisiti
         if max_players_per_club is not None:
+            squads = pool["Squad"].to_numpy()
             for squad_name in pool["Squad"].unique():
                 if squad_name == club_cap_exempt:
                     continue
-                A_rows.append(player_row((pool["Squad"] == squad_name).to_numpy()))
-                lb_list.append(0.0)
-                ub_list.append(float(max_players_per_club))
+                add_row(player_cols(squads == squad_name), 1.0, 0.0, max_players_per_club)
 
         # Kisit 4: Kadro Maksimum Yas Ortalamasi Kisiti
         if max_avg_age is not None:
-            A_rows.append(pool["Age"].to_numpy(dtype=float)[var_player])
-            lb_list.append(0.0)
-            ub_list.append(11.0 * float(max_avg_age))
+            add_row(all_vars, pool["Age"].to_numpy(dtype=float)[var_player], 0.0, 11.0 * float(max_avg_age))
 
         # Kisit 5: Butce (toplam piyasa degeri)
         budget_row = None
         if cost is not None and budget_eur is not None:
-            budget_row = len(A_rows)
-            A_rows.append(cost[var_player])
-            lb_list.append(0.0)
-            ub_list.append(float(budget_eur))
+            budget_row = add_row(all_vars, cost[var_player], 0.0, budget_eur)
 
         # Kisit 6: Dis transfer sayisi
         if external_mask is not None and max_external is not None:
-            A_rows.append(player_row(external_mask))
-            lb_list.append(0.0)
-            ub_list.append(float(max_external))
-
-        A = np.array(A_rows)
+            add_row(player_cols(external_mask), 1.0, 0.0, max_external)
 
         # Satış değişkenleri s[i]: x değişkenlerinin sağına eklenir
         sale_idx = np.where(np.asarray(sale_mask))[0] if sale_mask is not None else np.array([], dtype=int)
@@ -372,20 +381,22 @@ class SquadOptimizer:
             if budget_row is None:
                 raise ValueError("Satış için bütçe ve maliyet gerekli")
             sale_value = np.asarray(sale_value, dtype=float)
-            A = np.hstack([A, np.zeros((len(A), n_s))])
-            for k, i in enumerate(sale_idx):
-                # Kisit 7a: satılan oyuncu sahada olamaz (kişi kısıtına s[i] eklenir)
-                A[person_rows[int(i)], n_vars + k] = 1.0
+            sale_cols = n_vars + np.arange(n_s)
+            # Kisit 7a: satılan oyuncu sahada olamaz (kişi kısıtına s[i] eklenir)
+            coo_r.append(np.array([person_rows[int(i)] for i in sale_idx], dtype=np.int64))
+            coo_c.append(sale_cols)
+            coo_v.append(np.ones(n_s))
             # Kisit 7b: satış geliri bütçeye eklenir
-            A[budget_row, n_vars:] = -sale_value[sale_idx]
+            coo_r.append(np.full(n_s, budget_row, dtype=np.int64))
+            coo_c.append(sale_cols)
+            coo_v.append(-sale_value[sale_idx])
             if max_sales is not None:
-                row = np.zeros(n_vars + n_s)
-                row[n_vars:] = 1.0
-                A = np.vstack([A, row])
-                lb_list.append(0.0)
-                ub_list.append(float(max_sales))
+                add_row(sale_cols, 1.0, 0.0, max_sales)
             # Gereksiz satışı önlemek için çok küçük ceza (yalnızca transferi finanse ediyorsa satılır)
             c = np.concatenate([c, 1e-10 * sale_value[sale_idx]])
+
+        A = coo_array((np.concatenate(coo_v), (np.concatenate(coo_r), np.concatenate(coo_c))),
+                      shape=(len(lb_list), n_vars + n_s)).tocsr()
 
         constraints = LinearConstraint(A, np.array(lb_list), np.array(ub_list))
 
