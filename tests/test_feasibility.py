@@ -107,3 +107,25 @@ def test_realism_reduces_repeated_recommendations(opt):
     free_picks, free_excluded = run(False)
     assert real_excluded > 0 and free_excluded == 0
     assert real_picks != free_picks
+
+
+def test_priority_roles_force_a_signing_in_each_role(opt):
+    """Seçilen her mevkiye dışarıdan doğal oynayan bir oyuncu alınır; transfer sayısı buna göre artar."""
+    club = opt.df["Squad"].value_counts().index[0]
+    p = opt.plan_transfers(club, budget_eur=300e6, max_signings=1, cost_column="Est_Fee_EUR",
+                           realistic=False, priority_roles=["ST", "RB", "XX"])
+    assert p["priority_roles"] == ["ST", "RB"]
+    assert p["plan"]["status"] == "Optimal"
+    roles = set(p["signings"]["Assigned_Role"])
+    assert {"ST", "RB"} <= roles and len(p["signings"]) <= 2
+    assert p["gaps"]["Assigned_Role"].tolist()[:2] == ["ST", "RB"]
+
+
+def test_realism_caps_fee_and_blocks_star_from_much_richer_club(opt):
+    """Bonservis kadro değerinin oranını geçemez; çok zengin kulübün genç kilit oyuncusu aday olmaz."""
+    import pandas as pd
+    ext = pd.DataFrame({"Age": [25, 25, 33, 25], "Club_Value_EUR": [500e6, 100e6, 500e6, 100e6],
+                        "Market_Value_EUR": [20e6, 20e6, 20e6, 20e6], "Est_Fee_EUR": [20e6, 20e6, 20e6, 40e6],
+                        "Key_Player": [True, True, True, False]})
+    ok = opt.realistic_target_mask(ext, 260e6, cost_column="Est_Fee_EUR").tolist()
+    assert ok == [False, True, True, False]

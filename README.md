@@ -172,7 +172,11 @@ Player,Squad,Sub_Position,Note
 Gerçekçilik kuralı olmadan model her kulübe skor/fiyat oranı en iyi birkaç oyuncuyu önerir. Denemede 40 kulübün 14'üne Rodri, 12'sine Harry Kane önerildi; bunlara küçük kulüpler de dahildi. Bu yüzden aday havuzu iki katsayıyla süzülür:
 
 * **Kulüp katsayısı** = kadronun toplam Transfermarkt değeri. Bir oyuncu, mevcut kulübünün değerinin en az **%50'si** kadar değerli bir kulübe aday gösterilir (Rennes'in sol beki Alanyaspor'a önerilmez). Kariyerinin sonundaki oyuncular daha kolay alt seviyeye iner; bu yüzden **31 yaş ve üstü** için eşik **%35**'tir.
-* **Oyuncu katsayısı** = oyuncunun piyasa değeri. Bu değer, alıcı kulübün toplam kadro değerinin **%25'ini** geçemez.
+* **Oyuncu katsayısı** = oyuncunun piyasa değeri ve tahmini bonservisi. İkisi de alıcı kulübün toplam kadro değerinin **%12'sini** geçemez (kulüplerin rekor transferleri genelde kadro değerinin %8-12'si civarındadır; ~€260M'lık kadro için en fazla ~€31M). Oran arayüzde "En pahalı transfer" ayarıyla değiştirilebilir.
+* **Yıldız kuralı:** Kadro değeri alıcının **1,5 katı** ve üstü olan bir kulübün **kilit oyuncusu** (31 yaş altı) aday gösterilmez (Roma'nın golcüsü Fenerbahçe'ye önerilmez).
+* **Kariyer sonu indirimi:** 32 yaş ve üstü oyuncuya kilit oyuncu / yeni imza primi uygulanmaz; tahmini bonservisi (ve satış geliri) piyasa değerini geçmez.
+
+**Öncelikli mevkiler:** "🎯 Mutlaka takviye edilecek mevkiler" seçilirse model her seçilen mevkiye mutlaka dışarıdan bir oyuncu alır (ör. "sol kanat, sağ bek, forvet ve 8 numara şart"). Bu mevkiler boşluk ve aday listelerinin başında gösterilir.
 
 Bu kurallarla aynı oyuncunun önerildiği en fazla kulüp sayısı 14'ten 5'e düştü. Kural arayüzden kapatılabilir; %50'lik eşik "Kulüp seviyesi toleransı" ayarıyla değiştirilebilir. Eşikler varsayımdır: maaş, oyuncunun isteği ve Avrupa kupası gibi etkenler modelde yoktur.
 

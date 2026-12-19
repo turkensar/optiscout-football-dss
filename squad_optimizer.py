@@ -67,13 +67,17 @@ class SquadOptimizer:
     # 1) Oyuncu, kulübünün kadro değerinin en az STEP_DOWN katı değerindeki bir kulübe gider
     #    (Rennes'in sol beki Alanyaspor'a gitmez). Kariyerinin sonundaki oyuncular daha kolay
     #    alt seviyeye iner: VETERAN_AGE ve üstü için eşik VETERAN_STEP_DOWN.
-    # 2) Oyuncunun değeri, alıcı kulübün toplam kadro değerinin MAX_VALUE_SHARE katını
-    #    geçemez (kulübün maaş yapısını ve yıldız seviyesini aşan oyuncu gerçekçi değildir).
+    # 2) Oyuncunun değeri, alıcı kulübün toplam kadro değerinin MAX_VALUE_SHARE katını, tahmini
+    #    bonservisi de aynı oranı geçemez. Kulüplerin rekor transferleri kadro değerlerinin
+    #    ~%8-12'si civarındadır (ör. ~€260M kadro -> en fazla ~€32M'lık oyuncu / bonservis).
+    # 3) Çok daha zengin bir kulübün (kadro değeri alıcının STAR_GAP katı ve üstü) kilit oyuncusu,
+    #    kariyerinin sonunda değilse alt seviyedeki kulübe gelmez (Roma'nın golcüsü Fenerbahçe'ye).
     # Değeri bilinmeyen kulüp veya oyuncu için kural uygulanmaz.
     STEP_DOWN = 0.5
     VETERAN_AGE = 31
     VETERAN_STEP_DOWN = 0.35
-    MAX_VALUE_SHARE = 0.25
+    MAX_VALUE_SHARE = 0.12
+    STAR_GAP = 1.5
 
     def __init__(self, df: pd.DataFrame, score_column: str = "OptiScout_Score"):
         """score_column: modelin maksimize ettiği skor (OptiScout ya da form + kalıcı kalite
@@ -90,7 +94,8 @@ class SquadOptimizer:
         return float("nan")
 
     def realistic_target_mask(self, ext: pd.DataFrame, buyer_value: float,
-                              step_down: float = None, max_value_share: float = None) -> pd.Series:
+                              step_down: float = None, max_value_share: float = None,
+                              cost_column: str = None) -> pd.Series:
         """Alıcı kulübe gerçekçi olarak gelebilecek dış oyuncular (True)."""
         step_down = self.STEP_DOWN if step_down is None else step_down
         max_value_share = self.MAX_VALUE_SHARE if max_value_share is None else max_value_share
@@ -108,6 +113,12 @@ class SquadOptimizer:
         if "Market_Value_EUR" in ext.columns:
             value = ext["Market_Value_EUR"]
             ok &= ~(value.notna() & (value > max_value_share * buyer_value))
+        if cost_column and cost_column != "Market_Value_EUR" and cost_column in ext.columns:
+            fee = ext[cost_column]
+            ok &= ~(fee.notna() & (fee > max_value_share * buyer_value))
+        if "Key_Player" in ext.columns:
+            key = ext["Key_Player"].fillna(False).astype(bool)
+            ok &= ~(key & ~veteran & seller.notna() & (seller >= self.STAR_GAP * buyer_value))
         return ok
 
     @staticmethod
@@ -254,6 +265,7 @@ class SquadOptimizer:
         max_sales: int = None,
         required_mask: np.ndarray = None,
         score_multiplier: np.ndarray = None,
+        required_external_roles: list = None,
     ) -> dict:
         """
         Ortak MILP çekirdeği. `pool` indeksi 0..n-1 olmalıdır.
@@ -374,6 +386,13 @@ class SquadOptimizer:
         if external_mask is not None and max_external is not None:
             add_row(player_cols(external_mask), 1.0, 0.0, max_external)
 
+        # Kisit 6b: Oncelikli roller: her birine en az bir dis transfer (rolde dogal oynayan)
+        if external_mask is not None and required_external_roles:
+            ext_var = np.asarray(external_mask, dtype=bool)[var_player]
+            for role in required_external_roles:
+                cols = all_vars[ext_var & (var_role == role) & (var_fit >= 1.0)]
+                add_row(cols, 1.0, 1.0, float(req_roles.get(role, 1)))
+
         # Satış değişkenleri s[i]: x değişkenlerinin sağına eklenir
         sale_idx = np.where(np.asarray(sale_mask))[0] if sale_mask is not None else np.array([], dtype=int)
         n_s = len(sale_idx)
@@ -493,6 +512,7 @@ class SquadOptimizer:
         max_value_share: float = None,
         style_fit: dict = None,
         style_weight: float = 0.0,
+        priority_roles: list = None,
     ) -> dict:
         """
         Kulüp boşluk analizi ve transfer planı.
@@ -516,9 +536,17 @@ class SquadOptimizer:
         `style_weight` verilirse, dış adayların skoru seçimde 1 + ağırlık·(uyum − 0.5) ile
         çarpılır: kulübe benzer oynayan takımlardan gelen oyuncular hafifçe öne çıkar.
         Raporlanan skorlar değişmez; adaylara "Team_Style_Fit" sütunu eklenir.
+
+        `priority_roles` (ör. ["LW", "RB"]): bu rollerin her birine mutlaka dışarıdan bir oyuncu
+        alınır (taraftarın / teknik heyetin "şu mevki alınmalı" kararı). Dizilişte olmayan roller
+        yok sayılır; transfer sayısı en az bu rollerin sayısı kadar olur. Bu roller boşluk ve aday
+        listelerinde de en başta gösterilir.
         """
         if formation not in self.FORMATIONS:
             raise ValueError(f"Gecersiz formasyon: {formation}")
+        req = self.FORMATIONS[formation]
+        priority_roles = [r for r in dict.fromkeys(priority_roles or []) if r in req]
+        max_signings = max(max_signings, len(priority_roles))
 
         own = self.df[self.df["Squad"] == club]
         if own.empty:
@@ -533,7 +561,8 @@ class SquadOptimizer:
         # Gerçekçilik: kulübün seviyesine göre gelmesi beklenmeyen oyuncular aday değildir
         n_before = len(ext)
         if realistic:
-            ext = ext[self.realistic_target_mask(ext, self.club_value(club), step_down, max_value_share)]
+            ext = ext[self.realistic_target_mask(ext, self.club_value(club), step_down, max_value_share,
+                                                 cost_column=cost_column)]
         n_unrealistic = n_before - len(ext)
 
         # Takım stili uyumu (yalnızca dış adaylar; verisi olmayan kulüp nötr)
@@ -575,6 +604,7 @@ class SquadOptimizer:
             emergency_mask=~is_external,
             emergency_fit=emergency_fit,
             score_multiplier=multiplier,
+            required_external_roles=priority_roles,
             **sale_kwargs,
         )
 
@@ -593,11 +623,18 @@ class SquadOptimizer:
             "club_value_eur": self.club_value(club),
             "excluded_unrealistic": n_unrealistic,
             "deltas": pd.DataFrame(),
+            "priority_roles": priority_roles,
         }
 
         if baseline["status"] == "Optimal":
             base_xi = baseline["squad"]
-            gaps = base_xi.nsmallest(n_gaps, "Effective_Score")
+            # Öncelikli rollerin mevcut sahibi (rolde birden çok oyuncu varsa en zayıfı) başa,
+            # kalan boşluklar en düşük rol skoruna göre
+            pri = [base_xi[base_xi["Assigned_Role"] == r].nsmallest(1, "Effective_Score") for r in priority_roles]
+            pri = pd.concat(pri) if pri else base_xi.iloc[0:0]
+            rest = base_xi[~base_xi["Row_Key"].isin(pri["Row_Key"])].nsmallest(
+                max(0, n_gaps - len(pri)), "Effective_Score")
+            gaps = pd.concat([pri, rest])
             result["gaps"] = gaps
 
             # 4) Boşluk başına alternatif adaylar
@@ -612,7 +649,7 @@ class SquadOptimizer:
                     if rec[cost_column] > budget_eur:
                         continue
                     eff = rec[self.score_column] * fit
-                    if eff <= gap["Effective_Score"]:
+                    if eff <= gap["Effective_Score"] and role not in priority_roles:
                         continue
                     sf = rec.get("Team_Style_Fit")
                     mult = 1.0 + style_weight * ((0.5 if sf is None or pd.isna(sf) else sf) - 0.5)

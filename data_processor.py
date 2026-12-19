@@ -51,6 +51,7 @@ FEE_FACTOR_RECENT_MOVE = 1.2
 KEY_PLAYER_MIN_SHARE = 65.0
 FRINGE_PLAYER_MIN_SHARE = 40.0
 IMPORTANCE_FACTORS = {"key": 1.40, "regular": 1.00, "fringe": 0.75}
+VETERAN_NO_PREMIUM_AGE = 32
 IMPORTANCE_LABELS = {"key": "Kilit", "regular": "Rotasyon", "fringe": "Kenarda"}
 
 CONTRACT_STATUS_LABELS = {
@@ -673,10 +674,15 @@ class FootballDataProcessor:
         )
         importance = pd.Series(importance, index=df.index).where(share.notna(), "regular")
         imp_factor = importance.map(IMPORTANCE_FACTORS).where(pd.Series(status, index=df.index) != "free", 1.0)
+
         df["Importance"] = importance
         df["Importance_Label"] = importance.map(IMPORTANCE_LABELS)
         df["Key_Player"] = importance == "key"
         factor = (factor * imp_factor).mask(moved, imp_factor.clip(lower=FEE_FACTOR_RECENT_MOVE))
+        # Kariyerinin sonundaki oyuncuya prim yok (kilit oyuncu / yeni imza): 33 yaşındaki bir
+        # yıldızı piyasa değerinin üstünde alan kulüp bulunmaz; satışta da gelir şişmesin
+        age = pd.to_numeric(df["Age"], errors="coerce") if "Age" in df.columns else pd.Series(np.nan, index=df.index)
+        factor = factor.mask((age >= VETERAN_NO_PREMIUM_AGE) & (factor > 1.0), 1.0)
         df["Contract_Expiry"] = expiry.dt.strftime("%Y-%m")
         df["Contract_Years_Left"] = years_left.clip(lower=0).round(1)
         df["Contract_Status"] = status

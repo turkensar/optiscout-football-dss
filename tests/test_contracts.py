@@ -40,9 +40,13 @@ def test_estimated_fee_bounds_and_key_player_premium(df):
     assert (v["Est_Fee_EUR"] <= v["Market_Value_EUR"] * max_factor + 1e-6).all()
     assert set(df["Contract_Status"]) <= {"free", "last_year", "long", "unknown", "moved"}
     # Uzun sozlesmeli kilit oyuncu piyasa degerinin ustunde, kenardaki oyuncu altinda satilir
-    key_long = v[(v["Importance"] == "key") & (v["Contract_Status"] == "long")]
+    young = v["Age"] < dp.VETERAN_NO_PREMIUM_AGE
+    key_long = v[(v["Importance"] == "key") & (v["Contract_Status"] == "long") & young]
     fringe_long = v[(v["Importance"] == "fringe") & (v["Contract_Status"] == "long")]
     assert (key_long["Est_Fee_EUR"] > key_long["Market_Value_EUR"]).all()
+    # Kariyerinin sonundaki oyuncuya prim yok: bedel piyasa değerini geçmez
+    vet = v[~young]
+    assert (vet["Est_Fee_EUR"] <= vet["Market_Value_EUR"] + 1e-6).all()
     assert (fringe_long["Est_Fee_EUR"] < fringe_long["Market_Value_EUR"]).all()
     # Bedelsiz oyuncuya prim uygulanmaz
     free = v[v["Contract_Status"] == "free"]

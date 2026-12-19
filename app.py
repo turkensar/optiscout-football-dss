@@ -1012,15 +1012,28 @@ with tab4:
             plan_budget_m = st.slider("Transfer Bütçesi (milyon €)", 0, 300, 50, 5)
         with q2:
             max_signing_age = st.slider("Transferlerde Maks. Yaş", 18, 36, 28)
-        r1, r2 = st.columns([1, 3])
+        _roles = list(SquadOptimizer.FORMATIONS[plan_formation])
+        priority_roles = st.multiselect(
+            "🎯 Mutlaka takviye edilecek mevkiler",
+            options=_roles,
+            format_func=lambda r: f"{h2h.ROLE_TR.get(r, r)} ({r})",
+            help="Seçtiğin her mevkiye model mutlaka dışarıdan bir oyuncu alır (ör. taraftarın 'sol kanat, "
+                 "sağ bek, forvet ve 8 numara şart' dediği durum). Transfer sayısı en az seçilen mevki "
+                 "sayısı kadar olur; bütçe yetmezse plan bulunamaz, bütçeyi artır ya da mevki azalt. "
+                 "8 numara için Merkez orta saha (CM) seç.",
+        )
+        if len(priority_roles) > max_signings:
+            st.caption(f"Transfer sayısı {len(priority_roles)}'e çıkarıldı (seçilen mevki sayısı).")
+        r1, r2, r3 = st.columns([1, 2, 2])
         with r1:
             realistic = st.checkbox(
                 "🧭 Gerçekçi hedefler",
                 value=True,
                 help="Kulüp katsayısı = kadronun toplam piyasa değeri. Bir oyuncu, kulübünün değerinin "
                      "belirlenen oranından daha düşük değerli bir kulübe aday gösterilmez (31 yaş ve üstü "
-                     f"için eşik en fazla %{int(SquadOptimizer.VETERAN_STEP_DOWN * 100)}). Ayrıca oyuncunun "
-                     f"değeri alıcı kulübün kadro değerinin %{int(SquadOptimizer.MAX_VALUE_SHARE * 100)}'ini geçemez.",
+                     f"için eşik en fazla %{int(SquadOptimizer.VETERAN_STEP_DOWN * 100)}). Oyuncunun değeri ve "
+                     "bonservisi kulübün kadro değerinin sağdaki oranını geçemez. Kadro değeri alıcının "
+                     f"{SquadOptimizer.STAR_GAP:g} katı olan bir kulübün kilit oyuncusu (31 yaş altı) da aday olmaz.",
             )
         with r2:
             step_down_pct = st.slider(
@@ -1028,6 +1041,14 @@ with tab4:
                 disabled=not realistic,
                 help="%50: bir oyuncu, en az mevcut kulübünün yarısı kadar değerli bir kulübe gider. "
                      "Düşürdükçe daha büyük kulüplerden oyuncu almak mümkün olur.",
+            )
+        with r3:
+            max_share_pct = st.slider(
+                "En pahalı transfer (kadro değerinin %)", 5, 30, int(SquadOptimizer.MAX_VALUE_SHARE * 100), 1,
+                disabled=not realistic,
+                help="Bir oyuncunun piyasa değeri ve tahmini bonservisi kulübün toplam kadro değerinin bu "
+                     "oranını geçemez. Kulüplerin rekor transferleri genelde kadro değerinin %8-12'si "
+                     "civarındadır (~€260M kadro için en fazla ~€30M).",
             )
         s1, s2 = st.columns([1, 3])
         with s1:
@@ -1069,7 +1090,9 @@ with tab4:
             max_sales=max_sales,
             realistic=realistic,
             step_down=step_down_pct / 100.0,
+            max_value_share=max_share_pct / 100.0,
             style_weight=team_style_weight,
+            priority_roles=tuple(priority_roles),
         )
         st.caption(
             f"{club} kadrosu, kenar çubuğundaki minimum süre filtresini (≥ {min_mins} dk) geçen "
@@ -1108,9 +1131,14 @@ with tab4:
                            if revenue_m > 0 else f"{fmt_value(plan_budget_m - plan['spent_eur'] / 1e6)} kaldı"),
                     delta_color="off",
                 )
-                k4.metric("Transfer", f"{len(plan['signings'])} / {max_signings}")
+                k4.metric("Transfer", f"{len(plan['signings'])} / {max(max_signings, len(priority_roles))}")
             else:
                 k2.metric("Transfer Sonrası 11", "—")
+                if priority_roles:
+                    st.warning(
+                        "Seçilen mevkilerin hepsine bu bütçe ve gerçekçilik ayarlarıyla oyuncu alınamıyor. "
+                        "Bütçeyi artır, satışa izin ver, 'En pahalı transfer' oranını yükselt ya da mevki azalt."
+                    )
 
             pc1, pc2 = st.columns(2)
             with pc1:
