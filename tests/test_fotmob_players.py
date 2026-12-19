@@ -92,3 +92,14 @@ def test_sofascore_metrics_attached_and_poss_lost_inverse(df):
     w = df[df["Score_Group"] == "W"]["Aerials_Won_p90"].median()
     assert cb > 2 * w
     assert "Poss_Lost_adj" in dp.LEAGUE_INVERSE_METRICS
+
+
+def test_confidence_pulls_low_minute_scores_toward_average():
+    """Az dakikalı oyuncunun skoru 50'ye çekilir; eşiği geçen oyuncu değişmez."""
+    import pandas as pd
+    from data_processor import FootballDataProcessor
+    df = pd.DataFrame({"Min": [300, 900, 1500], "OptiScout_Score": [80.0, 80.0, 30.0]})
+    out = FootballDataProcessor._apply_confidence(df.copy())
+    assert out.loc[0, "OptiScout_Score"] < 72 and out.loc[0, "OptiScout_Raw"] == 80.0
+    assert out.loc[1, "OptiScout_Score"] == 80.0 and out.loc[2, "OptiScout_Score"] == 30.0
+    assert out.loc[1, "Score_Confidence"] == 100

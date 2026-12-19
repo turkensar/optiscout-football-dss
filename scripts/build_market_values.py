@@ -90,11 +90,14 @@ def name_score(fb: str, tm: str) -> tuple:
             and fb_l[0][:3] == tm_l[0][:3]):
         return "surname", 0.9  # "alex grimaldo" <-> "alejandro grimaldo"
     sm = difflib.SequenceMatcher(None, fb, tm)
-    if sm.real_quick_ratio() < 0.85 or sm.quick_ratio() < 0.85:
-        return None, 0.0
-    ratio = sm.ratio()
-    if ratio >= 0.85:
-        return "fuzzy", ratio
+    if sm.real_quick_ratio() >= 0.85 and sm.quick_ratio() >= 0.85:
+        ratio = sm.ratio()
+        if ratio >= 0.85:
+            return "fuzzy", ratio
+    if len(fb_l) > 1 and len(tm_l) > 1 and fb_l[-1] == tm_l[-1] and len(fb_l[-1]) >= 4:
+        # Ilk isim kisaltma/lakap ("kostas" <-> "konstantinos"): ancak ayni kulup + ayni dogum yili
+        # + uyumlu mevkiyle kabul edilir (bkz. _match_row)
+        return "surname_club", 0.85
     return None, 0.0
 
 
@@ -253,6 +256,8 @@ def _match_row(row, cands, exclusions) -> list:
         method, score = name_score(row.norm_name, c.norm_name)
         if not method:
             continue
+        if method == "surname_club" and club_similarity(row.Squad, c.current_club_name) < 0.8:
+            continue  # yalnizca soyad ortak: ancak ayni kulupteyse ayni kisi sayilir
         # Degeri olmayan / eski kayit: yalnizca birebir isim eslesmesinde (mevki icin) kabul
         if not c.value_ok and method != "exact":
             continue

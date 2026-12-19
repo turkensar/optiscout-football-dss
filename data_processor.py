@@ -15,6 +15,7 @@ SHRINK_MINUTES = 450.0
 SHRINK_SHOTS = 10.0        # G/Sh icin
 SHRINK_SHOTS_FACED = 20.0  # Save% icin
 SHRINK_MATCHES = 5.0       # CS% icin
+CONFIDENCE_MINUTES = 900.0  # bu dakikadan sonra skor tam guvenle verilir (bkz. _apply_confidence)
 SHRINK_ONOFF_MINUTES = 900.0  # On-Off icin (cok gurultulu oldugundan daha guclu cekim)
 
 VALID_POSITIONS = ["GK", "DF", "MF", "FW"]
@@ -515,7 +516,30 @@ class FootballDataProcessor:
         # 9. Yuzdelik Dilim ve OptiScout Skoru
         df = self._compute_position_scores(df)
 
+        # 10. Guven duzeltmesi: az dakikada asiri iyi (ya da kotu) gorunen oyuncunun skoru
+        # ortalamaya (50) cekilir. Dakika arttikca tam skoruna cikar.
+        df = self._apply_confidence(df)
+
         return df.reset_index(drop=True)
+
+    @staticmethod
+    def _apply_confidence(df: pd.DataFrame) -> pd.DataFrame:
+        """OptiScout_Score = 50 + (ham skor - 50) x guven,  guven = sqrt(min(1, Min / esik)).
+
+        Esik CONFIDENCE_MINUTES (900 dk ~ 10 tam mac); sezon basinda kimse bu kadar oynamamissa
+        en cok oynayan oyuncunun dakikasinin %60'i alinir, boylece herkes topluca dusmez.
+        Ham skor `OptiScout_Raw`, guven yuzdesi `Score_Confidence` sutunlarinda durur.
+        Ornek: 336 dk oynayan ve ham skoru 79 olan forvet ~68'e iner; 900+ dk oynayan degismez.
+        """
+        if df.empty or "OptiScout_Score" not in df.columns:
+            return df
+        mins = pd.to_numeric(df["Min"], errors="coerce").fillna(0.0)
+        threshold = min(CONFIDENCE_MINUTES, 0.6 * float(mins.max())) or CONFIDENCE_MINUTES
+        conf = np.sqrt((mins / threshold).clip(0.0, 1.0))
+        df["OptiScout_Raw"] = df["OptiScout_Score"]
+        df["Score_Confidence"] = (100.0 * conf).round(0)
+        df["OptiScout_Score"] = (50.0 + (df["OptiScout_Raw"] - 50.0) * conf).round(1)
+        return df
 
     def _attach_market_values(self, df: pd.DataFrame) -> pd.DataFrame:
         if os.path.exists(self.market_path):

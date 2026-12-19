@@ -151,7 +151,8 @@ COLUMN_LABELS = {
     "Final_Third_Passes_p90": "Son 1/3 Pas/90", "Duel_Pct": "İkili %", "Aerial_Pct": "Hava Topu %",
     "Sofascore_Rating": "Sofascore Puanı",
     "Def_Actions_p90": "Savunma Aks./90", "GA_non_pk_p90": "PS'siz G+A/90",
-    "OptiScout_Score": "OptiScout", "Effective_Score": "Rol Skoru",
+    "OptiScout_Score": "OptiScout", "Effective_Score": "Rol Skoru", "Score_Confidence": "Güven %",
+    "OptiScout_Raw": "Ham Skor",
     "Similarity_Score": "Benzerlik", "Team_Style_Fit": "Takım Stili", "Style_Score": "Stil", "Level_Score": "Seviye", "Market_Value_M": "Piyasa Değeri",
     "Role_Fit": "Rol Uyumu", "Improvement": "Kazanç",
     "Pred_Value_M": "Tahmini Değer", "Value_Ratio": "Fırsat Katsayısı",
@@ -592,9 +593,12 @@ with tab1:
     st.subheader(f"🏆 En Yüksek Performanslı Oyuncular ({role_title} | Yaş <= {max_age_tab1})")
     display_cols = [
         "Player", "Squad", "League", "Score_Group", "TM_Sub_Position", "Age", "Min",
-        "Gls", "Ast", "xG_p90", "xA_p90", "Def_Actions_p90", "OptiScout_Score"
+        "Gls", "Ast", "xG_p90", "xA_p90", "Def_Actions_p90", "OptiScout_Score", "Score_Confidence"
     ] + (["Market_Value_M"] if has_values else [])
-    show_table(view_df[display_cols].head(25), hide_index=True)
+    show_table(view_df[[c for c in display_cols if c in view_df.columns]].head(25), hide_index=True)
+    st.caption("Güven: az dakika oynayan oyuncunun skoru ortalamaya (50) doğru çekilir; ~10 tam maçtan "
+               "(900 dk) sonra %100 olur. Örn. 4 maçta parlayan bir forvet, 15 maçtır aynı seviyede "
+               "oynayanın önüne geçmez.")
 
     st.markdown("---")
     st.subheader("🎯 Dört Kadran Performans Haritası (Outlier Tespiti)")
@@ -1324,10 +1328,13 @@ with tab5:
             fig_eff.update_xaxes(range=[min(eff["Etki_%"].min(), 0) - 30, max(eff["Etki_%"].max(), 0) + 30])
             st.plotly_chart(fig_eff)
 
+        max_mp = int(pd.to_numeric(df.get("MP"), errors="coerce").max()) if "MP" in df.columns else None
         st.caption(
-            "Sınırlamalar: Model yalnızca bu sezonun ilk haftalarındaki performansı görür; sakatlık geçmişi, "
-            "sözleşme süresi, potansiyel ve itibar modelde yoktur. Bu yüzden liste bir karar değil, "
-            "scout'ların daha yakından izlemesi gereken oyuncular için bir ön elemedir."
+            "Sınırlamalar: Değer modeli bu sezonun şu ana kadarki performansını görür"
+            + (f" (en çok {max_mp} maç)" if max_mp else "")
+            + ". Sözleşme bitiş tarihi ve güncel piyasa değeri tablolarda gösterilir ama model bunları "
+            "girdi olarak kullanmaz; sakatlık geçmişi, potansiyel ve itibar ise hiç yoktur. Bu yüzden liste "
+            "bir karar değil, scout'ların daha yakından izlemesi gereken oyuncular için bir ön elemedir."
         )
 
 with tab6:

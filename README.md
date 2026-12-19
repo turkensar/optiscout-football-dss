@@ -363,6 +363,12 @@ $$\text{oran}_{adj} = \frac{\text{sayı} + \mu_{\text{rol}} \cdot k}{\text{payda
 
 Per-90 metriklerde $k = 450$ dakikadır (5 maçlık sanal veri). Çok oynayan oyuncular neredeyse hiç etkilenmez. Tablolarda gösterilen `*_p90` değerleri ham değerlerdir.
 
+**Güven düzeltmesi.** Shrinkage tek tek oranları düzeltir, ama birkaç maçta her metrikte parlayan bir oyuncu yüzdelik sıralamada yine en üste çıkabilir. Bu yüzden son skor da dakikaya göre ortalamaya (50) çekilir:
+
+$$\text{OptiScout} = 50 + (\text{ham skor} - 50) \cdot \sqrt{\min(1,\ \text{dakika} / 900)}$$
+
+900 dakikadan (~10 tam maç) sonra skor değişmez. Sezon başında kimse 900 dakikaya ulaşmamışsa eşik, en çok oynayan oyuncunun dakikasının %60'ıdır. Örnek: 336 dakikada 4 gol 3 asist yapan bir forvetin ham skoru 79 iken OptiScout'u 68 olur. Ham skor `OptiScout_Raw`, güven yüzdesi `Score_Confidence` sütunundadır.
+
 ---
 
 ## 🌍 Ek Ligler ve Lig Gücü Katsayısı

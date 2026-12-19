@@ -95,3 +95,23 @@ def test_fast_candidate_search_keeps_every_name_match():
     for name, cands in zip(fb, idx.candidates(fb)):
         expected = {i for i, t in enumerate(idx.names) if name_score(name, t)[0]}
         assert expected <= set(cands), name
+
+
+def test_nickname_first_name_matches_only_at_same_club():
+    """'Kostas Tzolakis' <-> 'Konstantinos Tzolakis': yalnızca soyad ortak; aynı kulüpte (ve aynı
+    doğum yılı + uyumlu mevkide) eşleşir, başka kulüpte eşleşmez."""
+    import types
+    from scripts.build_market_values import _match_row, name_score, normalize
+    assert name_score(normalize("Kostas Tzolakis"), normalize("Konstantinos Tzolakis"))[0] == "surname_club"
+    row = types.SimpleNamespace(Row_Key="Kostas Tzolakis|2002|Hull City", Player="Kostas Tzolakis",
+                                Squad="Hull City", Pos="GK", Nation="gr GRE", fb_order=0,
+                                norm_name=normalize("Kostas Tzolakis"))
+
+    def cand(club):
+        return types.SimpleNamespace(player_id=554389, name="Konstantinos Tzolakis", current_club_name=club,
+                                     norm_name=normalize("Konstantinos Tzolakis"), value_ok=True,
+                                     sub_position="Goalkeeper", market_value_in_eur=30e6,
+                                     contract_expiration_date="2031-06-30", foot="both", height_in_cm=190,
+                                     country_of_citizenship="Greece")
+    assert _match_row(row, [cand("Hull City")], None)[0]["Market_Value_EUR"] == 30_000_000
+    assert _match_row(row, [cand("Olympiacos Piraeus")], None) == []
