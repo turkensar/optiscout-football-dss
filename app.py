@@ -133,6 +133,48 @@ def cached_decision_df(min_minutes: int, score_mix: tuple):
     return _optimizer(min_minutes, score_mix).df
 
 
+# Streamlit önbelleği yalnızca fonksiyonun koduna ve argümanlarına bakar; veri dosyaları
+# (data/*.csv) ya da hesaplama modülleri GitHub'dan güncellendiğinde eski sonuçları göstermeye
+# devam eder (uygulama yeniden başlatılana kadar). Bu yüzden her çalıştırmada veri ve modül
+# dosyalarının imzasına bakılır; değişmişse bütün önbellek temizlenir.
+_APP_DIR = os.path.dirname(os.path.abspath(__file__))
+_WATCHED_MODULES = ["data_processor.py", "squad_optimizer.py", "similarity_engine.py", "value_model.py",
+                    "headtohead.py", "team_style.py"]
+
+
+def _data_signature() -> tuple:
+    files = []
+    data_dir = os.path.join(_APP_DIR, "data")
+    for root, _, names in os.walk(data_dir):
+        for n in names:
+            files.append(os.path.join(root, n))
+    files += [os.path.join(_APP_DIR, m) for m in _WATCHED_MODULES]
+    sig = []
+    for f in sorted(files):
+        try:
+            st_ = os.stat(f)
+            sig.append((os.path.relpath(f, _APP_DIR), st_.st_size, int(st_.st_mtime)))
+        except OSError:
+            continue
+    return tuple(sig)
+
+
+@st.cache_resource(show_spinner=False)
+def _cache_state() -> dict:
+    return {"sig": None}
+
+
+def _refresh_caches_if_data_changed() -> None:
+    state = _cache_state()
+    sig = _data_signature()
+    # İlk çalıştırmada da temizlenir: yeni süreçte önbellek zaten boştur, ama bu kod GitHub'dan
+    # canlı bir uygulamaya ilk kez geldiğinde önceki sürümün eski sonuçları silinmiş olur.
+    if state["sig"] != sig:
+        st.cache_data.clear()
+        team_style.clear()
+    state["sig"] = sig
+
+
 @st.cache_data(show_spinner=False)
 def cached_history():
     return h2h.load_history()
@@ -437,6 +479,7 @@ with st.sidebar.expander("🏟️ Big-5 lig katsayıları"):
         _f = st.slider(f"{_lg}", 0.85, 1.00, float(_default), 0.01, key=f"league_factor_{_lg}")
         league_items.append((_lg, round(_f, 2)))
 data_key = (min_mins, tuple(league_items))
+_refresh_caches_if_data_changed()
 df, source_file, has_values = load_processed_data(data_key)
 st.sidebar.caption(f"Veri kaynağı: `{source_file}`")
 _versions = load_data_versions()
