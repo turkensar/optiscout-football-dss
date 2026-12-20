@@ -485,6 +485,7 @@ Uygulama çok sayfalıdır: soldaki menüden sayfa seçilir ve her sayfa yalnız
 | Bölüm | Sayfa | Dosya |
 | :--- | :--- | :--- |
 | Oyuncu | 🔎 Oyuncu Keşfi (sıralama, dört kadran, form) | `views/discover.py` |
+| Oyuncu | 👤 Oyuncu Profili (radar, güçlü/zayıf yönler, benzer oyuncular) | `views/profile.py` |
 | Oyuncu | 🔁 Benzer Oyuncular (ikame, genç yetenek) | `views/similar.py` |
 | Oyuncu | ⚔️ Karşılaştır (takım vs takım, oyuncu vs oyuncu, PNG kart) | `views/compare.py` |
 | Oyuncu | 💎 Piyasa Fırsatları (değer modeli) | `views/opportunities.py` |
@@ -493,6 +494,7 @@ Uygulama çok sayfalıdır: soldaki menüden sayfa seçilir ve her sayfa yalnız
 
 * `app.py`: sayfa ayarları, kenar çubuğu ve sayfa menüsü. Kenar çubuğunda temel ayarlar (minimum süre, ligler, form ağırlığı, takım stili) her zaman görünür; lig katsayıları, gerçekçi bedel ve hoca tercihi "⚙️ Gelişmiş ayarlar"da, veri tarihleri "📦 Veri kaynakları ve güncellik"te, kalite raporu "🩺 Veri kalitesi"ndedir.
 * `ui/common.py`: sayfaların ortak parçaları (önbellekli hesaplamalar, tablo, saha çizimi, grafik yardımcıları).
+* Oyuncu Keşfi, Benzer Oyuncular, Piyasa Fırsatları, En İyi 11 ve Transfer Planlayıcı tablolarında bir satıra tıklayınca o oyuncunun profili açılır. Profildeki yüzdelikler oyuncunun rol grubundaki, süre filtresini geçen oyuncularla kıyaslanır (`player_profile.py`); güçlü yön rolünde en az %70'lik, gelişim alanı en fazla %35'lik dilimdeki metriklerdir.
 * Sayfalar kenar çubuğundaki ayarları `ui.page_setup()` ile alır; hesaplama modülleri (`data_processor.py`, `squad_optimizer.py`...) arayüzden bağımsızdır.
 
 ---

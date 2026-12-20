@@ -255,10 +255,11 @@ else:
                 st.write("Bu bütçeyle mevcut 11'i iyileştiren bir transfer bulunamadı.")
             else:
                 sg = plan["signings"].assign(Team_Style_Fit=(plan["signings"].get("Team_Style_Fit") * 100).round(0))
-                show_table(
+                player_table(
                     sg[["Assigned_Role", "Player", "Squad"]
                        + (["Importance_Label", "Contract_Label", "Contract_Source", "Est_Fee_M"] if use_contracts else ["Market_Value_M"])
                        + ["Effective_Score"] + (["Team_Style_Fit"] if team_style_weight else [])],
+                    sg["Row_Key"], key="tbl_signings",
                     hide_index=True,
                 )
             if not plan["sold"].empty:
@@ -314,10 +315,11 @@ else:
                     st.write("Bütçeye sığan daha iyi bir aday yok.")
                 else:
                     cv = cand.assign(Team_Style_Fit=(cand.get("Team_Style_Fit") * 100).round(0))
-                    show_table(
+                    player_table(
                         cv[["Player", "Squad", "League", "Age", "TM_Sub_Position", "Market_Value_M"]
                            + (["Contract_Label", "Contract_Source", "Est_Fee_M"] if use_contracts else [])
                            + ["Effective_Score", "Improvement"] + (["Team_Style_Fit"] if team_style_weight else [])],
+                        cv["Row_Key"], key=f"tbl_cand_{role}_{current['Row_Key']}",
                         hide_index=True,
                     )
 

@@ -183,6 +183,7 @@ st.session_state["_ctx"] = {k: v for k, v in globals().items()
 _pages = {
     "Oyuncu": [
         st.Page("views/discover.py", title="Oyuncu Keşfi", icon="🔎", default=True, url_path="kesif"),
+        st.Page("views/profile.py", title="Oyuncu Profili", icon="👤", url_path="profil"),
         st.Page("views/similar.py", title="Benzer Oyuncular", icon="🔁", url_path="benzer"),
         st.Page("views/compare.py", title="Karşılaştır", icon="⚔️", url_path="karsilastir"),
         st.Page("views/opportunities.py", title="Piyasa Fırsatları", icon="💎", url_path="firsatlar"),

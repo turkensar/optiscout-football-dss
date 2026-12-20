@@ -44,7 +44,7 @@ with col_table:
     sim_view = similar_df[sim_cols].copy()
     if "Team_Style_Fit" in sim_view:
         sim_view["Team_Style_Fit"] = (sim_view["Team_Style_Fit"] * 100).round(0)
-    show_table(sim_view, hide_index=True)
+    player_table(sim_view, similar_df["Row_Key"], key="tbl_similar", hide_index=True)
     st.caption(
         "**Stil:** profilin yönü (kosinüs benzerliği; 100 aynı profil, 0 ilişkisiz, negatif zıt). "
         "**Seviye:** üretim hacminin yakınlığı (aynı yönde ama çok daha üretken bir yıldız düşük alır). "

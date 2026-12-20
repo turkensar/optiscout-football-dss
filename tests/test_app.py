@@ -27,7 +27,7 @@ def app():
     return at
 
 
-PAGES = ["views/discover.py", "views/similar.py", "views/compare.py", "views/opportunities.py",
+PAGES = ["views/discover.py", "views/profile.py", "views/similar.py", "views/compare.py", "views/opportunities.py",
          "views/best_xi.py", "views/transfers.py"]
 
 

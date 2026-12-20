@@ -121,10 +121,11 @@ if result["status"] == "Optimal":
             st.caption("* Doğal rolü dışında oynatılan oyuncu (skoru uygunluk katsayısıyla indirimli). "
                        "Mevkisi yanlış görünen oyuncuyu `data/position_overrides.csv` ile düzeltebilirsin.")
     with col_xi_table:
-        show_table(
+        player_table(
             xi_df[["Assigned_Role", "Player", "Squad", "OptiScout_Score"]
                   + ([cost_m_col] + (["Contract_Label", "Contract_Source"] if use_contracts else [])
                      if has_values else [])],
+            xi_df["Row_Key"], key="tbl_best_xi",
             hide_index=True,
             height=(len(xi_df) + 1) * 35 + 3,
         )

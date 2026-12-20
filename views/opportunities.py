@@ -75,9 +75,9 @@ else:
     if opp.empty:
         st.write("Bu filtrelerle fırsat oyuncu bulunamadı.")
     else:
-        show_table(opp[["Player", "Squad", "Score_Group", "Age", "OptiScout_Score",
-                        "Market_Value_M", "Pred_Value_M", "Value_Ratio", "Contract_Label",
-                        "Contract_Source", "Est_Fee_M"]])
+        player_table(opp[["Player", "Squad", "Score_Group", "Age", "OptiScout_Score",
+                          "Market_Value_M", "Pred_Value_M", "Value_Ratio", "Contract_Label",
+                          "Contract_Source", "Est_Fee_M"]], opp["Row_Key"], key="tbl_opps")
 
     ch1, ch2 = st.columns([3, 2])
     with ch1:

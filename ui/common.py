@@ -273,6 +273,31 @@ def show_table(frame, **kwargs):
     return st.dataframe(t, column_config=config, **kwargs)
 
 
+PROFILE_PAGE = "views/profile.py"
+
+
+def open_profile(row_key: str) -> None:
+    """Oyuncu profili sayfasına geçer (seçili oyuncu oturumda saklanır)."""
+    st.session_state["profile_key"] = row_key
+    st.switch_page(PROFILE_PAGE)
+
+
+def player_table(frame, row_keys, key: str, **kwargs):
+    """show_table + satıra tıklayınca oyuncu profili. row_keys: tablodaki satırlarla aynı sıradaki
+    Row_Key değerleri. Aynı seçim tekrar işlenmez (profilden geri dönünce yeniden yönlendirmesin)."""
+    row_keys = list(row_keys)
+    event = show_table(frame, key=key, on_select="rerun", selection_mode="single-row", **kwargs)
+    rows = getattr(getattr(event, "selection", None), "rows", []) or []
+    if rows and rows[0] < len(row_keys):
+        chosen = row_keys[rows[0]]
+        if st.session_state.get(f"{key}__opened") != chosen:
+            st.session_state[f"{key}__opened"] = chosen
+            open_profile(chosen)
+    else:
+        st.session_state.pop(f"{key}__opened", None)
+    return event
+
+
 @st.cache_data(max_entries=8, show_spinner="Değer modeli eğitiliyor...")
 def cached_value_model(min_minutes: int):
     df, _, _ = load_processed_data(min_minutes)

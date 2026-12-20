@@ -48,7 +48,9 @@ display_cols = [
     "Player", "Squad", "League", "Score_Group", "TM_Sub_Position", "Age", "Min",
     "Gls", "Ast", "xG_p90", "xA_p90", "Def_Actions_p90", "OptiScout_Score", "Score_Confidence"
 ] + (["Market_Value_M"] if has_values else [])
-show_table(view_df[[c for c in display_cols if c in view_df.columns]].head(25), hide_index=True)
+player_table(view_df[[c for c in display_cols if c in view_df.columns]].head(25),
+             view_df["Row_Key"].head(25), key="tbl_discover", hide_index=True)
+st.caption("👤 Oyuncu profilini açmak için satırın solundaki kutuya tıkla.")
 st.caption("Güven: az dakika oynayan oyuncunun skoru ortalamaya (50) doğru çekilir; ~10 tam maçtan "
            "(900 dk) sonra %100 olur. Örn. 4 maçta parlayan bir forvet, 15 maçtır aynı seviyede "
            "oynayanın önüne geçmez.")
