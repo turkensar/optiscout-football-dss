@@ -4,6 +4,7 @@ from ui import page_setup
 globals().update(page_setup())
 
 import player_profile as pp  # noqa: E402
+import scout_report  # noqa: E402
 
 st.subheader("👤 Oyuncu Profili")
 
@@ -120,3 +121,25 @@ else:
                 + (["Market_Value_M"] if has_values else [])],
         similar["Row_Key"], key="tbl_profile_similar", hide_index=True,
     )
+
+# ---- Scout raporu (tek sayfa PNG / PDF)
+st.markdown("---")
+_v = load_data_versions()
+_footer = ("Veri: FBref (Big-5 " + _v.get("big5_updated", "—") + "), Transfermarkt, FotMob, Sofascore · "
+           f"Kıyas: {info['role']} rolü, ≥ {min_mins} dk · OptiScout · {pd.Timestamp.today():%d.%m.%Y}")
+
+
+@st.cache_data(max_entries=32, show_spinner="Scout raporu hazırlanıyor...")
+def _report(cache_key, footer):  # cache_key: oyuncu + ayarlar (rapor girdileri bunlardan türer)
+    return scout_report.render_scout_report(info, table, similar, footer, SUB_POSITION_TR)
+
+
+_png, _pdf = _report((data_key, row_key, tuple(selected_leagues), team_style_weight), _footer)
+_fname = "scout_" + "".join(ch if ch.isalnum() else "_" for ch in str(info["name"])).strip("_").lower()
+d1, d2, _ = st.columns([1, 1, 3])
+d1.download_button("📄 Scout raporu (PDF)", _pdf, file_name=f"{_fname}.pdf", mime="application/pdf",
+                   key="dl_report_pdf")
+d2.download_button("🖼️ Scout raporu (PNG)", _png, file_name=f"{_fname}.png", mime="image/png",
+                   key="dl_report_png")
+with st.expander("Rapor önizlemesi"):
+    st.image(_png, width=520)

@@ -181,8 +181,11 @@ st.session_state["_ctx"] = {k: v for k, v in globals().items()
                             if k not in _names_before and not k.startswith("_")}
 
 _pages = {
+    "Genel": [
+        st.Page("views/home.py", title="Ana Sayfa", icon="🏠", default=True),
+    ],
     "Oyuncu": [
-        st.Page("views/discover.py", title="Oyuncu Keşfi", icon="🔎", default=True, url_path="kesif"),
+        st.Page("views/discover.py", title="Oyuncu Keşfi", icon="🔎", url_path="kesif"),
         st.Page("views/profile.py", title="Oyuncu Profili", icon="👤", url_path="profil"),
         st.Page("views/similar.py", title="Benzer Oyuncular", icon="🔁", url_path="benzer"),
         st.Page("views/compare.py", title="Karşılaştır", icon="⚔️", url_path="karsilastir"),
@@ -191,6 +194,9 @@ _pages = {
     "Kadro": [
         st.Page("views/best_xi.py", title="En İyi 11", icon="⭐", url_path="en-iyi-11"),
         st.Page("views/transfers.py", title="Transfer Planlayıcı", icon="📋", url_path="transfer"),
+    ],
+    "Bilgi": [
+        st.Page("views/methodology.py", title="Metodoloji", icon="ℹ️", url_path="metodoloji"),
     ],
 }
 

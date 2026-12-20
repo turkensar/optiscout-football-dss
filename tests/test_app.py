@@ -27,13 +27,13 @@ def app():
     return at
 
 
-PAGES = ["views/discover.py", "views/profile.py", "views/similar.py", "views/compare.py", "views/opportunities.py",
-         "views/best_xi.py", "views/transfers.py"]
+PAGES = ["views/home.py", "views/discover.py", "views/profile.py", "views/similar.py", "views/compare.py", "views/opportunities.py",
+         "views/best_xi.py", "views/transfers.py", "views/methodology.py"]
 
 
 def test_app_starts_and_every_page_runs(app):
     assert len(app.sidebar.slider) >= 3
-    assert len(app.get("plotly_chart")) >= 1  # varsayılan sayfa: Oyuncu Keşfi
+    # varsayılan sayfa: Ana Sayfa (özet kartlar)
     for page in PAGES:
         app.switch_page(page).run()
         _no_errors(app)
@@ -63,3 +63,9 @@ def test_interactions_run_without_errors(app):
     app.radio(key="h2h_mode").set_value("Oyuncu vs oyuncu").run()
     _no_errors(app)
     assert app.get("download_button"), "paylasilabilir kart indirme dugmesi yok"
+
+    # Oyuncu profili: PDF/PNG scout raporu indirilebilir
+    app.switch_page("views/profile.py").run()
+    _no_errors(app)
+    labels = [b.label for b in app.get("download_button")]
+    assert any("PDF" in str(l) for l in labels), labels
