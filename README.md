@@ -30,7 +30,7 @@ Modern futbol analitiğinde oyuncu izleme (scouting) ve kadro planlama süreçle
 | **4. Piyasa Değeri Modeli** | `value_model.py` | Ridge regresyon, oyuncuya göre gruplu 5 katlı çapraz doğrulama (out-of-fold tahmin) | Performans, yaş, lig ve rolden beklenen piyasa değerini tahmin eder; gerçek değeri tahminin çok altında kalan üst dilim oyuncuları fırsat olarak listeler. |
 | **5. Piyasa Değeri Eşleştirme** | `scripts/build_market_values.py` | İsim normalizasyonu + doğum yılı + kulüp benzerliği ile kademeli eşleştirme | FBref oyuncularını Transfermarkt piyasa değerleri, alt mevkileri ve sözleşme bitiş tarihleriyle eşleştirir ve `data/market_values.csv` dosyasını üretir. |
 | **6. Ek Lig Ekleme** | `scripts/add_league.py` | FBref tablolarının oyuncu kimliğiyle birleştirilmesi | FBref'ten indirilen 5 tabloyu (standart, kaleci, şut, oynama süresi, çeşitli) ana veriyle aynı sütun biçimine çevirir ve `data/leagues/` klasörüne yazar. Uygulama bu klasördeki her ligi otomatik yükler. |
-| **7. İnteraktif KDS Arayüzü** | `app.py` | `Streamlit` & `Plotly` | Rol bazlı oyuncu sıralaması, dört kadranlı aykırı değer (outlier) haritası, radar karşılaştırması, taktik tahtası ve bütçe-performans eğrisi sunar. |
+| **7. İnteraktif KDS Arayüzü** | `app.py`, `views/`, `ui/` | `Streamlit` (çok sayfalı) & `Plotly` | Rol bazlı oyuncu sıralaması, dört kadranlı aykırı değer (outlier) haritası, radar karşılaştırması, taktik tahtası ve bütçe-performans eğrisi sunar. |
 
 ---
 
@@ -243,7 +243,7 @@ yıldızı aynı rakamları kapalı savunmalara karşı üretemeyebilir.
 - **Uyum (0-1):** ağırlıklı ortalama kare farkın RBF çekirdeği, `exp(-0,5·d²)`.
 - **Kullanım:** kenar çubuğundaki *Takım stili uyumu* ağırlığı (varsayılan %20) ile transfer planında
   (MILP amaç fonksiyonu) ve ikame aramasında (sıralama) aday skoru `1 + ağırlık × (uyum − 0,5)` ile çarpılır.
-  Raporlanan skorlar değişmez; tablolarda "Takım Stili" sütunu görünür. 4. sekmede kulübün stil profili ve
+  Raporlanan skorlar değişmez; tablolarda "Takım Stili" sütunu görünür. Transfer Planlayıcı sayfasında kulübün stil profili ve
   stile en yakın takımlar listelenir.
 - **Sınırlama:** PPDA yerine "son üçte birde top kazanma" kullanılır; FotMob verisi yalnızca ticari olmayan
   kullanım içindir ve repoya yalnızca takım düzeyindeki toplam/ortalama sayılar yazılır.
@@ -436,11 +436,11 @@ python -m pytest -q
 Cloudflare otomatik açılan pencereyi doğrulamada takarsa yedek yol: sayfaları kendi tarayıcında açıp tek bir klasöre kaydet, sonra `python scripts/update_leagues.py --html-dir <klasör>` çalıştır. Kaydetmenin iki yolu da çalışır: **Ctrl+U** ile kaynak kodunu açıp **Ctrl+S** (`.html`), ya da doğrudan **Ctrl+S → "Web sayfası, tek dosya"** (`.mhtml`). Betik hangi sayfanın hangi lig ve tabloya ait olduğunu kendisi tanır; dosya adları önemli değildir ve aynı sayfanın birden fazla kaydı varsa en yenisini kullanır. Yalnızca bir ligi güncellemek için `--league super_lig` eklenir; tarih yalnızca güncellenen lig için yazılır.
 
 
-**Form geçmişi (`data/history/`).** Veri dosyaları her güncellemede üzerine yazıldığı için, her güncellemeden sonra oyuncu skorlarının küçük bir anlık görüntüsü (`<veri tarihi>.csv.gz`, ~110 KB) saklanır: oyuncu, kulüp, lig, rol, dakika, gol/asist, OptiScout skoru ve alt skorlar. Görüntüler sabit ayarlarla (en az 90 dakika, varsayılan lig katsayıları) alınır ki farklı tarihlerdeki skorlar kıyaslanabilsin; veri değişmediyse yeni dosya yazılmaz. Haftalık iş ve `update_leagues.py` bunu kendiliğinden yapar (elle: `python scripts/snapshot.py`). İlk üç nokta (11 Kasım, 17 Kasım, 1 Aralık) repo geçmişindeki veri dosyalarından bugünkü kodla yeniden hesaplanmıştır. Bu geçmiş, 1. sekmedeki "formu yükselenler ve düşenler" listesini ve 6. sekmedeki oyuncu form grafiklerini besler.
+**Form geçmişi (`data/history/`).** Veri dosyaları her güncellemede üzerine yazıldığı için, her güncellemeden sonra oyuncu skorlarının küçük bir anlık görüntüsü (`<veri tarihi>.csv.gz`, ~110 KB) saklanır: oyuncu, kulüp, lig, rol, dakika, gol/asist, OptiScout skoru ve alt skorlar. Görüntüler sabit ayarlarla (en az 90 dakika, varsayılan lig katsayıları) alınır ki farklı tarihlerdeki skorlar kıyaslanabilsin; veri değişmediyse yeni dosya yazılmaz. Haftalık iş ve `update_leagues.py` bunu kendiliğinden yapar (elle: `python scripts/snapshot.py`). İlk üç nokta (11 Kasım, 17 Kasım, 1 Aralık) repo geçmişindeki veri dosyalarından bugünkü kodla yeniden hesaplanmıştır. Bu geçmiş, Oyuncu Keşfi sayfasındaki "formu yükselenler ve düşenler" listesini ve Karşılaştır sayfasındaki oyuncu form grafiklerini besler.
 
 ---
 
-## ⚔️ Kafa Kafaya (6. sekme)
+## ⚔️ Kafa Kafaya (Karşılaştır sayfası)
 
 İki takımı ya da iki oyuncuyu karşılaştırır ve sonucu sosyal medyada paylaşılabilir bir PNG kartı (1080×1350) olarak indirir.
 
@@ -475,6 +475,25 @@ Bir ligin eşleşme oranı 10 puandan fazla düşerse, oyuncu kaydı %20'den faz
 * **Takım ve lig bağlamı:** Savunma aksiyonları topa sahip olma oranından, kaleci metrikleri takım savunmasından etkilenir. Big-5 ligleri arasındaki farklar yalnızca yumuşak bir katsayıyla (%2-3) yansıtılır; her lig için tek bir lig katsayısı kullanılır ve bu katsayı her metrik ve her rol için aynıdır (gerçekte ligler arası fark mevkiye göre değişebilir).
 * **Piyasa değeri tarihi:** Transfermarkt verisi 6 Temmuz 2026'da donmuştur (kaynak proje güncellemeleri durdurdu); yaz transferleri ve sözleşme uzatmaları yoktur. Ayrıca Transfermarkt değerleri kendi içinde yılda yalnızca birkaç kez revize edilir. Tarih kenar çubuğunda görünür. Piyasa değeri bir tahmindir, gerçek bonservis bedeli değildir.
 * **Oyuncu kimliği:** Veride benzersiz oyuncu ID'si yok; kimlik `isim + doğum yılı` ile kurulur. Aynı isim ve doğum yılına sahip iki farklı oyuncu (ör. iki "Vitinha") tek kişi sayılır. Yaşı ve doğum yılı boş olan oyuncular analizden çıkarılır. Sezon içinde kulüp değiştiren oyuncunun her kulüpteki istatistiği ayrı satırdır; yalnızca güncel kulüp satırı (`Is_Current_Club`: Transfermarkt kulübüyle uyuşan, yoksa en çok oynadığı) kadro değerine, kulübün mevcut 11'ine ve transfer adaylarına girer; benzer oyuncu listesinde kişi bir kez görünür.
+
+---
+
+## 🗂️ Uygulama Yapısı
+
+Uygulama çok sayfalıdır: soldaki menüden sayfa seçilir ve her sayfa yalnızca açıldığında hesaplama yapar.
+
+| Bölüm | Sayfa | Dosya |
+| :--- | :--- | :--- |
+| Oyuncu | 🔎 Oyuncu Keşfi (sıralama, dört kadran, form) | `views/discover.py` |
+| Oyuncu | 🔁 Benzer Oyuncular (ikame, genç yetenek) | `views/similar.py` |
+| Oyuncu | ⚔️ Karşılaştır (takım vs takım, oyuncu vs oyuncu, PNG kart) | `views/compare.py` |
+| Oyuncu | 💎 Piyasa Fırsatları (değer modeli) | `views/opportunities.py` |
+| Kadro | ⭐ En İyi 11 (MILP, bütçe eğrisi) | `views/best_xi.py` |
+| Kadro | 📋 Transfer Planlayıcı (boşluk analizi, transfer ve satış planı) | `views/transfers.py` |
+
+* `app.py`: sayfa ayarları, kenar çubuğu ve sayfa menüsü. Kenar çubuğunda temel ayarlar (minimum süre, ligler, form ağırlığı, takım stili) her zaman görünür; lig katsayıları, gerçekçi bedel ve hoca tercihi "⚙️ Gelişmiş ayarlar"da, veri tarihleri "📦 Veri kaynakları ve güncellik"te, kalite raporu "🩺 Veri kalitesi"ndedir.
+* `ui/common.py`: sayfaların ortak parçaları (önbellekli hesaplamalar, tablo, saha çizimi, grafik yardımcıları).
+* Sayfalar kenar çubuğundaki ayarları `ui.page_setup()` ile alır; hesaplama modülleri (`data_processor.py`, `squad_optimizer.py`...) arayüzden bağımsızdır.
 
 ---
 

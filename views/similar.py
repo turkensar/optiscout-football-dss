@@ -1,0 +1,100 @@
+"""Benzer Oyuncular sayfası (eski 2. sekme)."""
+from ui import page_setup
+
+globals().update(page_setup())
+
+st.subheader("🔍 Yıldız Oyuncu İkamesi & Genç Yetenek (Wonderkid) Keşfi")
+
+c1, c2, c3 = st.columns([2, 1, 1])
+with c1:
+    # İsim benzersiz değil: aynı isimli farklı oyuncular ve iki kulüpte
+    # görünen transfer oyuncuları var. Bu yüzden Row_Key ile seçiyoruz.
+    key_to_label = dict(zip(df["Row_Key"], df["Label"]))
+    key_list = sorted(key_to_label, key=lambda k: key_to_label[k])
+    yamal_keys = [k for k in key_list if k.startswith("Lamine Yamal|")]
+    default_idx = key_list.index(yamal_keys[0]) if yamal_keys else 0
+    target_key = st.selectbox(
+        "Referans Alınacak Yıldız Oyuncu",
+        key_list,
+        index=default_idx,
+        format_func=lambda k: key_to_label[k],
+    )
+with c2:
+    sim_max_age = st.slider("Alternatif Oyuncu Maksimum Yaş", 17, 38, 23)
+with c3:
+    top_n_sim = st.slider("Listelenecek Oyuncu Sayısı", 5, 20, 10)
+
+similar_df = cached_similar_players(
+    data_key, target_key, top_n_sim, sim_max_age, tuple(selected_leagues), team_style_weight
+)
+
+ref_row = df[df["Row_Key"] == target_key].iloc[0]
+st.info(
+    f"**Referans Oyuncu:** {ref_row['Player']} ({ref_row['Squad']} - {ref_row['League']}) | "
+    f"**Rol:** {ROLE_GROUP_LABELS.get(ref_row['Score_Group'], ref_row['Score_Group'])} | **Yaş:** {int(ref_row['Age'])} | "
+    f"**OptiScout Skoru:** {ref_row['OptiScout_Score']}"
+)
+
+col_table, col_radar = st.columns([3, 2])
+with col_table:
+    sim_cols = [
+        "Player", "Squad", "Age", "Similarity_Score", "Style_Score", "Level_Score", "OptiScout_Score",
+        "Gls_p90", "Ast_p90",
+    ] + (["Team_Style_Fit"] if team_style_weight else []) + (["Market_Value_M"] if has_values else [])
+    sim_view = similar_df[sim_cols].copy()
+    if "Team_Style_Fit" in sim_view:
+        sim_view["Team_Style_Fit"] = (sim_view["Team_Style_Fit"] * 100).round(0)
+    show_table(sim_view, hide_index=True)
+    st.caption(
+        "**Stil:** profilin yönü (kosinüs benzerliği; 100 aynı profil, 0 ilişkisiz, negatif zıt). "
+        "**Seviye:** üretim hacminin yakınlığı (aynı yönde ama çok daha üretken bir yıldız düşük alır). "
+        "**Benzerlik** = Stil × (0,65 + 0,35 × Seviye)."
+        + (f" **Takım stili:** adayın takımının, {ref_row['Squad']}'ın oyun stiline uyumu (0-100); "
+           "sıralama benzerlik × takım stili çarpanıyla yapılır." if team_style_weight else "")
+    )
+
+with col_radar:
+    if not similar_df.empty:
+        compare_key = st.selectbox(
+            "Radar Grafiğinde Karşılaştırılacak Aday:",
+            similar_df["Row_Key"].tolist(),
+            format_func=lambda k: key_to_label[k],
+        )
+        comp_row = similar_df[similar_df["Row_Key"] == compare_key].iloc[0]
+
+        if ref_row["Score_Group"] == "GK":
+            # Kaleci: alt metrikler rol içi metrik puanları (yüzdelik + z-skor karışımı)
+            radar_cats = ["SavePct_score", "CSPct_score", "GA90_score", "Saves_score", "Discipline_Score", "OptiScout_Score"]
+            radar_labels = ["Kurtarış %", "Gol Yemeden %", "Az Gol Yeme", "Kurtarış Sayısı", "Disiplin", "Genel Skor"]
+            gk_pool = df[df["Score_Group"] == "GK"].set_index("Row_Key")
+            ref_row, comp_row = ref_row.copy(), comp_row.copy()
+            for src, dst, asc in [("SavePct_adj", "SavePct_score", True), ("CSPct_adj", "CSPct_score", True),
+                                  ("GA90_adj", "GA90_score", False), ("Saves_adj", "Saves_score", True)]:
+                pct_rank = (gk_pool[src].rank(pct=True, ascending=asc) * 100).round(1)
+                ref_row[dst] = pct_rank.get(ref_row["Row_Key"], 50.0)
+                comp_row[dst] = pct_rank.get(comp_row["Row_Key"], 50.0)
+        else:
+            radar_cats = ["Attacking_Score", "Creativity_Score", "Defensive_Score", "Discipline_Score", "OptiScout_Score"]
+            radar_labels = ["Hücum", "Yaratıcılık", "Savunma", "Disiplin", "Genel Skor"]
+
+        fig_radar = go.Figure()
+        fig_radar.add_trace(go.Scatterpolar(
+            r=[ref_row[c] for c in radar_cats],
+            theta=radar_labels,
+            fill="toself",
+            name=ref_row["Player"]
+        ))
+        fig_radar.add_trace(go.Scatterpolar(
+            r=[comp_row[c] for c in radar_cats],
+            theta=radar_labels,
+            fill="toself",
+            name=f"{comp_row['Player']} (Benzerlik: {comp_row['Similarity_Score']})"
+        ))
+        fig_radar.update_layout(
+            polar=dict(radialaxis=dict(visible=True, range=[0, 100])),
+            template="plotly_dark",
+            title="Profil Karşılaştırması (rol içi 0-100)",
+            legend=dict(orientation="h", yanchor="top", y=-0.08, xanchor="center", x=0.5),
+            margin=dict(l=60, r=60, t=60, b=40),
+        )
+        st.plotly_chart(fig_radar)

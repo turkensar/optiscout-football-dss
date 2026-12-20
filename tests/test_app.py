@@ -1,8 +1,8 @@
 """Uygulamanin kendisi icin acilis (smoke) testi.
 
-Hesaplama modulleri ayri testlerde; bu test app.py'nin bastan sona hatasiz calistigini,
-bes sekmenin de ciktigini ve temel etkilesimlerin (oyuncu kilitleme, kulup secimi, butce
-egrisi) hata vermedigini kontrol eder. Streamlit Cloud'daki import hatasi gibi sorunlari yakalar.
+Hesaplama modulleri ayri testlerde; bu test app.py'nin ve her sayfanin (views/) hatasiz
+calistigini ve temel etkilesimlerin (oyuncu kilitleme, kulup secimi, butce egrisi, oyuncu
+karsilastirma) hata vermedigini kontrol eder. Streamlit Cloud'daki import hatasi gibi sorunlari yakalar.
 """
 
 import os
@@ -27,22 +27,24 @@ def app():
     return at
 
 
-def test_app_starts_with_all_tabs(app):
-    assert len(app.tabs) == 6
+PAGES = ["views/discover.py", "views/similar.py", "views/compare.py", "views/opportunities.py",
+         "views/best_xi.py", "views/transfers.py"]
+
+
+def test_app_starts_and_every_page_runs(app):
     assert len(app.sidebar.slider) >= 3
-    assert len(app.get("plotly_chart")) >= 3
+    assert len(app.get("plotly_chart")) >= 1  # varsayılan sayfa: Oyuncu Keşfi
+    for page in PAGES:
+        app.switch_page(page).run()
+        _no_errors(app)
 
 
 def test_interactions_run_without_errors(app):
     # Kilitle: veri setindeki en yuksek skorlu oyuncu
     df = FootballDataProcessor().clean_and_engineer(min_minutes=270)
     top = df.sort_values("OptiScout_Score", ascending=False)["Player_ID"].iloc[0]
+    app.switch_page("views/best_xi.py").run()
     app.multiselect(key="xi_locked").set_value([top]).run()
-    _no_errors(app)
-
-    # Transfer sekmesinde baska bir kulup sec
-    club = next(sb for sb in app.selectbox if sb.label and "Kulüp" in sb.label)
-    club.set_value(club.options[1]).run()
     _no_errors(app)
 
     # Butce-performans egrisini hesapla
@@ -50,7 +52,14 @@ def test_interactions_run_without_errors(app):
     btn.click().run()
     _no_errors(app)
 
+    # Transfer sayfasinda baska bir kulup sec
+    app.switch_page("views/transfers.py").run()
+    club = next(sb for sb in app.selectbox if sb.label and "Kulüp" in sb.label)
+    club.set_value(club.options[1]).run()
+    _no_errors(app)
+
     # Kafa kafaya: oyuncu moduna gec (kart ve form grafigi uretilir)
+    app.switch_page("views/compare.py").run()
     app.radio(key="h2h_mode").set_value("Oyuncu vs oyuncu").run()
     _no_errors(app)
     assert app.get("download_button"), "paylasilabilir kart indirme dugmesi yok"
