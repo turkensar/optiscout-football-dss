@@ -488,16 +488,20 @@ Uygulama çok sayfalıdır: soldaki menüden sayfa seçilir ve her sayfa yalnız
 | Oyuncu | 🔎 Oyuncu Keşfi (sıralama, dört kadran, form) | `views/discover.py` |
 | Oyuncu | 👤 Oyuncu Profili (radar, güçlü/zayıf yönler, benzer oyuncular, PDF/PNG scout raporu) | `views/profile.py` |
 | Oyuncu | 🔁 Benzer Oyuncular (ikame, genç yetenek) | `views/similar.py` |
+| Oyuncu | 🌱 Genç Yetenekler (yaşıtlarına göre sıralama, form eğilimi, forma payı) | `views/young.py` |
 | Oyuncu | ⚔️ Karşılaştır (takım vs takım, oyuncu vs oyuncu, PNG kart) | `views/compare.py` |
 | Oyuncu | 💎 Piyasa Fırsatları (değer modeli) | `views/opportunities.py` |
 | Kadro | ⭐ En İyi 11 (MILP, bütçe eğrisi) | `views/best_xi.py` |
 | Kadro | 📋 Transfer Planlayıcı (boşluk analizi, transfer ve satış planı) | `views/transfers.py` |
+| Kişisel | ⭐ İzleme Listem (notlar, etiketler, JSON/CSV dışa-içe aktarma) | `views/watchlist_page.py` |
 | Bilgi | ℹ️ Metodoloji (bu README'nin yöntem bölümleri) | `views/methodology.py` |
 
 * `app.py`: sayfa ayarları, kenar çubuğu ve sayfa menüsü. Kenar çubuğunda temel ayarlar (minimum süre, ligler, form ağırlığı, takım stili) her zaman görünür; lig katsayıları, gerçekçi bedel ve hoca tercihi "⚙️ Gelişmiş ayarlar"da, veri tarihleri "📦 Veri kaynakları ve güncellik"te, kalite raporu "🩺 Veri kalitesi"ndedir.
 * `ui/common.py`: sayfaların ortak parçaları (önbellekli hesaplamalar, tablo, saha çizimi, grafik yardımcıları).
 * Oyuncu Keşfi, Benzer Oyuncular, Piyasa Fırsatları, En İyi 11 ve Transfer Planlayıcı tablolarında bir satıra tıklayınca o oyuncunun profili açılır. Profildeki yüzdelikler oyuncunun rol grubundaki, süre filtresini geçen oyuncularla kıyaslanır (`player_profile.py`); güçlü yön rolünde en az %70'lik, gelişim alanı en fazla %35'lik dilimdeki metriklerdir.
 * **Scout raporu** (`scout_report.py`): profil sayfasından tek sayfalık A4 rapor (PDF ve PNG) indirilir: özet kutular, rol içi yüzdelik radarı, güçlü yönler / gelişim alanları ve benzer oyuncular. Pillow ile çizilir, ek bağımlılık gerekmez.
+* **Genç Yetenek Göstergesi** (`talent.py`) = 0,6 × yaş grubu yüzdeliği (aynı rol ve yaş sınırındaki oyuncular arasında OptiScout sırası) + 0,2 × form eğilimi (veri geçmişindeki ilk ve son anlık görüntü arasındaki skor değişimi; geçmişi olmayan nötr) + 0,2 × forma payı (kulübündeki dakika payı). Tek sezon verisiyle bir potansiyel tahmini değil, bugünkü durumun özetidir.
+* **İzleme listesi** (`watchlist.py`): profilden ⭐ ile eklenir; not ve etiket tutulur. Streamlit Cloud'da kalıcı kayıt alanı olmadığından liste oturumdadır; JSON olarak indirilip sonra geri yüklenir (veri güncellemesinde oyuncu kimliği değişse bile ad + kulüple yeniden bulunur).
 * Sayfalar kenar çubuğundaki ayarları `ui.page_setup()` ile alır; hesaplama modülleri (`data_processor.py`, `squad_optimizer.py`...) arayüzden bağımsızdır.
 
 ---

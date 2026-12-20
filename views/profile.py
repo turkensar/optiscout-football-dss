@@ -5,6 +5,7 @@ globals().update(page_setup())
 
 import player_profile as pp  # noqa: E402
 import scout_report  # noqa: E402
+import watchlist as wlm  # noqa: E402
 
 st.subheader("👤 Oyuncu Profili")
 
@@ -47,6 +48,20 @@ if isinstance(info["foot"], str):
 if pd.notna(info["height"]):
     sub.append(f"{info['height'] / 100:.2f} m")
 st.caption(" · ".join(str(x) for x in sub if x))
+
+_wl = st.session_state.setdefault("watchlist", {})
+_in_wl = row_key in _wl
+w1, w2 = st.columns([1, 4])
+if w1.button("★ Listeden çıkar" if _in_wl else "⭐ İzleme listesine ekle", key="wl_toggle"):
+    st.session_state["watchlist"] = (wlm.remove(_wl, row_key) if _in_wl
+                                     else wlm.add(_wl, row_key, info["name"], info["club"]))
+    st.rerun()
+if _in_wl:
+    _note = w2.text_input("Scout notu", value=_wl[row_key].get("note", ""), key=f"wl_note_{row_key}",
+                          placeholder="ör. sol ayağı çok iyi, hava toplarında zayıf",
+                          label_visibility="collapsed")
+    if _note != _wl[row_key].get("note", ""):
+        _wl[row_key]["note"] = _note
 
 m1, m2, m3, m4 = st.columns(4)
 m1.metric("OptiScout", f"{info['score']:.1f}" if pd.notna(info["score"]) else "—",

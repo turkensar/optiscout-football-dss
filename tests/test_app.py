@@ -27,8 +27,8 @@ def app():
     return at
 
 
-PAGES = ["views/home.py", "views/discover.py", "views/profile.py", "views/similar.py", "views/compare.py", "views/opportunities.py",
-         "views/best_xi.py", "views/transfers.py", "views/methodology.py"]
+PAGES = ["views/home.py", "views/discover.py", "views/profile.py", "views/similar.py", "views/young.py", "views/compare.py", "views/opportunities.py",
+         "views/best_xi.py", "views/transfers.py", "views/watchlist_page.py", "views/methodology.py"]
 
 
 def test_app_starts_and_every_page_runs(app):
@@ -69,3 +69,10 @@ def test_interactions_run_without_errors(app):
     _no_errors(app)
     labels = [b.label for b in app.get("download_button")]
     assert any("PDF" in str(l) for l in labels), labels
+
+    # İzleme listesi: profilden ekle, liste sayfasında görünsün
+    next(b for b in app.button if b.key == "wl_toggle").click().run()
+    _no_errors(app)
+    assert len(app.session_state["watchlist"]) == 1
+    app.switch_page("views/watchlist_page.py").run()
+    _no_errors(app)

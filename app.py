@@ -188,12 +188,16 @@ _pages = {
         st.Page("views/discover.py", title="Oyuncu Keşfi", icon="🔎", url_path="kesif"),
         st.Page("views/profile.py", title="Oyuncu Profili", icon="👤", url_path="profil"),
         st.Page("views/similar.py", title="Benzer Oyuncular", icon="🔁", url_path="benzer"),
+        st.Page("views/young.py", title="Genç Yetenekler", icon="🌱", url_path="gencler"),
         st.Page("views/compare.py", title="Karşılaştır", icon="⚔️", url_path="karsilastir"),
         st.Page("views/opportunities.py", title="Piyasa Fırsatları", icon="💎", url_path="firsatlar"),
     ],
     "Kadro": [
         st.Page("views/best_xi.py", title="En İyi 11", icon="⭐", url_path="en-iyi-11"),
         st.Page("views/transfers.py", title="Transfer Planlayıcı", icon="📋", url_path="transfer"),
+    ],
+    "Kişisel": [
+        st.Page("views/watchlist_page.py", title="İzleme Listem", icon="⭐", url_path="izleme-listesi"),
     ],
     "Bilgi": [
         st.Page("views/methodology.py", title="Metodoloji", icon="ℹ️", url_path="metodoloji"),
