@@ -57,6 +57,15 @@ def test_interactions_run_without_errors(app):
     club = next(sb for sb in app.selectbox if sb.label and "Kulüp" in sb.label)
     club.set_value(club.options[1]).run()
     _no_errors(app)
+    # Önerilen bir transferi reddet ve alternatif planları hesapla
+    rej = next((m for m in app.multiselect if m.key == "plan_rejected"), None)
+    if rej is not None:
+        rej.set_value(rej.options[:1]).run()
+        _no_errors(app)
+    alt = next((t for t in app.toggle if t.key == "plan_alts"), None)
+    if alt is not None:
+        alt.set_value(True).run()
+        _no_errors(app)
 
     # Kafa kafaya: oyuncu moduna gec (kart ve form grafigi uretilir)
     app.switch_page("views/compare.py").run()

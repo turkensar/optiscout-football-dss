@@ -133,6 +133,15 @@ def cached_transfer_plan(min_minutes: int, score_mix: tuple, leagues: tuple, clu
         style_fit=cached_style_fit(club) if style_weight else None, style_weight=style_weight, **kwargs)
 
 
+@st.cache_data(max_entries=16, show_spinner="Alternatif planlar hesaplanıyor...")
+def cached_alternative_plans(min_minutes: int, score_mix: tuple, leagues: tuple, club: str, skip_ids: tuple,
+                             protected_ids: tuple = None, style_weight: float = 0.0, **kwargs):
+    return _optimizer(min_minutes, score_mix, own_pool=True).alternative_plans(
+        club, n_plans=2, skip_ids=list(skip_ids), target_leagues=list(leagues),
+        protected_ids=list(protected_ids) if protected_ids is not None else None,
+        style_fit=cached_style_fit(club) if style_weight else None, style_weight=style_weight, **kwargs)
+
+
 @st.cache_data(max_entries=32, show_spinner=False)
 def cached_own_squad(min_minutes, score_mix: tuple, club: str) -> pd.DataFrame:
     """Kulübün mevcut kadrosu (süre filtresinin altındaki kendi oyuncuları dahil)."""

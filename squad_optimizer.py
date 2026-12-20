@@ -610,6 +610,7 @@ class SquadOptimizer:
         style_weight: float = 0.0,
         priority_roles: list = None,
         unavailable_ids: list = None,
+        excluded_ids: list = None,
     ) -> dict:
         """
         Kulüp boşluk analizi ve transfer planı.
@@ -638,6 +639,9 @@ class SquadOptimizer:
         alınır (taraftarın / teknik heyetin "şu mevki alınmalı" kararı). Dizilişte olmayan roller
         yok sayılır; transfer sayısı en az bu rollerin sayısı kadar olur. Bu roller boşluk ve aday
         listelerinde de en başta gösterilir.
+
+        `excluded_ids`: aday olmayacak dış oyuncular (Player_ID). Kullanıcının "bu oyuncuyu istemiyorum"
+        dediği isimler ya da alternatif planlarda önceki planların transferleri.
         """
         if formation not in self.FORMATIONS:
             raise ValueError(f"Gecersiz formasyon: {formation}")
@@ -659,6 +663,9 @@ class SquadOptimizer:
         ext = ext[ext[cost_column].notna()] if cost_column in ext.columns else ext.iloc[0:0]
         # Kulübün kendi oyuncusu başka bir kulüp satırıyla da görünüyorsa (sezon içi transfer) dışla
         ext = ext[~ext["Player_ID"].isin(own["Player_ID"])]
+        n_user_excluded = int(ext["Player_ID"].isin(excluded_ids or []).sum())
+        if excluded_ids:
+            ext = ext[~ext["Player_ID"].isin(excluded_ids)]
         # Gerçekçilik: kulübün seviyesine göre gelmesi beklenmeyen oyuncular aday değildir
         n_before = len(ext)
         if realistic:
@@ -727,6 +734,7 @@ class SquadOptimizer:
             "club_value_eur": self.club_value(club),
             "excluded_unrealistic": n_unrealistic,
             "excluded_no_value": n_no_value,
+            "excluded_by_user": n_user_excluded,
             "deltas": pd.DataFrame(),
             "priority_roles": priority_roles,
         }
@@ -744,7 +752,7 @@ class SquadOptimizer:
 
             # 4) Boşluk başına alternatif adaylar
             ext_records = ext.to_dict("records")
-            for _, gap in gaps.iterrows():
+            for _, gap in (gaps.iterrows() if n_candidates > 0 else iter(())):
                 role = gap["Assigned_Role"]
                 rows = []
                 for rec in ext_records:
@@ -783,6 +791,27 @@ class SquadOptimizer:
                     ~result["dropped"]["Player_ID"].isin(result["sold"]["Player_ID"])]
 
         return result
+
+    def alternative_plans(self, club: str, n_plans: int = 2, skip_ids: list = None, **kwargs) -> list:
+        """
+        Birbirinden tamamen farklı isimlerle transfer planları (Plan B, Plan C, ...).
+
+        Her plan, `skip_ids` (ör. Plan A'nın transferleri ve kullanıcının istemediği oyuncular) ile önceki
+        alternatiflerin transferleri aday dışı bırakılarak aynı kısıtlarla yeniden çözülür. Böylece ilk
+        tercih olmazsa (kulüp satmaz, oyuncu gelmek istemez) ikinci ve üçüncü seçenek hazır olur.
+        Plan bulunamazsa ya da artık transfer yapılamıyorsa liste kısalır.
+        """
+        skip = list(skip_ids or [])
+        kwargs = {**kwargs, "n_candidates": 0}
+        kwargs.pop("excluded_ids", None)
+        plans = []
+        for _ in range(n_plans):
+            res = self.plan_transfers(club, excluded_ids=skip, **kwargs)
+            if res["plan"]["status"] != "Optimal" or res["signings"].empty:
+                break
+            plans.append(res)
+            skip += res["signings"]["Player_ID"].tolist()
+        return plans
 
     @staticmethod
     def position_deltas(base_xi: pd.DataFrame, plan_xi: pd.DataFrame) -> pd.DataFrame:

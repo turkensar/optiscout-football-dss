@@ -114,11 +114,13 @@ else:
             placeholder="Oyuncu seçin",
         )
 
-    plan = cached_transfer_plan(
-        data_key,
-        score_mix,
-        tuple(selected_leagues),
-        club,
+    # "Bu oyuncuyu istemiyorum": reddedilen adaylar oturumda tutulur, kulüp değişince sıfırlanır
+    if st.session_state.get("plan_rejected_club") != club:
+        st.session_state["plan_rejected_club"] = club
+        st.session_state["plan_rejected"] = []
+    rejected_ids = list(st.session_state.get("plan_rejected", []))
+
+    plan_args = dict(
         protected_ids=tuple(protected_ids) if protected_ids is not None else None,
         formation=plan_formation,
         budget_eur=plan_budget_m * 1e6,
@@ -134,6 +136,8 @@ else:
         priority_roles=tuple(priority_roles),
         unavailable_ids=tuple(unavailable_ids),
     )
+    plan = cached_transfer_plan(data_key, score_mix, tuple(selected_leagues), club,
+                                excluded_ids=tuple(rejected_ids), **plan_args)
     _low = plan.get("own_low_minutes", 0)
     st.caption(
         f"{club} kadrosu **{plan['own_players']} oyuncudan** oluşur"
@@ -262,6 +266,19 @@ else:
                     sg["Row_Key"], key="tbl_signings",
                     hide_index=True,
                 )
+            _cur = df[df["Is_Current_Club"]] if "Is_Current_Club" in df.columns else df
+            _names = dict(zip(_cur["Player_ID"], _cur["Player"] + " (" + _cur["Squad"] + ")"))
+            _opts = list(dict.fromkeys(rejected_ids + plan["signings"].get("Player_ID", pd.Series(dtype=str)).tolist()))
+            if _opts:
+                st.multiselect(
+                    "🚫 İstemediğim oyuncular",
+                    options=_opts, key="plan_rejected",
+                    format_func=lambda pid: _names.get(pid, str(pid)),
+                    help="Önerilen bir transferi beğenmediysen (gelmez, kulübü satmaz, tarzına uymaz) buraya ekle: "
+                         "o oyuncu aday dışı kalır ve plan kalan adaylarla yeniden hesaplanır. Çıkarırsan geri gelir. "
+                         "Liste kulüp değişince sıfırlanır.",
+                    placeholder="Önerilen transferlerden seç",
+                )
             if not plan["sold"].empty:
                 st.markdown("**💸 Satılanlar** (gelir bütçeye eklendi)")
                 sold = plan["sold"].assign(Sale_Value_M=(plan["sold"]["Sale_Value_EUR"] / 1e6).round(1))
@@ -272,6 +289,54 @@ else:
                     plan["dropped"][["Assigned_Role", "Player", "Effective_Score"]],
                     hide_index=True,
                 )
+
+        if after["status"] == "Optimal" and not plan["signings"].empty:
+            st.markdown("**🔀 Alternatif planlar**")
+            if st.toggle("Plan B ve Plan C'yi hesapla", key="plan_alts",
+                         help="Aynı bütçe ve kısıtlarla, Plan A'daki isimler hiç kullanılmadan yeni bir plan (B), "
+                              "sonra A ve B'deki isimler olmadan bir plan daha (C) kurulur. İlk tercih olmazsa "
+                              "yedek seçenekler hazır olur. Hesap birkaç saniye sürer."):
+                alts = cached_alternative_plans(
+                    data_key, score_mix, tuple(selected_leagues), club,
+                    skip_ids=tuple(rejected_ids + plan["signings"]["Player_ID"].tolist()), **plan_args)
+                all_plans = [("A", plan)] + [(chr(ord("B") + i), p) for i, p in enumerate(alts)]
+                fee_col = "Est_Fee_M" if use_contracts else "Market_Value_M"
+                rows = []
+                for label, p in all_plans:
+                    sg = p["signings"]
+                    rows.append({
+                        "Plan": f"Plan {label}",
+                        "Transferler": ", ".join(f"{r.Player} ({r.Assigned_Role})" for r in sg.itertuples()),
+                        "Harcanan": fmt_value(p["spent_eur"] / 1e6),
+                        "Skor": p["plan"]["avg_effective_score"],
+                        "Fark": round(p["plan"]["avg_effective_score"] - base["avg_effective_score"], 1),
+                    })
+                st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch", column_config={
+                    "Transferler": st.column_config.TextColumn(width="large"),
+                    "Skor": st.column_config.NumberColumn("Transfer sonrası 11", format="%.1f"),
+                    "Fark": st.column_config.NumberColumn("Mevcut 11'e göre", format="%+.1f")})
+                if team_style_weight and any(p["plan"]["avg_effective_score"] > plan["plan"]["avg_effective_score"]
+                                             for p in alts):
+                    st.caption("Plan A seçilirken kenar çubuğundaki takım stili uyumu da hesaba katılır; tablodaki skor "
+                               "yalnızca oyuncu skorudur. Bu yüzden bir alternatif, skorda A'yı biraz geçebilir "
+                               "ama stil uyumu daha düşüktür.")
+                if len(alts) < 2:
+                    st.caption("Bu kısıtlarla daha fazla farklı plan kurulamadı (bütçe ya da aday sayısı yetmiyor).")
+                for label, p in all_plans[1:]:
+                    with st.expander(f"Plan {label}: transferler ve 11"):
+                        a1, a2 = st.columns([3, 2])
+                        with a1:
+                            sg = p["signings"]
+                            player_table(
+                                sg[["Assigned_Role", "Player", "Squad", "League", "Age", fee_col, "Effective_Score"]],
+                                sg["Row_Key"], key=f"tbl_alt_{label}", hide_index=True)
+                            if not p["sold"].empty:
+                                st.caption("Satılanlar: " + ", ".join(p["sold"]["Player"]))
+                        with a2:
+                            st.plotly_chart(draw_tactical_pitch(p["plan"]["squad"], True, f"Plan {label} (★ = yeni)",
+                                                                home_club=club, narrow=True), key=f"pitch_alt_{label}")
+                st.caption("Planlar birbirinden tamamen farklı isimler kullanır; skor farkı küçükse ikinci tercih "
+                           "neredeyse aynı iyileşmeyi sağlar demektir.")
 
         if team_style().available and team_style().profile(club).size:
             with st.expander(f"🎨 {club} oyun stili ve stile en yakın takımlar"):
