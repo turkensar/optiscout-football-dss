@@ -521,6 +521,23 @@ if _versions:
         + "".join(f" · TM {TM_LEAGUE_NAMES.get(k, k)} {d}" for k, d in _versions.get("transfermarkt_live", {}).items())
         + (f" · Sofascore {_versions['sofascore_updated']}" if _versions.get("sofascore_updated") else "")
     )
+    _qr_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "quality_report.json")
+    if os.path.exists(_qr_path):
+        try:
+            with open(_qr_path, encoding="utf-8") as _fh:
+                _qr = json.load(_fh)
+            _qw = _qr.get("warnings", [])
+            with st.sidebar.expander(f"🩺 Veri kalitesi ({_qr.get('date', '?')})" + (f" · ⚠️ {len(_qw)}" if _qw else " · ✅")):
+                _qs = _qr.get("summary", {})
+                st.caption(f"{_qs.get('rows', 0):,} kayıt · piyasa değeri eşleşmesi %{_qs.get('value_%', '?')} · "
+                           f"sezon içi transfer {_qs.get('multi_club_players', 0)} oyuncu · güncel kadroya göre "
+                           f"ayrılan {_qs.get('left_club_rows', 0)} satır")
+                for _w in _qw:
+                    st.markdown(f"- {_w}")
+                if not _qw:
+                    st.caption("Son güncellemede sorun bulunmadı. Ayrıntılar: `data/quality_report.md`")
+        except (OSError, ValueError):
+            pass
     _tm_date = _versions.get("transfermarkt_snapshot")
     _tm_live = [TM_LEAGUE_NAMES.get(k, k) for k in _versions.get("transfermarkt_live", {})]
     if _tm_date and (pd.Timestamp.today().normalize() - pd.Timestamp(_tm_date)).days > 60:

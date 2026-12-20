@@ -219,6 +219,9 @@ def main(argv=None) -> int:
     args = parser.parse_args(argv)
 
     today = dt.date.today().isoformat()
+    # Kalite raporu için güncelleme öncesi piyasa değerleri (oyuncu bazında karşılaştırma)
+    mv_path = os.path.join(DATA_DIR, "market_values.csv")
+    previous_mv = pd.read_csv(mv_path) if os.path.exists(mv_path) else None
     try:
         with tempfile.TemporaryDirectory() as tmp:
             big5_info = tm_info = None
@@ -278,6 +281,12 @@ def main(argv=None) -> int:
         # Form gecmisi: guncel verinin skorlarini data/history'ye ekle (veri degismediyse yazmaz)
         from scripts.snapshot import main as snapshot
         snapshot([])
+        # Veri kalite raporu (data/quality_report.md): sorun varsa uyarı yazar, güncellemeyi durdurmaz
+        try:
+            from scripts.data_quality import main as data_quality
+            data_quality([], previous_mv=previous_mv)
+        except Exception as exc:  # noqa: BLE001
+            print(f"UYARI: veri kalite raporu yazılamadı ({exc}).")
     except UpdateError as exc:
         print(f"HATA: {exc}", file=sys.stderr)
         return 1

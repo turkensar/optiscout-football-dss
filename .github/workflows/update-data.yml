@@ -59,7 +59,8 @@ jobs:
       - name: Degisiklik varsa commit'le
         run: |
           FILES="data/players_data_light-2026_2027.csv data/market_values.csv data/team_style.csv data/fotmob_players.csv data/history"
-          git add $FILES data/data_versions.json
+          # Kalite raporu her calismada yenilenir; tek basina commit sebebi sayilmaz
+          git add $FILES data/data_versions.json data/quality_report.md data/quality_report.json
           if git diff --cached --quiet -- $FILES; then
             echo "Veride degisiklik yok; commit atilmadi."
             exit 0

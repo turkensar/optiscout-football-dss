@@ -451,6 +451,19 @@ Kartlardaki yazı tipi [Inter](https://rsms.me/inter/)'dir (`assets/fonts/`, SIL
 
 ---
 
+## 🩺 Veri Kalite Raporu
+
+Her veri güncellemesinden sonra `scripts/data_quality.py` çalışır (elle de çalıştırılabilir) ve `data/quality_report.md` yazar:
+
+* Lig başına oyuncu kaydı, kulüp sayısı ve piyasa değeri / alt mevki / FotMob / Sofascore eşleşme oranı
+* Sezon içinde kulüp değiştiren oyuncular ve güncel Transfermarkt kadrosuna göre kulübünden ayrılanlar
+* Bir önceki güncellemeye göre yeni / kaybolan eşleşmeler ve olağan dışı değer değişimleri (>%60 ve ≥ €10M)
+* Kaynak yaşları (hangi veri kaç gündür güncellenmedi)
+
+Bir ligin eşleşme oranı 10 puandan fazla düşerse, oyuncu kaydı %20'den fazla azalırsa, bir lig kaybolursa ya da bir kaynak 45 günden eskiyse uyarı verilir (GitHub Actions'ta sarı uyarı, uygulamada kenar çubuğundaki "🩺 Veri kalitesi" kutusu). Rapor güncellemeyi durdurmaz.
+
+---
+
 ## ⚠️ Bilinen Sınırlamalar
 
 * **xG/xA yok:** FBref artık gelişmiş Opta metriklerini yayınlamadığı için skorlar gol, asist ve şut gibi temel istatistiklere dayanır.
