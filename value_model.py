@@ -24,7 +24,7 @@ import pandas as pd
 from sklearn.compose import ColumnTransformer
 from sklearn.linear_model import RidgeCV
 from sklearn.metrics import r2_score
-from sklearn.model_selection import KFold, cross_val_predict
+from sklearn.model_selection import GroupKFold, cross_val_predict
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
@@ -68,7 +68,11 @@ class MarketValueModel:
         if len(self.train) < 50:
             raise ValueError("Model için yeterli piyasa değeri eşleşmesi yok")
         X = self.train[NUM_FEATURES + CAT_FEATURES]
-        kf = KFold(N_FOLDS, shuffle=True, random_state=RANDOM_STATE)
+        # Gruplu çapraz doğrulama: sezon içinde kulüp değiştiren oyuncunun iki kaydı aynı gruba
+        # düşer; böylece model bir oyuncunun bir kaydını eğitimde görüp diğerini "hiç görmeden"
+        # tahmin etmiş sayılmaz (veri sızıntısı)
+        groups = self._groups()
+        kf = list(GroupKFold(N_FOLDS).split(X, self.y, groups))
 
         # 1) Out-of-fold tahminler (fırsat tespiti bunlarla yapılır)
         oof = cross_val_predict(_make_model(NUM_FEATURES, CAT_FEATURES), X, self.y, cv=kf)
@@ -78,10 +82,7 @@ class MarketValueModel:
         ctx_num = ["Age", "Age2"]
         oof_ctx = cross_val_predict(_make_model(ctx_num, CAT_FEATURES),
                                     self.train[ctx_num + CAT_FEATURES], self.y, cv=kf)
-        club = self._leave_one_out_club_strength()
-        X_club = self.train[NUM_FEATURES + CAT_FEATURES].assign(Club_Strength=club)
-        oof_club = cross_val_predict(_make_model(NUM_FEATURES + ["Club_Strength"], CAT_FEATURES),
-                                     X_club, self.y, cv=kf)
+        oof_club = self._club_strength_oof(kf)
 
         self.metrics = {
             "n_train": int(len(self.train)),
@@ -103,13 +104,33 @@ class MarketValueModel:
         self.effects = self._effects(full)
         return self
 
-    def _leave_one_out_club_strength(self) -> pd.Series:
-        """Takım arkadaşlarının ortalama log değeri (oyuncunun kendisi hariç)."""
-        logv = self.y
-        g = logv.groupby(self.train["Squad"])
-        s, n = g.transform("sum"), g.transform("count")
-        loo = (s - logv) / (n - 1).replace(0, np.nan)
-        return loo.fillna(logv.mean())
+    def _groups(self) -> np.ndarray:
+        """Çapraz doğrulama grupları: aynı kişi (Player_ID) hep aynı grupta."""
+        key = "Player_ID" if "Player_ID" in self.train.columns else "Row_Key"
+        if key not in self.train.columns:
+            return np.arange(len(self.train))
+        return pd.factorize(self.train[key])[0]
+
+    def _club_strength_oof(self, folds) -> np.ndarray:
+        """Kulüp gücü (takım arkadaşlarının ortalama log değeri) her katmanda YALNIZCA eğitim
+        verisinden hesaplanır; test oyuncusunun kendi değeri hiçbir aşamada kullanılmaz."""
+        squads = self.train["Squad"].to_numpy()
+        y = self.y.to_numpy()
+        out = np.full(len(y), np.nan)
+        for tr, te in folds:
+            ytr = pd.Series(y[tr])
+            g = ytr.groupby(squads[tr])
+            s, n = g.transform("sum").to_numpy(), g.transform("count").to_numpy()
+            with np.errstate(invalid="ignore", divide="ignore"):
+                loo = np.where(n > 1, (s - y[tr]) / (n - 1), np.nan)
+            club_tr = np.where(np.isnan(loo), ytr.mean(), loo)
+            means = ytr.groupby(squads[tr]).mean()
+            club_te = pd.Series(squads[te]).map(means).fillna(ytr.mean()).to_numpy()
+            Xtr = self.train.iloc[tr][NUM_FEATURES + CAT_FEATURES].assign(Club_Strength=club_tr)
+            Xte = self.train.iloc[te][NUM_FEATURES + CAT_FEATURES].assign(Club_Strength=club_te)
+            m = _make_model(NUM_FEATURES + ["Club_Strength"], CAT_FEATURES).fit(Xtr, y[tr])
+            out[te] = m.predict(Xte)
+        return out
 
     def _effects(self, model) -> pd.DataFrame:
         """Katsayıları yüzdesel etkiye çevirir: değer kaç kat/yüzde değişir."""
@@ -143,6 +164,8 @@ class MarketValueModel:
         max_age: float = 40,
         roles: list = None,
         top_n: int = 25,
+        leagues: list = None,
+        contract_statuses: list = None,
     ) -> pd.DataFrame:
         """
         Fırsat oyuncuları: rolünde üst dilimde performans gösteren (varsayılan: rol içi
@@ -161,4 +184,10 @@ class MarketValueModel:
         )
         if roles:
             mask &= p["Score_Group"].isin(roles)
+        # Bütün filtreler sıralamadan ÖNCE uygulanır: aksi halde dünya genelindeki ilk N'e
+        # giremeyen ama kendi liginde çok iyi fırsat olan oyuncular kaybolur
+        if leagues is not None:
+            mask &= p["League"].isin(leagues)
+        if contract_statuses is not None and "Contract_Status" in p.columns:
+            mask &= p["Contract_Status"].isin(contract_statuses)
         return p[mask].sort_values("Value_Ratio", ascending=False).head(top_n)

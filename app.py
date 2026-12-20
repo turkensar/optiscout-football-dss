@@ -89,13 +89,26 @@ def cached_similar_players(min_minutes: int, target_key: str, top_n: int, max_ag
     )
 
 
-def _optimizer(min_minutes: int, score_mix: tuple, leagues: tuple = None) -> SquadOptimizer:
-    """Karar skoru eklenmiş havuzla optimizer kurar. score_mix = (form ağırlığı, hoca tercihi ağırlığı)."""
+# Kulübün kendi kadrosu için alt süre eşiği: süre filtresine takılan kendi oyuncuları da mevcut
+# 11'e aday olur (tamamen oynamamış/sakat oyuncunun istatistiği olmadığından 90 dk alt sınır)
+OWN_SQUAD_MIN_MINUTES = 90
+
+
+def _optimizer(min_minutes, score_mix: tuple, leagues: tuple = None, own_pool: bool = False) -> SquadOptimizer:
+    """Karar skoru eklenmiş havuzla optimizer kurar. score_mix = (form ağırlığı, hoca tercihi ağırlığı).
+    own_pool=True: kulüp kadrosu süre filtresinden muaf (bkz. SquadOptimizer.own_squad)."""
     df, _, _ = load_processed_data(min_minutes)
     if leagues is not None:
         df = df[df["League"].isin(leagues)]
     form_w, coach_w = score_mix
-    return SquadOptimizer(add_decision_score(df, form_w, coach_w), score_column="Decision_Score")
+    pool = None
+    if own_pool:
+        key = min_minutes if isinstance(min_minutes, tuple) else (int(min_minutes), ())
+        if key[0] > OWN_SQUAD_MIN_MINUTES:
+            full, _, _ = load_processed_data((OWN_SQUAD_MIN_MINUTES, key[1]))
+            pool = add_decision_score(full, form_w, coach_w)
+    return SquadOptimizer(add_decision_score(df, form_w, coach_w), score_column="Decision_Score",
+                          own_pool=pool)
 
 
 @st.cache_data(max_entries=64, show_spinner="Optimum 11 hesaplanıyor...")
@@ -116,16 +129,23 @@ def cached_frontier(min_minutes: int, score_mix: tuple, leagues: tuple, excluded
 @st.cache_data(max_entries=32, show_spinner="Transfer planı hesaplanıyor...")
 def cached_transfer_plan(min_minutes: int, score_mix: tuple, leagues: tuple, club: str,
                          protected_ids: tuple = None, style_weight: float = 0.0, **kwargs):
-    return _optimizer(min_minutes, score_mix).plan_transfers(
+    return _optimizer(min_minutes, score_mix, own_pool=True).plan_transfers(
         club, target_leagues=list(leagues),
         protected_ids=list(protected_ids) if protected_ids is not None else None,
         style_fit=cached_style_fit(club) if style_weight else None, style_weight=style_weight, **kwargs)
 
 
+@st.cache_data(max_entries=32, show_spinner=False)
+def cached_own_squad(min_minutes, score_mix: tuple, club: str) -> pd.DataFrame:
+    """Kulübün mevcut kadrosu (süre filtresinin altındaki kendi oyuncuları dahil)."""
+    own = _optimizer(min_minutes, score_mix, own_pool=True).own_squad(club)
+    return own[["Player_ID", "Player", "Min", "Low_Minutes"]].sort_values("Min", ascending=False)
+
+
 @st.cache_data(max_entries=64, show_spinner=False)
 def cached_club_xi(min_minutes: int, score_mix: tuple, club: str, formation: str):
     """Kulübün kendi kadrosuyla kurulabilecek en iyi 11 (transfersiz)."""
-    return _optimizer(min_minutes, score_mix).club_xi(club, formation)
+    return _optimizer(min_minutes, score_mix, own_pool=True).club_xi(club, formation)
 
 
 @st.cache_data(max_entries=8, show_spinner=False)
@@ -928,13 +948,13 @@ with tab3:
                 hide_index=True,
                 height=(len(xi_df) + 1) * 35 + 3,
             )
-    elif result.get("lock_issue"):
+    elif result.get("lock_issue") and not result.get("diagnosis", {}).get("reason") == "budget":
         st.error(f"Uygun bir 11 bulunamadı: {result['lock_issue']}. Kilitleri azaltın ya da kısıtları esnetin.")
     else:
-        st.error(
-            "Seçilen kısıtlarla uygun bir 11 bulunamadı (Infeasible). "
-            "Bütçe, yaş veya kulüp sınırını esnetin."
-        )
+        st.error("Seçilen kısıtlarla uygun bir 11 bulunamadı. "
+                 + result.get("diagnosis", {}).get("message", "Bütçe, yaş veya kulüp sınırını esnetin."))
+        if budget_eur and result.get("excluded_no_value"):
+            st.caption(f"Piyasa değeri bulunamayan {result['excluded_no_value']} oyuncu bütçeli çözüme dahil edilemedi.")
 
     if has_values:
         st.markdown("---")
@@ -1024,6 +1044,17 @@ with tab4:
         )
         if len(priority_roles) > max_signings:
             st.caption(f"Transfer sayısı {len(priority_roles)}'e çıkarıldı (seçilen mevki sayısı).")
+        _own = cached_own_squad(data_key, score_mix, club)
+        _own_names = dict(zip(_own["Player_ID"], _own["Player"] + " (" + _own["Min"].astype(int).astype(str) + " dk)"))
+        unavailable_ids = st.multiselect(
+            "🚑 Kadroda sayılmayacak oyuncular (sakat / ayrıldı)",
+            options=list(_own_names),
+            format_func=lambda pid: _own_names[pid],
+            help="Veri, sakatlıkları ve sezon ortasında ayrılan oyuncuları her zaman bilemez. Burada seçtiğin "
+                 "oyuncular mevcut 11'e ve transfer sonrası 11'e alınmaz; o mevki transfer ihtiyacı olarak görünür. "
+                 "Süre filtresinin altında kalıp yine de kadroda sayılan oyuncular, kulübün en çok oynayanının "
+                 f"dakikasının en az %{int(SquadOptimizer.OWN_SQUAD_MIN_SHARE * 100)}'i kadar oynamış olanlardır.",
+        )
         r1, r2, r3 = st.columns([1, 2, 2])
         with r1:
             realistic = st.checkbox(
@@ -1093,13 +1124,22 @@ with tab4:
             max_value_share=max_share_pct / 100.0,
             style_weight=team_style_weight,
             priority_roles=tuple(priority_roles),
+            unavailable_ids=tuple(unavailable_ids),
         )
+        _low = plan.get("own_low_minutes", 0)
         st.caption(
-            f"{club} kadrosu, kenar çubuğundaki minimum süre filtresini (≥ {min_mins} dk) geçen "
-            f"**{plan['own_players']} oyuncudan** oluşur. Sakat veya az süre almış oyuncuları da "
-            "katmak için filtreyi düşürün. Transfer hedefleri seçili liglerden aranır; "
+            f"{club} kadrosu **{plan['own_players']} oyuncudan** oluşur"
+            + (f"; bunların {_low}'i süre filtresinin (≥ {min_mins} dk) altında ama kadroda sayılır "
+               "(kulübün en çok oynayanının dakikasının en az "
+               f"%{int(SquadOptimizer.OWN_SQUAD_MIN_SHARE * 100)}'i kadar oynamış olmak şartıyla; az veriyle "
+               "skorları ortalamaya yakındır)"
+               if _low else "")
+            + ". Transfer hedefleri seçili liglerden ve süre filtresini geçen oyunculardan aranır; "
             "aynı kulüpten en fazla 1 oyuncu alınır."
         )
+        if plan.get("excluded_no_value"):
+            st.caption(f"ℹ️ Seçili liglerde piyasa değeri bilinmeyen {plan['excluded_no_value']} oyuncu, "
+                       "maliyeti hesaplanamadığı için transfer adayı yapılamadı.")
         if realistic and plan.get("excluded_unrealistic", 0) > 0 and np.isfinite(plan.get("club_value_eur", np.nan)):
             st.caption(
                 f"🧭 {club} kadro değeri: **{fmt_value(plan['club_value_eur'] / 1e6)}**. "
@@ -1134,11 +1174,8 @@ with tab4:
                 k4.metric("Transfer", f"{len(plan['signings'])} / {max(max_signings, len(priority_roles))}")
             else:
                 k2.metric("Transfer Sonrası 11", "—")
-                if priority_roles:
-                    st.warning(
-                        "Seçilen mevkilerin hepsine bu bütçe ve gerçekçilik ayarlarıyla oyuncu alınamıyor. "
-                        "Bütçeyi artır, satışa izin ver, 'En pahalı transfer' oranını yükselt ya da mevki azalt."
-                    )
+                st.warning("Transfer planı bulunamadı. "
+                           + after.get("diagnosis", {}).get("message", "Bütçeyi ya da kısıtları gevşetin."))
 
             pc1, pc2 = st.columns(2)
             with pc1:
@@ -1294,7 +1331,8 @@ with tab5:
         "piyasa değerinin ne olması gerektiğini tahmin eder. Rolünde üst dilimde oynayan ama "
         "gerçek piyasa değeri tahminin çok altında kalan oyuncular **fırsat** olarak listelenir. "
         "Her oyuncunun tahmini, o oyuncuyu eğitimde hiç görmemiş bir modelden gelir "
-        "(5 katlı çapraz doğrulama); böylece model ezberlediği değeri geri vermez."
+        "(oyuncuya göre gruplu 5 katlı çapraz doğrulama: sezon içinde kulüp değiştiren oyuncunun iki "
+        "kaydı da aynı gruptadır); böylece model ezberlediği değeri geri vermez."
     )
 
     if not has_values:
@@ -1303,8 +1341,13 @@ with tab5:
         vm = cached_value_model(data_key)
         mt = vm.metrics
         v1, v2, v3, v4 = st.columns(4)
-        v1.metric("Açıklanan Varyans (R², çapraz doğrulama)", f"{mt['r2']:.2f}")
-        v2.metric("Tipik Tahmin Hatası (medyan)", f"±%{mt['median_pct_error'] * 100:.0f}")
+        v1.metric("Açıklanan Varyans (R², çapraz doğrulama)", f"{mt['r2']:.2f}",
+                  help="R² piyasa değerinin logaritması üzerinden hesaplanır (değerler €0.5M-€200M arası çok "
+                       "çarpık olduğundan). Euro cinsinden doğruluğu değil, sıralamayı ne kadar yakaladığını gösterir.")
+        v2.metric("Medyan Tahmin Hatası", f"%{mt['median_pct_error'] * 100:.0f}",
+                  help="Tahminlerin yarısı gerçek değerden en fazla bu kadar sapar, diğer yarısı daha fazla. "
+                       "Bir güven aralığı değildir: tek bir oyuncunun tahmini bundan çok daha fazla şaşabilir. "
+                       "Bu yüzden fırsat katsayısı tek başına transfer kararı için yeterli değildir.")
         v3.metric("Eğitim Örneği", f"{mt['n_train']} oyuncu")
         v4.metric("Kulüp Gücü Eklenince R²", f"{mt['r2_with_club']:.2f}",
                   help="Takım arkadaşlarının ortalama değeri eklendiğinde (oyuncunun kendisi hariç).")
@@ -1345,12 +1388,10 @@ with tab5:
             performance_quantile=quantile,
             max_age=opp_max_age,
             roles=opp_roles or None,
-            top_n=200,
+            leagues=list(selected_leagues),
+            contract_statuses=["free", "last_year"] if only_expiring else None,
+            top_n=25,
         )
-        opp = opp[opp["League"].isin(selected_leagues)]
-        if only_expiring:
-            opp = opp[opp["Contract_Status"].isin(["free", "last_year"])]
-        opp = opp.head(25)
 
         st.markdown(f"**{len(opp)} fırsat oyuncu** (en az 450 dakika; fırsat katsayısı = tahmini değer / gerçek değer)")
         if opp.empty:

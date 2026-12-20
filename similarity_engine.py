@@ -183,6 +183,8 @@ class PlayerSimilarityEngine:
         mult = 1.0 + team_style_weight * (results["Team_Style_Fit"].fillna(0.5) - 0.5)
         results["_rank"] = np.where(results["Similarity_Score"] > 0,
                                     results["Similarity_Score"] * mult, results["Similarity_Score"])
-        return results.sort_values(
-            by=["_rank", "OptiScout_Score"], ascending=[False, False]
-        ).head(top_n).drop(columns="_rank")
+        # Sezon içinde kulüp değiştiren oyuncu iki kez önerilmesin: kişi başına en iyi satır
+        results = results.sort_values(by=["_rank", "OptiScout_Score"], ascending=[False, False])
+        if "Player_ID" in results.columns:
+            results = results.drop_duplicates("Player_ID")
+        return results.head(top_n).drop(columns="_rank")

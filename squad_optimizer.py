@@ -53,6 +53,11 @@ ROLE_GROUP = {
 ROLE_ORDER = ["GK", "RB", "RWB", "CB", "LB", "LWB", "DM", "CM", "RM", "AM", "LM", "RW", "ST", "LW"]
 
 
+def _fmt_eur(v: float) -> str:
+    """€21.9M / €28K biçiminde kısa tutar."""
+    return f"€{v / 1e6:,.1f}M" if abs(v) >= 1e6 else f"€{v / 1e3:,.0f}K"
+
+
 class SquadOptimizer:
     # Her formasyon, Transfermarkt alt mevkilerine dayanan rol kotalarıyla tanımlanır.
     FORMATIONS = {
@@ -79,11 +84,46 @@ class SquadOptimizer:
     MAX_VALUE_SHARE = 0.12
     STAR_GAP = 1.5
 
-    def __init__(self, df: pd.DataFrame, score_column: str = "OptiScout_Score"):
+    def __init__(self, df: pd.DataFrame, score_column: str = "OptiScout_Score",
+                 own_pool: pd.DataFrame = None):
         """score_column: modelin maksimize ettiği skor (OptiScout ya da form + kalıcı kalite
-        karışımı olan Decision_Score)."""
+        karışımı olan Decision_Score).
+
+        own_pool: süre filtresi uygulanmamış (ya da daha düşük eşikli) oyuncu havuzu. Verilirse
+        kulübün mevcut kadrosu bu havuzdan tamamlanır: süre filtresine takılan kendi oyuncuları
+        da mevcut 11'e aday olur (`Low_Minutes` = True). Transfer adayları yine yalnızca `df`'ten
+        (süre filtresini geçen oyunculardan) gelir.
+        """
         self.df = df.copy()
         self.score_column = score_column if score_column in df.columns else "OptiScout_Score"
+        self.own_pool = own_pool
+
+    @staticmethod
+    def _current(frame: pd.DataFrame) -> pd.DataFrame:
+        """Sezon içinde ayrıldığı kulübün satırlarını atar (Is_Current_Club yoksa hepsi kalır)."""
+        if "Is_Current_Club" in frame.columns:
+            return frame[frame["Is_Current_Club"].fillna(True).astype(bool)]
+        return frame
+
+    # Süre filtresinin altındaki kendi oyuncusu, kulübün en çok oynayan oyuncusunun dakikasının en az
+    # bu oranı kadar oynamışsa kadroda sayılır (~2 tam maç). Sezonun çoğunu sakat geçiren ya da
+    # sezon başında 1 maç oynayıp ayrılan oyuncu mevcut 11'i olduğundan güçlü göstermesin.
+    OWN_SQUAD_MIN_SHARE = 0.15
+
+    def own_squad(self, club: str, unavailable_ids: list = None) -> pd.DataFrame:
+        """Kulübün güncel kadrosu: süre filtresini geçenler + (own_pool verilmişse) az oynayanlar.
+        unavailable_ids: kullanıcının "sakat / ayrıldı" diye çıkardığı oyuncular."""
+        own = self._current(self.df[self.df["Squad"] == club]).assign(Low_Minutes=False)
+        if self.own_pool is not None and not self.own_pool.empty:
+            extra = self._current(self.own_pool[self.own_pool["Squad"] == club])
+            floor = self.OWN_SQUAD_MIN_SHARE * float(extra["Min"].max() if not extra.empty else 0)
+            extra = extra[(~extra["Row_Key"].isin(own["Row_Key"])) & (extra["Min"] >= floor)]
+            if not extra.empty:
+                extra = extra.reindex(columns=own.columns.drop("Low_Minutes")).assign(Low_Minutes=True)
+                own = pd.concat([own, extra], ignore_index=True)
+        if unavailable_ids:
+            own = own[~own["Player_ID"].isin(list(unavailable_ids))]
+        return own.reset_index(drop=True)
 
     def club_value(self, club: str) -> float:
         rows = self.df.loc[self.df["Squad"] == club]
@@ -228,9 +268,7 @@ class SquadOptimizer:
             return {"status": "Infeasible", "squad": pd.DataFrame(), "lock_issue": lock_issue,
                     "excluded_no_value": excluded_no_value}
 
-        res = self._solve(
-            pool,
-            formation,
+        solve_kwargs = dict(
             allow_out_of_position=allow_out_of_position,
             max_players_per_club=max_players_per_club,
             max_avg_age=max_avg_age,
@@ -238,7 +276,10 @@ class SquadOptimizer:
             budget_eur=budget_eur,
             required_mask=pool["Player_ID"].isin(locked).to_numpy() if locked else None,
         )
+        res = self._solve(pool, formation, **solve_kwargs)
         res["excluded_no_value"] = excluded_no_value
+        if res["status"] != "Optimal":
+            res["diagnosis"] = self.explain_infeasible(pool, formation, solve_kwargs, res)
         if locked and res["status"] != "Optimal":
             res["lock_issue"] = ("Kilitli oyuncular diğer kısıtlarla (bütçe, yaş ortalaması, kulüp başına "
                                  "oyuncu sınırı, diziliş) birlikte sağlanamıyor")
@@ -266,6 +307,7 @@ class SquadOptimizer:
         required_mask: np.ndarray = None,
         score_multiplier: np.ndarray = None,
         required_external_roles: list = None,
+        minimize_cost: bool = False,
     ) -> dict:
         """
         Ortak MILP çekirdeği. `pool` indeksi 0..n-1 olmalıdır.
@@ -419,6 +461,10 @@ class SquadOptimizer:
 
         constraints = LinearConstraint(A, np.array(lb_list), np.array(ub_list))
 
+        if minimize_cost and cost is not None:
+            # Teşhis için: aynı kısıtlarla en ucuz 11 (eşitlikte yüksek skor; skor etkisi < €1)
+            c = np.concatenate([cost[var_player] - 1e-3 * obj_scores[var_player] * var_fit, c[n_vars:]])
+
         res = milp(
             c=c,
             integrality=np.ones(n_vars + n_s),
@@ -427,7 +473,9 @@ class SquadOptimizer:
         )
 
         if not res.success or res.x is None:
-            return infeasible
+            # status 2 = kısıtlar sağlanamıyor, 1 = süre/iterasyon sınırı, diğerleri sayısal sorun
+            return {**infeasible, "solver_status": int(getattr(res, "status", -1)),
+                    "solver_message": str(getattr(res, "message", ""))}
 
         sold_idx = sale_idx[res.x[n_vars:] > 0.5] if n_s else np.array([], dtype=int)
         chosen = np.where(res.x[:n_vars] > 0.5)[0]
@@ -472,7 +520,7 @@ class SquadOptimizer:
         }
 
     def club_xi(self, club: str, formation: str = "4-3-3", allow_out_of_position: bool = True,
-                emergency_fit: float = 0.5) -> dict:
+                emergency_fit: float = 0.5, unavailable_ids: list = None) -> dict:
         """Kulübün kendi kadrosundan kurulabilecek en iyi 11 (transfersiz).
 
         Kadroda bir rol için doğal oyuncu yoksa en uygun saha oyuncusu `emergency_fit`
@@ -480,7 +528,7 @@ class SquadOptimizer:
         """
         if formation not in self.FORMATIONS:
             raise ValueError(f"Gecersiz formasyon: {formation}")
-        own = self.df[self.df["Squad"] == club].reset_index(drop=True)
+        own = self.own_squad(club, unavailable_ids)
         if own.empty:
             raise ValueError(f"Kulup bulunamadi: {club}")
         return self._solve(
@@ -489,6 +537,54 @@ class SquadOptimizer:
             emergency_mask=np.ones(len(own), dtype=bool),
             emergency_fit=emergency_fit,
         )
+
+    def explain_infeasible(self, pool: pd.DataFrame, formation: str, solve_kwargs: dict,
+                           result: dict = None) -> dict:
+        """Çözüm bulunamadığında nedenini ayrıştırır.
+
+        Döndürür: {"reason": kod, "message": kullanıcıya metin, ...}
+          roles       : dizilişteki bir rol için havuzda yeterli oyuncu yok ("missing_roles")
+          budget      : bütçe yetmiyor; aynı kısıtlarla en ucuz 11 "min_budget_eur"
+          constraints : bütçe dışındaki kısıtlar (kulüp kotası, yaş ortalaması, öncelikli mevki,
+                        kilitli oyuncu) birlikte sağlanamıyor
+          solver      : çözücü süre sınırına ya da sayısal bir soruna takıldı
+        """
+        result = result or {}
+        status = result.get("solver_status")
+        if status is not None and status not in (2,):
+            return {"reason": "solver", "message": "Çözücü bir sonuca ulaşamadı (süre sınırı ya da sayısal sorun): "
+                    + result.get("solver_message", "")}
+        req = self.FORMATIONS[formation]
+        allow = solve_kwargs.get("allow_out_of_position", True)
+        emergency = solve_kwargs.get("emergency_mask")
+        if len(pool) < 11:
+            return {"reason": "roles", "missing_roles": list(req),
+                    "message": f"Havuzda yalnızca {len(pool)} oyuncu var; 11 kurulamaz. Lig/yaş filtrelerini genişletin."}
+        if emergency is None:
+            people = {r: set() for r in req}
+            for rec in pool.to_dict("records"):
+                for r, f in self.eligible_roles(rec).items():
+                    if r in people and (allow or f >= 1.0):
+                        people[r].add(rec.get("Player_ID"))
+            missing = [r for r, n in req.items() if len(people[r]) < n]
+            if missing:
+                return {"reason": "roles", "missing_roles": missing,
+                        "message": "Şu roller için havuzda yeterli oyuncu yok: " + ", ".join(missing)
+                                   + ". Lig, yaş ya da süre filtrelerini gevşetin."}
+        cost, budget = solve_kwargs.get("cost"), solve_kwargs.get("budget_eur")
+        if cost is not None and budget is not None:
+            relaxed = dict(solve_kwargs, budget_eur=None, sale_mask=None, sale_value=None, max_sales=None)
+            if self._solve(pool, formation, **relaxed)["status"] == "Optimal":
+                cheapest = self._solve(pool, formation, **dict(relaxed, minimize_cost=True))
+                need = cheapest.get("total_cost_eur")
+                if need is not None:
+                    return {"reason": "budget", "min_budget_eur": need,
+                            "message": f"Bütçe yetmiyor: bu kısıtlarla en ucuz kadro {_fmt_eur(need)} tutuyor "
+                                       f"(bütçe {_fmt_eur(budget)}). Bütçeyi en az {_fmt_eur(max(need - budget, 0))} "
+                                       "artırın ya da kısıtları (kulüp kotası, öncelikli mevkiler, gerçekçilik) gevşetin."}
+        return {"reason": "constraints",
+                "message": "Kısıtlar birlikte sağlanamıyor (kulüp başına oyuncu sınırı, yaş ortalaması, öncelikli "
+                           "mevkiler ya da kilitli oyuncular). Bunlardan birini gevşetin."}
 
     def plan_transfers(
         self,
@@ -513,6 +609,7 @@ class SquadOptimizer:
         style_fit: dict = None,
         style_weight: float = 0.0,
         priority_roles: list = None,
+        unavailable_ids: list = None,
     ) -> dict:
         """
         Kulüp boşluk analizi ve transfer planı.
@@ -548,13 +645,17 @@ class SquadOptimizer:
         priority_roles = [r for r in dict.fromkeys(priority_roles or []) if r in req]
         max_signings = max(max_signings, len(priority_roles))
 
-        own = self.df[self.df["Squad"] == club]
+        own = self.own_squad(club, unavailable_ids)
         if own.empty:
             raise ValueError(f"Kulup bulunamadi: {club}")
 
-        ext = self.df[(self.df["Squad"] != club) & (self.df["Age"] <= max_signing_age)]
+        # Adaylar: süre filtresini geçen, güncel kulübündeki oyuncular (sezon içinde ayrıldığı
+        # kulübün satırından "transfer edilebilir" görünmesin)
+        ext = self._current(self.df)
+        ext = ext[(ext["Squad"] != club) & (ext["Age"] <= max_signing_age)]
         if target_leagues is not None:
             ext = ext[ext["League"].isin(target_leagues)]
+        n_no_value = int(ext[cost_column].isna().sum()) if cost_column in ext.columns else len(ext)
         ext = ext[ext[cost_column].notna()] if cost_column in ext.columns else ext.iloc[0:0]
         # Kulübün kendi oyuncusu başka bir kulüp satırıyla da görünüyorsa (sezon içi transfer) dışla
         ext = ext[~ext["Player_ID"].isin(own["Player_ID"])]
@@ -572,7 +673,7 @@ class SquadOptimizer:
         style_mult_ext = (1.0 + style_weight * (ext["Team_Style_Fit"].fillna(0.5) - 0.5)).to_numpy(dtype=float)
 
         # 1) Mevcut 11
-        baseline = self.club_xi(club, formation, allow_out_of_position, emergency_fit)
+        baseline = self.club_xi(club, formation, allow_out_of_position, emergency_fit, unavailable_ids)
 
         # 3) Transfer planı
         pool = pd.concat([own, ext], ignore_index=True)
@@ -592,8 +693,7 @@ class SquadOptimizer:
                 sale_value=np.nan_to_num(own_value),
                 max_sales=max_sales,
             )
-        plan = self._solve(
-            pool, formation,
+        plan_kwargs = dict(
             allow_out_of_position=allow_out_of_position,
             max_players_per_club=max_players_per_selling_club,
             club_cap_exempt=club,
@@ -607,10 +707,14 @@ class SquadOptimizer:
             required_external_roles=priority_roles,
             **sale_kwargs,
         )
+        plan = self._solve(pool, formation, **plan_kwargs)
+        if plan["status"] != "Optimal":
+            plan["diagnosis"] = self.explain_infeasible(pool, formation, plan_kwargs, plan)
 
         result = {
             "club": club,
             "own_players": len(own),
+            "own_low_minutes": int(own["Low_Minutes"].sum()) if "Low_Minutes" in own.columns else 0,
             "baseline": baseline,
             "plan": plan,
             "gaps": pd.DataFrame(),
@@ -622,6 +726,7 @@ class SquadOptimizer:
             "sale_revenue_eur": 0.0,
             "club_value_eur": self.club_value(club),
             "excluded_unrealistic": n_unrealistic,
+            "excluded_no_value": n_no_value,
             "deltas": pd.DataFrame(),
             "priority_roles": priority_roles,
         }

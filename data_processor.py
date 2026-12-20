@@ -52,6 +52,17 @@ KEY_PLAYER_MIN_SHARE = 65.0
 FRINGE_PLAYER_MIN_SHARE = 40.0
 IMPORTANCE_FACTORS = {"key": 1.40, "regular": 1.00, "fringe": 0.75}
 VETERAN_NO_PREMIUM_AGE = 32
+
+CALENDAR_YEAR_LEAGUES = {"Liga Profesional Argentina", "Brasileirão", "MLS"}
+# Transfermarkt lig kodu -> FBref lig adı (güncel kadro verisinin hangi ligleri kapsadığı)
+TM_CODE_TO_LEAGUE = {
+    "GB1": "Premier League", "ES1": "La Liga", "L1": "Bundesliga", "IT1": "Serie A", "FR1": "Ligue 1",
+    "TR1": "Süper Lig", "PO1": "Primeira Liga", "NL1": "Eredivisie", "BE1": "Belgian Pro League",
+    "GB2": "Championship", "BRA1": "Brasileirão", "ARG1": "Liga Profesional Argentina", "AR1N": "Liga Profesional Argentina",
+    "MLS1": "MLS", "A1": "Austrian Bundesliga", "C1": "Swiss Super League", "DK1": "Danish Superliga",
+    "SC1": "Scottish Premiership", "TS1": "Czech First League", "KR1": "Croatian Football League",
+    "PL1": "Ekstraklasa", "GR1": "Super League Greece", "SER1": "Serbian SuperLiga",
+}
 IMPORTANCE_LABELS = {"key": "Kilit", "regular": "Rotasyon", "fringe": "Kenarda"}
 
 CONTRACT_STATUS_LABELS = {
@@ -198,6 +209,7 @@ LEAGUE_SCALED_METRICS = [
 
 # FotMob toplamları -> (_adj adı, _p90 görüntü adı). Kaynak: scripts/update_fotmob_players.py
 FOTMOB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "fotmob_players.csv")
+TM_LIVE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "tm_live_values.csv")
 FOTMOB_METRICS = {
     "FM_xG": ("xG_adj", "xG_p90"),
     "FM_xA": ("xA_adj", "xA_p90"),
@@ -505,8 +517,12 @@ class FootballDataProcessor:
 
         # 7c. Kulüp katsayısı: kadronun toplam piyasa değeri (süre filtresinden ÖNCE, tüm
         # oyuncular üzerinden). Transfer planında "bu oyuncu bu kulübe gelir mi?" sorusu için.
+        # Sezon içinde kulüp değiştiren oyuncunun iki satırından yalnızca biri "güncel kulüp"
+        # satırıdır: kadro değerine, kulübün mevcut 11'ine ve transfer adaylarına o girer.
+        df["Is_Current_Club"] = self._current_club_flag(df)
         if "Market_Value_EUR" in df.columns:
-            club_value = df.drop_duplicates("Row_Key").groupby("Squad")["Market_Value_EUR"].sum(min_count=1)
+            cur = df[df["Is_Current_Club"]].drop_duplicates("Row_Key")
+            club_value = cur.groupby("Squad")["Market_Value_EUR"].sum(min_count=1)
             df["Club_Value_EUR"] = df["Squad"].map(club_value)
         else:
             df["Club_Value_EUR"] = np.nan
@@ -542,11 +558,81 @@ class FootballDataProcessor:
         df["OptiScout_Score"] = (50.0 + (df["OptiScout_Raw"] - 50.0) * conf).round(1)
         return df
 
+    @staticmethod
+    def _left_club_by_live_tm(df: pd.DataFrame) -> pd.Series:
+        """Güncel (tarayıcıdan çekilen) Transfermarkt kadrolarına göre kulübünden ayrılmış satırlar.
+
+        Bir lig için güncel kadro verisi varsa (data/tm_live_values.csv), o ligde oynamış bir oyuncu:
+          * güncel verideki kulübü FBref kulübünden farklıysa (Moved_Since_Snapshot), ya da
+          * hiçbir güncel kadroda görünmüyorsa (ör. lig dışına, kiralık ya da serbest gitmiş)
+        artık o kulüpte değildir. Güncel verisi olmayan liglerde hiçbir satır işaretlenmez
+        (Kaggle kopyası eski olduğundan yeni transferleri "ayrılmış" sanmamak için).
+        """
+        out = pd.Series(False, index=df.index)
+        if (not os.path.exists(TM_LIVE_PATH) or "TM_Player_ID" not in df.columns
+                or not {"League", "Squad", "TM_Club"} <= set(df.columns)):
+            return out
+        try:
+            live = pd.read_csv(TM_LIVE_PATH, usecols=["player_id", "tm_league"])
+        except (ValueError, OSError):
+            return out
+        live_ids = set(pd.to_numeric(live["player_id"], errors="coerce").dropna().astype(int))
+        covered = {TM_CODE_TO_LEAGUE[c] for c in live["tm_league"].dropna().unique() if c in TM_CODE_TO_LEAGUE}
+        pid = pd.to_numeric(df["TM_Player_ID"], errors="coerce")
+        known = pid.notna()
+        in_live = known & pid.fillna(-1).astype(int).isin(live_ids)
+        moved = df["Moved_Since_Snapshot"].fillna(False).astype(bool) if "Moved_Since_Snapshot" in df.columns else False
+
+        def different_club(squad, tm) -> bool:
+            # Ad yazımı farkları ("Banfield" / "Club Atlético Banfield") ayrılma sayılmasın
+            a, b = set(normalize_club(squad).split()), set(normalize_club(tm).split())
+            return not (a & b)
+
+        diff = pd.Series([different_club(sq, tm) if isinstance(tm, str) else False
+                          for sq, tm in zip(df["Squad"], df["TM_Club"])], index=df.index)
+        out |= in_live & moved & diff
+        # Hiçbir güncel kadroda yok: yalnızca sezonu süren (Avrupa takvimli) liglerde. Takvim yılıyla
+        # oynanan liglerde (Arjantin, Brezilya, MLS) sezon bitti; güncel kadro yeni sezonundur.
+        # Ayrıca kulübün kadrosu gerçekten çekilmiş olmalı (o kulübün en az 5 oyuncusu güncel veride):
+        # çekilmemiş bir kulübün bütün oyuncuları "ayrılmış" sayılmasın.
+        europe = covered - CALENDAR_YEAR_LEAGUES
+        scraped = in_live.groupby(df["Squad"]).sum()
+        squad_scraped = df["Squad"].map(scraped).fillna(0) >= 5
+        out |= known & ~in_live & df["League"].isin(europe) & squad_scraped
+        return out
+
+    @staticmethod
+    def _current_club_flag(df: pd.DataFrame) -> pd.Series:
+        """Aynı kişinin (Player_ID) birden çok kulüp satırı varsa güncel kulübü işaretler.
+
+        Transfermarkt kulübüyle uyuşan satır (Moved_Since_Snapshot False) güncel sayılır; hepsi
+        uyuşuyor ya da hiçbiri uyuşmuyorsa en çok dakika alınan satır. Tek satırlı oyuncu her zaman
+        güncel kulübündedir.
+        """
+        flag = pd.Series(True, index=df.index)
+        if "Player_ID" not in df.columns:
+            return flag
+        left = df["Left_Club"].fillna(False).astype(bool) if "Left_Club" in df.columns else pd.Series(False, index=df.index)
+        dup = df["Player_ID"].duplicated(keep=False)
+        if not dup.any():
+            return flag & ~left
+        d = df.loc[dup, ["Player_ID", "Min"]].copy()
+        moved = df.loc[dup, "Moved_Since_Snapshot"] if "Moved_Since_Snapshot" in df.columns else False
+        d["_stays"] = ~left.loc[dup]
+        d["_match"] = ~pd.Series(moved, index=d.index).astype(bool)
+        d["_min"] = pd.to_numeric(d["Min"], errors="coerce").fillna(0)
+        best = d.sort_values(["_stays", "_match", "_min"], ascending=[False, False, False]).drop_duplicates(
+            "Player_ID").index
+        flag.loc[dup] = False
+        flag.loc[best] = True
+        # Güncel Transfermarkt kadrosuna göre kulüpten ayrılmış oyuncu hiçbir kulüpte "güncel" değil
+        return flag & ~left
+
     def _attach_market_values(self, df: pd.DataFrame) -> pd.DataFrame:
         if os.path.exists(self.market_path):
             mv = pd.read_csv(self.market_path)
             wanted = ["Row_Key", "Market_Value_EUR", "TM_Sub_Position", "TM_Club",
-                      "TM_Contract_Expiry", "TM_Foot", "TM_Height_cm"]
+                      "TM_Contract_Expiry", "TM_Foot", "TM_Height_cm", "TM_Player_ID"]
             for col in wanted:
                 if col not in mv.columns:  # eski market_values.csv ile geriye uyumluluk
                     mv[col] = np.nan
@@ -555,12 +641,14 @@ class FootballDataProcessor:
             self.has_market_values = bool(mv["Market_Value_EUR"].notna().any())
         else:
             df["Market_Value_EUR"] = np.nan
+            df["TM_Player_ID"] = np.nan
             df["TM_Club"] = None
             df["TM_Sub_Position"] = None
             df["TM_Contract_Expiry"] = np.nan
             df["TM_Foot"] = None
             df["TM_Height_cm"] = np.nan
         df["Moved_Since_Snapshot"] = moved_since_snapshot(df)
+        df["Left_Club"] = self._left_club_by_live_tm(df)
         df = self._apply_contract_overrides(df)
         df["Market_Value_M"] = (df["Market_Value_EUR"] / 1e6).round(1)
         df = self._apply_position_overrides(df)
