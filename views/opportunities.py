@@ -23,9 +23,14 @@ else:
               help="R² piyasa değerinin logaritması üzerinden hesaplanır (değerler €0.5M-€200M arası çok "
                    "çarpık olduğundan). Euro cinsinden doğruluğu değil, sıralamayı ne kadar yakaladığını gösterir.")
     v2.metric("Medyan Tahmin Hatası", f"%{mt['median_pct_error'] * 100:.0f}",
+              delta=(f"doğrusal model %{mt['median_pct_error_linear'] * 100:.0f}"
+                     if "median_pct_error_linear" in mt else None), delta_color="off",
               help="Tahminlerin yarısı gerçek değerden en fazla bu kadar sapar, diğer yarısı daha fazla. "
                    "Bir güven aralığı değildir: tek bir oyuncunun tahmini bundan çok daha fazla şaşabilir. "
-                   "Bu yüzden fırsat katsayısı tek başına transfer kararı için yeterli değildir.")
+                   "Bu yüzden fırsat katsayısı tek başına transfer kararı için yeterli değildir. "
+                   + (f"€500K altındaki (kaba yuvarlanan) değerler hariç: %{mt['median_pct_error_500k'] * 100:.0f}. "
+                      if "median_pct_error_500k" in mt else "")
+                   + "Tahmin modeli gradient boosting; sözleşme süresi ve FotMob/Sofascore metriklerini de kullanır.")
     v3.metric("Eğitim Örneği", f"{mt['n_train']} oyuncu")
     v4.metric("Kulüp Gücü Eklenince R²", f"{mt['r2_with_club']:.2f}",
               help="Takım arkadaşlarının ortalama değeri eklendiğinde (oyuncunun kendisi hariç).")

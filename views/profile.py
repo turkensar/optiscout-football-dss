@@ -3,6 +3,7 @@ from ui import page_setup
 
 globals().update(page_setup())
 
+import headtohead as h2h  # noqa: E402
 import player_profile as pp  # noqa: E402
 import scout_report  # noqa: E402
 import watchlist as wlm  # noqa: E402
@@ -112,6 +113,78 @@ with c_text:
         st.markdown(f"- **{w['Label']}** ({w['Value_Text']}) · {pp.describe(w['Percentile'])}")
     st.caption(f"Kıyas: {info['role']} rolündeki, süre filtresini (≥ {min_mins} dk) geçen oyuncular. "
                "FotMob/Sofascore verisi olmayan metrikler gösterilmez.")
+
+# ---- Değer tahmini + form geçmişi
+c_val, c_form = st.columns(2)
+with c_val:
+    st.markdown("**💶 Değer tahmini**")
+    pred = None
+    if has_values:
+        _vm = cached_value_model(data_key)
+        _p = _vm.predictions
+        _p = _p[_p["Row_Key"] == row_key] if "Row_Key" in _p.columns else _p.iloc[0:0]
+        pred = _p.iloc[0] if len(_p) else None
+    if pred is None:
+        st.caption("Piyasa değeri bilinmediği için model tahmini yok.")
+    else:
+        _ratio = pred["Value_Ratio"]
+        _verdict, _color = pp.value_verdict(_ratio)
+        v1, v2, v3 = st.columns(3)
+        v1.metric("Piyasa değeri", fmt_value(pred["Market_Value_EUR"] / 1e6))
+        v2.metric("Performans değeri", fmt_value(pred["Pred_Value_EUR"] / 1e6),
+                  help="Bu sezonun performansı, yaş, lig, rol ve sözleşme süresinden; kulübü bilmeden.")
+        v3.metric("Fırsat katsayısı", f"{_ratio:.2f}×",
+                  help="Performans değeri / piyasa değeri. 1,5 ve üstü: performansına göre ucuz; 0,67 ve altı: pahalı.")
+        st.markdown(f":{_color}[**{_verdict}**]")
+        _mt = _vm.metrics
+        if pd.notna(pred.get("Pred_Club_EUR")):
+            _club_eff = pred["Pred_Club_EUR"] / pred["Pred_Value_EUR"] - 1
+            st.markdown(
+                f"🏟️ Kulüp dahil tahmin: **{fmt_value(pred['Pred_Club_EUR'] / 1e6)}** · kulüp etkisi "
+                f"**{_club_eff:+.0%}**",
+                help="Takım arkadaşlarının değeri de bilinince yapılan, piyasaya daha yakın tahmin "
+                     f"(ortanca hata %{_mt.get('median_pct_error_with_club', float('nan')) * 100:.0f}). "
+                     "Performans değeriyle farkı, kulübün ve itibarın fiyata etkisidir: büyük kulüpte artı, "
+                     "küçük kulüpte eksi. Fırsat aramada kulübü bilmeyen performans değeri kullanılır.")
+        _err = _mt.get("median_pct_error")
+        st.caption(
+            "Tahminler oyuncunun kendi değeri görülmeden yapıldı (çapraz doğrulama)."
+            + (f" Performans değerinin ortanca hatası %{_err * 100:.0f}: kesin değil, bir yön gösterir." if _err else "")
+            + " Geçmiş sezonlar ve milli takım modelde yok."
+        )
+with c_form:
+    st.markdown("**📈 Form geçmişi**")
+    _hist = cached_history()
+    _pid = row.get("Player_ID") if hasattr(row, "get") else None
+    series = h2h.form_series(_hist, [_pid]) if (_pid is not None and not _hist.empty) else pd.DataFrame()
+    fs = pp.form_summary(series)
+    if fs["points"] < 2:
+        st.caption("Bu oyuncu için henüz yeterli veri geçmişi yok (en az iki güncelleme gerekir).")
+    else:
+        fig_h = go.Figure()
+        fig_h.add_trace(go.Bar(x=series["Date"], y=series["Min"], name="Toplam dakika", yaxis="y2",
+                               marker_color="rgba(148,163,184,0.25)",
+                               hovertemplate="%{x|%d.%m}: %{y} dk<extra></extra>"))
+        fig_h.add_trace(go.Scatter(x=series["Date"], y=series["OptiScout_Score"], mode="lines+markers",
+                                   name="OptiScout", line=dict(color="#22c55e", width=3),
+                                   hovertemplate="%{x|%d.%m.%Y}: %{y:.1f}<extra></extra>"))
+        fig_h.update_layout(
+            template="plotly_dark", height=260, margin=dict(l=40, r=40, t=10, b=30),
+            legend=dict(orientation="h", y=-0.25),
+            # En az 10 puanlık eksen: küçük oynamalar büyük düşüş/çıkış gibi görünmesin
+            yaxis=dict(title="OptiScout", range=[min(fs["worst"] - 2, (fs["best"] + fs["worst"]) / 2 - 5),
+                                                  max(fs["best"] + 2, (fs["best"] + fs["worst"]) / 2 + 5)]),
+            xaxis=dict(tickformat="%d.%m"),
+            yaxis2=dict(overlaying="y", side="right", showgrid=False, title="Dakika", rangemode="tozero"),
+        )
+        st.plotly_chart(fig_h, key="profile_form_history")
+        _arrow = "▲" if fs["change"] > 0 else ("▼" if fs["change"] < 0 else "→")
+        st.caption(
+            f"{fs['first_date']:%d.%m} → {fs['last_date']:%d.%m}: {fs['first_score']:.1f} → {fs['last_score']:.1f} "
+            f"({_arrow} {fs['change']:+.1f}), bu sürede +{fs['added_minutes']} dk. "
+            + ("Dakika eklenmeden değişen skor, rolündeki diğer oyuncuların oynamasından kaynaklanır."
+               if fs["added_minutes"] < 90 else "")
+        )
 
 with st.expander("📋 Bütün metrikler"):
     st.dataframe(

@@ -10,18 +10,23 @@ yani performansına göre ucuz görünen oyuncular fırsat olarak listelenir.
 1. Çapraz doğrulama (out-of-fold) tahmini: Her oyuncunun tahmini, o oyuncuyu eğitimde
    hiç görmemiş bir modelden gelir. Aksi halde model, ezberlediği değeri geri verir ve
    "fırsat" sinyali kaybolur.
-2. Kulüp gücü bilerek modele KONMAZ: Takım arkadaşlarının değerini eklemek açıklanan
-   varyansı ~2 katına çıkarır, ama model "küçük kulüpteki iyi oyuncu ucuzdur" diye
-   öğrenir ve tam da aranan gizli cevherleri ıskalar. Kulüp gücüyle model yalnızca
-   karşılaştırma (piyasanın ne kadarını itibarın açıkladığı) için raporlanır.
-3. Ridge regresyon: Bu veri boyutunda gradient boosting'den daha iyi genelleşti ve
-   katsayıları yorumlanabilir ("+10 skor puanı değeri yüzde kaç artırır?").
+2. Kulüp gücü "performans değerine" bilerek KONMAZ: takım arkadaşlarının değerini eklemek hatayı
+   düşürür, ama model "küçük kulüpteki iyi oyuncu ucuzdur" diye öğrenir ve tam da aranan gizli
+   cevherleri ıskalar. Kulüp gücüyle ayrı bir "piyasa benzeri" tahmin de üretilir (Pred_Club_EUR);
+   ikisi arasındaki fark kulübün/itibarın primidir. Fırsat tespiti performans değeriyle yapılır.
+3. Tahmin modeli gradient boosting (HistGradientBoosting): yaş x performans, lig x performans
+   gibi etkileşimleri yakalar. Sözleşme süresi ve FotMob/Sofascore metrikleri de girdidir
+   (eksik değerleri kendisi işler). Aynı çapraz doğrulamada ortanca hata %54'ten %47'ye indi
+   (Aralık 2026). Yorumlanabilir etkiler ("+10 skor puanı değeri yüzde kaç artırır?") için
+   doğrusal Ridge modeli ayrıca eğitilir; doğrusal modelin hatası da karşılaştırma için raporlanır.
 4. Hedef log(değer): Piyasa değerleri çok çarpık (€0.5M - €200M); hata yüzdesel ölçülür.
+   €500K altındaki değerler Transfermarkt'ta kaba yuvarlandığından hata ayrıca onlarsız da verilir.
 """
 
 import numpy as np
 import pandas as pd
 from sklearn.compose import ColumnTransformer
+from sklearn.ensemble import HistGradientBoostingRegressor
 from sklearn.linear_model import RidgeCV
 from sklearn.metrics import r2_score
 from sklearn.model_selection import GroupKFold, cross_val_predict
@@ -33,6 +38,13 @@ NUM_FEATURES = [
     "Goalkeeping_Score", "Age", "Age2", "Min", "Start_Share",
 ]
 CAT_FEATURES = ["League", "Score_Group"]
+# Tahmin modelinin ek girdileri (varsa): sözleşme süresi ve FotMob/Sofascore metrikleri
+CONTRACT_FEATURES = ["Contract_Years_Left", "Contract_Missing"]
+EXTRA_PERF_FEATURES = [
+    "FotMob_Rating", "Sofascore_Rating", "xG_p90", "xA_p90", "Chances_p90", "Box_Touches_p90",
+    "Line_Breaking_p90", "Recoveries_p90", "Duels_Won_p90", "Aerials_Won_p90", "GA_non_pk_p90", "Pass_Pct",
+]
+LOW_VALUE_EUR = 5e5  # bu değerin altı Transfermarkt'ta kaba yuvarlanır; hata ayrıca onlarsız raporlanır
 SUB_SCORES = ["Attacking_Score", "Creativity_Score", "Defensive_Score", "Goalkeeping_Score"]
 N_FOLDS = 5
 RANDOM_STATE = 42
@@ -44,7 +56,21 @@ def _prepare(df: pd.DataFrame) -> pd.DataFrame:
     d["Start_Share"] = (d["Starts"] / d["MP"].clip(lower=1)).clip(0, 1)
     # Role uygulanamayan alt skorlar (ör. kalecide hücum) nötr değerle doldurulur
     d[SUB_SCORES] = d[SUB_SCORES].fillna(50.0)
+    if "Contract_Years_Left" not in d.columns:
+        d["Contract_Years_Left"] = np.nan
+    d["Contract_Missing"] = d["Contract_Years_Left"].isna().astype(float)
     return d
+
+
+def _make_gb_model(num: list, cat: list):
+    """Tahmin modeli: eksik değerleri kendisi işleyen gradient boosting (sayısallar olduğu gibi)."""
+    pre = ColumnTransformer([
+        ("num", "passthrough", num),
+        ("cat", OneHotEncoder(handle_unknown="ignore", sparse_output=False), cat),
+    ])
+    gb = HistGradientBoostingRegressor(max_iter=400, learning_rate=0.05, max_leaf_nodes=15,
+                                       min_samples_leaf=30, l2_regularization=1.0, random_state=RANDOM_STATE)
+    return make_pipeline(pre, gb)
 
 
 def _make_model(num: list, cat: list):
@@ -63,44 +89,60 @@ class MarketValueModel:
         self.metrics = {}
         self.predictions = pd.DataFrame()
         self.effects = pd.DataFrame()
+        self.pred_features = list(NUM_FEATURES)
 
     def fit(self) -> "MarketValueModel":
         if len(self.train) < 50:
             raise ValueError("Model için yeterli piyasa değeri eşleşmesi yok")
-        X = self.train[NUM_FEATURES + CAT_FEATURES]
         # Gruplu çapraz doğrulama: sezon içinde kulüp değiştiren oyuncunun iki kaydı aynı gruba
         # düşer; böylece model bir oyuncunun bir kaydını eğitimde görüp diğerini "hiç görmeden"
         # tahmin etmiş sayılmaz (veri sızıntısı)
         groups = self._groups()
-        kf = list(GroupKFold(N_FOLDS).split(X, self.y, groups))
+        kf = list(GroupKFold(N_FOLDS).split(self.train, self.y, groups))
+        self.pred_features = NUM_FEATURES + CONTRACT_FEATURES + [
+            c for c in EXTRA_PERF_FEATURES if c in self.train.columns and self.train[c].notna().any()]
+        X = self.train[self.pred_features + CAT_FEATURES]
 
-        # 1) Out-of-fold tahminler (fırsat tespiti bunlarla yapılır)
-        oof = cross_val_predict(_make_model(NUM_FEATURES, CAT_FEATURES), X, self.y, cv=kf)
-        pct_err = np.abs(np.exp(oof - self.y) - 1)
-
-        # 2) Karşılaştırma modelleri: yalnızca lig+rol+yaş (performans yok) ve + kulüp gücü
+        # 1) Out-of-fold tahminler (fırsat tespiti bunlarla yapılır): gradient boosting
+        oof = cross_val_predict(_make_gb_model(self.pred_features, CAT_FEATURES), X, self.y, cv=kf)
+        # Karşılaştırma: doğrusal model (eski tahmin modeli) ve yalnızca lig+rol+yaş (performans yok)
+        X_lin = self.train[NUM_FEATURES + CAT_FEATURES]
+        oof_lin = cross_val_predict(_make_model(NUM_FEATURES, CAT_FEATURES), X_lin, self.y, cv=kf)
         ctx_num = ["Age", "Age2"]
         oof_ctx = cross_val_predict(_make_model(ctx_num, CAT_FEATURES),
                                     self.train[ctx_num + CAT_FEATURES], self.y, cv=kf)
+        # 2) Kulüp gücüyle "piyasa benzeri" tahmin (kulüp gücü her katmanda yalnızca eğitim verisinden)
         oof_club = self._club_strength_oof(kf)
 
+        def err(pred):
+            return np.abs(np.exp(pred - self.y) - 1)
+
+        big = (self.train["Market_Value_EUR"] >= LOW_VALUE_EUR).to_numpy()
+        e, e_club = err(oof), err(oof_club)
         self.metrics = {
             "n_train": int(len(self.train)),
             "r2": float(r2_score(self.y, oof)),
-            "median_pct_error": float(np.median(pct_err)),
+            "median_pct_error": float(np.median(e)),
+            "median_pct_error_500k": float(np.median(e[big])) if big.any() else float("nan"),
+            "within_50pct": float(np.mean(e <= 0.5)),
+            "r2_linear": float(r2_score(self.y, oof_lin)),
+            "median_pct_error_linear": float(np.median(err(oof_lin))),
             "r2_context_only": float(r2_score(self.y, oof_ctx)),
             "r2_with_club": float(r2_score(self.y, oof_club)),
+            "median_pct_error_with_club": float(np.median(e_club)),
         }
 
-        pred = np.exp(oof)
+        pred, pred_club = np.exp(oof), np.exp(oof_club)
         self.predictions = self.train.assign(
             Pred_Value_EUR=pred,
             Pred_Value_M=(pred / 1e6).round(1),
             Value_Ratio=(pred / self.train["Market_Value_EUR"]).round(2),
+            Pred_Club_EUR=pred_club,
+            Pred_Club_M=(pred_club / 1e6).round(1),
         )
 
-        # 3) Yorumlanabilir etkiler: tüm veriyle eğitilmiş model
-        full = _make_model(NUM_FEATURES, CAT_FEATURES).fit(X, self.y)
+        # 3) Yorumlanabilir etkiler: tüm veriyle eğitilmiş doğrusal model
+        full = _make_model(NUM_FEATURES, CAT_FEATURES).fit(X_lin, self.y)
         self.effects = self._effects(full)
         return self
 
@@ -126,9 +168,10 @@ class MarketValueModel:
             club_tr = np.where(np.isnan(loo), ytr.mean(), loo)
             means = ytr.groupby(squads[tr]).mean()
             club_te = pd.Series(squads[te]).map(means).fillna(ytr.mean()).to_numpy()
-            Xtr = self.train.iloc[tr][NUM_FEATURES + CAT_FEATURES].assign(Club_Strength=club_tr)
-            Xte = self.train.iloc[te][NUM_FEATURES + CAT_FEATURES].assign(Club_Strength=club_te)
-            m = _make_model(NUM_FEATURES + ["Club_Strength"], CAT_FEATURES).fit(Xtr, y[tr])
+            feats = self.pred_features + CAT_FEATURES
+            Xtr = self.train.iloc[tr][feats].assign(Club_Strength=club_tr)
+            Xte = self.train.iloc[te][feats].assign(Club_Strength=club_te)
+            m = _make_gb_model(self.pred_features + ["Club_Strength"], CAT_FEATURES).fit(Xtr, y[tr])
             out[te] = m.predict(Xte)
         return out
 

@@ -120,3 +120,37 @@ def header(row: pd.Series) -> dict:
         "contract": row.get("Contract_Label"),
         "contract_expiry": row.get("Contract_Expiry"),
     }
+
+
+# ---- Değer tahmini ve form geçmişi (profil kutuları)
+UNDERPRICED_RATIO = 1.5   # model tahmini piyasa değerinin bu katı ve üstü: değerinin altında
+OVERPRICED_RATIO = 0.67   # bu kat ve altı: performansına göre pahalı
+
+
+def value_verdict(ratio) -> tuple:
+    """Fırsat katsayısı (model tahmini / piyasa değeri) -> (kısa yorum, renk)."""
+    if ratio is None or pd.isna(ratio):
+        return "Tahmin yok", "gray"
+    if ratio >= UNDERPRICED_RATIO:
+        return "Performansına göre ucuz (fırsat olabilir)", "green"
+    if ratio <= OVERPRICED_RATIO:
+        return "Performansına göre pahalı", "red"
+    return "Değerine yakın fiyatlanmış", "blue"
+
+
+def form_summary(series: pd.DataFrame) -> dict:
+    """Form geçmişi (tarih sıralı OptiScout_Score, Min) -> ilk/son skor, değişim, eklenen dakika.
+
+    Oynamadan değişen skor (rol havuzu değiştiği için) gürültüdür; bu yüzden eklenen dakika da verilir.
+    """
+    if series is None or len(series) < 2:
+        return {"points": 0 if series is None else len(series)}
+    first, last = series.iloc[0], series.iloc[-1]
+    return {
+        "points": len(series),
+        "first_date": first["Date"], "last_date": last["Date"],
+        "first_score": float(first["OptiScout_Score"]), "last_score": float(last["OptiScout_Score"]),
+        "change": round(float(last["OptiScout_Score"] - first["OptiScout_Score"]), 1),
+        "added_minutes": int(last["Min"] - first["Min"]),
+        "best": float(series["OptiScout_Score"].max()), "worst": float(series["OptiScout_Score"].min()),
+    }

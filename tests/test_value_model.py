@@ -7,7 +7,7 @@ import pytest
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from data_processor import FootballDataProcessor  # noqa: E402
-from value_model import MarketValueModel, NUM_FEATURES, CAT_FEATURES, _make_model  # noqa: E402
+from value_model import MarketValueModel, CAT_FEATURES, _make_gb_model  # noqa: E402
 
 
 @pytest.fixture(scope="module")
@@ -27,11 +27,20 @@ def test_model_beats_naive_baseline_and_reports_honest_metrics(vm):
 def test_predictions_are_out_of_fold_not_memorised(vm):
     # Tum veriyle egitilmis model egitim verisine daha iyi uyar; out-of-fold tahminler
     # bundan belirgin sekilde daha "durust" (daha yuksek hatali) olmali.
-    X = vm.train[NUM_FEATURES + CAT_FEATURES]
-    in_sample = _make_model(NUM_FEATURES, CAT_FEATURES).fit(X, vm.y).predict(X)
+    X = vm.train[vm.pred_features + CAT_FEATURES]
+    in_sample = _make_gb_model(vm.pred_features, CAT_FEATURES).fit(X, vm.y).predict(X)
     oof = np.log(vm.predictions["Pred_Value_EUR"])
     assert np.mean(np.abs(oof - vm.y)) > np.mean(np.abs(in_sample - vm.y))
     assert len(vm.predictions) == vm.metrics["n_train"]
+
+
+def test_gradient_boosting_beats_linear_and_club_model_is_closest_to_market(vm):
+    m = vm.metrics
+    assert m["median_pct_error"] <= m["median_pct_error_linear"]
+    assert m["median_pct_error_with_club"] < m["median_pct_error"]
+    assert m["median_pct_error_500k"] <= m["median_pct_error"] + 0.02
+    assert vm.predictions["Pred_Club_EUR"].gt(0).all()
+    assert {"Contract_Years_Left", "Contract_Missing"} <= set(vm.pred_features)
 
 
 def test_opportunities_respect_filters(vm):

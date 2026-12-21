@@ -47,3 +47,18 @@ def test_describe_wording():
     assert pp.describe(95) == "rolünde ilk %5"
     assert pp.describe(99.8) == "rolünde ilk %1"
     assert pp.describe(20) == "rolünde son %20"
+
+
+def test_value_verdict_thresholds():
+    assert pp.value_verdict(2.0)[1] == "green"
+    assert pp.value_verdict(0.5)[1] == "red"
+    assert pp.value_verdict(1.0)[1] == "blue"
+    assert pp.value_verdict(float("nan"))[0] == "Tahmin yok"
+
+
+def test_form_summary():
+    s = pd.DataFrame({"Date": pd.to_datetime(["2026-11-17", "2026-12-01", "2026-12-14"]),
+                      "OptiScout_Score": [55.0, 61.0, 58.5], "Min": [600, 780, 900]})
+    f = pp.form_summary(s)
+    assert f["points"] == 3 and f["change"] == 3.5 and f["added_minutes"] == 300 and f["best"] == 61.0
+    assert pp.form_summary(s.iloc[:1])["points"] == 1
