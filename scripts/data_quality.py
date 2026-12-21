@@ -84,6 +84,7 @@ def value_changes(prev_mv: pd.DataFrame, cur_mv: pd.DataFrame) -> dict:
 
 
 def source_ages(today: dt.date) -> dict:
+    # Elle çekim tarihleri yerel (İstanbul) saatle yazılır, CI UTC çalışır: gelecekte görünen tarih 0 gün sayılır.
     try:
         with open(VERSIONS, encoding="utf-8") as f:
             v = json.load(f)
@@ -94,18 +95,18 @@ def source_ages(today: dt.date) -> dict:
                 "sofascore_updated"):
         if v.get(key):
             try:
-                ages[key] = (today - dt.date.fromisoformat(str(v[key])[:10])).days
+                ages[key] = max(0, (today - dt.date.fromisoformat(str(v[key])[:10])).days)
             except ValueError:
                 pass
     for league, date in (v.get("leagues") or {}).items():  # ek ligler (FBref sayfaları)
         try:
-            ages[f"fbref:{league}"] = (today - dt.date.fromisoformat(str(date)[:10])).days
+            ages[f"fbref:{league}"] = max(0, (today - dt.date.fromisoformat(str(date)[:10])).days)
         except ValueError:
             pass
     live = v.get("transfermarkt_live") or {}
     for code, date in live.items():
         try:
-            ages[f"transfermarkt_live:{code}"] = (today - dt.date.fromisoformat(date)).days
+            ages[f"transfermarkt_live:{code}"] = max(0, (today - dt.date.fromisoformat(date)).days)
         except ValueError:
             pass
     return ages
