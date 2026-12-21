@@ -191,6 +191,10 @@ ile `data/tm_live_values.csv`'ye yazılır.
   sözleşme, mevki ve ayak güncellenir; Kaggle'da olmayan yeni oyuncular eklenir. Bir lig yeniden
   çekildiğinde o ligin eski satırları değiştirilir.
 - Çekilen ligler ve tarihleri `data_versions.json > transfermarkt_live`'da tutulur ve kenar çubuğunda görünür.
+- Kulübünden ayrılma ("Left_Club") doğrudan bu dosyadaki güncel kulübe bakılarak belirlenir: oyuncu güncel
+  kadroda başka bir kulüpte görünüyorsa ya da güncel verisi olan (Avrupa takvimli) bir ligde hiçbir kadroda
+  yoksa eski kulübünde sayılmaz. Bu sayede yeni bir lig çekildiğinde `market_values.csv` yeniden üretilmeden de
+  sonuç doğrudur. Kulüp adı yazım farkları ("Corum FK" / "Yeni Çorumspor") kadro çoğunluğuyla eşlenir.
 - Transfermarkt'ın kullanım şartları otomatik çekmeyi yasaklar; yalnızca ticari olmayan kullanım için,
   seyrek ve yavaş yapılır. Doğrulama ekranı çıkarsa çekim durdurulur.
 

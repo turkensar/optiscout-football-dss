@@ -110,7 +110,14 @@ def test_players_who_left_per_live_squads_are_not_current(everyone):
     live = pd.read_csv(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data",
                                     "tm_live_values.csv"))
     covered = {TM_CODE_TO_LEAGUE[c] for c in live["tm_league"].unique() if c in TM_CODE_TO_LEAGUE}
-    assert set(left.loc[~left["Moved_Since_Snapshot"], "League"]) <= covered
+    live_club = dict(zip(pd.to_numeric(live["player_id"], errors="coerce"), live["current_club_name"]))
+    in_live = pd.to_numeric(left["TM_Player_ID"], errors="coerce").isin(live_club)
+    assert set(left.loc[~in_live, "League"]) <= covered
+    # Güncel kadroda görünenler başka bir kulüpte görünüyor (ad yazımı farkı ayrılma sayılmaz)
+    from data_processor import normalize_club
+    for squad, pid in zip(left.loc[in_live, "Squad"], left.loc[in_live, "TM_Player_ID"]):
+        cur = live_club[float(pid)]
+        assert not set(normalize_club(squad).split()) & set(normalize_club(cur).split()), (squad, cur)
 
 
 def test_infeasible_budget_is_explained(df):

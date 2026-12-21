@@ -563,7 +563,7 @@ class FootballDataProcessor:
         """Güncel (tarayıcıdan çekilen) Transfermarkt kadrolarına göre kulübünden ayrılmış satırlar.
 
         Bir lig için güncel kadro verisi varsa (data/tm_live_values.csv), o ligde oynamış bir oyuncu:
-          * güncel verideki kulübü FBref kulübünden farklıysa (Moved_Since_Snapshot), ya da
+          * güncel verideki kulübü FBref kulübünden farklıysa, ya da
           * hiçbir güncel kadroda görünmüyorsa (ör. lig dışına, kiralık ya da serbest gitmiş)
         artık o kulüpte değildir. Güncel verisi olmayan liglerde hiçbir satır işaretlenmez
         (Kaggle kopyası eski olduğundan yeni transferleri "ayrılmış" sanmamak için).
@@ -573,24 +573,38 @@ class FootballDataProcessor:
                 or not {"League", "Squad", "TM_Club"} <= set(df.columns)):
             return out
         try:
-            live = pd.read_csv(TM_LIVE_PATH, usecols=["player_id", "tm_league"])
+            live = pd.read_csv(TM_LIVE_PATH, usecols=["player_id", "tm_league", "current_club_name"])
         except (ValueError, OSError):
             return out
-        live_ids = set(pd.to_numeric(live["player_id"], errors="coerce").dropna().astype(int))
+        live["player_id"] = pd.to_numeric(live["player_id"], errors="coerce")
+        live = live.dropna(subset=["player_id"]).drop_duplicates("player_id", keep="last")
+        live_club = dict(zip(live["player_id"].astype(int), live["current_club_name"]))
+        live_ids = set(live_club)
         covered = {TM_CODE_TO_LEAGUE[c] for c in live["tm_league"].dropna().unique() if c in TM_CODE_TO_LEAGUE}
         pid = pd.to_numeric(df["TM_Player_ID"], errors="coerce")
         known = pid.notna()
         in_live = known & pid.fillna(-1).astype(int).isin(live_ids)
-        moved = df["Moved_Since_Snapshot"].fillna(False).astype(bool) if "Moved_Since_Snapshot" in df.columns else False
 
         def different_club(squad, tm) -> bool:
             # Ad yazımı farkları ("Banfield" / "Club Atlético Banfield") ayrılma sayılmasın
             a, b = set(normalize_club(squad).split()), set(normalize_club(tm).split())
             return not (a & b)
 
-        diff = pd.Series([different_club(sq, tm) if isinstance(tm, str) else False
-                          for sq, tm in zip(df["Squad"], df["TM_Club"])], index=df.index)
-        out |= in_live & moved & diff
+        # Kulüp, market_values.csv'deki TM_Club yerine doğrudan güncel kadrodan okunur: güncel veri yeni
+        # eklendiğinde market_values.csv henüz yeniden üretilmemiş olsa da sonuç doğru kalır.
+        # Kadronun çoğunluğunda görülen güncel ad o kulübün adıdır ("Corum FK" = "Yeni Çorumspor").
+        cur = pd.Series([live_club.get(int(p)) if ok else None for p, ok in zip(pid.fillna(-1), in_live)],
+                        index=df.index)
+        majority = set()
+        counts = pd.DataFrame({"Squad": df["Squad"], "Club": cur})[in_live].groupby(["Squad", "Club"]).size()
+        for squad, grp in counts.groupby(level="Squad"):
+            top, n = grp.idxmax()[1], grp.max()
+            if n >= CLUB_MAJORITY_MIN_PLAYERS and n >= CLUB_MAJORITY_MIN_SHARE * grp.sum():
+                majority.add((squad, top))
+        moved_live = pd.Series([
+            ok and (sq, c) not in majority and different_club(sq, c)
+            for sq, c, ok in zip(df["Squad"], cur, in_live)], index=df.index)
+        out |= moved_live
         # Hiçbir güncel kadroda yok: yalnızca sezonu süren (Avrupa takvimli) liglerde. Takvim yılıyla
         # oynanan liglerde (Arjantin, Brezilya, MLS) sezon bitti; güncel kadro yeni sezonundur.
         # Ayrıca kulübün kadrosu gerçekten çekilmiş olmalı (o kulübün en az 5 oyuncusu güncel veride):
