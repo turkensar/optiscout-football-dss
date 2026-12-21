@@ -1239,6 +1239,539 @@ player_id,name,current_club_name,tm_league,sub_position,date_of_birth,foot,contr
 401571,Tomás Conechny,Racing Club,ARG1,Left Winger,1998-03-30,left,2029-12-31,2200000.0,2026-12-16
 654814,Ulises Ortegoza,Racing Club,ARG1,Defensive Midfield,1997-04-19,right,2029-12-31,1800000.0,2026-12-16
 787618,Valentín Carboni,Racing Club,ARG1,Attacking Midfield,2005-03-05,left,2027-06-30,7000000.0,2026-12-16
+1176433,Abdoul Kader Ouattara,Cercle Brugge,BE1,Centre-Forward,2005-05-26,right,2028-06-30,400000.0,2026-12-22
+1229808,Abdoulie Manneh,Cercle Brugge,BE1,Left Winger,2004-09-29,,2027-06-30,2500000.0,2026-12-22
+993333,Bas Langenbick,Cercle Brugge,BE1,Goalkeeper,2003-06-16,right,2028-06-30,50000.0,2026-12-22
+884822,Charles Herrmann,Cercle Brugge,BE1,Right Winger,2006-01-21,left,2029-06-30,700000.0,2026-12-22
+289648,Dante Vanzeir,Cercle Brugge,BE1,Centre-Forward,1998-04-16,right,2027-06-30,1800000.0,2026-12-22
+1233680,Emmanuel Kakou,Cercle Brugge,BE1,Centre-Back,2005-06-30,right,2027-06-30,2000000.0,2026-12-22
+1086381,Erick Nunes,Cercle Brugge,BE1,Right Midfield,2004-02-29,right,2029-06-30,750000.0,2026-12-22
+679050,Gary Magnée,Cercle Brugge,BE1,Right-Back,1999-10-12,right,2028-06-30,2200000.0,2026-12-22
+338651,Gaëtan Coucke,Cercle Brugge,BE1,Goalkeeper,1998-11-03,right,2029-06-30,1000000.0,2026-12-22
+1027253,Geoffrey Kondo,Cercle Brugge,BE1,Centre-Back,2002-05-02,left,2030-06-30,4000000.0,2026-12-22
+110822,Hannes Van Der Bruggen,Cercle Brugge,BE1,Defensive Midfield,1993-04-01,right,2027-06-30,400000.0,2026-12-22
+919173,Ibrahim Diakité,Cercle Brugge,BE1,Right-Back,2003-10-31,right,2028-06-30,2000000.0,2026-12-22
+921829,Joel Ndala,Cercle Brugge,BE1,Left Winger,2006-05-31,right,2030-06-30,2000000.0,2026-12-22
+1208836,Krys Kouassi,Cercle Brugge,BE1,Centre-Forward,2007-03-08,left,2030-06-30,750000.0,2026-12-22
+435808,Lazare Amani,Cercle Brugge,BE1,Central Midfield,1998-03-07,right,2028-06-30,500000.0,2026-12-22
+810909,Lucas Michal,Cercle Brugge,BE1,Left Winger,2005-06-22,right,2027-06-30,2500000.0,2026-12-22
+655003,Lukas Mondele,Cercle Brugge,BE1,Defensive Midfield,2004-03-29,left,2029-06-30,1000000.0,2026-12-22
+467616,Luke Le Roux,Cercle Brugge,BE1,Central Midfield,2000-03-10,right,2028-06-30,1000000.0,2026-12-22
+1274489,Royer Caicedo,Cercle Brugge,BE1,Centre-Back,2006-05-05,left,2029-06-30,3000000.0,2026-12-22
+1137815,Sebbe Gheerardyns,Cercle Brugge,BE1,Centre-Back,2005-01-11,left,2027-06-30,75000.0,2026-12-22
+923838,Steve Ngoura,Cercle Brugge,BE1,Centre-Forward,2005-02-22,right,2028-06-30,7000000.0,2026-12-22
+724529,Tayo Adaramola,Cercle Brugge,BE1,Left-Back,2003-11-14,left,2030-06-30,600000.0,2026-12-22
+1178478,Tiemen De Bel,Cercle Brugge,BE1,Goalkeeper,2006-10-31,,2027-06-30,50000.0,2026-12-22
+924447,Tunde Akinsola,Cercle Brugge,BE1,Left Winger,2003-03-10,both,2030-06-30,2000000.0,2026-12-22
+1120020,Valy Konaté,Cercle Brugge,BE1,Left-Back,2006-11-14,left,2027-06-30,2500000.0,2026-12-22
+1451916,Viggo Martens,Cercle Brugge,BE1,Attacking Midfield,2007-01-04,left,2029-06-30,800000.0,2026-12-22
+1095336,Yago Lincoln,Cercle Brugge,BE1,Centre-Back,2003-01-30,right,2030-06-30,500000.0,2026-12-22
+745341,Yann Lienard,Cercle Brugge,BE1,Goalkeeper,2003-03-16,right,2027-06-30,100000.0,2026-12-22
+1129950,Andrej Vasovic,Club Brugge KV,BE1,Centre-Forward,2007-10-14,right,2030-06-30,4000000.0,2026-12-22
+1122795,Argus Vanden Driessche,Club Brugge KV,BE1,Goalkeeper,2007-04-22,right,2029-06-30,1000000.0,2026-12-22
+1073654,Axl De Corte,Club Brugge KV,BE1,Goalkeeper,2006-03-24,left,2028-06-30,300000.0,2026-12-22
+236168,Brandon Mechele,Club Brugge KV,BE1,Centre-Back,1993-01-28,right,2028-06-30,2500000.0,2026-12-22
+742451,Carlos Forbs,Club Brugge KV,BE1,Right Winger,2004-03-19,left,2029-06-30,28000000.0,2026-12-22
+794749,Cheveyo Tsawa,Club Brugge KV,BE1,Central Midfield,2006-12-09,right,2030-06-30,7000000.0,2026-12-22
+698164,Freddie Potts,Club Brugge KV,BE1,Defensive Midfield,2003-09-12,right,2030-06-30,13000000.0,2026-12-22
+659518,Félix Lemaréchal,Club Brugge KV,BE1,Attacking Midfield,2003-08-07,right,2029-06-30,8000000.0,2026-12-22
+1334900,Gianluca Okon-Engstler,Club Brugge KV,BE1,Defensive Midfield,2009-01-24,right,2029-06-30,2500000.0,2026-12-22
+706963,Han-beom Lee,Club Brugge KV,BE1,Centre-Back,2002-06-17,right,2029-06-30,6000000.0,2026-12-22
+137576,Hans Vanaken,Club Brugge KV,BE1,Attacking Midfield,1992-08-24,right,2028-06-30,4000000.0,2026-12-22
+578680,Hugo Siquet,Club Brugge KV,BE1,Right-Back,2002-07-09,right,2028-06-30,4000000.0,2026-12-22
+499758,Hugo Vetlesen,Club Brugge KV,BE1,Central Midfield,2000-02-29,right,2029-06-30,7000000.0,2026-12-22
+1301775,Jan Virgili,Club Brugge KV,BE1,Left Winger,2006-07-26,right,2031-06-30,15000000.0,2026-12-22
+981196,Joaquin Seys,Club Brugge KV,BE1,Left-Back,2005-03-28,left,2029-06-30,30000000.0,2026-12-22
+893661,Joel Ordóñez,Club Brugge KV,BE1,Centre-Back,2004-04-21,right,2029-06-30,30000000.0,2026-12-22
+743381,Jorne Spileers,Club Brugge KV,BE1,Centre-Back,2005-01-21,right,2028-06-30,6000000.0,2026-12-22
+743122,Kyriani Sabbe,Club Brugge KV,BE1,Right-Back,2005-01-26,right,2030-06-30,15000000.0,2026-12-22
+623095,Lynnt Audoor,Club Brugge KV,BE1,Defensive Midfield,2003-10-13,right,2029-06-30,900000.0,2026-12-22
+1054839,Mamadou Diakhon,Club Brugge KV,BE1,Left Winger,2005-09-22,right,2029-06-30,5000000.0,2026-12-22
+654918,Matteo Dams,Club Brugge KV,BE1,Left-Back,2004-03-09,left,2030-06-30,3000000.0,2026-12-22
+717329,Nicolò Tresoldi,Club Brugge KV,BE1,Centre-Forward,2004-08-20,right,2029-06-30,45000000.0,2026-12-22
+250543,Nordin Jackers,Club Brugge KV,BE1,Goalkeeper,1997-09-05,right,2029-06-30,800000.0,2026-12-22
+708454,Romeo Vermant,Club Brugge KV,BE1,Centre-Forward,2004-01-24,right,2028-06-30,9000000.0,2026-12-22
+1322006,Samba Coulibaly,Club Brugge KV,BE1,Centre-Back,2008-04-04,right,2030-06-30,500000.0,2026-12-22
+1191293,Tian Nai Koren,Club Brugge KV,BE1,Attacking Midfield,2009-07-31,right,2029-06-30,3000000.0,2026-12-22
+1084539,Wisdom Mike,Club Brugge KV,BE1,Left Winger,2008-09-24,right,2029-06-30,4000000.0,2026-12-22
+42205,Yann Sommer,Club Brugge KV,BE1,Goalkeeper,1988-12-17,right,2029-06-30,1500000.0,2026-12-22
+592400,Abdelkahar Kadri,KAA Gent,BE1,Attacking Midfield,2000-06-24,right,2029-06-30,2500000.0,2026-12-22
+1160184,Abdoul Ayinde,KAA Gent,BE1,Left-Back,2005-07-17,left,2028-06-30,600000.0,2026-12-22
+1133955,Abubakar Abdullahi,KAA Gent,BE1,Centre-Forward,2006-01-27,left,2028-06-30,700000.0,2026-12-22
+568373,Aimé Omgba,KAA Gent,BE1,Attacking Midfield,2002-10-22,right,2029-06-30,1000000.0,2026-12-22
+1231353,Bas Evers,KAA Gent,BE1,Goalkeeper,2008-12-02,,2028-06-30,800000.0,2026-12-22
+244221,Christian Burgess,KAA Gent,BE1,Centre-Back,1991-10-07,right,2028-06-30,1800000.0,2026-12-22
+140808,Davy Roef,KAA Gent,BE1,Goalkeeper,1994-02-06,right,2029-06-30,2500000.0,2026-12-22
+1365842,El Hadji Seck,KAA Gent,BE1,Left Winger,2007-01-14,right,2030-06-30,2000000.0,2026-12-22
+1005835,Gilles De Meyer,KAA Gent,BE1,Right-Back,2006-09-17,right,2028-06-30,500000.0,2026-12-22
+1047841,Hannes Vernemmen,KAA Gent,BE1,Centre-Back,2005-01-08,,2028-06-30,200000.0,2026-12-22
+1285174,Hyllarion Goore,KAA Gent,BE1,Right Winger,2005-08-24,right,2029-06-30,5000000.0,2026-12-22
+1473866,Ibrahima Cissé,KAA Gent,BE1,Centre-Forward,2007-09-24,right,2028-06-30,5000000.0,2026-12-22
+1291709,Josué Vergara,KAA Gent,BE1,Centre-Forward,2007-07-25,right,2031-06-30,7000000.0,2026-12-22
+654919,Kjell Peersman,KAA Gent,BE1,Goalkeeper,2004-05-21,right,2030-06-30,400000.0,2026-12-22
+906428,Kyrell Wilson,KAA Gent,BE1,Right Winger,2004-12-01,right,2030-06-30,1000000.0,2026-12-22
+1064973,Lars Cooman,KAA Gent,BE1,Left-Back,2003-05-15,left,2029-06-30,200000.0,2026-12-22
+348756,Leonardo Lopes,KAA Gent,BE1,Central Midfield,1998-11-30,right,2028-06-30,2500000.0,2026-12-22
+243188,László Bénes,KAA Gent,BE1,Central Midfield,1997-09-09,left,2030-06-30,1800000.0,2026-12-22
+488298,Maksim Paskotsi,KAA Gent,BE1,Centre-Back,2003-01-19,right,2029-06-30,3500000.0,2026-12-22
+1133729,Mamadou Diallo,KAA Gent,BE1,Centre-Back,2007-02-21,left,2029-06-30,500000.0,2026-12-22
+723487,Mathias Delorge,KAA Gent,BE1,Central Midfield,2004-07-31,left,2028-06-30,9000000.0,2026-12-22
+705991,Matisse Samoise,KAA Gent,BE1,Right Midfield,2001-11-21,right,2028-06-30,2000000.0,2026-12-22
+781812,Matties Volckaert,KAA Gent,BE1,Centre-Back,2002-10-12,right,2029-06-30,2500000.0,2026-12-22
+805889,Max Dean,KAA Gent,BE1,Centre-Forward,2004-02-21,right,2028-06-30,2000000.0,2026-12-22
+502239,Michel-Ange Balikwisha,KAA Gent,BE1,Left Winger,2001-05-10,right,2027-06-30,3000000.0,2026-12-22
+1105542,Mohammed El Âdfaoui,KAA Gent,BE1,Central Midfield,2008-02-28,left,2028-06-30,2000000.0,2026-12-22
+929876,Momodou Sonko,KAA Gent,BE1,Left Winger,2005-01-31,right,2028-06-30,4500000.0,2026-12-22
+922792,Mouhamed Ngom,KAA Gent,BE1,Centre-Back,2000-05-12,right,2031-06-30,3000000.0,2026-12-22
+183383,Pieter Gerkens,KAA Gent,BE1,Attacking Midfield,1995-02-17,right,2027-06-30,400000.0,2026-12-22
+400131,Siebe Van der Heyden,KAA Gent,BE1,Centre-Back,1998-05-30,left,2028-06-30,3000000.0,2026-12-22
+481628,Tiago Araújo,KAA Gent,BE1,Left-Back,2001-03-27,left,2028-06-30,6000000.0,2026-12-22
+1019173,Tibe De Vlieger,KAA Gent,BE1,Central Midfield,2005-11-05,right,2030-06-30,9000000.0,2026-12-22
+387990,Tom Vandenberghe,KAA Gent,BE1,Goalkeeper,1992-08-17,right,2027-06-30,200000.0,2026-12-22
+1053009,Victor De Coninck,KAA Gent,BE1,Goalkeeper,2006-02-08,,2027-06-30,75000.0,2026-12-22
+1122196,Aaron Bibout,KRC Genk,BE1,Centre-Forward,2004-09-09,right,2030-06-30,4500000.0,2026-12-22
+1041316,Adrián Palacios,KRC Genk,BE1,Centre-Back,2004-06-07,left,2028-06-30,700000.0,2026-12-22
+1184726,August De Wannemacker,KRC Genk,BE1,Central Midfield,2008-12-25,right,2029-06-30,2000000.0,2026-12-22
+835775,Ayumu Yokoyama,KRC Genk,BE1,Left Winger,2003-03-04,right,2029-06-30,2200000.0,2026-12-22
+787907,Benjamin Tahirović,KRC Genk,BE1,Central Midfield,2003-03-03,right,2027-06-30,6000000.0,2026-12-22
+356081,Bryan Heynen,KRC Genk,BE1,Central Midfield,1997-02-06,right,2029-06-30,7000000.0,2026-12-22
+579089,Christiaan Ravych,KRC Genk,BE1,Centre-Back,2002-07-30,right,2030-06-30,4000000.0,2026-12-22
+1103809,Christian Akpan,KRC Genk,BE1,Left-Back,2005-01-29,right,2030-06-30,200000.0,2026-12-22
+446491,Daan Heymans,KRC Genk,BE1,Attacking Midfield,1999-06-15,right,2029-06-30,4000000.0,2026-12-22
+1232104,Elie Mbavu,KRC Genk,BE1,Centre-Back,2009-10-20,right,2028-06-30,3000000.0,2026-12-22
+981532,Emile Doucouré,KRC Genk,BE1,Goalkeeper,2007-09-28,right,2030-06-30,500000.0,2026-12-22
+1318195,Emmanuel Sarfo,KRC Genk,BE1,Right-Back,2007-07-12,right,2027-06-30,250000.0,2026-12-22
+137326,Hendrik Van Crombrugge,KRC Genk,BE1,Goalkeeper,1993-04-30,left,2027-06-30,300000.0,2026-12-22
+1038348,Ibrahima Sory Bangoura,KRC Genk,BE1,Defensive Midfield,2004-01-05,right,2030-06-30,4000000.0,2026-12-22
+543302,Jeppe Erenbjerg,KRC Genk,BE1,Attacking Midfield,2000-04-29,left,2029-06-30,4500000.0,2026-12-22
+1332184,Jerry Afriyie,KRC Genk,BE1,Centre-Forward,2006-12-10,right,2031-06-30,3000000.0,2026-12-22
+129586,Joris Kayembe,KRC Genk,BE1,Left-Back,1994-08-08,left,2027-06-30,2000000.0,2026-12-22
+997474,Josué Kongolo,KRC Genk,BE1,Centre-Back,2006-04-13,right,2030-06-30,12000000.0,2026-12-22
+348791,Junya Ito,KRC Genk,BE1,Right Winger,1993-03-09,right,2028-06-30,3000000.0,2026-12-22
+627939,Ken Nkuba,KRC Genk,BE1,Right-Back,2002-01-21,right,2028-06-30,600000.0,2026-12-22
+1062475,Kenan Haroun,KRC Genk,BE1,Central Midfield,2006-07-05,right,2029-06-30,400000.0,2026-12-22
+1038224,Kevin Amaro,KRC Genk,BE1,Right-Back,2004-03-03,right,2031-06-30,3000000.0,2026-12-22
+1105547,Lucca Brughmans,KRC Genk,BE1,Goalkeeper,2008-06-27,right,2027-06-30,22000000.0,2026-12-22
+1019174,Matte Smets,KRC Genk,BE1,Centre-Back,2004-01-04,right,2030-06-30,9000000.0,2026-12-22
+944581,Milan Roganović,KRC Genk,BE1,Right-Back,2005-10-28,right,2031-06-30,3000000.0,2026-12-22
+669632,Nikolas Sattlberger,KRC Genk,BE1,Defensive Midfield,2004-01-18,right,2029-06-30,1500000.0,2026-12-22
+912436,Noah Adedeji-Sternberg,KRC Genk,BE1,Left Winger,2005-06-19,right,2028-06-30,5000000.0,2026-12-22
+935760,Rafiu Durosinmi,KRC Genk,BE1,Centre-Forward,2003-01-01,right,2030-06-30,12000000.0,2026-12-22
+580434,Tobe Leysen,KRC Genk,BE1,Goalkeeper,2002-03-09,left,2031-06-30,3000000.0,2026-12-22
+393686,Tobias Lawal,KRC Genk,BE1,Goalkeeper,2000-06-07,right,2029-06-30,1000000.0,2026-12-22
+893659,Yaimar Medina,KRC Genk,BE1,Left-Back,2004-11-05,left,2029-06-30,3000000.0,2026-12-22
+1436492,Abdoul Diop,KV Kortrijk,BE1,Striker,2005-04-20,,2028-06-30,100000.0,2026-12-22
+1456176,Anthony Philips,KV Kortrijk,BE1,Attacking Midfield,2009-04-07,right,2029-06-30,1500000.0,2026-12-22
+935507,Axel Drouhin,KV Kortrijk,BE1,Centre-Back,2000-03-18,right,2029-06-30,1200000.0,2026-12-22
+1194331,Basile Vroninks,KV Kortrijk,BE1,Right-Back,2006-11-20,right,2029-06-30,300000.0,2026-12-22
+585711,Boris Lambert,KV Kortrijk,BE1,Defensive Midfield,2000-04-10,right,2029-06-30,700000.0,2026-12-22
+159098,Brecht Dejaegere,KV Kortrijk,BE1,Central Midfield,1991-05-29,right,2027-06-30,300000.0,2026-12-22
+989448,Ebbe De Vlaeminck,KV Kortrijk,BE1,Goalkeeper,2005-11-04,right,2028-06-30,150000.0,2026-12-22
+250138,Gilles Dewaele,KV Kortrijk,BE1,Right-Back,1996-02-13,right,2027-06-30,200000.0,2026-12-22
+271441,Gilles Ruyssen,KV Kortrijk,BE1,Centre-Back,1994-06-18,right,2028-06-30,500000.0,2026-12-22
+525140,Goduine Koyalipou,KV Kortrijk,BE1,Centre-Forward,2000-02-15,right,2027-06-30,1000000.0,2026-12-22
+1456177,Guust Lamerand,KV Kortrijk,BE1,Left-Back,2008-03-21,left,2029-06-30,150000.0,2026-12-22
+985691,Harrison Murray-Campbell,KV Kortrijk,BE1,Centre-Back,2006-08-04,,2027-06-30,1200000.0,2026-12-22
+1040824,James Ndjeungoue,KV Kortrijk,BE1,Centre-Back,2003-04-04,left,2028-06-30,1000000.0,2026-12-22
+667870,Jamie Roche,KV Kortrijk,BE1,Defensive Midfield,2001-04-05,left,2029-06-30,1800000.0,2026-12-22
+292815,Jellert Van Landschoot,KV Kortrijk,BE1,Left Winger,1997-08-27,left,2028-06-30,700000.0,2026-12-22
+578655,Ken Masui,KV Kortrijk,BE1,Left Winger,2001-04-04,right,2027-06-30,800000.0,2026-12-22
+671679,Lenn De Smet,KV Kortrijk,BE1,Left Winger,2004-04-12,right,2028-06-30,600000.0,2026-12-22
+332686,Lennard Hens,KV Kortrijk,BE1,Attacking Midfield,1996-02-08,right,2028-06-30,250000.0,2026-12-22
+671678,Liam De Smet,KV Kortrijk,BE1,Central Midfield,2004-04-12,right,2028-06-30,400000.0,2026-12-22
+343953,Marko Ilić,KV Kortrijk,BE1,Goalkeeper,1998-02-03,right,2029-06-30,800000.0,2026-12-22
+719670,Matthew Anderson,KV Kortrijk,BE1,Left-Back,2004-01-25,left,2028-06-30,1200000.0,2026-12-22
+1391239,Mohamed Fofana,KV Kortrijk,BE1,Right-Back,2005-12-29,right,2028-06-30,800000.0,2026-12-22
+486053,Nayel Mehssatou,KV Kortrijk,BE1,Central Midfield,2002-04-11,right,2029-06-30,800000.0,2026-12-22
+429563,Patrik Gunnarsson,KV Kortrijk,BE1,Goalkeeper,2000-11-15,right,2028-06-30,300000.0,2026-12-22
+1050404,Rok Štorman,KV Kortrijk,BE1,Attacking Midfield,2004-09-04,right,2027-06-30,800000.0,2026-12-22
+917101,Rudy Kohon,KV Kortrijk,BE1,Centre-Back,2004-05-23,right,2029-06-30,1000000.0,2026-12-22
+1159786,Shandre Campbell,KV Kortrijk,BE1,Left Winger,2005-07-15,left,2030-06-30,1000000.0,2026-12-22
+1230201,Sixtus Ogbuehi,KV Kortrijk,BE1,Centre-Forward,2003-03-15,right,2028-06-30,300000.0,2026-12-22
+540827,Suf Podgoreanu,KV Kortrijk,BE1,Left Winger,2002-01-20,right,2030-06-30,600000.0,2026-12-22
+265763,Thierry Ambrose,KV Kortrijk,BE1,Centre-Forward,1997-03-28,right,2027-06-30,1500000.0,2026-12-22
+1226227,Tristen Alliet,KV Kortrijk,BE1,Goalkeeper,2005-04-19,right,2027-06-30,200000.0,2026-12-22
+1207292,Adeshina Ayodele,KV Mechelen,BE1,Centre-Forward,2006-06-22,,2029-06-30,400000.0,2026-12-22
+1269453,Amine Ouahabi,KV Mechelen,BE1,Central Midfield,2008-07-04,right,2028-06-30,100000.0,2026-12-22
+1192697,Axel Willockx,KV Mechelen,BE1,Goalkeeper,2007-02-07,right,2027-06-30,50000.0,2026-12-22
+1063263,Bilal Bafdili,KV Mechelen,BE1,Attacking Midfield,2004-08-03,right,2027-06-30,600000.0,2026-12-22
+956050,Bill Antonio,KV Mechelen,BE1,Right Winger,2002-09-03,right,2027-06-30,750000.0,2026-12-22
+846826,Bouke Boersma,KV Mechelen,BE1,Centre-Forward,2005-06-23,right,2029-06-30,2000000.0,2026-12-22
+1097605,Cedric Van Meirvenne,KV Mechelen,BE1,Left Winger,2005-04-18,right,2030-06-30,1000000.0,2026-12-22
+129588,Dennis Praet,KV Mechelen,BE1,Central Midfield,1994-05-14,right,2028-06-30,1200000.0,2026-12-22
+664973,Dikeni Salifou,KV Mechelen,BE1,Central Midfield,2003-06-08,right,2028-06-30,800000.0,2026-12-22
+504245,Fredrik Hammar,KV Mechelen,BE1,Defensive Midfield,2001-02-26,right,2028-06-30,2500000.0,2026-12-22
+1049965,Gora Diouf,KV Mechelen,BE1,Centre-Back,2003-09-20,left,2028-06-30,1200000.0,2026-12-22
+988711,Halil Özdemir,KV Mechelen,BE1,Second Striker,2005-08-18,right,2027-06-30,300000.0,2026-12-22
+1269454,Ian Struyf,KV Mechelen,BE1,Centre-Back,2007-08-22,left,2028-06-30,400000.0,2026-12-22
+563139,José Marsà,KV Mechelen,BE1,Centre-Back,2002-03-04,left,2027-06-30,2500000.0,2026-12-22
+583919,Keano Vanrafelghem,KV Mechelen,BE1,Centre-Forward,2003-08-02,right,2029-06-30,1000000.0,2026-12-22
+981194,Kobe Corbanie,KV Mechelen,BE1,Right-Back,2005-05-10,right,2029-06-30,700000.0,2026-12-22
+661208,Leo Hjelde,KV Mechelen,BE1,Centre-Back,2003-08-26,left,2029-06-30,1500000.0,2026-12-22
+717604,Luc Marijnissen,KV Mechelen,BE1,Centre-Back,2003-01-09,right,2030-06-30,1500000.0,2026-12-22
+671677,Maksim Kireev,KV Mechelen,BE1,Attacking Midfield,2004-07-09,right,2029-06-30,500000.0,2026-12-22
+1318352,Malcolm Lohunanu-Mbasi,KV Mechelen,BE1,Centre-Forward,2008-05-11,right,2028-06-30,1000000.0,2026-12-22
+1188222,Marco Decherf,KV Mechelen,BE1,Central Midfield,2006-10-23,right,2030-06-30,1000000.0,2026-12-22
+931712,Massimo Decoene,KV Mechelen,BE1,Defensive Midfield,2004-02-11,right,2027-06-30,400000.0,2026-12-22
+1186566,Mats Van Helden,KV Mechelen,BE1,Attacking Midfield,2006-06-01,right,2028-06-30,75000.0,2026-12-22
+482141,Mike Eerdhuijzen,KV Mechelen,BE1,Centre-Back,2000-07-13,left,2030-06-30,1500000.0,2026-12-22
+650712,Myron van Brederode,KV Mechelen,BE1,Left Winger,2003-07-06,right,2029-06-30,5000000.0,2026-12-22
+685106,Nacho Miras,KV Mechelen,BE1,Goalkeeper,1997-07-19,right,2029-06-30,3000000.0,2026-12-22
+450218,Ortwin De Wolf,KV Mechelen,BE1,Goalkeeper,1997-04-23,left,2027-06-30,400000.0,2026-12-22
+616431,Ryan Teague,KV Mechelen,BE1,Defensive Midfield,2002-01-24,left,2028-06-30,300000.0,2026-12-22
+486054,Simion Michez,KV Mechelen,BE1,Right Midfield,2002-02-09,right,2029-06-30,800000.0,2026-12-22
+910176,Thérence Koudou,KV Mechelen,BE1,Right-Back,2004-12-13,right,2029-06-30,4000000.0,2026-12-22
+981712,Tijn Van Ingelgom,KV Mechelen,BE1,Goalkeeper,2007-03-05,right,2027-06-30,100000.0,2026-12-22
+458734,Tommy St. Jago,KV Mechelen,BE1,Centre-Back,2000-01-03,right,2028-06-30,1500000.0,2026-12-22
+1276349,Yanis Asghir,KV Mechelen,BE1,Attacking Midfield,2009-01-05,right,2028-06-30,50000.0,2026-12-22
+1467124,Abdoulaye Koné,KVC Westerlo,BE1,Centre-Forward,2006-02-01,right,2030-06-30,300000.0,2026-12-22
+1029619,Amando Lapage,KVC Westerlo,BE1,Centre-Back,2004-11-08,right,2029-06-30,1500000.0,2026-12-22
+592924,Andreas Jungdal,KVC Westerlo,BE1,Goalkeeper,2002-02-22,right,2028-06-30,4000000.0,2026-12-22
+601556,Bill Lathouwers,KVC Westerlo,BE1,Goalkeeper,1999-09-18,left,2030-06-30,400000.0,2026-12-22
+543727,Botond Balogh,KVC Westerlo,BE1,Centre-Back,2002-06-06,right,2030-06-30,2000000.0,2026-12-22
+667506,Cameron Congreve,KVC Westerlo,BE1,Right Winger,2004-01-24,right,2030-06-30,2000000.0,2026-12-22
+632088,Cisse Sandra,KVC Westerlo,BE1,Central Midfield,2003-12-16,left,2030-06-30,2500000.0,2026-12-22
+924051,David Amegnaglo,KVC Westerlo,BE1,Right Winger,2005-01-28,right,2030-06-30,200000.0,2026-12-22
+1078642,Dino Delic,KVC Westerlo,BE1,Right Winger,2008-09-08,right,2028-06-30,250000.0,2026-12-22
+387143,Doğucan Haspolat,KVC Westerlo,BE1,Defensive Midfield,2000-02-11,right,2027-06-30,5000000.0,2026-12-22
+1010044,Dylan Ourega,KVC Westerlo,BE1,Left-Back,2004-10-06,left,2030-06-30,2000000.0,2026-12-22
+1060983,Emmanuel Tsimba,KVC Westerlo,BE1,Centre-Forward,2006-06-22,right,2030-06-30,1500000.0,2026-12-22
+579084,Fabio Ferraro,KVC Westerlo,BE1,Left-Back,2002-09-03,left,2029-06-30,800000.0,2026-12-22
+1001788,Ibrahim Fofana,KVC Westerlo,BE1,Defensive Midfield,2003-10-02,right,2030-06-30,4000000.0,2026-12-22
+814491,Isa Sakamoto,KVC Westerlo,BE1,Attacking Midfield,2003-08-26,right,2028-06-30,5000000.0,2026-12-22
+1047424,Jahnilo Wiegel-Triebel,KVC Westerlo,BE1,Goalkeeper,2005-03-13,right,2027-06-30,100000.0,2026-12-22
+802547,Lasse Flø,KVC Westerlo,BE1,Right-Back,2005-10-15,right,2030-06-30,2000000.0,2026-12-22
+937111,Lucas Mbamba,KVC Westerlo,BE1,Right-Back,2006-08-12,right,2029-06-30,1000000.0,2026-12-22
+1247587,Michée Ndembi,KVC Westerlo,BE1,Centre-Back,2007-07-04,right,2029-06-30,250000.0,2026-12-22
+1004327,Min-hyeok Yang,KVC Westerlo,BE1,Right Winger,2006-04-16,right,2027-06-30,2500000.0,2026-12-22
+1318194,Naoufal Bohamdi-Kamoni,KVC Westerlo,BE1,Left Winger,2007-08-20,right,2029-06-30,500000.0,2026-12-22
+183120,Nikola Storm,KVC Westerlo,BE1,Left Winger,1994-09-30,right,2028-06-30,900000.0,2026-12-22
+802997,Norman Bassette,KVC Westerlo,BE1,Centre-Forward,2004-11-09,left,2027-06-30,5000000.0,2026-12-22
+1183575,Pape Diong,KVC Westerlo,BE1,Defensive Midfield,2006-06-15,right,2030-06-30,1500000.0,2026-12-22
+1577556,Philippe Bibout,KVC Westerlo,BE1,Central Midfield,2008-06-01,,2030-06-30,100000.0,2026-12-22
+1094135,Reda Laalaoui,KVC Westerlo,BE1,Central Midfield,2005-05-11,right,2029-06-30,500000.0,2026-12-22
+934645,Reno Münz,KVC Westerlo,BE1,Centre-Back,2005-10-02,left,2030-06-30,1500000.0,2026-12-22
+501749,Seiji Kimura,KVC Westerlo,BE1,Centre-Back,2001-08-24,right,2029-06-30,2000000.0,2026-12-22
+124182,Sergiy Sydorchuk,KVC Westerlo,BE1,Defensive Midfield,1991-05-02,right,2027-06-30,200000.0,2026-12-22
+1194136,Shunsuke Saito,KVC Westerlo,BE1,Left Winger,2005-04-26,right,2029-06-30,6000000.0,2026-12-22
+502298,Thomas Van den Keybus,KVC Westerlo,BE1,Central Midfield,2001-04-25,right,2027-06-30,600000.0,2026-12-22
+1072029,Alexander Reumers,Lommel SK,BE1,Centre-Forward,2007-04-27,,2028-06-30,200000.0,2026-12-22
+981693,Don-Angelo Konadu,Lommel SK,BE1,Centre-Forward,2006-05-03,right,2027-06-30,3000000.0,2026-12-22
+249570,Dries Wouters,Lommel SK,BE1,Centre-Back,1997-01-28,left,2027-06-30,800000.0,2026-12-22
+1372119,Elijah Odede,Lommel SK,BE1,Left Winger,2007-01-12,right,2027-06-30,500000.0,2026-12-22
+1335076,Emile Vandecraen,Lommel SK,BE1,Centre-Back,2008-05-11,,2028-06-30,100000.0,2026-12-22
+883915,Henry Oware,Lommel SK,BE1,Centre-Back,2004-04-01,left,2028-06-30,400000.0,2026-12-22
+938400,Isaiah Dada-Mascoll,Lommel SK,BE1,Defensive Midfield,2006-05-24,,2027-06-30,500000.0,2026-12-22
+738478,Jason van Duiven,Lommel SK,BE1,Right-Back,2005-02-24,right,2029-06-30,2000000.0,2026-12-22
+605394,Jesper Tolinsson,Lommel SK,BE1,Centre-Back,2003-02-28,right,2028-06-30,400000.0,2026-12-22
+975201,Jhon Banguera,Lommel SK,BE1,Centre-Back,2004-04-03,left,2028-06-30,400000.0,2026-12-22
+187293,Joey Pelupessy,Lommel SK,BE1,Defensive Midfield,1993-05-15,right,2027-06-30,400000.0,2026-12-22
+1300295,Josias Lama,Lommel SK,BE1,Centre-Back,2005-03-05,left,2027-06-30,50000.0,2026-12-22
+741587,Juho Talvitie,Lommel SK,BE1,Right Winger,2005-03-25,left,2028-06-30,1200000.0,2026-12-22
+323602,Lucas Schoofs,Lommel SK,BE1,Central Midfield,1997-01-03,right,2027-06-30,700000.0,2026-12-22
+961054,Matthias Pieklak,Lommel SK,BE1,Goalkeeper,2006-09-14,right,2029-06-30,2500000.0,2026-12-22
+1451840,Melvin Ramundo,Lommel SK,BE1,Goalkeeper,2007-09-07,,2027-06-30,50000.0,2026-12-22
+130418,Nicolas Rommens,Lommel SK,BE1,Central Midfield,1994-12-17,right,2028-06-30,400000.0,2026-12-22
+1372321,Niek Corthouts,Lommel SK,BE1,Right Winger,2006-05-02,right,2027-06-30,250000.0,2026-12-22
+624342,Nikola Ivezić,Lommel SK,BE1,Goalkeeper,2003-04-01,right,2027-06-30,200000.0,2026-12-22
+96472,Ralf Seuntjens,Lommel SK,BE1,Centre-Forward,1989-04-17,right,2027-06-30,150000.0,2026-12-22
+463737,Rik Vercauteren,Lommel SK,BE1,Goalkeeper,2001-06-08,right,2027-06-30,100000.0,2026-12-22
+886363,Sam de Grand,Lommel SK,BE1,Left-Back,2004-10-05,left,2027-06-30,1500000.0,2026-12-22
+358021,Shawn Adewoye,Lommel SK,BE1,Centre-Back,2000-06-29,right,2028-06-30,1000000.0,2026-12-22
+1004618,Stredair Appuah,Lommel SK,BE1,Right Winger,2004-06-27,left,2027-06-30,1300000.0,2026-12-22
+911736,Sverre Nypan,Lommel SK,BE1,Central Midfield,2006-12-19,right,2027-06-30,10000000.0,2026-12-22
+406559,Timothy Eyoma,Lommel SK,BE1,Centre-Back,2000-01-29,right,2027-06-30,800000.0,2026-12-22
+358042,Tom Reyners,Lommel SK,BE1,Right Winger,2000-04-20,right,2028-06-30,900000.0,2026-12-22
+656800,Tristan Gooijer,Lommel SK,BE1,Right-Back,2004-09-02,right,2028-06-30,800000.0,2026-12-22
+858324,Đorđe Gordić,Lommel SK,BE1,Central Midfield,2004-11-05,right,2027-06-30,400000.0,2026-12-22
+1284784,Abdoul Traoré,Oud-Heverlee Leuven,BE1,Centre-Forward,2007-01-12,right,2029-06-30,1200000.0,2026-12-22
+616162,Alessandro Fontanarosa,Oud-Heverlee Leuven,BE1,Centre-Back,2003-02-07,left,2027-06-30,1000000.0,2026-12-22
+234193,Birger Verstraete,Oud-Heverlee Leuven,BE1,Defensive Midfield,1994-04-16,right,2027-06-30,600000.0,2026-12-22
+666821,Bryang Kayo,Oud-Heverlee Leuven,BE1,Central Midfield,2002-07-27,right,2028-06-30,250000.0,2026-12-22
+1068262,Chike Van De Ven,Oud-Heverlee Leuven,BE1,Centre-Forward,2007-05-28,right,2028-06-30,150000.0,2026-12-22
+981118,Christ Souanga,Oud-Heverlee Leuven,BE1,Centre-Back,2006-10-23,right,2027-06-30,250000.0,2026-12-22
+929494,Chukwubuikem Ikwuemesi,Oud-Heverlee Leuven,BE1,Centre-Forward,2001-08-05,right,2028-06-30,900000.0,2026-12-22
+559320,Dani van den Heuvel,Oud-Heverlee Leuven,BE1,Goalkeeper,2003-05-28,right,2029-06-30,1500000.0,2026-12-22
+1200400,Davis Opoku,Oud-Heverlee Leuven,BE1,Right-Back,2007-10-29,right,2028-06-30,4000000.0,2026-12-22
+944367,Emmanuel Addai,Oud-Heverlee Leuven,BE1,Left Winger,2001-08-01,right,2029-06-30,2000000.0,2026-12-22
+491298,Ewoud Pletinckx,Oud-Heverlee Leuven,BE1,Centre-Back,2000-10-10,right,2029-06-30,1800000.0,2026-12-22
+1011934,Hasan Bulut,Oud-Heverlee Leuven,BE1,Attacking Midfield,2007-05-18,left,2027-06-30,150000.0,2026-12-22
+492634,Henok Teklab,Oud-Heverlee Leuven,BE1,Left Winger,1998-11-16,right,2027-06-30,700000.0,2026-12-22
+522248,Jamie Lawrence,Oud-Heverlee Leuven,BE1,Centre-Back,2002-11-10,right,2029-06-30,2000000.0,2026-12-22
+671665,Kiany Vroman,Oud-Heverlee Leuven,BE1,Goalkeeper,2004-01-21,right,2029-06-30,300000.0,2026-12-22
+687630,Kyan Vaesen,Oud-Heverlee Leuven,BE1,Centre-Forward,2001-04-13,right,2029-06-30,550000.0,2026-12-22
+823584,Manuel Osifo,Oud-Heverlee Leuven,BE1,Defensive Midfield,2003-07-31,right,2027-06-30,350000.0,2026-12-22
+1318286,Marcel Van Dijck,Oud-Heverlee Leuven,BE1,Goalkeeper,2008-01-10,,2027-06-30,50000.0,2026-12-22
+1211302,Matteo Heremans,Oud-Heverlee Leuven,BE1,Attacking Midfield,2006-01-08,,2027-06-30,100000.0,2026-12-22
+160736,Noë Dussenne,Oud-Heverlee Leuven,BE1,Centre-Back,1992-04-07,right,2028-06-30,300000.0,2026-12-22
+559161,Owen Jochmans,Oud-Heverlee Leuven,BE1,Goalkeeper,2003-01-28,right,2027-06-30,150000.0,2026-12-22
+952439,Robin Mirisola,Oud-Heverlee Leuven,BE1,Centre-Forward,2006-12-08,right,2027-06-30,6000000.0,2026-12-22
+805484,Roggerio Nyakossi,Oud-Heverlee Leuven,BE1,Centre-Back,2004-01-13,right,2028-06-30,7000000.0,2026-12-22
+1179829,Sebastian Murru,Oud-Heverlee Leuven,BE1,Central Midfield,2007-03-16,,2028-06-30,150000.0,2026-12-22
+681970,Shin Yamada,Oud-Heverlee Leuven,BE1,Centre-Forward,2000-05-30,right,2027-06-30,700000.0,2026-12-22
+208552,Siebe Schrijvers,Oud-Heverlee Leuven,BE1,Central Midfield,1996-07-18,right,2027-06-30,1500000.0,2026-12-22
+492730,Takuya Ogiwara,Oud-Heverlee Leuven,BE1,Left-Back,1999-11-23,left,2027-06-30,500000.0,2026-12-22
+338673,Thibaud Verlinden,Oud-Heverlee Leuven,BE1,Left Winger,1999-07-09,right,2028-06-30,700000.0,2026-12-22
+249568,Thibault Vlietinck,Oud-Heverlee Leuven,BE1,Right-Back,1997-08-19,right,2028-06-30,300000.0,2026-12-22
+946964,Viktor Damjanić,Oud-Heverlee Leuven,BE1,Centre-Back,2005-11-03,left,2028-06-30,250000.0,2026-12-22
+381968,William Balikwisha,Oud-Heverlee Leuven,BE1,Attacking Midfield,1999-05-12,right,2028-06-30,600000.0,2026-12-22
+551932,Wouter George,Oud-Heverlee Leuven,BE1,Central Midfield,2002-03-03,right,2030-06-30,2000000.0,2026-12-22
+544106,Óscar Gil,Oud-Heverlee Leuven,BE1,Right-Back,1998-04-26,right,2027-06-30,800000.0,2026-12-22
+401598,Łukasz Łakomy,Oud-Heverlee Leuven,BE1,Central Midfield,2001-01-18,left,2029-06-30,1000000.0,2026-12-22
+1113308,Anas Tajaouart,RAAL La Louvière,BE1,Central Midfield,2005-09-07,right,2027-06-30,600000.0,2026-12-22
+644563,Bryan Soumaré,RAAL La Louvière,BE1,Attacking Midfield,1999-02-11,left,2027-06-30,200000.0,2026-12-22
+947363,Djibril Lamego,RAAL La Louvière,BE1,Centre-Back,2003-02-25,left,2027-06-30,1000000.0,2026-12-22
+937994,Elias Filet,RAAL La Louvière,BE1,Centre-Forward,2002-03-06,left,2028-06-30,800000.0,2026-12-22
+490224,Ismaila Coulibaly,RAAL La Louvière,BE1,Central Midfield,2000-12-25,right,2028-06-30,1200000.0,2026-12-22
+338652,Joël Ito,RAAL La Louvière,BE1,Attacking Midfield,1998-03-27,right,2028-06-30,500000.0,2026-12-22
+905252,Lucas Monteiro,RAAL La Louvière,BE1,Goalkeeper,2005-08-04,right,2027-06-30,100000.0,2026-12-22
+926601,Léandro Rousseau,RAAL La Louvière,BE1,Centre-Forward,2003-07-07,right,2028-06-30,1000000.0,2026-12-22
+931555,Mame Wade,RAAL La Louvière,BE1,Central Midfield,2002-10-10,right,2028-06-30,600000.0,2026-12-22
+1488783,Manu Verbruggen,RAAL La Louvière,BE1,Defender,2008-08-14,right,2028-06-30,50000.0,2026-12-22
+360338,Marcos Peano,RAAL La Louvière,BE1,Goalkeeper,1998-10-15,right,2029-06-30,2000000.0,2026-12-22
+1075575,Marius Courcoul,RAAL La Louvière,BE1,Defensive Midfield,2007-01-01,right,2027-06-30,2500000.0,2026-12-22
+860048,Mehdi Boukamir,RAAL La Louvière,BE1,Centre-Back,2004-01-26,right,2027-06-30,500000.0,2026-12-22
+394127,Mouhamed Belkheir,RAAL La Louvière,BE1,Centre-Forward,1999-01-02,left,2028-06-30,300000.0,2026-12-22
+1059440,Mustapha Isah,RAAL La Louvière,BE1,Centre-Forward,2004-07-23,right,2029-06-30,4000000.0,2026-12-22
+720939,Mátyás Kovács,RAAL La Louvière,BE1,Right Midfield,2003-07-07,right,2028-06-30,600000.0,2026-12-22
+981539,Noah Makembo-Ntemo,RAAL La Louvière,BE1,Attacking Midfield,2007-03-14,right,2027-06-30,100000.0,2026-12-22
+808128,Nolan Gillot,RAAL La Louvière,BE1,Left-Back,2002-10-31,left,2028-06-30,800000.0,2026-12-22
+899764,Patrick Nkoa,RAAL La Louvière,BE1,Centre-Back,1999-07-11,right,2028-06-30,800000.0,2026-12-22
+738770,Quentin Benaets,RAAL La Louvière,BE1,Right Winger,2003-08-26,right,2027-06-30,100000.0,2026-12-22
+650809,Shaquil Delos,RAAL La Louvière,BE1,Right-Back,1999-06-16,right,2028-06-30,900000.0,2026-12-22
+917822,Siad Gourville,RAAL La Louvière,BE1,Centre-Back,2000-05-25,right,2027-06-30,600000.0,2026-12-22
+416802,Thierry Lutonda,RAAL La Louvière,BE1,Left-Back,2000-10-27,left,2027-06-30,600000.0,2026-12-22
+1123651,Théo Radelet,RAAL La Louvière,BE1,Goalkeeper,2007-11-15,left,2029-06-30,50000.0,2026-12-22
+926301,Tiago Pereira Cardoso,RAAL La Louvière,BE1,Goalkeeper,2006-04-07,right,2027-06-30,800000.0,2026-12-22
+1441672,Timéo Kerckhofs,RAAL La Louvière,BE1,Attacking Midfield,2008-12-09,,2028-06-30,150000.0,2026-12-22
+463133,Wagane Faye,RAAL La Louvière,BE1,Centre-Back,1993-11-20,right,2027-06-30,400000.0,2026-12-22
+745202,Yllan Okou,RAAL La Louvière,BE1,Centre-Back,2002-12-23,left,2028-06-30,2000000.0,2026-12-22
+648895,Zsombor Gruber,RAAL La Louvière,BE1,Centre-Forward,2004-09-07,left,2029-06-30,1500000.0,2026-12-22
+364896,Adriano Bertaccini,RSC Anderlecht,BE1,Centre-Forward,2000-08-13,right,2029-06-30,3000000.0,2026-12-22
+920585,Ali Maamar,RSC Anderlecht,BE1,Right-Back,2005-03-23,right,2028-06-30,6000000.0,2026-12-22
+621993,Andrew Omobamidele,RSC Anderlecht,BE1,Centre-Back,2002-06-23,right,2027-06-30,6000000.0,2026-12-22
+154351,Colin Coosemans,RSC Anderlecht,BE1,Goalkeeper,1992-08-03,right,2028-06-30,1200000.0,2026-12-22
+417228,Danylo Sikan,RSC Anderlecht,BE1,Centre-Forward,2001-04-16,right,2030-06-30,4500000.0,2026-12-22
+412945,Enric Llansana,RSC Anderlecht,BE1,Defensive Midfield,2001-04-12,right,2029-06-30,2000000.0,2026-12-22
+536507,Giulian Biancone,RSC Anderlecht,BE1,Centre-Back,2000-03-31,right,2029-06-30,5000000.0,2026-12-22
+570781,Ilay Camara,RSC Anderlecht,BE1,Right-Back,2003-01-18,right,2030-06-30,2500000.0,2026-12-22
+534161,Ilias Koutsoupias,RSC Anderlecht,BE1,Central Midfield,2001-05-10,right,2028-06-30,3000000.0,2026-12-22
+1232106,Jayden Onia Seke,RSC Anderlecht,BE1,Left Winger,2009-05-08,right,2029-06-30,5000000.0,2026-12-22
+1232103,Joshua Nga Kana,RSC Anderlecht,BE1,Left Winger,2009-06-13,right,2029-06-30,3500000.0,2026-12-22
+453770,Justin Heekeren,RSC Anderlecht,BE1,Goalkeeper,2000-11-27,right,2029-06-30,500000.0,2026-12-22
+937072,Kaïs Barry,RSC Anderlecht,BE1,Centre-Back,2006-02-08,right,2027-06-30,800000.0,2026-12-22
+454336,Killian Sardella,RSC Anderlecht,BE1,Right-Back,2002-05-02,right,2028-06-30,1800000.0,2026-12-22
+728924,Lucas Hey,RSC Anderlecht,BE1,Centre-Back,2003-04-13,right,2029-06-30,1500000.0,2026-12-22
+170646,Ludwig Augustinsson,RSC Anderlecht,BE1,Left-Back,1994-04-21,left,2027-06-30,1500000.0,2026-12-22
+671548,Lukáš Ambros,RSC Anderlecht,BE1,Attacking Midfield,2004-06-05,left,2030-06-30,6500000.0,2026-12-22
+412829,Léo Pétrot,RSC Anderlecht,BE1,Centre-Back,1997-04-15,left,2028-06-30,2500000.0,2026-12-22
+486051,Marco Kana,RSC Anderlecht,BE1,Defensive Midfield,2002-08-08,right,2028-06-30,3000000.0,2026-12-22
+588866,Mario Stroeykens,RSC Anderlecht,BE1,Central Midfield,2004-09-29,right,2028-06-30,4500000.0,2026-12-22
+574569,Marten Winkler,RSC Anderlecht,BE1,Right Winger,2002-10-31,left,2030-06-30,4000000.0,2026-12-22
+1231931,Mattis Seghers,RSC Anderlecht,BE1,Goalkeeper,2009-01-19,,2028-06-30,400000.0,2026-12-22
+1061159,Michiel Haentjens,RSC Anderlecht,BE1,Goalkeeper,2006-03-23,,2027-06-30,200000.0,2026-12-22
+897510,Mihajlo Cvetković,RSC Anderlecht,BE1,Centre-Forward,2007-01-10,right,2029-06-30,12000000.0,2026-12-22
+1293975,Noa Ojea,RSC Anderlecht,BE1,Right Winger,2009-08-10,left,2029-06-30,3000000.0,2026-12-22
+1397296,Noah Kalonji,RSC Anderlecht,BE1,Defensive Midfield,2009-04-22,right,2028-06-30,1000000.0,2026-12-22
+461512,Oleg Reabciuk,RSC Anderlecht,BE1,Left-Back,1998-01-16,left,2029-06-30,2000000.0,2026-12-22
+527896,Oliver Antman,RSC Anderlecht,BE1,Right Winger,2001-08-15,right,2030-06-30,3000000.0,2026-12-22
+961937,Romeo Amane,RSC Anderlecht,BE1,Central Midfield,2003-02-20,right,2030-06-30,3000000.0,2026-12-22
+667995,Tawfik Bentayeb,RSC Anderlecht,BE1,Centre-Forward,2002-01-14,left,2030-06-30,6000000.0,2026-12-22
+647384,Thelo Aasgaard,RSC Anderlecht,BE1,Attacking Midfield,2002-05-02,right,2027-06-30,3500000.0,2026-12-22
+903513,Tristan Degreef,RSC Anderlecht,BE1,Right Winger,2005-01-19,right,2028-06-30,2000000.0,2026-12-22
+984479,Zoumana Keita,RSC Anderlecht,BE1,Centre-Back,2005-11-16,right,2029-06-30,400000.0,2026-12-22
+1135426,Aaron Ibrahim,Royal Antwerp FC,BE1,Left-Back,2008-08-02,left,2029-06-30,400000.0,2026-12-22
+926694,Arthur Vermeeren,Royal Antwerp FC,BE1,Central Midfield,2005-02-07,right,2027-06-30,12000000.0,2026-12-22
+1176215,Bahmed Deuff,Royal Antwerp FC,BE1,Defensive Midfield,2006-03-10,right,2027-06-30,3000000.0,2026-12-22
+1551902,Carlos Mejia,Royal Antwerp FC,BE1,Right Winger,2007-07-24,left,2030-06-30,3000000.0,2026-12-22
+503162,Christopher Scott,Royal Antwerp FC,BE1,Central Midfield,2002-06-07,right,2028-06-30,1500000.0,2026-12-22
+338637,Daam Foulon,Royal Antwerp FC,BE1,Left-Back,1999-03-23,left,2028-06-30,1000000.0,2026-12-22
+1130961,Eran Tuypens,Royal Antwerp FC,BE1,Left-Back,2005-12-07,left,2029-06-30,800000.0,2026-12-22
+1293796,Farouck Adekami,Royal Antwerp FC,BE1,Attacking Midfield,2006-08-07,right,2027-06-30,1000000.0,2026-12-22
+928323,Ibrahim Salah,Royal Antwerp FC,BE1,Left Winger,2001-08-30,right,2027-06-30,1500000.0,2026-12-22
+1184725,Jeff Godelaine,Royal Antwerp FC,BE1,Centre-Forward,2007-04-26,left,2029-06-30,200000.0,2026-12-22
+1209302,Koki Ando,Royal Antwerp FC,BE1,Left Winger,2007-09-22,right,2030-06-30,300000.0,2026-12-22
+1377310,Louie Van Gelder,Royal Antwerp FC,BE1,Central Midfield,2009-01-30,both,2028-06-30,1000000.0,2026-12-22
+1191562,Lowie Piselé,Royal Antwerp FC,BE1,Goalkeeper,2009-09-17,,2027-06-30,200000.0,2026-12-22
+1318279,Luca Schelfhout,Royal Antwerp FC,BE1,Centre-Back,2007-09-17,right,2030-06-30,600000.0,2026-12-22
+1555142,Luis Narh,Royal Antwerp FC,BE1,Centre-Forward,2007-12-25,right,2030-06-30,1000000.0,2026-12-22
+1055055,Mauricio Benítez,Royal Antwerp FC,BE1,Defensive Midfield,2004-02-03,right,2030-06-30,2500000.0,2026-12-22
+570817,Maxime Busi,Royal Antwerp FC,BE1,Right-Back,1999-10-14,right,2029-06-30,1000000.0,2026-12-22
+147043,Michael Frey,Royal Antwerp FC,BE1,Centre-Forward,1994-07-19,right,2028-06-30,600000.0,2026-12-22
+1510005,Modibo Fofana,Royal Antwerp FC,BE1,Right Winger,2007-11-03,right,2030-06-30,4000000.0,2026-12-22
+763090,Mukhammadali Urinboev,Royal Antwerp FC,BE1,Right Winger,2005-04-24,left,2029-06-30,400000.0,2026-12-22
+1020704,Niels Devalckeneer,Royal Antwerp FC,BE1,Goalkeeper,2004-05-17,right,2028-06-30,150000.0,2026-12-22
+203853,Oleksandr Zinchenko,Royal Antwerp FC,BE1,Left-Back,1996-12-15,left,2027-06-30,6000000.0,2026-12-22
+706063,Rein Van Helden,Royal Antwerp FC,BE1,Centre-Back,2002-07-24,right,2030-06-30,3000000.0,2026-12-22
+1186563,Semm Renders,Royal Antwerp FC,BE1,Right-Back,2007-12-17,right,2029-06-30,1500000.0,2026-12-22
+1337038,Snayder Porozo,Royal Antwerp FC,BE1,Centre-Forward,2007-05-12,right,2030-06-30,3500000.0,2026-12-22
+617377,Taishi Brandon Nozawa,Royal Antwerp FC,BE1,Goalkeeper,2002-12-25,right,2029-06-30,6000000.0,2026-12-22
+719456,Thibo Somers,Royal Antwerp FC,BE1,Right Midfield,1999-03-16,right,2028-06-30,2500000.0,2026-12-22
+1264666,Xander Dierckx,Royal Antwerp FC,BE1,Central Midfield,2009-02-27,left,2028-06-30,5000000.0,2026-12-22
+64246,Yannick Thoelen,Royal Antwerp FC,BE1,Goalkeeper,1990-07-18,right,2027-06-30,150000.0,2026-12-22
+1112904,Youssef Hamdaoui,Royal Antwerp FC,BE1,Central Midfield,2008-03-20,right,2029-06-30,1500000.0,2026-12-22
+1030663,Yuto Tsunashima,Royal Antwerp FC,BE1,Centre-Back,2000-08-15,right,2028-06-30,1500000.0,2026-12-22
+924610,Álvaro Cortés,Royal Antwerp FC,BE1,Centre-Back,2005-03-17,left,2030-06-30,4000000.0,2026-12-22
+1111912,Adama Bojang,Royal Charleroi SC,BE1,Centre-Forward,2004-05-28,right,2027-06-30,1000000.0,2026-12-22
+585068,Aiham Ousou,Royal Charleroi SC,BE1,Centre-Back,2000-01-09,right,2028-06-30,3500000.0,2026-12-22
+961051,Amine Boukamir,Royal Charleroi SC,BE1,Defensive Midfield,2006-10-23,right,2030-06-30,3500000.0,2026-12-22
+340343,Antoine Bernier,Royal Charleroi SC,BE1,Right Winger,1997-09-10,right,2028-06-30,1500000.0,2026-12-22
+440953,Antoine Colassin,Royal Charleroi SC,BE1,Centre-Forward,2001-02-26,right,2028-06-30,600000.0,2026-12-22
+548619,Arthur Cremer,Royal Charleroi SC,BE1,Goalkeeper,2000-08-18,left,2028-06-30,100000.0,2026-12-22
+497175,Aurélien Scheidler,Royal Charleroi SC,BE1,Centre-Forward,1998-06-04,right,2028-06-30,2500000.0,2026-12-22
+1173870,Boubakar Dembaga,Royal Charleroi SC,BE1,Defensive Midfield,2006-06-07,right,2029-06-30,150000.0,2026-12-22
+820146,Check Keita,Royal Charleroi SC,BE1,Centre-Back,2003-04-02,right,2027-06-30,6000000.0,2026-12-22
+983364,Freddy Mbemba,Royal Charleroi SC,BE1,Left Winger,2002-12-16,right,2028-06-30,3500000.0,2026-12-22
+1126257,Gaku Nawata,Royal Charleroi SC,BE1,Attacking Midfield,2006-07-29,right,2027-06-30,500000.0,2026-12-22
+1145004,Isaac Cissé,Royal Charleroi SC,BE1,Defensive Midfield,2006-10-10,right,2030-06-30,800000.0,2026-12-22
+902401,Jakob Napoleon Romsaas,Royal Charleroi SC,BE1,Attacking Midfield,2004-05-16,right,2027-06-30,3000000.0,2026-12-22
+400680,Kevin Van Den Kerkhof,Royal Charleroi SC,BE1,Right-Back,1996-03-14,right,2029-06-30,2500000.0,2026-12-22
+463738,Mardochée Nzita,Royal Charleroi SC,BE1,Left-Back,2000-02-24,left,2028-06-30,1500000.0,2026-12-22
+903223,Martin Delavallée,Royal Charleroi SC,BE1,Goalkeeper,2004-03-18,right,2027-06-30,800000.0,2026-12-22
+959576,Massamba Sow,Royal Charleroi SC,BE1,Centre-Back,2004-06-13,right,2027-06-30,700000.0,2026-12-22
+911985,Mohamed Koné,Royal Charleroi SC,BE1,Goalkeeper,2002-03-07,right,2027-06-30,3000000.0,2026-12-22
+1308524,Mory Kera,Royal Charleroi SC,BE1,Defensive Midfield,2008-06-26,,2028-06-30,400000.0,2026-12-22
+1318685,Naël Piron,Royal Charleroi SC,BE1,Centre-Back,2008-09-28,,2028-06-30,150000.0,2026-12-22
+1037260,Noah Solheid,Royal Charleroi SC,BE1,Centre-Back,2003-07-08,right,2029-06-30,500000.0,2026-12-22
+159522,Patrick Pflücke,Royal Charleroi SC,BE1,Right Winger,1996-11-30,left,2027-06-30,1800000.0,2026-12-22
+1084207,Rafaël Teugels,Royal Charleroi SC,BE1,Left-Back,2006-06-07,,2027-06-30,100000.0,2026-12-22
+1182739,Severin Nioule,Royal Charleroi SC,BE1,Left Winger,2005-03-03,,2029-06-30,300000.0,2026-12-22
+984593,Triston Rowe,Royal Charleroi SC,BE1,Right-Back,2006-10-02,right,2027-06-30,2000000.0,2026-12-22
+869462,Yassine Khalifi,Royal Charleroi SC,BE1,Central Midfield,2005-08-09,right,2029-06-30,5000000.0,2026-12-22
+250591,Arno Verschueren,SK Beveren,BE1,Attacking Midfield,1997-04-08,right,2029-06-30,800000.0,2026-12-22
+142924,Bruno Godeau,SK Beveren,BE1,Centre-Back,1992-05-10,left,2027-06-30,250000.0,2026-12-22
+698560,Cheick Condé,SK Beveren,BE1,Defensive Midfield,2000-07-26,right,2028-06-30,700000.0,2026-12-22
+1108145,Cheick Oumar Konaté,SK Beveren,BE1,Right-Back,2004-04-02,right,2028-06-30,800000.0,2026-12-22
+671675,Chris Lokesa,SK Beveren,BE1,Left Winger,2004-11-07,right,2028-06-30,1500000.0,2026-12-22
+38978,Christian Brüls,SK Beveren,BE1,Attacking Midfield,1988-09-30,right,2027-06-30,150000.0,2026-12-22
+289564,Christophe Janssens,SK Beveren,BE1,Left-Back,1998-03-09,left,2027-06-30,600000.0,2026-12-22
+503688,Dominic Thompson,SK Beveren,BE1,Left-Back,2000-07-26,left,2028-06-30,400000.0,2026-12-22
+1072185,Elohim Kaboré,SK Beveren,BE1,Centre-Forward,2006-12-20,right,2027-06-30,1500000.0,2026-12-22
+671668,Ferre Slegers,SK Beveren,BE1,Attacking Midfield,2004-12-01,left,2028-06-30,700000.0,2026-12-22
+451742,Guillaume De Schryver,SK Beveren,BE1,Attacking Midfield,1996-11-04,left,2027-06-30,300000.0,2026-12-22
+796862,Ilyes Najim,SK Beveren,BE1,Left Winger,2002-09-10,right,2027-06-30,300000.0,2026-12-22
+909860,Jannik Robatsch,SK Beveren,BE1,Centre-Back,2004-12-28,left,2027-06-30,400000.0,2026-12-22
+538958,Jearl Margaritha,SK Beveren,BE1,Left Winger,2000-04-10,right,2028-06-30,2500000.0,2026-12-22
+604326,Johannes Schenk,SK Beveren,BE1,Goalkeeper,2003-01-13,right,2027-06-30,2000000.0,2026-12-22
+1087102,Josua Lusamba,SK Beveren,BE1,Goalkeeper,2004-12-13,,2028-06-30,50000.0,2026-12-22
+1492856,Junior Diouf,SK Beveren,BE1,Centre-Forward,2007-08-16,right,2028-06-30,100000.0,2026-12-22
+490325,Kurt Abrahams,SK Beveren,BE1,Right Winger,1996-12-30,right,2027-06-30,500000.0,2026-12-22
+163724,Laurent Jans,SK Beveren,BE1,Right-Back,1992-08-05,right,2027-06-30,250000.0,2026-12-22
+435868,Lennart Mertens,SK Beveren,BE1,Centre-Forward,1992-08-14,right,2027-06-30,300000.0,2026-12-22
+723485,Léandre Kuavita,SK Beveren,BE1,Central Midfield,2004-05-31,left,2028-06-30,400000.0,2026-12-22
+688246,Maxim Deman,SK Beveren,BE1,Goalkeeper,2001-10-23,left,2027-06-30,100000.0,2026-12-22
+1109625,Milan De Schutter,SK Beveren,BE1,Goalkeeper,2003-10-23,right,2028-06-30,50000.0,2026-12-22
+743377,Noah Mawete,SK Beveren,BE1,Defensive Midfield,2005-10-17,right,2028-06-30,200000.0,2026-12-22
+371936,Sieben Dewaele,SK Beveren,BE1,Defensive Midfield,1999-02-02,right,2028-06-30,1000000.0,2026-12-22
+718032,Stephane Keller,SK Beveren,BE1,Centre-Back,2001-08-20,right,2027-06-30,700000.0,2026-12-22
+565045,Victor Olatunji,SK Beveren,BE1,Centre-Forward,1999-09-05,right,2027-06-30,1500000.0,2026-12-22
+396823,Viktor Boone,SK Beveren,BE1,Centre-Back,1998-01-25,right,2027-06-30,800000.0,2026-12-22
+988272,Yoni Gomis,SK Beveren,BE1,Centre-Back,2005-09-23,left,2027-06-30,2000000.0,2026-12-22
+418661,Abdoulaye Sissako,Sint-Truidense VV,BE1,Defensive Midfield,1998-05-26,right,2028-06-30,2500000.0,2026-12-22
+1159156,Ahmad Abu Rasen,Sint-Truidense VV,BE1,Goalkeeper,2003-11-02,right,2028-06-30,25000.0,2026-12-22
+751989,Alouis Diriken,Sint-Truidense VV,BE1,Defensive Midfield,2004-04-01,right,2029-06-30,250000.0,2026-12-22
+606967,Arbnor Muja,Sint-Truidense VV,BE1,Right Winger,1998-11-29,right,2029-06-30,2000000.0,2026-12-22
+981197,Frédéric Soèllé Soèllé,Sint-Truidense VV,BE1,Centre-Forward,2005-12-24,right,2028-06-30,800000.0,2026-12-22
+852953,Ilias Sebaoui,Sint-Truidense VV,BE1,Left Winger,2001-10-04,right,2028-06-30,6000000.0,2026-12-22
+1182625,Illyès Benachour,Sint-Truidense VV,BE1,Right Winger,2007-01-09,left,2029-06-30,100000.0,2026-12-22
+1231354,Jeremy Mbambi,Sint-Truidense VV,BE1,Centre-Back,2008-05-04,left,2027-06-30,400000.0,2026-12-22
+452296,Joedrick Pupe,Sint-Truidense VV,BE1,Left-Back,1997-06-04,left,2029-06-30,1300000.0,2026-12-22
+1124661,Kaito Matsuzawa,Sint-Truidense VV,BE1,Left Winger,2001-02-05,,2027-06-30,1500000.0,2026-12-22
+671108,Kota Takai,Sint-Truidense VV,BE1,Centre-Back,2004-09-04,right,2027-06-30,4000000.0,2026-12-22
+501737,Leo Kokubo,Sint-Truidense VV,BE1,Goalkeeper,2001-01-23,right,2030-06-30,6000000.0,2026-12-22
+937107,Matt Lendfers,Sint-Truidense VV,BE1,Goalkeeper,2006-03-10,right,2029-06-30,250000.0,2026-12-22
+557614,Nathanaël Mbuku,Sint-Truidense VV,BE1,Right Winger,2002-03-16,left,2027-06-30,2500000.0,2026-12-22
+915026,Nelson Ishiwatari,Sint-Truidense VV,BE1,Central Midfield,2005-05-10,right,2030-06-30,3000000.0,2026-12-22
+1137664,Oumar Diouf,Sint-Truidense VV,BE1,Centre-Forward,2003-05-15,left,2029-06-30,800000.0,2026-12-22
+727528,Robert-Jan Vanwesemael,Sint-Truidense VV,BE1,Right-Back,2002-03-26,right,2030-06-30,4000000.0,2026-12-22
+1453001,Rune Verheyden,Sint-Truidense VV,BE1,Left-Back,2007-04-18,left,2030-06-30,150000.0,2026-12-22
+538970,Ryan Merlen,Sint-Truidense VV,BE1,Central Midfield,2002-05-11,right,2029-06-30,2500000.0,2026-12-22
+566011,Ryotaro Araki,Sint-Truidense VV,BE1,Attacking Midfield,2002-01-29,right,2031-06-30,1500000.0,2026-12-22
+710969,Samed Bazdar,Sint-Truidense VV,BE1,Centre-Forward,2004-01-31,right,2030-06-30,4500000.0,2026-12-22
+1153358,Shion Shinkawa,Sint-Truidense VV,BE1,Attacking Midfield,2007-08-06,,2029-06-30,1500000.0,2026-12-22
+307870,Shogo Taniguchi,Sint-Truidense VV,BE1,Centre-Back,1991-07-15,right,2027-06-30,700000.0,2026-12-22
+570572,Taiga Hata,Sint-Truidense VV,BE1,Left-Back,2002-01-20,right,2028-06-30,2500000.0,2026-12-22
+207623,Visar Musliu,Sint-Truidense VV,BE1,Centre-Back,1994-11-13,both,2027-06-30,1000000.0,2026-12-22
+235247,Wolke Janssens,Sint-Truidense VV,BE1,Centre-Back,1995-01-11,right,2028-06-30,300000.0,2026-12-22
+1389531,Yanis Ngoy,Sint-Truidense VV,BE1,Goalkeeper,2008-08-24,right,2028-06-30,100000.0,2026-12-22
+583899,Adnane Abid,Standard Liège,BE1,Left Winger,2003-08-23,right,2029-06-30,9000000.0,2026-12-22
+482769,Alexis Trouillet,Standard Liège,BE1,Central Midfield,2000-12-23,right,2028-06-30,4500000.0,2026-12-22
+345468,Andi Zeqiri,Standard Liège,BE1,Centre-Forward,1999-06-22,left,2027-06-30,1500000.0,2026-12-22
+483007,Belmin Dizdarevic,Standard Liège,BE1,Goalkeeper,2001-08-09,right,2027-06-30,100000.0,2026-12-22
+1314671,Bernard Nguene,Standard Liège,BE1,Centre-Forward,2006-08-04,right,2029-06-30,2000000.0,2026-12-22
+452584,Bruny Nsimba,Standard Liège,BE1,Centre-Forward,2000-04-05,right,2029-06-30,2000000.0,2026-12-22
+148365,Casper Nielsen,Standard Liège,BE1,Central Midfield,1994-04-29,right,2028-06-30,1500000.0,2026-12-22
+621965,Daan Dierckx,Standard Liège,BE1,Centre-Back,2003-02-24,right,2028-06-30,1000000.0,2026-12-22
+249303,Dennis Eckert Ayensa,Standard Liège,BE1,Centre-Forward,1997-01-09,right,2028-06-30,2500000.0,2026-12-22
+420890,Dimitri Lavalée,Standard Liège,BE1,Centre-Back,1997-01-13,left,2028-06-30,1300000.0,2026-12-22
+685679,Gustav Mortensen,Standard Liège,BE1,Left-Back,2004-03-19,left,2030-06-30,6000000.0,2026-12-22
+580765,Henry Lawrence,Standard Liège,BE1,Right-Back,2001-09-21,right,2029-06-30,4000000.0,2026-12-22
+565016,Ibe Hautekiet,Standard Liège,BE1,Centre-Back,2002-04-13,right,2029-06-30,5000000.0,2026-12-22
+538072,Ibrahim Karamoko,Standard Liège,BE1,Centre-Back,2001-07-23,right,2030-06-30,6000000.0,2026-12-22
+655143,Josué Homawoo,Standard Liège,BE1,Centre-Back,1997-11-12,left,2027-06-30,1500000.0,2026-12-22
+1048452,Laurens Goemaere,Standard Liège,BE1,Defensive Midfield,2006-04-07,right,2030-06-30,500000.0,2026-12-22
+168166,Lucas Pirard,Standard Liège,BE1,Goalkeeper,1995-03-10,right,2028-06-30,300000.0,2026-12-22
+205550,Marco Ilaimaharitra,Standard Liège,BE1,Defensive Midfield,1995-07-26,right,2027-06-30,600000.0,2026-12-22
+408562,Marlon Fossey,Standard Liège,BE1,Right-Back,1998-09-09,right,2027-06-30,3000000.0,2026-12-22
+680218,Matthieu Epolo,Standard Liège,BE1,Goalkeeper,2005-01-15,right,2029-06-30,12000000.0,2026-12-22
+384587,Mohammed El Hankouri,Standard Liège,BE1,Attacking Midfield,1997-07-01,right,2027-06-30,500000.0,2026-12-22
+953065,Rayan Touzghar,Standard Liège,BE1,Attacking Midfield,2003-10-27,left,2029-06-30,4000000.0,2026-12-22
+620832,Ryan Fosso,Standard Liège,BE1,Defensive Midfield,2002-06-17,right,2029-06-30,3000000.0,2026-12-22
+656141,Salieu Drammeh,Standard Liège,BE1,Right Winger,2003-03-28,right,2029-06-30,4000000.0,2026-12-22
+502074,Sylvester Jasper,Standard Liège,BE1,Left Winger,2001-09-13,right,2029-06-30,1300000.0,2026-12-22
+153661,Tobias Mohr,Standard Liège,BE1,Left Midfield,1995-08-24,left,2028-06-30,700000.0,2026-12-22
+592403,Adem Zorgane,Union Saint-Gilloise,BE1,Central Midfield,2000-01-06,right,2031-06-30,12000000.0,2026-12-22
+486039,Anouar Ait El Hadj,Union Saint-Gilloise,BE1,Attacking Midfield,2002-04-20,right,2028-06-30,2000000.0,2026-12-22
+715653,Besfort Zeneli,Union Saint-Gilloise,BE1,Attacking Midfield,2002-11-21,right,2030-06-30,12000000.0,2026-12-22
+395800,Darius Olaru,Union Saint-Gilloise,BE1,Attacking Midfield,1998-03-03,right,2030-06-30,3500000.0,2026-12-22
+666131,Denzel De Roeve,Union Saint-Gilloise,BE1,Right-Back,2004-08-10,right,2031-06-30,3500000.0,2026-12-22
+1150206,Dylan Aquino,Union Saint-Gilloise,BE1,Left Winger,2005-06-04,right,2030-06-30,6000000.0,2026-12-22
+1193791,Giorgi Kavlashvili,Union Saint-Gilloise,BE1,Goalkeeper,2007-01-24,left,2028-06-30,100000.0,2026-12-22
+949337,Guilherme Smith,Union Saint-Gilloise,BE1,Left Winger,2003-06-11,right,2030-06-30,7000000.0,2026-12-22
+415383,Hervé Koffi,Union Saint-Gilloise,BE1,Goalkeeper,1996-10-16,right,2027-06-30,6000000.0,2026-12-22
+1310356,Ilan Hurtevent,Union Saint-Gilloise,BE1,Right Winger,2005-05-25,right,2030-06-30,1200000.0,2026-12-22
+719383,Ivan Pavlic,Union Saint-Gilloise,BE1,Central Midfield,2001-11-10,right,2029-06-30,400000.0,2026-12-22
+655021,Kamiel Van de Perre,Union Saint-Gilloise,BE1,Defensive Midfield,2004-02-12,right,2030-06-30,12000000.0,2026-12-22
+797461,Keo Boets,Union Saint-Gilloise,BE1,Goalkeeper,2003-12-21,,2027-06-30,50000.0,2026-12-22
+428920,Kevin Mac Allister,Union Saint-Gilloise,BE1,Centre-Back,1997-11-07,right,2031-06-30,12000000.0,2026-12-22
+684159,Kevin Rodríguez,Union Saint-Gilloise,BE1,Centre-Forward,2000-03-04,right,2029-06-30,5000000.0,2026-12-22
+502247,Louis Patris,Union Saint-Gilloise,BE1,Right-Back,2001-06-07,right,2029-06-30,5000000.0,2026-12-22
+1256870,Massiré Sylla,Union Saint-Gilloise,BE1,Centre-Back,2005-01-07,right,2031-06-30,15000000.0,2026-12-22
+810285,Mateo Biondić,Union Saint-Gilloise,BE1,Centre-Forward,2003-07-24,right,2030-06-30,7000000.0,2026-12-22
+129684,Nikki Havenaar,Union Saint-Gilloise,BE1,Centre-Back,1995-02-16,right,2029-06-30,700000.0,2026-12-22
+1035533,Nohim Chibani,Union Saint-Gilloise,BE1,Centre-Back,2003-10-06,right,2030-06-30,2000000.0,2026-12-22
+839551,Ondřej Kričfaluši,Union Saint-Gilloise,BE1,Defensive Midfield,2004-03-09,right,2030-06-30,5000000.0,2026-12-22
+449444,Raul Florucz,Union Saint-Gilloise,BE1,Centre-Forward,2001-06-10,left,2029-06-30,6000000.0,2026-12-22
+1125037,Relebohile Mofokeng,Union Saint-Gilloise,BE1,Second Striker,2004-10-23,right,2030-06-30,10000000.0,2026-12-22
+157396,Rob Schoofs,Union Saint-Gilloise,BE1,Central Midfield,1994-03-23,left,2028-06-30,1500000.0,2026-12-22
+450958,Ross Sykes,Union Saint-Gilloise,BE1,Centre-Back,1999-03-26,right,2027-06-30,4500000.0,2026-12-22
+565429,Vic Chambaere,Union Saint-Gilloise,BE1,Goalkeeper,2003-01-10,right,2027-06-30,700000.0,2026-12-22
+543311,Anosike Ementa,Zulte Waregem,BE1,Centre-Forward,2002-05-03,right,2028-06-30,8000000.0,2026-12-22
+727088,Benoit De Jaegere,Zulte Waregem,BE1,Centre-Back,2004-04-12,right,2029-06-30,500000.0,2026-12-22
+338665,Brent Gabriël,Zulte Waregem,BE1,Goalkeeper,1999-01-27,right,2028-06-30,1000000.0,2026-12-22
+708453,Dirk Asare,Zulte Waregem,BE1,Central Midfield,2004-07-04,right,2029-06-30,1000000.0,2026-12-22
+591032,Enrique Lofolomo,Zulte Waregem,BE1,Defensive Midfield,2000-04-14,right,2027-06-30,2000000.0,2026-12-22
+1314653,Florian Van Bever,Zulte Waregem,BE1,Goalkeeper,2007-10-02,,2028-06-30,100000.0,2026-12-22
+1216307,Franz Tangala,Zulte Waregem,BE1,Right-Back,2005-04-15,right,2028-06-30,500000.0,2026-12-22
+1153876,Hemsley Akpa-Chukwu,Zulte Waregem,BE1,Centre-Forward,2005-07-14,right,2029-06-30,500000.0,2026-12-22
+521225,Jakob Kiilerich,Zulte Waregem,BE1,Centre-Back,2000-05-10,left,2027-06-30,2500000.0,2026-12-22
+289584,Laurent Lemoine,Zulte Waregem,BE1,Centre-Back,1998-04-24,right,2027-06-30,1000000.0,2026-12-22
+159382,Louis Bostyn,Zulte Waregem,BE1,Goalkeeper,1993-10-04,right,2027-06-30,300000.0,2026-12-22
+707063,Malick Mbaye,Zulte Waregem,BE1,Right Winger,2004-04-06,right,2029-06-30,800000.0,2026-12-22
+682032,Marley Aké,Zulte Waregem,BE1,Left Winger,2001-01-05,right,2028-06-30,2500000.0,2026-12-22
+1507561,Mouhamadou Sall,Zulte Waregem,BE1,Centre-Back,2007-10-21,right,2028-06-30,100000.0,2026-12-22
+1070973,Niko Horvat,Zulte Waregem,BE1,Attacking Midfield,2008-07-15,,2027-06-30,200000.0,2026-12-22
+706554,Nikola Mituljikić,Zulte Waregem,BE1,Right Winger,2003-01-20,left,2028-06-30,300000.0,2026-12-22
+509463,Ousseynou Niang,Zulte Waregem,BE1,Left Midfield,2001-10-12,right,2028-06-30,2500000.0,2026-12-22
+696550,Salim Diakité,Zulte Waregem,BE1,Right-Back,2000-06-03,right,2027-06-30,1200000.0,2026-12-22
+597289,Serxho Ujka,Zulte Waregem,BE1,Attacking Midfield,1998-08-27,right,2027-06-30,400000.0,2026-12-22
+671682,Thomas Claes,Zulte Waregem,BE1,Central Midfield,2004-03-26,right,2028-06-30,1800000.0,2026-12-22
+548037,Tobias Hedl,Zulte Waregem,BE1,Centre-Forward,2003-01-15,right,2027-06-30,2000000.0,2026-12-22
+1027444,Tristan Panduro,Zulte Waregem,BE1,Central Midfield,2008-01-10,right,2028-06-30,100000.0,2026-12-22
+609691,Wilguens Paugain,Zulte Waregem,BE1,Right-Back,2001-08-24,right,2028-06-30,800000.0,2026-12-22
+583901,Yannick Cappelle,Zulte Waregem,BE1,Left-Back,2003-07-07,left,2028-06-30,1000000.0,2026-12-22
+1422277,Youssoupha Mbodji,Zulte Waregem,BE1,Left-Back,2004-01-09,left,2027-06-30,800000.0,2026-12-22
+1085270,Zalán Átrok,Zulte Waregem,BE1,Left Winger,2005-12-06,right,2029-06-30,1500000.0,2026-12-22
 598974,Anderson,Associação Chapecoense de Futebol,BRA1,Goalkeeper,1998-03-05,left,2027-12-31,700000.0,2026-12-16
 671292,Bruno Matias,Associação Chapecoense de Futebol,BRA1,Central Midfield,1999-02-24,right,2026-12-31,400000.0,2026-12-16
 435163,Bruno Pacheco,Associação Chapecoense de Futebol,BRA1,Left-Back,1991-12-08,left,2026-12-31,200000.0,2026-12-16
