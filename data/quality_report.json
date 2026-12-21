@@ -3,9 +3,9 @@
  "summary": {
   "rows": 10758,
   "players": 10327,
-  "value_%": 85.4,
+  "value_%": 85.9,
   "multi_club_players": 429,
-  "left_club_rows": 417
+  "left_club_rows": 461
  },
  "leagues": [
   {
@@ -23,12 +23,12 @@
    "League": "Belgian Pro League",
    "Rows": 458,
    "Clubs": 18,
-   "Value_%": 79.9,
-   "SubPos_%": 85.4,
+   "Value_%": 86.0,
+   "SubPos_%": 86.7,
    "FotMob_%": 62.7,
    "Sofascore_%": 97.4,
    "Multi_Club_Rows": 28,
-   "Left_Club": 9
+   "Left_Club": 27
   },
   {
    "League": "Brasileirão",
@@ -124,7 +124,7 @@
    "Clubs": 20,
    "Value_%": 87.7,
    "SubPos_%": 88.1,
-   "FotMob_%": 53.7,
+   "FotMob_%": 53.9,
    "Sofascore_%": 88.5,
    "Multi_Club_Rows": 19,
    "Left_Club": 13
@@ -138,7 +138,7 @@
    "FotMob_%": 33.6,
    "Sofascore_%": 83.6,
    "Multi_Club_Rows": 182,
-   "Left_Club": 93
+   "Left_Club": 94
   },
   {
    "League": "Ligue 1",
@@ -160,7 +160,7 @@
    "FotMob_%": 39.8,
    "Sofascore_%": 94.3,
    "Multi_Club_Rows": 118,
-   "Left_Club": 27
+   "Left_Club": 28
   },
   {
    "League": "Premier League",
@@ -168,7 +168,7 @@
    "Clubs": 20,
    "Value_%": 98.1,
    "SubPos_%": 98.1,
-   "FotMob_%": 64.8,
+   "FotMob_%": 65.0,
    "Sofascore_%": 98.5,
    "Multi_Club_Rows": 38,
    "Left_Club": 10
@@ -179,7 +179,7 @@
    "Clubs": 18,
    "Value_%": 85.3,
    "SubPos_%": 85.7,
-   "FotMob_%": 59.0,
+   "FotMob_%": 59.4,
    "Sofascore_%": 95.0,
    "Multi_Club_Rows": 23,
    "Left_Club": 19
@@ -215,7 +215,7 @@
    "FotMob_%": 60.2,
    "Sofascore_%": 97.9,
    "Multi_Club_Rows": 36,
-   "Left_Club": 4
+   "Left_Club": 5
   },
   {
    "League": "Super League Greece",
@@ -237,25 +237,56 @@
    "FotMob_%": 57.7,
    "Sofascore_%": 97.7,
    "Multi_Club_Rows": 18,
-   "Left_Club": 4
+   "Left_Club": 7
   },
   {
    "League": "Süper Lig",
    "Rows": 444,
    "Clubs": 18,
-   "Value_%": 83.3,
-   "SubPos_%": 89.2,
-   "FotMob_%": 63.3,
+   "Value_%": 90.5,
+   "SubPos_%": 90.5,
+   "FotMob_%": 63.7,
    "Sofascore_%": 97.5,
    "Multi_Club_Rows": 17,
-   "Left_Club": 1
+   "Left_Club": 21
   }
  ],
  "changes": {
-  "new_matches": 0,
+  "new_matches": 60,
   "lost_matches": 0,
-  "changed_values": 0,
-  "unusual_jumps": []
+  "changed_values": 559,
+  "unusual_jumps": [
+   {
+    "Row_Key": "Nicolo Tresoldi|2004|Club Brugge",
+    "Before": 25000000.0,
+    "After": 45000000.0
+   },
+   {
+    "Row_Key": "Lucca Brughmans|2008|Genk",
+    "Before": 4000000.0,
+    "After": 22000000.0
+   },
+   {
+    "Row_Key": "Chibuike Nwaiwu|2003|Trabzonspor",
+    "Before": 10000000.0,
+    "After": 25000000.0
+   },
+   {
+    "Row_Key": "Massire Sylla|2005|Union SG",
+    "Before": 800000.0,
+    "After": 15000000.0
+   },
+   {
+    "Row_Key": "Archie Brown|2002|Fenerbahçe",
+    "Before": 12000000.0,
+    "After": 22000000.0
+   },
+   {
+    "Row_Key": "Junior Olaitan|2002|Beşiktaş",
+    "Before": 7000000.0,
+    "After": 17000000.0
+   }
+  ]
  },
  "source_age_days": {
   "big5_updated": 7,
@@ -280,6 +311,7 @@
   "fbref:swiss_super_league": 10,
   "transfermarkt_live:A1": 5,
   "transfermarkt_live:ARG1": 5,
+  "transfermarkt_live:BE1": -1,
   "transfermarkt_live:BRA1": 5,
   "transfermarkt_live:DK1": 5,
   "transfermarkt_live:ES1": 5,
@@ -293,7 +325,10 @@
   "transfermarkt_live:PO1": 5,
   "transfermarkt_live:SC1": 5,
   "transfermarkt_live:SER1": 5,
+  "transfermarkt_live:TR1": -1,
   "transfermarkt_live:TS1": 5
  },
- "warnings": []
+ "warnings": [
+  "6 oyuncunun piyasa değeri olağan dışı değişti (>%60 ve ≥ €10M); kontrol edin."
+ ]
 }
