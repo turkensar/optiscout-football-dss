@@ -813,6 +813,45 @@ class SquadOptimizer:
             skip += res["signings"]["Player_ID"].tolist()
         return plans
 
+    def transfer_frontier(self, club: str, budgets_eur: list, **kwargs) -> pd.DataFrame:
+        """
+        Transfer planını farklı bütçelerle yeniden çözer: "€20M ile ne olur, €40M ile ne olur?"
+
+        Her bütçe için harcanan para, transfer sonrası 11'in skoru ve transferler döner. `Efficient`:
+        daha az (ya da aynı) harcayıp en az onun kadar iyi skor veren başka bir nokta yoksa True
+        (Pareto sınırı). Bütçe arttığı hâlde skor artmıyorsa fazla para işe yaramıyor demektir.
+        """
+        kwargs = {**kwargs, "n_candidates": 0}
+        kwargs.pop("budget_eur", None)
+        rows = []
+        for budget in sorted(set(float(b) for b in budgets_eur)):
+            res = self.plan_transfers(club, budget_eur=budget, **kwargs)
+            base, plan = res["baseline"], res["plan"]
+            ok = plan["status"] == "Optimal" and base["status"] == "Optimal"
+            sg = res["signings"]
+            rows.append({
+                "Budget_M": budget / 1e6,
+                "Status": plan["status"],
+                "Spent_M": (res["spent_eur"] - res["sale_revenue_eur"]) / 1e6 if ok else np.nan,
+                "Score": plan["avg_effective_score"] if ok else np.nan,
+                "Delta": round(plan["avg_effective_score"] - base["avg_effective_score"], 1) if ok else np.nan,
+                "Signings": ", ".join(f"{r.Player} ({r.Assigned_Role})" for r in sg.itertuples()) if ok else "",
+                "N_Signings": len(sg) if ok else 0,
+            })
+        out = pd.DataFrame(rows)
+        ok = out["Score"].notna()
+        eff = []
+        for i, r in out.iterrows():
+            if not ok[i]:
+                eff.append(False)
+                continue
+            other = out[ok & (out.index != i)]
+            dominated = ((other["Spent_M"] <= r["Spent_M"] + 1e-9) & (other["Score"] >= r["Score"] - 1e-9)
+                         & ((other["Spent_M"] < r["Spent_M"] - 1e-9) | (other["Score"] > r["Score"] + 1e-9))).any()
+            eff.append(not dominated)
+        out["Efficient"] = eff
+        return out
+
     @staticmethod
     def position_deltas(base_xi: pd.DataFrame, plan_xi: pd.DataFrame) -> pd.DataFrame:
         """

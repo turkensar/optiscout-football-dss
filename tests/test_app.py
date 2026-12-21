@@ -66,6 +66,10 @@ def test_interactions_run_without_errors(app):
     if alt is not None:
         alt.set_value(True).run()
         _no_errors(app)
+    fr = next((t for t in app.toggle if t.key == "plan_frontier"), None)
+    if fr is not None:
+        fr.set_value(True).run()
+        _no_errors(app)
 
     # Kafa kafaya: oyuncu moduna gec (kart ve form grafigi uretilir)
     app.switch_page("views/compare.py").run()

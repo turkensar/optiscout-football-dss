@@ -338,6 +338,71 @@ else:
                 st.caption("Planlar birbirinden tamamen farklı isimler kullanır; skor farkı küçükse ikinci tercih "
                            "neredeyse aynı iyileşmeyi sağlar demektir.")
 
+        st.markdown("**📈 Bütçe–iyileşme eğrisi ve strateji karşılaştırması**")
+        strategies = {"Mevcut ayarlar": {}}
+        if priority_roles:
+            strategies["Zorunlu mevki olmadan (model seçsin)"] = {"priority_roles": ()}
+        strategies["Sadece 23 yaş ve altı"] = {"max_signing_age": min(23, max_signing_age)}
+        if not allow_sales:
+            strategies["Satışa izin vererek"] = {"allow_sales": True}
+        f1, f2 = st.columns([3, 1])
+        with f1:
+            chosen = st.multiselect(
+                "Karşılaştırılacak stratejiler", list(strategies), default=["Mevcut ayarlar"], key="plan_strategies",
+                help="Her strateji için transfer planı birkaç farklı bütçeyle yeniden çözülür. Örneğin taraftarın "
+                     "istediği mevkileri zorunlu tutmanın skora maliyetini ya da gençlere yönelmenin bedelini görürsün.",
+                placeholder="Strateji seçin")
+        with f2:
+            show_frontier = st.toggle("Eğriyi hesapla", key="plan_frontier",
+                                      help="Her strateji ve bütçe için plan yeniden çözülür; strateji başına "
+                                           "yaklaşık 20-60 sn sürer.")
+        if show_frontier and chosen:
+            _b = plan_budget_m if plan_budget_m > 0 else 20
+            budgets = tuple(sorted({0.0} | {round(_b * k) * 1e6 for k in (0.25, 0.5, 1.0, 1.5, 2.0)}))
+            fig_f = go.Figure()
+            fig_f.add_hline(y=base["avg_effective_score"], line_dash="dot", line_color="#64748b",
+                            annotation_text="Mevcut 11", annotation_position="bottom right")
+            tables = []
+            for i, name in enumerate(chosen):
+                args = {**plan_args, **strategies[name]}
+                fr = cached_transfer_frontier(data_key, score_mix, tuple(selected_leagues), club, budgets,
+                                              excluded_ids=tuple(rejected_ids), **args)
+                ok = fr[fr["Score"].notna()]
+                color = ["#3b82f6", "#f59e0b", "#22c55e", "#ec4899"][i % 4]
+                fig_f.add_trace(go.Scatter(
+                    x=ok["Spent_M"], y=ok["Score"], mode="lines+markers", name=name,
+                    line=dict(color=color),
+                    marker=dict(size=11, color=[color if e else "rgba(0,0,0,0)" for e in ok["Efficient"]],
+                                line=dict(color=color, width=2)),
+                    customdata=np.c_[ok["Budget_M"], ok["Delta"], ok["Signings"].replace("", "transfer yok")],
+                    hovertemplate=("Bütçe €%{customdata[0]:.0f}M · harcanan €%{x:.1f}M<br>Skor %{y:.1f} "
+                                   "(%{customdata[1]:+.1f})<br>%{customdata[2]}<extra>" + name + "</extra>"),
+                ))
+                tables.append(fr.assign(Strateji=name))
+            fig_f.update_layout(
+                template="plotly_dark", height=420, legend=dict(orientation="h", y=-0.2),
+                xaxis=dict(title="Harcanan (milyon €, satış geliri düşülmüş)"),
+                yaxis=dict(title="Transfer sonrası 11 (rol uyumlu skor)"),
+                margin=dict(l=40, r=20, t=20, b=40),
+            )
+            st.plotly_chart(fig_f, key="plan_frontier_chart")
+            ft = pd.concat(tables, ignore_index=True)
+            st.dataframe(
+                ft[["Strateji", "Budget_M", "Spent_M", "Score", "Delta", "Signings", "Efficient"]].rename(columns={
+                    "Budget_M": "Bütçe", "Spent_M": "Harcanan", "Score": "Skor", "Delta": "Fark",
+                    "Signings": "Transferler", "Efficient": "Verimli"}),
+                hide_index=True, width="stretch", column_config={
+                    "Bütçe": st.column_config.NumberColumn(format="€%.0fM"),
+                    "Harcanan": st.column_config.NumberColumn(format="€%.1fM"),
+                    "Skor": st.column_config.NumberColumn(format="%.1f"),
+                    "Fark": st.column_config.NumberColumn("Mevcut 11'e göre", format="%+.1f"),
+                    "Transferler": st.column_config.TextColumn(width="large")})
+            st.caption(
+                "Dolu nokta verimli plandır: daha az harcayıp aynı ya da daha iyi skora ulaşan başka bir plan yoktur. "
+                "İçi boş nokta verimsizdir (daha ucuz bir plan en az onun kadar iyi). Eğri düzleştiği yerde fazla "
+                "bütçe kadroyu pek iyileştirmiyor demektir. Boş satır: o bütçeyle kısıtlar sağlanamadı."
+            )
+
         if team_style().available and team_style().profile(club).size:
             with st.expander(f"🎨 {club} oyun stili ve stile en yakın takımlar"):
                 ts = team_style()

@@ -53,3 +53,15 @@ def test_alternative_plans_use_disjoint_names_and_get_no_better(opt, club_and_pl
         assert p["plan"]["avg_effective_score"] <= prev + 1e-9
         prev = p["plan"]["avg_effective_score"]
         assert p["spent_eur"] <= KW["budget_eur"] + 1
+
+
+def test_transfer_frontier_is_monotone_and_marks_pareto(opt, club_and_plan):
+    club, _ = club_and_plan
+    kw = {k: v for k, v in KW.items() if k != "budget_eur"}
+    fr = opt.transfer_frontier(club, [0, 20e6, 60e6], **kw)
+    ok = fr[fr["Score"].notna()]
+    assert len(ok) == 3
+    # Bütçe artınca skor düşmez, harcama bütçeyi aşmaz; en ucuz nokta (0 €) hep verimli
+    assert ok["Score"].is_monotonic_increasing
+    assert (ok["Spent_M"] <= ok["Budget_M"] + 1e-6).all()
+    assert ok.iloc[0]["Efficient"] and ok.iloc[0]["N_Signings"] == 0
