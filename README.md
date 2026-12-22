@@ -299,7 +299,7 @@ Sözleşmesi biten oyuncuları takip etmek, küçük bütçeli bir kulübün ayn
 
 ## 💎 Fırsat Oyuncular: Piyasa Değeri Modeli
 
-Bir **gradient boosting** modeli (HistGradientBoosting), oyuncunun bu sezonki performansından (OptiScout, alt skorlar, FotMob/Sofascore puanları ve xG, xA, ikili mücadele gibi metrikler), yaşından, dakikasından, ilk 11 oranından, sözleşme süresinden, liginden ve rolünden **log(piyasa değeri)** tahmin eder: **performans değeri**. Rolünde üst dilimde oynayan ama gerçek değeri tahminin çok altında kalan oyuncular **fırsat** olarak listelenir (fırsat katsayısı = performans değeri / gerçek değer).
+Bir **gradient boosting** modeli (HistGradientBoosting), oyuncunun bu sezonki performansından (OptiScout, alt skorlar, FotMob/Sofascore puanları ve xG, xA, ikili mücadele, dribling, gol, şut gibi metrikler), yaşından, dakikasından, ilk 11 oranından, kulübündeki dakika payından, boyundan, sözleşme süresinden, liginden ve rolünden **log(piyasa değeri)** tahmin eder: **performans değeri**. Rolünde üst dilimde oynayan ama gerçek değeri tahminin çok altında kalan oyuncular **fırsat** olarak listelenir (fırsat katsayısı = performans değeri / gerçek değer).
 
 **Tasarım kararları:**
 * **Out-of-fold tahmin:** Her oyuncunun tahmini, o oyuncuyu eğitimde görmemiş bir modelden gelir (5 katlı çapraz doğrulama). Katmanlar oyuncuya göre gruplanır (`GroupKFold`, `Player_ID`): sezon içinde kulüp değiştiren oyuncunun iki kaydı aynı katmandadır, model bir kaydı görüp diğerini "hiç görmeden" tahmin etmiş sayılmaz. Kulüp gücü de her katmanda yalnızca eğitim verisinden hesaplanır. Tüm veriyle eğitilen bir model ezberlediği değeri geri verir ve fırsat sinyali kaybolur. R² log(değer) üzerindendir; "medyan hata" bir güven aralığı değildir.
@@ -312,10 +312,11 @@ Bir **gradient boosting** modeli (HistGradientBoosting), oyuncunun bu sezonki pe
 | :--- | :---: | :---: |
 | Yalnızca yaş + lig + rol | 0.55 | – |
 | Doğrusal model (Ridge, eski fırsat modeli) | 0.69 | %54 |
-| + sözleşme süresi + FotMob/Sofascore metrikleri, gradient boosting (**fırsat modeli**) | 0.75 | **%47** |
+| + sözleşme süresi, FotMob/Sofascore ve ek metrikler, gradient boosting (**fırsat modeli**) | 0.76 | **%47** |
+| + takımın gücüne bağlı metrikler (ham +/-, takıma etki) — bilerek kullanılmıyor | 0.78 | %44 |
 | + kulüp gücü (**kulüp dahil tahmin**) | 0.83 | %38 |
 
-€500K altındaki değerler Transfermarkt'ta kaba yuvarlandığından (bu dilimde hata ~%100) fırsat modelinin hatası onlarsız %44'tür. Hata ligden lige değişir: Premier League'de en düşük, büyük kulüp primlerinin yüksek olduğu Portekiz, Yunanistan, İskoçya ve Süper Lig'de en yüksektir. **Bulgu:** Bu sezonun performansı piyasa değerinin ancak bir kısmını açıklar; değeri asıl belirleyen kulüp, lig, itibar ve geçmiş sezonlardır. Piyasanın güncel performansı yeterince fiyatlamaması, fırsat tespitinin dayandığı boşluktur (*Moneyball* yaklaşımı). Hatayı daha da düşürecek en önemli eksik bilgi geçmiş sezonların performansıdır.
+€500K altındaki değerler Transfermarkt'ta kaba yuvarlandığından (bu dilimde hata ~%100) fırsat modelinin hatası onlarsız %43'tür. Takımın gücüne bağlı metrikler hatayı düşürür ama kulüp gücüyle aynı sorunu taşır (küçük kulüpteki iyi oyuncuyu ucuz sayar); bu yüzden fırsat modelinde yoktur. Hata ligden lige değişir: Premier League'de en düşük, büyük kulüp primlerinin yüksek olduğu Portekiz, Yunanistan, İskoçya ve Süper Lig'de en yüksektir. **Bulgu:** Bu sezonun performansı piyasa değerinin ancak bir kısmını açıklar; değeri asıl belirleyen kulüp, lig, itibar ve geçmiş sezonlardır. Piyasanın güncel performansı yeterince fiyatlamaması, fırsat tespitinin dayandığı boşluktur (*Moneyball* yaklaşımı). Hatayı daha da düşürecek en önemli eksik bilgi geçmiş sezonların performansıdır.
 
 Bu nedenle liste bir **karar değil, ön elemedir**: sakatlık geçmişi, sözleşme süresi, potansiyel ve sezonun ilk haftalarındaki şans faktörü modelde yoktur.
 

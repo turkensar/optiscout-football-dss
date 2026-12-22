@@ -16,8 +16,10 @@ yani performansına göre ucuz görünen oyuncular fırsat olarak listelenir.
    ikisi arasındaki fark kulübün/itibarın primidir. Fırsat tespiti performans değeriyle yapılır.
 3. Tahmin modeli gradient boosting (HistGradientBoosting): yaş x performans, lig x performans
    gibi etkileşimleri yakalar. Sözleşme süresi ve FotMob/Sofascore metrikleri de girdidir
-   (eksik değerleri kendisi işler). Aynı çapraz doğrulamada ortanca hata %54'ten %47'ye indi
-   (Aralık 2026). Yorumlanabilir etkiler ("+10 skor puanı değeri yüzde kaç artırır?") için
+   ve dakika payı, gol/şut/dribling, boy gibi ek istatistikler de girdidir (eksik değerleri kendisi
+   işler). Aynı çapraz doğrulamada ortanca hata %54'ten %47'ye indi (Aralık 2026). Takımın gücüne
+   bağlı metrikler (ham +/-, takıma etki) hatayı %44'e indiriyordu ama küçük kulüp oyuncusunu
+   cezalandıracağı için bilerek eklenmedi. Yorumlanabilir etkiler ("+10 skor puanı değeri yüzde kaç artırır?") için
    doğrusal Ridge modeli ayrıca eğitilir; doğrusal modelin hatası da karşılaştırma için raporlanır.
 4. Hedef log(değer): Piyasa değerleri çok çarpık (€0.5M - €200M); hata yüzdesel ölçülür.
    €500K altındaki değerler Transfermarkt'ta kaba yuvarlandığından hata ayrıca onlarsız da verilir.
@@ -43,6 +45,11 @@ CONTRACT_FEATURES = ["Contract_Years_Left", "Contract_Missing"]
 EXTRA_PERF_FEATURES = [
     "FotMob_Rating", "Sofascore_Rating", "xG_p90", "xA_p90", "Chances_p90", "Box_Touches_p90",
     "Line_Breaking_p90", "Recoveries_p90", "Duels_Won_p90", "Aerials_Won_p90", "GA_non_pk_p90", "Pass_Pct",
+    # Dakika payı (hocanın güveni), temel üretim, top sürme / ikili, kaleci ve fiziksel bilgi.
+    # Takımın gücüne bağlı metrikler (maç başı puan, ham +/-, takıma etki) bilerek yok: küçük kulüp
+    # oyuncusunu cezalandırırlar. On-Off takımın gücünden bağımsızdır (oyuncu varken/yokken farkı).
+    "Min%", "Mn/MP", "Gls_p90", "Ast_p90", "Sh/90", "Dribble_Pct", "Ground_Duel_Pct", "Poss_Lost_p90",
+    "Final_Third_Passes_p90", "Goals_Prevented_p90", "Save%", "Discipline_Score", "On-Off", "TM_Height_cm",
 ]
 LOW_VALUE_EUR = 5e5  # bu değerin altı Transfermarkt'ta kaba yuvarlanır; hata ayrıca onlarsız raporlanır
 SUB_SCORES = ["Attacking_Score", "Creativity_Score", "Defensive_Score", "Goalkeeping_Score"]
@@ -63,7 +70,10 @@ def _prepare(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def _make_gb_model(num: list, cat: list):
-    """Tahmin modeli: eksik değerleri kendisi işleyen gradient boosting (sayısallar olduğu gibi)."""
+    """Tahmin modeli: eksik değerleri kendisi işleyen gradient boosting (sayısallar olduğu gibi).
+
+    Daha ağır ayar (600 tur, 31 yaprak) hatayı yalnızca 0,1 puan düşürüp eğitimi 2 kat yavaşlatıyordu.
+    """
     pre = ColumnTransformer([
         ("num", "passthrough", num),
         ("cat", OneHotEncoder(handle_unknown="ignore", sparse_output=False), cat),
