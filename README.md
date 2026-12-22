@@ -299,7 +299,7 @@ Sözleşmesi biten oyuncuları takip etmek, küçük bütçeli bir kulübün ayn
 
 ## 💎 Fırsat Oyuncular: Piyasa Değeri Modeli
 
-Bir **gradient boosting** modeli (HistGradientBoosting), oyuncunun bu sezonki performansından (OptiScout, alt skorlar, FotMob/Sofascore puanları ve xG, xA, ikili mücadele, dribling, gol, şut gibi metrikler), yaşından, dakikasından, ilk 11 oranından, kulübündeki dakika payından, boyundan, sözleşme süresinden, liginden ve rolünden **log(piyasa değeri)** tahmin eder: **performans değeri**. Rolünde üst dilimde oynayan ama gerçek değeri tahminin çok altında kalan oyuncular **fırsat** olarak listelenir (fırsat katsayısı = performans değeri / gerçek değer).
+Bir **gradient boosting** modeli (HistGradientBoosting), oyuncunun bu sezonki performansından (OptiScout, alt skorlar, FotMob/Sofascore puanları ve xG, xA, ikili mücadele, dribling, gol, şut gibi metrikler), yaşından, dakikasından, ilk 11 oranından, kulübündeki dakika payından, boyundan, sözleşme süresinden, **geçmiş iki sezonundan** (lig dakikası, gol+asist/90, kariyer dakikası, milli takım turnuvası dakikası), liginden ve rolünden **log(piyasa değeri)** tahmin eder: **performans değeri**. Rolünde üst dilimde oynayan ama gerçek değeri tahminin çok altında kalan oyuncular **fırsat** olarak listelenir (fırsat katsayısı = performans değeri / gerçek değer).
 
 **Tasarım kararları:**
 * **Out-of-fold tahmin:** Her oyuncunun tahmini, o oyuncuyu eğitimde görmemiş bir modelden gelir (5 katlı çapraz doğrulama). Katmanlar oyuncuya göre gruplanır (`GroupKFold`, `Player_ID`): sezon içinde kulüp değiştiren oyuncunun iki kaydı aynı katmandadır, model bir kaydı görüp diğerini "hiç görmeden" tahmin etmiş sayılmaz. Kulüp gücü de her katmanda yalnızca eğitim verisinden hesaplanır. Tüm veriyle eğitilen bir model ezberlediği değeri geri verir ve fırsat sinyali kaybolur. R² log(değer) üzerindendir; "medyan hata" bir güven aralığı değildir.
@@ -312,13 +312,17 @@ Bir **gradient boosting** modeli (HistGradientBoosting), oyuncunun bu sezonki pe
 | :--- | :---: | :---: |
 | Yalnızca yaş + lig + rol | 0.55 | – |
 | Doğrusal model (Ridge, eski fırsat modeli) | 0.69 | %54 |
-| + sözleşme süresi, FotMob/Sofascore ve ek metrikler, gradient boosting (**fırsat modeli**) | 0.76 | **%47** |
-| + takımın gücüne bağlı metrikler (ham +/-, takıma etki) — bilerek kullanılmıyor | 0.78 | %44 |
-| + kulüp gücü (**kulüp dahil tahmin**) | 0.83 | %38 |
+| + sözleşme süresi, FotMob/Sofascore ve ek metrikler, gradient boosting | 0.76 | %47 |
+| + geçmiş iki sezon ve milli takım (**fırsat modeli**) | 0.80 | **%43** |
+| + kulüp gücü ve Avrupa kupası dakikası (**kulüp dahil tahmin**) | 0.85 | %35 |
 
-€500K altındaki değerler Transfermarkt'ta kaba yuvarlandığından (bu dilimde hata ~%100) fırsat modelinin hatası onlarsız %43'tür. Takımın gücüne bağlı metrikler hatayı düşürür ama kulüp gücüyle aynı sorunu taşır (küçük kulüpteki iyi oyuncuyu ucuz sayar); bu yüzden fırsat modelinde yoktur. Hata ligden lige değişir: Premier League'de en düşük, büyük kulüp primlerinin yüksek olduğu Portekiz, Yunanistan, İskoçya ve Süper Lig'de en yüksektir. **Bulgu:** Bu sezonun performansı piyasa değerinin ancak bir kısmını açıklar; değeri asıl belirleyen kulüp, lig, itibar ve geçmiş sezonlardır. Piyasanın güncel performansı yeterince fiyatlamaması, fırsat tespitinin dayandığı boşluktur (*Moneyball* yaklaşımı). Hatayı daha da düşürecek en önemli eksik bilgi geçmiş sezonların performansıdır.
+€500K altındaki değerler Transfermarkt'ta kaba yuvarlandığından (bu dilimde hata ~%100) fırsat modelinin hatası onlarsız %40'tır. Takımın gücüne bağlı metrikler (ham +/-, takıma etki, Avrupa kupası dakikası) hatayı biraz daha düşürür ama kulüp gücüyle aynı sorunu taşır (küçük kulüpteki iyi oyuncuyu ucuz sayar); bu yüzden fırsat modelinde yoktur.
 
-Bu nedenle liste bir **karar değil, ön elemedir**: sakatlık geçmişi, sözleşme süresi, potansiyel ve sezonun ilk haftalarındaki şans faktörü modelde yoktur.
+**Geçmiş sezonlar** (`scripts/build_prev_seasons.py`, `data/prev_seasons.csv`): [transfermarkt-datasets](https://github.com/dcaribou/transfermarkt-datasets) (CC0) maç kayıtlarından son iki tamamlanan sezonun lig dakikası ve gol+asist üretimi, toplam lig dakikası ve son ~2,5 yıldaki milli takım turnuvası dakikası (Dünya Kupası, EURO, Copa América...). Veri seti ~14 Avrupa ligini kapsar (Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Primeira Liga, Süper Lig, Belçika, İskoçya, Yunanistan, Danimarka, Rusya, Ukrayna); Championship, MLS, Güney Amerika ve Orta/Doğu Avrupa liglerinden gelen oyuncularda boş kalır ve model onlar için bu bilgi olmadan tahmin eder (eğitim oyuncularının ~%49'unda geçmiş sezon verisi var). Veri güncellemesinde yeniden üretilir.
+
+Hata ligden lige değişir: Premier League'de en düşük, büyük kulüp primlerinin yüksek olduğu Portekiz, Yunanistan, İskoçya ve Süper Lig'de en yüksektir. **Bulgu:** Bu sezonun performansı piyasa değerinin ancak bir kısmını açıklar; değeri asıl belirleyen kulüp, lig, itibar ve geçmiş sezonlardır. Piyasanın güncel performansı yeterince fiyatlamaması, fırsat tespitinin dayandığı boşluktur (*Moneyball* yaklaşımı). Geçmiş sezonlar hatayı %47'den %43'e indirdi; kalan hatanın büyük kısmı kulüp itibarı (bilerek modelde değil) ve geçmiş sezon verisi olmayan liglerdir.
+
+Bu nedenle liste bir **karar değil, ön elemedir**: sakatlık geçmişi, potansiyel ve sezonun ilk haftalarındaki şans faktörü modelde yoktur.
 
 ---
 
@@ -474,7 +478,7 @@ Bir ligin eşleşme oranı 10 puandan fazla düşerse, oyuncu kaydı %20'den faz
 
 * **xG/xA yok:** FBref artık gelişmiş Opta metriklerini yayınlamadığı için skorlar gol, asist ve şut gibi temel istatistiklere dayanır.
 * **Bedel ve etki varsayımları:** Takıma etki metrikleri takımın genel gücünden de etkilenir (iyi takımda oynayan oyuncunun gol farkı yüksektir); bu yüzden takımın gücünden bağımsız olan On-Off da kullanılır. Topa sahip olma düzeltmesi gerçek topa sahip olma oranı yerine bir vekil kullanır. Kilit oyuncu eşiği (%65) ve rol çarpanları (×1.4 / ×0.75) varsayımdır. %15 ve %60 oranları sektör pratiğine dayalı varsayımlardır; sözleşme tarihleri Transfermarkt verisinin tarihine aittir ve sonrasında yapılan uzatmaları içermez. Veriden önce bitmiş görünen sözleşmeler eskimiş kayıt sayılır ve tam bedel uygulanır.
-* **Değer modeli:** Yalnızca bu sezonun performansına dayanır (geçmiş sezonlar, milli takım ve sakatlık geçmişi yok); ortanca hata %47'dir. Fırsat listesi bir ön eleme aracıdır.
+* **Değer modeli:** Geçmiş sezon verisi yalnızca ~14 Avrupa ligi için var; sakatlık geçmişi ve milli takım maçlarının turnuva dışı olanları (eleme, hazırlık) yok. Ortanca hata %43'tür. Fırsat listesi bir ön eleme aracıdır.
 * **Transfer planı varsayımları:** Maaşlar modele dahil değildir. Satış kararlarında model yalnızca ilk 11'in gücüne bakar; kadro derinliğini ve oyuncunun varlık değerini hesaba katmaz (ör. ilk 11'i çok az iyileştirmek için değerli bir oyuncuyu satabilir), bu yüzden satış sayısı sınırlı tutulmalıdır. Maliyet olarak piyasa değeri ya da sözleşme durumuna göre tahmini bedel kullanılır. Kulüp kadrosu süre filtresinden muaftır: en az 90 dakika oynamış bütün güncel oyuncular mevcut 11'e aday olur (transfer adayları ise süre filtresini geçmelidir). Hiç oynamamış / sakat oyuncular kadroda görünmez.
 * **Penaltısız, dakika başına üretim:** Skorlar toplam gol sayısını değil penaltısız 90 dakika başına üretimi ödüllendirir. Bu yüzden örneğin penaltı golleri olan ve çok oynayan bir yıldız, daha az oynayıp yüksek oranla gol atan bir oyuncunun gerisinde kalabilir.
 * **Rol verisi:** Roller Transfermarkt'ın tek bir "ana" alt mevkisine dayanır; birden fazla rolde oynayan oyuncular yalnızca ana rolünde puanlanır (MILP'de diğer rollere uygunluk katsayısıyla yerleştirilebilir). Rol ağırlıkları uzman görüşüne dayalı varsayımlardır.

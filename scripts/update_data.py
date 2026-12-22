@@ -213,7 +213,7 @@ def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--skip-big5", action="store_true")
     parser.add_argument("--skip-tm", action="store_true")
-    parser.add_argument("--skip-team-style", action="store_true", help="FotMob takim stili ve oyuncu verisini cekme")
+    parser.add_argument("--skip-team-style", action="store_true", help="Agdan cekilen ek verileri (FotMob takim stili ve oyuncu verisi, gecmis sezonlar) guncelleme")
     parser.add_argument("--big5-file", help="Elle indirilmis tam Big-5 dosyasi (Kaggle'a baglanmaz)")
     parser.add_argument("--tm-file", help="Elle indirilmis Transfermarkt players.csv (Kaggle'a baglanmaz)")
     args = parser.parse_args(argv)
@@ -278,6 +278,13 @@ def main(argv=None) -> int:
                     print("UYARI: FotMob oyuncu verisi guncellenemedi; onceki data/fotmob_players.csv kullaniliyor.")
             except Exception as exc:  # noqa: BLE001
                 print(f"UYARI: FotMob oyuncu verisi guncellenemedi ({exc}); onceki dosya kullaniliyor.")
+        # Gecmis sezonlar (transfermarkt-datasets, CC0): ag hatasi guncellemeyi durdurmaz, eski dosya kalir
+        if not args.skip_team_style:
+            try:
+                from scripts.build_prev_seasons import main as build_prev_seasons
+                build_prev_seasons([])
+            except Exception as exc:  # noqa: BLE001
+                print(f"UYARI: gecmis sezon verisi guncellenemedi ({exc}); onceki data/prev_seasons.csv kullaniliyor.")
         # Form gecmisi: guncel verinin skorlarini data/history'ye ekle (veri degismediyse yazmaz)
         from scripts.snapshot import main as snapshot
         snapshot([])

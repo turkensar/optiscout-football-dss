@@ -41,6 +41,9 @@ def test_gradient_boosting_beats_linear_and_club_model_is_closest_to_market(vm):
     assert m["median_pct_error_500k"] <= m["median_pct_error"] + 0.02
     assert vm.predictions["Pred_Club_EUR"].gt(0).all()
     assert {"Contract_Years_Left", "Contract_Missing"} <= set(vm.pred_features)
+    # Geçmiş sezonlar performans değerinde; kulübe bağlı Avrupa kupası dakikası yalnızca kulüp dahil tahminde
+    assert {"P1_Min", "P1_GA90", "NT_Min"} <= set(vm.pred_features)
+    assert "Europe_Min" not in vm.pred_features and "Europe_Min" in vm.club_features
 
 
 def test_opportunities_respect_filters(vm):

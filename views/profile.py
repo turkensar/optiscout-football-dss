@@ -4,6 +4,7 @@ from ui import page_setup
 globals().update(page_setup())
 
 import headtohead as h2h  # noqa: E402
+from data_processor import load_data_versions  # noqa: E402
 import player_profile as pp  # noqa: E402
 import scout_report  # noqa: E402
 import watchlist as wlm  # noqa: E402
@@ -146,6 +147,15 @@ with c_val:
                      f"(ortanca hata %{_mt.get('median_pct_error_with_club', float('nan')) * 100:.0f}). "
                      "Performans değeriyle farkı, kulübün ve itibarın fiyata etkisidir: büyük kulüpte artı, "
                      "küçük kulüpte eksi. Fırsat aramada kulübü bilmeyen performans değeri kullanılır.")
+        if pd.notna(pred.get("P1_Min")):
+            _season = (load_data_versions().get("prev_seasons") or {}).get("season", "geçen sezon")
+            _ga = pred.get("P1_GA90")
+            _parts = [f"{int(pred['P1_Min'])} lig dakikası"]
+            if pd.notna(_ga):
+                _parts.append(f"{_ga:.2f} gol+asist/90")
+            if pred.get("NT_Min", 0) > 0:
+                _parts.append(f"milli takım turnuvalarında {int(pred['NT_Min'])} dk")
+            st.caption(f"📅 {_season}: " + ", ".join(_parts) + ". Modele girdi olarak verildi.")
         _err = _mt.get("median_pct_error")
         st.caption(
             "Tahminler oyuncunun kendi değeri görülmeden yapıldı (çapraz doğrulama)."
