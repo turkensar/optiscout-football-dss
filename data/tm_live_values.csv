@@ -5018,6 +5018,584 @@ player_id,name,current_club_name,tm_league,sub_position,date_of_birth,foot,contr
 424885,Sam Smith,Wrexham AFC,GB2,Centre-Forward,1998-03-08,left,2029-06-30,1000000.0,2026-12-16
 667925,Sebastian Revan,Wrexham AFC,GB2,Left-Back,2003-07-14,left,2027-06-30,500000.0,2026-12-16
 417955,Zak Vyner,Wrexham AFC,GB2,Centre-Back,1997-05-14,right,2029-06-30,2500000.0,2026-12-16
+182913,Adrien Rabiot,AC Milan,IT1,Central Midfield,1995-04-03,left,2028-06-30,18000000.0,2026-12-22
+381950,Alexis Saelemaekers,AC Milan,IT1,Right Midfield,1999-06-27,right,2031-06-30,18000000.0,2026-12-22
+964087,Alphadjo Cisse,AC Milan,IT1,Attacking Midfield,2006-10-22,right,2030-06-30,40000000.0,2026-12-22
+608172,Ardon Jashari,AC Milan,IT1,Defensive Midfield,2002-07-30,left,2030-06-30,22000000.0,2026-12-22
+1058363,Christian Comotto,AC Milan,IT1,Central Midfield,2008-04-25,right,2031-06-30,10000000.0,2026-12-22
+315779,Christian Pulisic,AC Milan,IT1,Right Winger,1998-09-18,right,2031-06-30,35000000.0,2026-12-22
+887638,Davide Bartesaghi,AC Milan,IT1,Left-Back,2005-12-29,left,2030-06-30,18000000.0,2026-12-22
+655006,Diego Moreira,AC Milan,IT1,Left Midfield,2004-08-06,left,2031-06-30,60000000.0,2026-12-22
+303254,Fikayo Tomori,AC Milan,IT1,Centre-Back,1997-12-19,right,2027-06-30,9000000.0,2026-12-22
+631007,Filippo Terracciano,AC Milan,IT1,Centre-Back,2003-02-08,right,2028-06-30,3500000.0,2026-12-22
+1058368,Francesco Camarda,AC Milan,IT1,Centre-Forward,2008-03-10,right,2031-06-30,15000000.0,2026-12-22
+550550,Gonçalo Ramos,AC Milan,IT1,Centre-Forward,2001-06-20,right,2031-06-30,50000000.0,2026-12-22
+490384,Koni De Winter,AC Milan,IT1,Centre-Back,2002-06-12,right,2030-06-30,30000000.0,2026-12-22
+939745,Lorenzo Torriani,AC Milan,IT1,Goalkeeper,2005-01-31,right,2030-06-30,2000000.0,2026-12-22
+27992,Luka Modrić,AC Milan,IT1,Central Midfield,1985-09-09,right,2027-06-30,3000000.0,2026-12-22
+618341,Mario Gila,AC Milan,IT1,Centre-Back,2000-08-29,right,2031-06-30,35000000.0,2026-12-22
+323167,Matteo Gabbia,AC Milan,IT1,Centre-Back,1999-10-21,right,2029-06-30,15000000.0,2026-12-22
+182906,Mike Maignan,AC Milan,IT1,Goalkeeper,1995-07-03,right,2031-06-30,18000000.0,2026-12-22
+741238,Omari Hutchinson,AC Milan,IT1,Right Winger,2003-10-30,left,2027-06-30,30000000.0,2026-12-22
+349599,Pervis Estupiñán,AC Milan,IT1,Left-Back,1998-01-21,left,2030-06-30,10000000.0,2026-12-22
+96254,Pietro Terracciano,AC Milan,IT1,Goalkeeper,1990-03-08,right,2027-06-30,900000.0,2026-12-22
+202886,Ruben Loftus-Cheek,AC Milan,IT1,Central Midfield,1996-01-23,right,2027-06-30,6000000.0,2026-12-22
+401922,Samuel Chukwueze,AC Milan,IT1,Right Winger,1999-05-22,left,2028-06-30,20000000.0,2026-12-22
+1179195,Sankhoun Diawara,AC Milan,IT1,Centre-Back,2006-01-13,left,2031-06-30,13000000.0,2026-12-22
+574671,Strahinja Pavlović,AC Milan,IT1,Centre-Back,2001-05-24,left,2031-06-30,40000000.0,2026-12-22
+1136279,Valeri Vladimirov,AC Milan,IT1,Centre-Back,2008-06-05,right,2029-06-30,1500000.0,2026-12-22
+659516,Warren Bondo,AC Milan,IT1,Central Midfield,2003-09-15,right,2029-06-30,4000000.0,2026-12-22
+503991,Yunus Musah,AC Milan,IT1,Central Midfield,2002-11-29,right,2028-06-30,22000000.0,2026-12-22
+1010150,Adam Bakoune,AC Monza,IT1,Right-Back,2006-02-06,right,2027-06-30,2000000.0,2026-12-22
+1009618,Aljaž Strajnar,AC Monza,IT1,Goalkeeper,2007-08-16,right,2029-06-30,200000.0,2026-12-22
+481834,Andrea Carboni,AC Monza,IT1,Centre-Back,2001-02-04,left,2029-06-30,3000000.0,2026-12-22
+392959,Andrea Colpani,AC Monza,IT1,Attacking Midfield,1999-05-11,left,2028-06-30,3500000.0,2026-12-22
+358032,Cyril Ngonge,AC Monza,IT1,Right Winger,2000-05-26,left,2027-06-30,5500000.0,2026-12-22
+347253,Dany Mota,AC Monza,IT1,Centre-Forward,1998-05-02,right,2027-06-30,2800000.0,2026-12-22
+435406,Demba Thiam,AC Monza,IT1,Goalkeeper,1998-03-05,right,2028-06-30,2000000.0,2026-12-22
+969192,Ebenezer Akinsanmiro,AC Monza,IT1,Central Midfield,2004-11-25,right,2027-06-30,7000000.0,2026-12-22
+957822,Eddy Kouadio,AC Monza,IT1,Centre-Back,2006-05-03,right,2027-06-30,10000000.0,2026-12-22
+661132,Exequiel Zeballos,AC Monza,IT1,Right Winger,2002-04-24,right,2030-06-30,6500000.0,2026-12-22
+1143375,Foe Ondoa,AC Monza,IT1,Central Midfield,2005-12-12,right,2030-06-30,2000000.0,2026-12-22
+931900,Gustavo Varela,AC Monza,IT1,Centre-Forward,2005-01-30,right,2030-06-30,28000000.0,2026-12-22
+335516,Idrissa Touré,AC Monza,IT1,Right Midfield,1998-04-29,right,2028-06-30,3800000.0,2026-12-22
+1046867,Jan Ziółkowski,AC Monza,IT1,Centre-Back,2005-06-05,right,2027-06-30,12000000.0,2026-12-22
+1045124,Jay Robinson,AC Monza,IT1,Left Winger,2007-03-15,right,2027-06-30,15000000.0,2026-12-22
+238752,Keita Baldé,AC Monza,IT1,Left Winger,1995-03-08,both,2027-06-30,600000.0,2026-12-22
+724069,Kevin Martins,AC Monza,IT1,Right Winger,2005-01-31,right,2028-06-30,400000.0,2026-12-22
+891869,Leonardo Colombo,AC Monza,IT1,Defensive Midfield,2005-06-04,right,2029-06-30,5000000.0,2026-12-22
+567454,Lorenzo Lucchesi,AC Monza,IT1,Centre-Back,2003-05-09,left,2030-06-30,3500000.0,2026-12-22
+1167990,Mathis Mout,AC Monza,IT1,Central Midfield,2007-08-06,left,,2000000.0,2026-12-22
+332179,Matteo Pessina,AC Monza,IT1,Central Midfield,1997-04-21,left,2027-06-30,5000000.0,2026-12-22
+377042,Michael Folorunsho,AC Monza,IT1,Central Midfield,1998-02-07,right,2027-06-30,4500000.0,2026-12-22
+730531,Noel Törnqvist,AC Monza,IT1,Goalkeeper,2002-02-01,left,2027-06-30,2000000.0,2026-12-22
+670845,Omari Forson,AC Monza,IT1,Right Winger,2004-07-20,left,2028-06-30,2000000.0,2026-12-22
+255838,Patrick Ciurria,AC Monza,IT1,Right Midfield,1995-02-09,both,2028-06-30,900000.0,2026-12-22
+265078,Patrick Cutrone,AC Monza,IT1,Centre-Forward,1998-01-03,right,2029-06-30,3800000.0,2026-12-22
+314944,Ricardo Mangas,AC Monza,IT1,Left-Back,1998-03-19,left,2027-06-30,2500000.0,2026-12-22
+906160,Saba Goglichidze,AC Monza,IT1,Centre-Back,2004-06-25,right,2027-06-30,4000000.0,2026-12-22
+461019,Samuele Birindelli,AC Monza,IT1,Right-Back,1999-07-19,right,2028-06-30,3000000.0,2026-12-22
+227347,Valentin Antov,AC Monza,IT1,Centre-Back,2000-11-09,right,2027-06-30,1500000.0,2026-12-22
+1041129,Yvan Maye,AC Monza,IT1,Centre-Back,2006-03-21,left,2027-06-30,1500000.0,2026-12-22
+934527,Alieu Njie,ACF Fiorentina,IT1,Left Winger,2005-05-14,right,2027-06-30,18000000.0,2026-12-22
+855308,Arthur Atta,ACF Fiorentina,IT1,Central Midfield,2003-01-14,right,2031-06-30,24000000.0,2026-12-22
+595809,Beto,ACF Fiorentina,IT1,Centre-Forward,1998-01-31,right,2030-06-30,15000000.0,2026-12-22
+651005,Cher Ndour,ACF Fiorentina,IT1,Central Midfield,2004-07-27,right,2029-06-30,20000000.0,2026-12-22
+1279526,Christ Inao Oulaï,ACF Fiorentina,IT1,Central Midfield,2006-04-06,right,2031-06-30,26000000.0,2026-12-22
+59377,David de Gea,ACF Fiorentina,IT1,Goalkeeper,1990-11-07,right,2028-06-30,2500000.0,2026-12-22
+401529,Dodô,ACF Fiorentina,IT1,Right-Back,1998-11-17,right,2027-06-30,12000000.0,2026-12-22
+547985,Fabiano Parisi,ACF Fiorentina,IT1,Left-Back,2000-11-09,left,2029-06-30,5000000.0,2026-12-22
+1350478,Federico Croci,ACF Fiorentina,IT1,Second Striker,2010-07-01,left,2029-06-30,8000000.0,2026-12-22
+1057316,Franco Mastantuono,ACF Fiorentina,IT1,Right Winger,2007-08-14,left,2027-06-30,40000000.0,2026-12-22
+537602,João Mário,ACF Fiorentina,IT1,Right-Back,2000-01-03,right,2027-06-30,7500000.0,2026-12-22
+135747,Luca Lezzerini,ACF Fiorentina,IT1,Goalkeeper,1995-03-24,right,2028-06-30,350000.0,2026-12-22
+346561,Luca Ranieri,ACF Fiorentina,IT1,Centre-Back,1999-04-23,left,2029-06-30,5000000.0,2026-12-22
+459128,Marco Brescianini,ACF Fiorentina,IT1,Central Midfield,2000-01-20,left,2030-06-30,9000000.0,2026-12-22
+282144,Marin Pongračić,ACF Fiorentina,IT1,Centre-Back,1997-09-11,right,2029-06-30,5000000.0,2026-12-22
+856530,Mateo Pellegrino,ACF Fiorentina,IT1,Centre-Forward,2001-10-22,left,2031-06-30,22000000.0,2026-12-22
+432090,Nicolò Fagioli,ACF Fiorentina,IT1,Central Midfield,2001-02-12,right,2028-06-30,14000000.0,2026-12-22
+471936,Oliver Christensen,ACF Fiorentina,IT1,Goalkeeper,1999-03-22,right,2028-06-30,1400000.0,2026-12-22
+426620,Pedro Gonçalves,ACF Fiorentina,IT1,Left Winger,1998-06-28,right,2027-06-30,20000000.0,2026-12-22
+568559,Radu Drăgușin,ACF Fiorentina,IT1,Centre-Back,2002-02-03,right,2027-06-30,16000000.0,2026-12-22
+386455,Riccardo Sottil,ACF Fiorentina,IT1,Left Winger,1999-06-03,right,2027-06-30,1500000.0,2026-12-22
+950393,Viery,ACF Fiorentina,IT1,Centre-Back,2005-01-02,left,2031-06-30,12000000.0,2026-12-22
+1186245,Víctor Valdepeñas,ACF Fiorentina,IT1,Centre-Back,2006-10-20,left,2031-06-30,12000000.0,2026-12-22
+627626,Wilfried Gnonto,ACF Fiorentina,IT1,Right Winger,2003-11-05,right,2027-06-30,12000000.0,2026-12-22
+741257,Álex Jiménez,ACF Fiorentina,IT1,Right-Back,2005-05-08,right,2027-06-30,22000000.0,2026-12-22
+1251220,Antonio Arena,AS Roma,IT1,Centre-Forward,2009-02-10,right,2028-06-30,4000000.0,2026-12-22
+199248,Bryan Cristante,AS Roma,IT1,Defensive Midfield,1995-03-03,right,2028-06-30,7000000.0,2026-12-22
+701819,Daniele Ghilardi,AS Roma,IT1,Centre-Back,2003-01-06,right,2030-06-30,18000000.0,2026-12-22
+495722,Devis Vásquez,AS Roma,IT1,Goalkeeper,1998-05-12,right,2027-06-30,800000.0,2026-12-22
+557407,Devyne Rensch,AS Roma,IT1,Right-Back,2003-01-18,right,2029-06-30,8500000.0,2026-12-22
+326029,Donyell Malen,AS Roma,IT1,Centre-Forward,1999-01-19,right,2030-06-30,65000000.0,2026-12-22
+1175298,Emanuele Lulli,AS Roma,IT1,Right-Back,2007-08-17,right,2031-06-30,20000000.0,2026-12-22
+371149,Evan Ndicka,AS Roma,IT1,Centre-Back,1999-08-20,left,2028-06-30,40000000.0,2026-12-22
+256448,Gianluca Mancini,AS Roma,IT1,Centre-Back,1996-04-17,right,2029-06-30,15000000.0,2026-12-22
+942004,Giorgio De Marzi,AS Roma,IT1,Goalkeeper,2007-04-18,right,2031-06-30,100000.0,2026-12-22
+669380,Konstantinos Koulierakis,AS Roma,IT1,Centre-Back,2003-11-28,left,2031-06-30,20000000.0,2026-12-22
+575998,Leonardo Balerdi,AS Roma,IT1,Centre-Back,1999-01-26,right,2027-06-30,22000000.0,2026-12-22
+286297,Lorenzo Pellegrini,AS Roma,IT1,Attacking Midfield,1996-06-19,right,2027-06-30,6000000.0,2026-12-22
+624690,Manu Koné,AS Roma,IT1,Central Midfield,2001-05-17,right,2029-06-30,60000000.0,2026-12-22
+281769,Mario Hermoso,AS Roma,IT1,Centre-Back,1995-06-18,left,2027-06-30,8000000.0,2026-12-22
+133179,Marten de Roon,AS Roma,IT1,Defensive Midfield,1991-03-29,right,2028-06-30,3000000.0,2026-12-22
+668951,Matías Soulé,AS Roma,IT1,Right Winger,2003-04-15,left,2029-06-30,40000000.0,2026-12-22
+338670,Mile Svilar,AS Roma,IT1,Goalkeeper,1999-08-27,right,2030-06-30,35000000.0,2026-12-22
+424042,Nahuel Molina,AS Roma,IT1,Right-Back,1998-04-06,right,2030-06-30,15000000.0,2026-12-22
+813137,Niccolò Pisilli,AS Roma,IT1,Central Midfield,2004-09-23,right,2029-06-30,30000000.0,2026-12-22
+206050,Paulo Dybala,AS Roma,IT1,Second Striker,1993-11-15,left,2027-06-30,4500000.0,2026-12-22
+244192,Pierluigi Gollini,AS Roma,IT1,Goalkeeper,1995-03-18,right,2027-06-30,800000.0,2026-12-22
+957653,Rodrigo Mora,AS Roma,IT1,Attacking Midfield,2007-05-05,right,2031-06-30,50000000.0,2026-12-22
+849520,Santiago Castro,AS Roma,IT1,Centre-Forward,2004-09-18,right,2031-06-30,32000000.0,2026-12-22
+964580,Wesley,AS Roma,IT1,Right-Back,2003-09-06,right,2030-06-30,45000000.0,2026-12-22
+435772,Charles De Ketelaere,Atalanta BC,IT1,Attacking Midfield,2001-03-10,left,2028-06-30,35000000.0,2026-12-22
+173859,Davide Zappacosta,Atalanta BC,IT1,Right-Back,1992-06-11,right,2028-06-30,3000000.0,2026-12-22
+400489,Eljif Elmas,Atalanta BC,IT1,Attacking Midfield,1999-09-24,right,2027-06-30,14000000.0,2026-12-22
+294808,Franck Kessié,Atalanta BC,IT1,Central Midfield,1996-12-19,right,2029-06-30,10000000.0,2026-12-22
+405885,Giacomo Raspadori,Atalanta BC,IT1,Second Striker,2000-02-18,right,2030-06-30,20000000.0,2026-12-22
+358008,Gianluca Gaetano,Atalanta BC,IT1,Defensive Midfield,2000-05-05,right,2031-06-30,12000000.0,2026-12-22
+315867,Gianluca Scamacca,Atalanta BC,IT1,Centre-Forward,1999-01-01,right,2028-06-30,20000000.0,2026-12-22
+571604,Giorgio Scalvini,Atalanta BC,IT1,Centre-Back,2003-12-11,right,2031-06-30,38000000.0,2026-12-22
+503075,Isak Hien,Atalanta BC,IT1,Centre-Back,1999-01-13,right,2028-06-30,18000000.0,2026-12-22
+672381,Jonathan Rowe,Atalanta BC,IT1,Left Winger,2003-04-30,right,2027-06-30,28000000.0,2026-12-22
+746695,Kamaldeen Sulemana,Atalanta BC,IT1,Left Winger,2002-02-15,right,2029-06-30,15000000.0,2026-12-22
+528833,Lazar Samardžić,Atalanta BC,IT1,Attacking Midfield,2002-02-24,left,2029-06-30,14000000.0,2026-12-22
+708635,Lorenzo Bernasconi,Atalanta BC,IT1,Left-Back,2003-11-16,left,2031-06-30,18000000.0,2026-12-22
+459763,Marco Carnesecchi,Atalanta BC,IT1,Goalkeeper,2000-07-01,right,2028-06-30,30000000.0,2026-12-22
+199976,Marco Sportiello,Atalanta BC,IT1,Goalkeeper,1992-05-10,right,2028-06-30,800000.0,2026-12-22
+205938,Mario Pašalić,Atalanta BC,IT1,Central Midfield,1995-02-09,right,2028-06-30,4500000.0,2026-12-22
+550108,Nicola Zalewski,Atalanta BC,IT1,Left Midfield,2002-01-23,right,2029-06-30,23000000.0,2026-12-22
+434433,Nikola Krstović,Atalanta BC,IT1,Centre-Forward,2000-04-05,right,2030-06-30,35000000.0,2026-12-22
+644771,Odilon Kossounou,Atalanta BC,IT1,Centre-Back,2001-01-04,right,2029-06-30,15000000.0,2026-12-22
+357992,Raoul Bellanova,Atalanta BC,IT1,Right-Back,2000-05-17,right,2029-06-30,15000000.0,2026-12-22
+940553,Relja Obrić,Atalanta BC,IT1,Centre-Back,2006-04-11,left,2028-06-30,3000000.0,2026-12-22
+94005,Sead Kolašinac,Atalanta BC,IT1,Centre-Back,1993-06-20,left,2027-06-30,3000000.0,2026-12-22
+698259,Thomas Kristensen,Atalanta BC,IT1,Centre-Back,2002-01-17,right,2027-06-30,18000000.0,2026-12-22
+962246,Thomas Pompei,Atalanta BC,IT1,Goalkeeper,2006-07-04,left,,250000.0,2026-12-22
+607854,Éderson,Atalanta BC,IT1,Central Midfield,1999-07-07,right,2031-06-30,34000000.0,2026-12-22
+343537,Artem Dovbyk,Bologna FC 1909,IT1,Centre-Forward,1997-06-21,left,2027-06-30,10000000.0,2026-12-22
+368891,Arthur Theate,Bologna FC 1909,IT1,Centre-Back,2000-05-25,left,2027-06-30,17000000.0,2026-12-22
+1129198,Eivind Helland,Bologna FC 1909,IT1,Centre-Back,2005-04-25,right,2030-06-30,8000000.0,2026-12-22
+496745,Emil Holm,Bologna FC 1909,IT1,Right-Back,2000-05-13,right,2028-06-30,8500000.0,2026-12-22
+197300,Federico Bernardeschi,Bologna FC 1909,IT1,Right Winger,1994-02-16,left,2028-06-30,3500000.0,2026-12-22
+678035,Jay Enem,Bologna FC 1909,IT1,Centre-Forward,2003-03-11,right,2030-06-30,6000000.0,2026-12-22
+345590,Jens Odgaard,Bologna FC 1909,IT1,Attacking Midfield,1999-03-31,left,2029-06-30,12000000.0,2026-12-22
+341227,Juan Miranda,Bologna FC 1909,IT1,Left-Back,2000-01-19,left,2028-06-30,17000000.0,2026-12-22
+428563,Lewis Ferguson,Bologna FC 1909,IT1,Central Midfield,1999-08-24,right,2029-06-30,14000000.0,2026-12-22
+33571,Lorenzo De Silvestri,Bologna FC 1909,IT1,Right-Back,1988-05-23,right,2027-06-30,500000.0,2026-12-22
+1311378,Marco Libra,Bologna FC 1909,IT1,Central Midfield,2008-03-21,right,,1800000.0,2026-12-22
+652054,Martin Vitík,Bologna FC 1909,IT1,Centre-Back,2003-01-21,right,2029-06-30,12000000.0,2026-12-22
+992569,Massimo Pessina,Bologna FC 1909,IT1,Goalkeeper,2007-12-25,right,2029-06-30,4500000.0,2026-12-22
+54906,Matteo Darmian,Bologna FC 1909,IT1,Right-Back,1989-12-02,right,2027-06-30,1400000.0,2026-12-22
+1283311,Mikel Amondarain,Bologna FC 1909,IT1,Central Midfield,2005-01-06,right,2031-06-30,8500000.0,2026-12-22
+392966,Nadir Zortea,Bologna FC 1909,IT1,Right-Back,1999-06-19,right,2029-06-30,7000000.0,2026-12-22
+459151,Nicolò Cambiaghi,Bologna FC 1909,IT1,Left Winger,2000-12-28,right,2029-06-30,20000000.0,2026-12-22
+389837,Nicolò Casale,Bologna FC 1909,IT1,Centre-Back,1998-02-14,right,2028-06-30,4000000.0,2026-12-22
+316934,Nikola Moro,Bologna FC 1909,IT1,Defensive Midfield,1998-03-12,right,2027-06-30,5000000.0,2026-12-22
+531065,Oussama El Azzouzi,Bologna FC 1909,IT1,Defensive Midfield,2001-05-29,right,2027-06-30,1800000.0,2026-12-22
+929899,Rahim Alhassane,Bologna FC 1909,IT1,Left-Back,2002-01-01,left,2030-06-30,3500000.0,2026-12-22
+368482,Riccardo Orsolini,Bologna FC 1909,IT1,Right Winger,1997-01-24,left,2031-06-30,12000000.0,2026-12-22
+432092,Roberto Piccoli,Bologna FC 1909,IT1,Centre-Forward,2001-01-27,right,2027-06-30,14000000.0,2026-12-22
+654991,Samuel Mbangula,Bologna FC 1909,IT1,Left Winger,2004-01-16,right,2027-06-30,8000000.0,2026-12-22
+392538,Tommaso Pobega,Bologna FC 1909,IT1,Central Midfield,1999-07-15,left,2028-06-30,10000000.0,2026-12-22
+464469,Torbjørn Heggem,Bologna FC 1909,IT1,Centre-Back,1999-01-12,left,2028-06-30,12000000.0,2026-12-22
+1018026,Ukko Happonen,Bologna FC 1909,IT1,Goalkeeper,2007-03-13,right,2028-06-30,200000.0,2026-12-22
+80894,Łukasz Skorupski,Bologna FC 1909,IT1,Goalkeeper,1991-05-05,right,2027-06-30,2000000.0,2026-12-22
+568333,Adam Obert,Cagliari Calcio,IT1,Left-Back,2002-08-23,left,2030-06-30,9000000.0,2026-12-22
+304144,Alen Sherri,Cagliari Calcio,IT1,Goalkeeper,1997-12-15,right,2028-06-30,700000.0,2026-12-22
+235931,Alessandro Deiola,Cagliari Calcio,IT1,Central Midfield,1995-08-01,right,2029-06-30,1500000.0,2026-12-22
+911224,Alessandro Romano,Cagliari Calcio,IT1,Defensive Midfield,2006-06-17,left,2027-06-30,15000000.0,2026-12-22
+749552,Alieu Fadera,Cagliari Calcio,IT1,Left Winger,2001-11-03,right,2027-06-30,4000000.0,2026-12-22
+258482,Boris Radunović,Cagliari Calcio,IT1,Goalkeeper,1996-05-26,right,2029-06-30,500000.0,2026-12-22
+539134,Daniel Maldini,Cagliari Calcio,IT1,Attacking Midfield,2001-10-11,right,2027-06-30,10000000.0,2026-12-22
+1078164,Demi Akarakiri,Cagliari Calcio,IT1,Central Midfield,2007-09-29,right,2030-06-30,450000.0,2026-12-22
+421873,Elia Caprile,Cagliari Calcio,IT1,Goalkeeper,2001-08-25,right,2029-06-30,12000000.0,2026-12-22
+457444,Giuseppe Aurelio,Cagliari Calcio,IT1,Left-Back,2000-03-22,left,2029-06-30,800000.0,2026-12-22
+249126,Harry Winks,Cagliari Calcio,IT1,Defensive Midfield,1996-02-02,right,2028-06-30,2500000.0,2026-12-22
+926839,Ivan Sulev,Cagliari Calcio,IT1,Central Midfield,2006-09-11,right,2029-06-30,200000.0,2026-12-22
+691482,Jacopo Fazzini,Cagliari Calcio,IT1,Central Midfield,2003-03-16,right,2027-06-30,7500000.0,2026-12-22
+1134304,Joseph Liteta,Cagliari Calcio,IT1,Central Midfield,2006-02-22,right,2030-06-30,3500000.0,2026-12-22
+1228231,Juan Rodríguez,Cagliari Calcio,IT1,Centre-Back,2005-05-30,left,2030-06-30,15000000.0,2026-12-22
+718201,Kevin Carlos,Cagliari Calcio,IT1,Centre-Forward,2001-04-10,right,2027-06-30,3000000.0,2026-12-22
+354814,M'Bala Nzola,Cagliari Calcio,IT1,Centre-Forward,1996-08-18,left,2027-06-30,2000000.0,2026-12-22
+600041,Mattia Felici,Cagliari Calcio,IT1,Left Winger,2001-04-17,right,2027-06-30,1500000.0,2026-12-22
+564305,Michel Adopo,Cagliari Calcio,IT1,Central Midfield,2000-07-19,right,2029-06-30,10000000.0,2026-12-22
+1048013,Nicola Grandu,Cagliari Calcio,IT1,Left-Back,2006-07-15,right,2029-06-30,2500000.0,2026-12-22
+1371793,Paul Mendy,Cagliari Calcio,IT1,Centre-Forward,2007-01-13,left,2032-06-30,18000000.0,2026-12-22
+1039342,Raphael Kofler,Cagliari Calcio,IT1,Centre-Back,2005-04-26,right,2027-06-30,6000000.0,2026-12-22
+628558,Riccardo Ciervo,Cagliari Calcio,IT1,Left Winger,2002-04-01,right,2027-06-30,2000000.0,2026-12-22
+885226,Riyad Idrissi,Cagliari Calcio,IT1,Left-Back,2005-06-13,left,2030-06-30,4000000.0,2026-12-22
+197471,Roberto Gagliardini,Cagliari Calcio,IT1,Central Midfield,1994-04-07,right,2027-06-30,1000000.0,2026-12-22
+1099924,Yael Trepy,Cagliari Calcio,IT1,Centre-Forward,2006-05-20,left,2030-06-30,2000000.0,2026-12-22
+915849,Yanis Massolin,Cagliari Calcio,IT1,Attacking Midfield,2002-09-20,left,2027-06-30,4000000.0,2026-12-22
+289446,Yerry Mina,Cagliari Calcio,IT1,Centre-Back,1994-09-23,right,2028-06-30,2500000.0,2026-12-22
+405385,Yukinari Sugawara,Cagliari Calcio,IT1,Right-Back,2000-06-28,right,2027-06-30,4500000.0,2026-12-22
+406151,Zé Pedro,Cagliari Calcio,IT1,Centre-Back,1997-06-06,right,2028-06-30,3000000.0,2026-12-22
+1231993,Adrian Lahdo,Como 1907,IT1,Central Midfield,2007-12-26,right,2031-06-30,10000000.0,2026-12-22
+385394,Alberto Dossena,Como 1907,IT1,Centre-Back,1998-10-13,right,2028-06-30,4000000.0,2026-12-22
+523318,Anastasios Douvikas,Como 1907,IT1,Centre-Forward,1999-08-02,right,2031-06-30,35000000.0,2026-12-22
+1061282,Assane Diao,Como 1907,IT1,Left Winger,2005-09-07,right,2029-06-30,35000000.0,2026-12-22
+242940,Edoardo Goldaniga,Como 1907,IT1,Centre-Back,1993-11-02,right,2028-06-30,1500000.0,2026-12-22
+571271,Ivan Smolčić,Como 1907,IT1,Right-Back,2000-08-17,right,2031-06-30,3500000.0,2026-12-22
+948278,Jacobo Ramón,Como 1907,IT1,Centre-Back,2005-01-06,right,2030-06-30,65000000.0,2026-12-22
+747720,Jayden Addai,Como 1907,IT1,Right Winger,2005-08-26,left,2030-06-30,15000000.0,2026-12-22
+290537,Jean Butez,Como 1907,IT1,Goalkeeper,1995-06-08,right,2030-06-30,8000000.0,2026-12-22
+1190411,Jesús Rodríguez,Como 1907,IT1,Left Winger,2005-11-21,right,2030-06-30,28000000.0,2026-12-22
+879217,Kaiki,Como 1907,IT1,Left-Back,2003-03-08,left,2027-06-30,15000000.0,2026-12-22
+495667,Lucas Da Cunha,Como 1907,IT1,Central Midfield,2001-06-09,left,2031-06-30,40000000.0,2026-12-22
+281989,Luis Milla,Como 1907,IT1,Central Midfield,1994-10-07,right,2029-06-30,8000000.0,2026-12-22
+160938,Marc Oliver Kempf,Como 1907,IT1,Centre-Back,1995-01-28,left,2029-06-30,4500000.0,2026-12-22
+580451,Martin Baturina,Como 1907,IT1,Attacking Midfield,2003-02-16,right,2030-06-30,55000000.0,2026-12-22
+988964,Mattia Liberali,Como 1907,IT1,Attacking Midfield,2007-04-06,left,2031-06-30,10000000.0,2026-12-22
+88595,Mauro Vigorito,Como 1907,IT1,Goalkeeper,1990-05-22,right,2027-06-30,150000.0,2026-12-22
+395237,Maxence Caqueret,Como 1907,IT1,Central Midfield,2000-02-15,right,2029-06-30,13000000.0,2026-12-22
+364135,Moise Kean,Como 1907,IT1,Centre-Forward,2000-02-28,right,2027-06-30,30000000.0,2026-12-22
+668547,Máximo Perrone,Como 1907,IT1,Defensive Midfield,2003-01-07,left,2029-06-30,40000000.0,2026-12-22
+948294,Nico Paz,Como 1907,IT1,Attacking Midfield,2004-09-08,left,2028-06-30,100000000.0,2026-12-22
+403151,Robert Sánchez,Como 1907,IT1,Goalkeeper,1997-11-18,right,2027-06-30,10000000.0,2026-12-22
+467992,Samuele Ricci,Como 1907,IT1,Defensive Midfield,2001-08-21,right,2027-06-30,20000000.0,2026-12-22
+346314,Trevoh Chalobah,Como 1907,IT1,Centre-Back,1999-07-05,right,2031-06-30,35000000.0,2026-12-22
+780630,Willy Kambwala,Como 1907,IT1,Centre-Back,2004-08-25,right,2027-06-30,3000000.0,2026-12-22
+627228,Yan Couto,Como 1907,IT1,Right-Back,2002-06-03,right,2027-06-30,20000000.0,2026-12-22
+709957,Álex Valle,Como 1907,IT1,Left-Back,2004-04-25,left,2029-06-30,14000000.0,2026-12-22
+404260,Aleksa Terzić,Frosinone Calcio,IT1,Left-Back,1999-08-17,left,2029-06-30,2500000.0,2026-12-22
+433584,Alessio Zerbin,Frosinone Calcio,IT1,Left Winger,1999-03-03,right,2029-06-30,3000000.0,2026-12-22
+593774,Anouar El Azzouzi,Frosinone Calcio,IT1,Central Midfield,2001-05-29,right,2029-06-30,1500000.0,2026-12-22
+804812,Anthony Oyono,Frosinone Calcio,IT1,Right-Back,2001-04-12,right,2029-06-30,5000000.0,2026-12-22
+818888,Antonio Raimondo,Frosinone Calcio,IT1,Centre-Forward,2004-03-18,left,2027-06-30,15000000.0,2026-12-22
+522681,Ben Lhassine Kone,Frosinone Calcio,IT1,Central Midfield,2000-03-14,left,2029-06-30,500000.0,2026-12-22
+468192,Daniel Bîrligea,Frosinone Calcio,IT1,Centre-Forward,2000-04-19,right,2027-06-30,4500000.0,2026-12-22
+842338,Enzo Tchato,Frosinone Calcio,IT1,Right-Back,2002-11-23,right,2030-06-30,1500000.0,2026-12-22
+888738,Farès Ghedjemis,Frosinone Calcio,IT1,Right Winger,2002-09-06,left,2030-06-30,15000000.0,2026-12-22
+195736,Florian Grillitsch,Frosinone Calcio,IT1,Defensive Midfield,1995-08-07,right,2027-06-30,2000000.0,2026-12-22
+337811,Francesco Gelli,Frosinone Calcio,IT1,Central Midfield,1996-10-15,right,2027-06-30,400000.0,2026-12-22
+571600,Gabriele Bracaglia,Frosinone Calcio,IT1,Left-Back,2003-07-19,left,2029-06-30,5000000.0,2026-12-22
+745778,Gabriele Calvani,Frosinone Calcio,IT1,Centre-Back,2004-01-12,right,2027-06-30,12000000.0,2026-12-22
+301235,Giacomo Calò,Frosinone Calcio,IT1,Defensive Midfield,1997-02-05,right,2029-06-30,6000000.0,2026-12-22
+412758,Giorgi Kvernadze,Frosinone Calcio,IT1,Left Winger,2003-02-07,right,2028-06-30,15000000.0,2026-12-22
+616628,Giorgio Cittadini,Frosinone Calcio,IT1,Centre-Back,2002-04-18,right,2027-06-30,3500000.0,2026-12-22
+550116,Ilario Monterisi,Frosinone Calcio,IT1,Centre-Back,2001-12-19,right,2027-06-30,4500000.0,2026-12-22
+160241,Kevin Akpoguma,Frosinone Calcio,IT1,Centre-Back,1995-04-19,right,2028-06-30,1400000.0,2026-12-22
+705355,Lorenzo Palmisani,Frosinone Calcio,IT1,Goalkeeper,2004-06-12,right,2031-06-30,12000000.0,2026-12-22
+724178,Luis Hasa,Frosinone Calcio,IT1,Central Midfield,2004-01-06,right,2030-06-30,4000000.0,2026-12-22
+927905,Matteo Cichella,Frosinone Calcio,IT1,Defensive Midfield,2005-10-04,right,,5000000.0,2026-12-22
+168444,Matteo Pisseri,Frosinone Calcio,IT1,Goalkeeper,1991-11-21,right,,150000.0,2026-12-22
+1036405,Omar Fayed,Frosinone Calcio,IT1,Centre-Back,2003-07-04,right,2030-06-30,600000.0,2026-12-22
+459665,Patrizio Masini,Frosinone Calcio,IT1,Central Midfield,2001-01-27,right,2027-06-30,6000000.0,2026-12-22
+346853,Romano Schmid,Frosinone Calcio,IT1,Attacking Midfield,2000-01-27,right,2030-06-30,15000000.0,2026-12-22
+567465,Sebastiano Desplanches,Frosinone Calcio,IT1,Goalkeeper,2003-03-11,left,2027-06-30,1000000.0,2026-12-22
+866250,Seydou Fini,Frosinone Calcio,IT1,Right Winger,2006-06-02,left,2027-06-30,3500000.0,2026-12-22
+510103,Tomáš Bobček,Frosinone Calcio,IT1,Centre-Forward,2001-09-08,right,2031-06-30,12000000.0,2026-12-22
+818878,Wisdom Amey,Frosinone Calcio,IT1,Centre-Back,2005-08-11,right,2027-06-30,1000000.0,2026-12-22
+818448,Alessandro Marcandalli,Genoa CFC,IT1,Centre-Back,2002-10-25,right,2029-06-30,14000000.0,2026-12-22
+1082774,Amorim,Genoa CFC,IT1,Central Midfield,2005-05-18,right,2030-06-30,7500000.0,2026-12-22
+531957,Cody Drameh,Genoa CFC,IT1,Right-Back,2001-12-08,right,,4500000.0,2026-12-22
+312773,Daniele Sommariva,Genoa CFC,IT1,Goalkeeper,1997-07-18,right,,100000.0,2026-12-22
+715894,David Puczka,Genoa CFC,IT1,Left-Back,2005-01-26,left,2031-06-30,3500000.0,2026-12-22
+212723,Djibril Sow,Genoa CFC,IT1,Central Midfield,1997-02-06,right,2030-06-30,4000000.0,2026-12-22
+566626,Elias Havel,Genoa CFC,IT1,Centre-Forward,2003-04-16,right,2030-06-30,2200000.0,2026-12-22
+462699,Franz Stolz,Genoa CFC,IT1,Goalkeeper,2001-02-14,right,2027-06-30,800000.0,2026-12-22
+1172166,Franz-Ethan Meichtry,Genoa CFC,IT1,Central Midfield,2005-07-08,right,2030-06-30,4500000.0,2026-12-22
+391065,Hamed Traoré,Genoa CFC,IT1,Central Midfield,2000-02-16,right,2027-06-30,10000000.0,2026-12-22
+532937,Johan Vásquez,Genoa CFC,IT1,Centre-Back,1998-10-22,left,2028-06-30,14000000.0,2026-12-22
+1089770,Joi Nuredini,Genoa CFC,IT1,Centre-Forward,2007-08-05,right,2029-06-30,1000000.0,2026-12-22
+449151,Junior Messias,Genoa CFC,IT1,Right Winger,1991-05-13,left,2027-06-30,1000000.0,2026-12-22
+315121,Justin Bijlow,Genoa CFC,IT1,Goalkeeper,1998-01-22,right,2029-06-30,4000000.0,2026-12-22
+272812,Kingsley Ehizibue,Genoa CFC,IT1,Right-Back,1995-05-25,right,2027-06-30,1500000.0,2026-12-22
+367284,Leo Østigård,Genoa CFC,IT1,Centre-Back,1999-11-28,right,2030-06-30,15000000.0,2026-12-22
+487843,Lorenzo Colombo,Genoa CFC,IT1,Centre-Forward,2002-03-08,left,2029-06-30,8000000.0,2026-12-22
+1061820,Lorenzo Venturino,Genoa CFC,IT1,Right Winger,2006-06-22,right,2029-06-30,5000000.0,2026-12-22
+874974,Lukas Klišys,Genoa CFC,IT1,Centre-Back,2007-01-04,right,2027-06-30,250000.0,2026-12-22
+1105948,Mamedi Doucouré,Genoa CFC,IT1,Centre-Back,2007-01-19,right,,500000.0,2026-12-22
+1438038,Marcelo Vaz,Genoa CFC,IT1,Left-Back,2007-07-31,left,2029-06-30,400000.0,2026-12-22
+726114,Mario Mitaj,Genoa CFC,IT1,Left-Back,2003-08-06,left,2027-06-30,6000000.0,2026-12-22
+566615,Mikael Egill Ellertsson,Genoa CFC,IT1,Central Midfield,2002-03-11,left,2029-06-30,10000000.0,2026-12-22
+542819,Milutin Osmajić,Genoa CFC,IT1,Centre-Forward,1999-07-25,right,2029-06-30,12000000.0,2026-12-22
+503871,Morten Frendrup,Genoa CFC,IT1,Defensive Midfield,2001-04-07,right,2028-06-30,15000000.0,2026-12-22
+1289670,Rendijs Mihelsons,Genoa CFC,IT1,Goalkeeper,2008-04-23,right,2028-06-30,100000.0,2026-12-22
+1355385,Robinho Júnior,Genoa CFC,IT1,Right Winger,2007-12-17,both,2027-06-30,5000000.0,2026-12-22
+1295778,Samuel Wiafe,Genoa CFC,IT1,Central Midfield,2008-06-22,right,2030-06-30,7000000.0,2026-12-22
+890385,Sebastian Otoa,Genoa CFC,IT1,Centre-Back,2004-05-13,right,2028-06-30,2500000.0,2026-12-22
+167491,Stefano Sabelli,Genoa CFC,IT1,Right-Back,1993-01-13,right,2028-06-30,1000000.0,2026-12-22
+94529,Stephan El Shaarawy,Genoa CFC,IT1,Left Winger,1992-10-27,right,2027-06-30,1800000.0,2026-12-22
+641537,Tommaso Baldanzi,Genoa CFC,IT1,Attacking Midfield,2003-03-23,left,2027-06-30,8000000.0,2026-12-22
+586853,Vitinha,Genoa CFC,IT1,Centre-Forward,2000-03-15,right,2028-06-30,7000000.0,2026-12-22
+780136,Aleksandar Stanković,Inter Milan,IT1,Defensive Midfield,2005-08-03,right,2031-06-30,32000000.0,2026-12-22
+315853,Alessandro Bastoni,Inter Milan,IT1,Centre-Back,1999-04-13,left,2028-06-30,60000000.0,2026-12-22
+711976,Andy Diouf,Inter Milan,IT1,Central Midfield,2003-05-17,left,2030-06-30,30000000.0,2026-12-22
+827734,Ange-Yoan Bonny,Inter Milan,IT1,Centre-Forward,2003-10-25,right,2030-06-30,33000000.0,2026-12-22
+353366,Benjamin Pavard,Inter Milan,IT1,Centre-Back,1996-03-28,right,2028-06-30,8000000.0,2026-12-22
+585982,Carlos Augusto,Inter Milan,IT1,Left-Back,1999-01-07,left,2031-06-30,30000000.0,2026-12-22
+433188,Curtis Jones,Inter Milan,IT1,Central Midfield,2001-01-30,right,2031-06-30,30000000.0,2026-12-22
+483348,Djed Spence,Inter Milan,IT1,Right-Back,2000-08-09,right,2031-06-30,35000000.0,2026-12-22
+198116,Federico Dimarco,Inter Milan,IT1,Left-Back,1997-11-10,left,2028-06-30,40000000.0,2026-12-22
+126414,Hakan Çalhanoğlu,Inter Milan,IT1,Defensive Midfield,1994-02-08,right,2027-06-30,13000000.0,2026-12-22
+55735,Henrikh Mkhitaryan,Inter Milan,IT1,Central Midfield,1989-01-21,both,2027-06-30,2500000.0,2026-12-22
+197929,Ivan Provedel,Inter Milan,IT1,Goalkeeper,1994-03-17,right,2029-06-30,3000000.0,2026-12-22
+186590,John Stones,Inter Milan,IT1,Centre-Back,1994-05-28,right,2028-06-30,7000000.0,2026-12-22
+388516,Josep Martínez,Inter Milan,IT1,Goalkeeper,1998-05-27,right,2029-06-30,10000000.0,2026-12-22
+406625,Lautaro Martínez,Inter Milan,IT1,Centre-Forward,1997-08-22,right,2029-06-30,80000000.0,2026-12-22
+691316,Luis Henrique,Inter Milan,IT1,Right Midfield,2001-12-14,right,2030-06-30,17000000.0,2026-12-22
+284730,Manuel Akanji,Inter Milan,IT1,Centre-Back,1995-07-19,right,2028-06-30,14000000.0,2026-12-22
+318528,Marcus Thuram,Inter Milan,IT1,Centre-Forward,1997-08-06,right,2028-06-30,50000000.0,2026-12-22
+255942,Nicolò Barella,Inter Milan,IT1,Central Midfield,1997-02-07,right,2029-06-30,45000000.0,2026-12-22
+668207,Petar Sučić,Inter Milan,IT1,Central Midfield,2003-10-25,right,2030-06-30,45000000.0,2026-12-22
+930781,Pio Esposito,Inter Milan,IT1,Centre-Forward,2005-06-28,right,2032-06-30,70000000.0,2026-12-22
+181136,Piotr Zieliński,Inter Milan,IT1,Central Midfield,1994-05-20,both,2028-06-30,8000000.0,2026-12-22
+70580,Raffaele Di Gennaro,Inter Milan,IT1,Goalkeeper,1993-10-03,right,2027-06-30,300000.0,2026-12-22
+441986,Yann Bisseck,Inter Milan,IT1,Centre-Back,2000-11-29,right,2031-06-30,50000000.0,2026-12-22
+459658,Andrea Cambiaso,Juventus FC,IT1,Left-Back,2000-02-20,both,2029-06-30,10000000.0,2026-12-22
+191891,Arkadiusz Milik,Juventus FC,IT1,Centre-Forward,1994-02-28,left,2027-06-30,800000.0,2026-12-22
+516716,Bremer,Juventus FC,IT1,Centre-Back,1997-03-18,right,2029-06-30,30000000.0,2026-12-22
+75411,Carlo Pinsoglio,Juventus FC,IT1,Goalkeeper,1990-03-16,left,2027-06-30,200000.0,2026-12-22
+162959,Daniele Rugani,Juventus FC,IT1,Centre-Back,1994-07-29,right,2028-06-30,1500000.0,2026-12-22
+447661,Douglas Luiz,Juventus FC,IT1,Central Midfield,1998-05-09,right,2029-06-30,18000000.0,2026-12-22
+496857,Edon Zhegrova,Juventus FC,IT1,Right Winger,1999-03-31,left,2030-06-30,10000000.0,2026-12-22
+509022,Federico Gatti,Juventus FC,IT1,Centre-Back,1998-06-24,right,2030-06-30,9000000.0,2026-12-22
+487474,Francisco Conceição,Juventus FC,IT1,Right Winger,2002-12-14,left,2030-06-30,30000000.0,2026-12-22
+286047,Guglielmo Vicario,Juventus FC,IT1,Goalkeeper,1996-10-07,right,2027-06-30,10000000.0,2026-12-22
+934878,Jeff Ekhator,Juventus FC,IT1,Centre-Forward,2006-11-11,right,2031-06-30,18000000.0,2026-12-22
+413565,Jhon Lucumí,Juventus FC,IT1,Centre-Back,1998-06-26,left,2030-06-30,18000000.0,2026-12-22
+686965,Juan Cabal,Juventus FC,IT1,Left-Back,2001-01-08,left,2029-06-30,7000000.0,2026-12-22
+216569,Jérémie Boga,Juventus FC,IT1,Left Winger,1997-01-03,right,2029-06-30,7000000.0,2026-12-22
+346551,Kamil Grabara,Juventus FC,IT1,Goalkeeper,1999-01-08,right,2027-06-30,8500000.0,2026-12-22
+845654,Kenan Yıldız,Juventus FC,IT1,Left Winger,2005-05-04,both,2030-06-30,75000000.0,2026-12-22
+929994,Kerim Alajbegović,Juventus FC,IT1,Left Winger,2007-09-21,both,2031-06-30,35000000.0,2026-12-22
+463618,Khéphren Thuram,Juventus FC,IT1,Central Midfield,2001-03-26,right,2029-06-30,35000000.0,2026-12-22
+480116,Lloyd Kelly,Juventus FC,IT1,Centre-Back,1998-10-06,left,2029-06-30,15000000.0,2026-12-22
+265088,Manuel Locatelli,Juventus FC,IT1,Defensive Midfield,1998-01-08,right,2030-06-30,20000000.0,2026-12-22
+111819,Neto,Juventus FC,IT1,Goalkeeper,1989-07-19,right,2027-06-30,900000.0,2026-12-22
+455661,Nick Woltemade,Juventus FC,IT1,Centre-Forward,2002-02-14,right,2027-06-30,50000000.0,2026-12-22
+486031,Nico González,Juventus FC,IT1,Left Winger,1998-04-06,left,2030-06-30,20000000.0,2026-12-22
+568693,Pape Matar Sarr,Juventus FC,IT1,Central Midfield,2002-09-14,right,2027-06-30,26000000.0,2026-12-22
+585949,Pierre Kalulu,Juventus FC,IT1,Centre-Back,2000-06-05,right,2029-06-30,28000000.0,2026-12-22
+487969,Randal Kolo Muani,Juventus FC,IT1,Centre-Forward,1998-12-05,right,2031-06-30,28000000.0,2026-12-22
+360518,Teun Koopmeiners,Juventus FC,IT1,Central Midfield,1998-02-28,left,2029-06-30,14000000.0,2026-12-22
+332697,Weston McKennie,Juventus FC,IT1,Central Midfield,1998-08-28,right,2030-06-30,25000000.0,2026-12-22
+251075,Zeki Çelik,Juventus FC,IT1,Right-Back,1997-02-17,right,2029-06-30,13000000.0,2026-12-22
+1087009,Abdou-Salam Konate,Parma Calcio 1913,IT1,Central Midfield,2006-11-25,right,2029-06-30,1500000.0,2026-12-22
+673514,Abdoulaye Ndiaye,Parma Calcio 1913,IT1,Centre-Back,2002-04-10,left,2029-06-30,5000000.0,2026-12-22
+466802,Adrián Bernabé,Parma Calcio 1913,IT1,Central Midfield,2001-05-26,left,2027-06-30,12000000.0,2026-12-22
+999127,Benja Cremaschi,Parma Calcio 1913,IT1,Central Midfield,2005-03-02,right,2031-06-30,3800000.0,2026-12-22
+1043646,Christian Ordóñez,Parma Calcio 1913,IT1,Central Midfield,2004-07-24,right,2030-06-30,5500000.0,2026-12-22
+668512,David Romero,Parma Calcio 1913,IT1,Centre-Forward,2003-03-25,right,2031-06-30,7000000.0,2026-12-22
+329145,Diego Carlos,Parma Calcio 1913,IT1,Centre-Back,1993-03-15,right,2027-06-30,2200000.0,2026-12-22
+1009616,Dominik Drobnič,Parma Calcio 1913,IT1,Centre-Back,2007-04-05,left,2030-06-30,3500000.0,2026-12-22
+528181,Edoardo Corvi,Parma Calcio 1913,IT1,Goalkeeper,2001-03-23,right,2029-06-30,2800000.0,2026-12-22
+649016,El Bilal Touré,Parma Calcio 1913,IT1,Centre-Forward,2001-10-03,right,2027-06-30,9000000.0,2026-12-22
+445126,Emanuele Valeri,Parma Calcio 1913,IT1,Left-Back,1998-12-07,left,2028-06-30,3000000.0,2026-12-22
+392956,Enrico Delprato,Parma Calcio 1913,IT1,Right-Back,1999-11-10,right,2029-06-30,5500000.0,2026-12-22
+731491,Franco Carboni,Parma Calcio 1913,IT1,Left-Back,2003-04-04,left,2030-06-30,2500000.0,2026-12-22
+814473,Giovanni Daffara,Parma Calcio 1913,IT1,Goalkeeper,2004-12-05,right,2031-06-30,8000000.0,2026-12-22
+633668,Giovanni Fabbian,Parma Calcio 1913,IT1,Attacking Midfield,2003-01-14,right,2027-06-30,10000000.0,2026-12-22
+430280,Hans Nicolussi Caviglia,Parma Calcio 1913,IT1,Defensive Midfield,2000-06-18,right,2030-06-30,6000000.0,2026-12-22
+625202,Lautaro Valenti,Parma Calcio 1913,IT1,Centre-Back,1999-01-14,left,2027-06-30,1500000.0,2026-12-22
+707844,Mandela Keita,Parma Calcio 1913,IT1,Defensive Midfield,2002-05-10,right,2029-06-30,24000000.0,2026-12-22
+1159864,Mariano Troilo,Parma Calcio 1913,IT1,Centre-Back,2003-06-28,both,2030-06-30,12000000.0,2026-12-22
+840149,Matija Frigan,Parma Calcio 1913,IT1,Centre-Forward,2003-02-11,left,2030-06-30,5500000.0,2026-12-22
+862606,Nesta Elphege,Parma Calcio 1913,IT1,Centre-Forward,2001-01-09,left,2030-06-30,4000000.0,2026-12-22
+962149,Ousmane Diallo,Parma Calcio 1913,IT1,Left Winger,2007-06-12,right,2031-06-30,1500000.0,2026-12-22
+300532,Pontus Almqvist,Parma Calcio 1913,IT1,Right Winger,1999-07-10,left,2027-06-30,1600000.0,2026-12-22
+932187,Sascha Britschgi,Parma Calcio 1913,IT1,Right-Back,2006-08-27,right,2030-06-30,9000000.0,2026-12-22
+357983,Simone Ghidotti,Parma Calcio 1913,IT1,Goalkeeper,2000-03-19,right,,400000.0,2026-12-22
+1058366,Simone Lontani,Parma Calcio 1913,IT1,Second Striker,2008-01-18,right,2030-06-30,10000000.0,2026-12-22
+1231230,Thomás De Martis,Parma Calcio 1913,IT1,Centre-Forward,2008-06-26,right,2027-06-30,1000000.0,2026-12-22
+280387,Vincent Sierro,Parma Calcio 1913,IT1,Central Midfield,1995-10-08,right,2027-06-30,2200000.0,2026-12-22
+239802,Adam Marušić,SS Lazio,IT1,Right-Back,1992-10-17,right,2028-06-30,2000000.0,2026-12-22
+1018395,Adrian Przyborek,SS Lazio,IT1,Attacking Midfield,2007-01-01,right,2030-06-30,5000000.0,2026-12-22
+305947,Albert Guðmundsson,SS Lazio,IT1,Second Striker,1997-06-15,right,2027-06-30,10000000.0,2026-12-22
+538079,Alessio Furlanetto,SS Lazio,IT1,Goalkeeper,2002-02-07,right,2028-06-30,350000.0,2026-12-22
+356197,Alfonso Pedraza,SS Lazio,IT1,Left-Back,1996-04-09,left,2029-06-30,2500000.0,2026-12-22
+315865,Andrea Pinamonti,SS Lazio,IT1,Centre-Forward,1999-05-19,right,2031-06-30,12000000.0,2026-12-22
+1455976,Bruno Galassi,SS Lazio,IT1,Defensive Midfield,2007-02-07,right,2029-06-30,100000.0,2026-12-22
+481675,Christos Mandas,SS Lazio,IT1,Goalkeeper,2001-09-17,right,2029-06-30,20000000.0,2026-12-22
+387047,Danilho Doekhi,SS Lazio,IT1,Centre-Back,1998-06-30,right,2029-06-30,13000000.0,2026-12-22
+199733,Danilo Cataldi,SS Lazio,IT1,Defensive Midfield,1994-08-06,right,2027-06-30,2500000.0,2026-12-22
+394300,Davide Frattesi,SS Lazio,IT1,Central Midfield,1999-09-22,right,2027-06-30,30000000.0,2026-12-22
+918957,Davide Renzetti,SS Lazio,IT1,Goalkeeper,2006-06-09,right,2027-06-30,150000.0,2026-12-22
+357156,Diogo Leite,SS Lazio,IT1,Centre-Back,1999-01-23,left,2028-06-30,11000000.0,2026-12-22
+916430,Edoardo Motta,SS Lazio,IT1,Goalkeeper,2005-01-13,right,2030-06-30,7500000.0,2026-12-22
+976207,Federico Serra,SS Lazio,IT1,Centre-Forward,2006-01-03,right,,400000.0,2026-12-22
+1110645,Filipe Bordon,SS Lazio,IT1,Centre-Back,2005-06-24,right,2028-06-30,750000.0,2026-12-22
+530742,Fisayo Dele-Bashiru,SS Lazio,IT1,Central Midfield,2001-02-06,right,2028-06-30,8500000.0,2026-12-22
+462823,Gustav Isaksen,SS Lazio,IT1,Right Winger,2001-04-19,left,2028-06-30,30000000.0,2026-12-22
+371001,Josip Šutalo,SS Lazio,IT1,Centre-Back,2000-02-28,right,2027-06-30,15000000.0,2026-12-22
+470394,Kenneth Taylor,SS Lazio,IT1,Central Midfield,2002-05-16,left,2030-06-30,35000000.0,2026-12-22
+346567,Luca Pellegrini,SS Lazio,IT1,Left-Back,1999-03-07,left,2027-06-30,3000000.0,2026-12-22
+331401,Manuel Lazzari,SS Lazio,IT1,Right-Back,1993-11-29,right,2027-06-30,1700000.0,2026-12-22
+550106,Matteo Cancellieri,SS Lazio,IT1,Right Winger,2002-02-12,left,2027-06-30,7000000.0,2026-12-22
+283735,Mattia Zaccagni,SS Lazio,IT1,Left Winger,1995-06-16,right,2029-06-30,7500000.0,2026-12-22
+287700,Mohamed Fares,SS Lazio,IT1,Left-Back,1996-02-15,left,2027-06-30,200000.0,2026-12-22
+525704,Nicolò Rovella,SS Lazio,IT1,Defensive Midfield,2001-12-04,right,2028-06-30,23000000.0,2026-12-22
+535955,Nuno Tavares,SS Lazio,IT1,Left-Back,2000-01-26,left,2029-06-30,18000000.0,2026-12-22
+644408,Oliver Provstgaard,SS Lazio,IT1,Centre-Back,2003-06-04,left,2031-06-30,35000000.0,2026-12-22
+982855,Reda Belahyane,SS Lazio,IT1,Defensive Midfield,2004-06-01,right,2029-06-30,20000000.0,2026-12-22
+1253815,Ricardo Bordon,SS Lazio,IT1,Centre-Back,2006-11-02,right,2027-06-30,200000.0,2026-12-22
+708086,Romano Floriani Mussolini,SS Lazio,IT1,Right-Back,2003-01-27,right,2031-06-30,15000000.0,2026-12-22
+457736,Tijjani Noslin,SS Lazio,IT1,Centre-Forward,1999-07-07,right,2029-06-30,20000000.0,2026-12-22
+866255,Valerio Farcomeni,SS Lazio,IT1,Central Midfield,2006-01-18,right,2030-06-30,100000.0,2026-12-22
+386446,Alessandro Buongiorno,SSC Napoli,IT1,Centre-Back,1999-06-06,left,2029-06-30,25000000.0,2026-12-22
+240414,Alex Meret,SSC Napoli,IT1,Goalkeeper,1997-03-22,left,2027-06-30,8000000.0,2026-12-22
+830365,Alisson Santos,SSC Napoli,IT1,Left Winger,2002-09-27,right,2031-06-30,26000000.0,2026-12-22
+257732,Amir Rrahmani,SSC Napoli,IT1,Centre-Back,1994-02-24,right,2027-06-30,7500000.0,2026-12-22
+703245,Antonio Vergara,SSC Napoli,IT1,Attacking Midfield,2003-01-16,left,2031-06-30,20000000.0,2026-12-22
+463603,Benoît Badiashile,SSC Napoli,IT1,Centre-Back,2001-03-26,left,2027-06-30,15000000.0,2026-12-22
+423744,Billy Gilmour,SSC Napoli,IT1,Defensive Midfield,2001-06-11,right,2029-06-30,20000000.0,2026-12-22
+1270926,Claudio Pugliese,SSC Napoli,IT1,Goalkeeper,2008-04-15,left,,100000.0,2026-12-22
+820635,Costantino Favasuli,SSC Napoli,IT1,Right-Back,2004-04-26,right,2027-06-30,8000000.0,2026-12-22
+469822,David Neres,SSC Napoli,IT1,Right Winger,1997-03-03,left,2028-06-30,15000000.0,2026-12-22
+354361,Frank Anguissa,SSC Napoli,IT1,Central Midfield,1995-11-16,right,2027-06-30,10000000.0,2026-12-22
+1005165,Giovane,SSC Napoli,IT1,Centre-Forward,2003-11-24,left,2031-06-30,12000000.0,2026-12-22
+169880,Giovanni Di Lorenzo,SSC Napoli,IT1,Right-Back,1993-08-04,right,2030-06-30,6000000.0,2026-12-22
+88755,Kevin De Bruyne,SSC Napoli,IT1,Attacking Midfield,1991-06-28,right,2027-06-30,5000000.0,2026-12-22
+118689,Leonardo Spinazzola,SSC Napoli,IT1,Left-Back,1993-03-25,right,2028-06-30,3000000.0,2026-12-22
+572265,Lorenzo Lucca,SSC Napoli,IT1,Centre-Forward,2000-09-10,right,2031-06-30,15000000.0,2026-12-22
+814446,Luca Marianucci,SSC Napoli,IT1,Centre-Back,2004-07-23,right,2032-06-30,6000000.0,2026-12-22
+376514,Mathías Olivera,SSC Napoli,IT1,Left-Back,1997-10-31,left,2030-06-30,13000000.0,2026-12-22
+165895,Matteo Politano,SSC Napoli,IT1,Right Winger,1993-08-03,left,2028-06-30,4500000.0,2026-12-22
+250683,Nikita Contini,SSC Napoli,IT1,Goalkeeper,1996-05-21,right,2031-06-30,400000.0,2026-12-22
+339332,Noa Lang,SSC Napoli,IT1,Left Winger,1999-06-17,right,2030-06-30,20000000.0,2026-12-22
+662261,Rafa Marín,SSC Napoli,IT1,Centre-Back,2002-05-19,right,2029-06-30,16000000.0,2026-12-22
+610442,Rasmus Højlund,SSC Napoli,IT1,Centre-Forward,2003-02-04,left,2031-06-30,55000000.0,2026-12-22
+433984,Sam Beukema,SSC Napoli,IT1,Centre-Back,1998-11-17,right,2030-06-30,15000000.0,2026-12-22
+315969,Scott McTominay,SSC Napoli,IT1,Central Midfield,1996-12-08,right,2028-06-30,35000000.0,2026-12-22
+192735,Stanislav Lobotka,SSC Napoli,IT1,Defensive Midfield,1994-11-25,right,2027-06-30,8000000.0,2026-12-22
+257474,Vanja Milinković-Savić,SSC Napoli,IT1,Goalkeeper,1997-02-20,right,2029-06-30,12000000.0,2026-12-22
+1188619,Alessio Cacciamani,Torino FC,IT1,Left Midfield,2007-06-29,right,2031-06-30,12000000.0,2026-12-22
+1191921,Andrea Luongo,Torino FC,IT1,Central Midfield,2008-02-16,right,2029-06-30,1000000.0,2026-12-22
+435228,Ardian Ismajli,Torino FC,IT1,Centre-Back,1996-09-30,right,2027-06-30,4500000.0,2026-12-22
+622380,Cesare Casadei,Torino FC,IT1,Central Midfield,2003-01-10,right,2029-06-30,14000000.0,2026-12-22
+346779,Ché Adams,Torino FC,IT1,Centre-Forward,1996-07-13,right,2027-06-30,5000000.0,2026-12-22
+124555,Cristiano Biraghi,Torino FC,IT1,Left-Back,1992-09-01,left,2027-06-30,800000.0,2026-12-22
+461943,Daniel Bragança,Torino FC,IT1,Central Midfield,1999-05-27,left,2027-06-30,7000000.0,2026-12-22
+981998,Diego Mascardi,Torino FC,IT1,Goalkeeper,2006-09-26,right,2031-06-30,1300000.0,2026-12-22
+73794,Duván Zapata,Torino FC,IT1,Centre-Forward,1991-04-01,right,2028-06-30,2000000.0,2026-12-22
+743091,Emirhan İlkhan,Torino FC,IT1,Defensive Midfield,2004-06-01,right,2027-06-30,5000000.0,2026-12-22
+298583,Eray Cömert,Torino FC,IT1,Centre-Back,1998-02-04,right,2028-06-30,2000000.0,2026-12-22
+492319,Franco Israel,Torino FC,IT1,Goalkeeper,2000-04-22,right,2028-06-30,2000000.0,2026-12-22
+613393,Gaetano Oristanio,Torino FC,IT1,Attacking Midfield,2002-09-28,left,2027-06-30,4500000.0,2026-12-22
+282388,Giovanni Simeone,Torino FC,IT1,Centre-Forward,1995-07-05,right,2028-06-30,7000000.0,2026-12-22
+798929,Gvidas Gineitis,Torino FC,IT1,Central Midfield,2004-04-15,left,2029-06-30,9000000.0,2026-12-22
+559333,Kian Fitz-Jim,Torino FC,IT1,Central Midfield,2003-07-05,right,2029-06-30,3500000.0,2026-12-22
+942103,Lapo Siviero,Torino FC,IT1,Goalkeeper,2006-11-23,right,2029-06-30,500000.0,2026-12-22
+352041,Lucas Perri,Torino FC,IT1,Goalkeeper,1997-12-10,right,2027-06-30,8000000.0,2026-12-22
+424015,Nathan Patterson,Torino FC,IT1,Right-Back,2001-10-16,right,2029-06-30,4500000.0,2026-12-22
+984964,Niccolò Fortini,Torino FC,IT1,Left-Back,2006-02-13,right,2027-06-30,10000000.0,2026-12-22
+293200,Nikola Vlašić,Torino FC,IT1,Attacking Midfield,1997-10-04,right,2028-06-30,8000000.0,2026-12-22
+746712,Pietro Comuzzo,Torino FC,IT1,Centre-Back,2005-02-20,right,2027-06-30,18000000.0,2026-12-22
+364133,Pietro Pellegri,Torino FC,IT1,Centre-Forward,2001-03-17,right,2027-06-30,500000.0,2026-12-22
+864306,Rafik Belghali,Torino FC,IT1,Right-Back,2002-06-07,right,2027-06-30,8000000.0,2026-12-22
+86784,Ricardo Rodríguez,Torino FC,IT1,Left-Back,1992-08-25,left,2027-06-30,1000000.0,2026-12-22
+308279,Rolando Mandragora,Torino FC,IT1,Defensive Midfield,1997-06-29,left,2030-06-30,5000000.0,2026-12-22
+357778,Sandro Kulenović,Torino FC,IT1,Centre-Forward,1999-12-04,right,2029-06-30,3000000.0,2026-12-22
+588426,Saúl Coco,Torino FC,IT1,Centre-Back,1999-02-09,right,2029-06-30,7000000.0,2026-12-22
+393238,Zakaria Aboukhlal,Torino FC,IT1,Right Winger,2000-02-18,both,2029-06-30,4000000.0,2026-12-22
+667640,Alexandru Borbei,US Lecce,IT1,Goalkeeper,2003-06-27,right,2028-06-30,150000.0,2026-12-22
+1004344,Ali Dembélé,US Lecce,IT1,Right-Back,2004-01-05,right,2027-06-30,1300000.0,2026-12-22
+931841,Amar Fatah,US Lecce,IT1,Left Winger,2004-02-19,right,2029-06-30,1200000.0,2026-12-22
+392516,Antonino Gallo,US Lecce,IT1,Left-Back,2000-01-05,left,2029-06-30,3500000.0,2026-12-22
+433329,Corrie Ndaba,US Lecce,IT1,Left-Back,1999-12-25,left,2028-06-30,900000.0,2026-12-22
+728485,Danilo Veiga,US Lecce,IT1,Right-Back,2002-09-25,right,2029-06-30,3000000.0,2026-12-22
+1105124,Elijah Scott,US Lecce,IT1,Centre-Back,2006-02-03,right,2027-06-30,400000.0,2026-12-22
+805886,Gaby Jean,US Lecce,IT1,Centre-Back,2000-02-19,left,2027-06-30,1300000.0,2026-12-22
+836441,Gaspar,US Lecce,IT1,Centre-Back,1997-09-27,right,2027-06-30,2800000.0,2026-12-22
+470794,Ivan Ilić,US Lecce,IT1,Central Midfield,2001-03-17,left,2027-06-30,5000000.0,2026-12-22
+604113,Jamil Siebert,US Lecce,IT1,Centre-Back,2002-04-02,right,2028-06-30,6000000.0,2026-12-22
+410787,Joël Monteiro,US Lecce,IT1,Left Winger,1999-08-05,right,2029-06-30,3000000.0,2026-12-22
+649490,Konan N'Dri,US Lecce,IT1,Right Winger,2000-10-27,left,2027-06-30,1500000.0,2026-12-22
+386552,Lassana Coulibaly,US Lecce,IT1,Central Midfield,1996-04-10,right,2027-06-30,2200000.0,2026-12-22
+215167,Marco Bleve,US Lecce,IT1,Goalkeeper,1995-10-18,right,2028-06-30,300000.0,2026-12-22
+745595,Marlon Ubani,US Lecce,IT1,Right-Back,2005-03-26,right,2029-06-30,150000.0,2026-12-22
+583046,Medon Berisha,US Lecce,IT1,Central Midfield,2003-10-21,right,2028-06-30,4000000.0,2026-12-22
+911328,Mohamed Kaba,US Lecce,IT1,Central Midfield,2001-10-27,right,2027-06-30,2300000.0,2026-12-22
+866607,Niko Kovač,US Lecce,IT1,Defensive Midfield,2005-04-08,both,2029-06-30,250000.0,2026-12-22
+595650,Nikola Štulić,US Lecce,IT1,Centre-Forward,2001-09-08,right,2029-06-30,3000000.0,2026-12-22
+748679,Olaf Gorter,US Lecce,IT1,Defensive Midfield,2005-01-31,right,2029-06-30,800000.0,2026-12-22
+780548,Omri Gandelman,US Lecce,IT1,Attacking Midfield,2000-05-16,left,2029-06-30,2500000.0,2026-12-22
+980575,Oumar Ngom,US Lecce,IT1,Defensive Midfield,2004-03-09,right,2029-06-30,5000000.0,2026-12-22
+937954,Paco Esteban,US Lecce,IT1,Centre-Forward,2006-05-02,right,2030-06-30,1800000.0,2026-12-22
+1084756,Plamen Penev,US Lecce,IT1,Goalkeeper,2008-04-22,left,2030-06-30,300000.0,2026-12-22
+644613,Sadik Fofana,US Lecce,IT1,Defensive Midfield,2003-05-16,right,2029-06-30,600000.0,2026-12-22
+674806,Santiago Pierotti,US Lecce,IT1,Right Winger,2001-04-03,right,2027-06-30,4000000.0,2026-12-22
+1118086,Sebastian Esposito,US Lecce,IT1,Centre-Back,2005-04-21,right,,500000.0,2026-12-22
+1112449,Tiago Gabriel,US Lecce,IT1,Centre-Back,2004-12-26,right,2030-06-30,15000000.0,2026-12-22
+463620,Willem Geubbels,US Lecce,IT1,Centre-Forward,2001-08-16,right,2030-06-30,5000000.0,2026-12-22
+238537,Wladimiro Falcone,US Lecce,IT1,Goalkeeper,1995-04-12,right,2029-06-30,2500000.0,2026-12-22
+324377,Youssef Maleh,US Lecce,IT1,Central Midfield,1998-08-22,left,2027-06-30,2000000.0,2026-12-22
+390163,Andrea Ghion,US Sassuolo,IT1,Defensive Midfield,2000-02-23,right,2029-06-30,800000.0,2026-12-22
+371021,Arijanet Murić,US Sassuolo,IT1,Goalkeeper,1998-11-07,right,,6500000.0,2026-12-22
+579930,Armand Laurienté,US Sassuolo,IT1,Left Winger,1998-12-04,right,2029-06-30,15000000.0,2026-12-22
+961022,Benja Domínguez,US Sassuolo,IT1,Left Winger,2003-09-19,right,2027-06-30,7500000.0,2026-12-22
+406632,Cas Odenthal,US Sassuolo,IT1,Centre-Back,2000-09-26,right,2027-06-30,1200000.0,2026-12-22
+746891,Cristian Volpato,US Sassuolo,IT1,Right Winger,2003-11-15,left,2031-06-30,8000000.0,2026-12-22
+441515,Daniel Boloca,US Sassuolo,IT1,Defensive Midfield,1998-12-22,right,2028-06-30,3500000.0,2026-12-22
+1170286,Darryl Bakola,US Sassuolo,IT1,Central Midfield,2007-11-30,right,2030-06-30,15000000.0,2026-12-22
+177843,Domenico Berardi,US Sassuolo,IT1,Right Winger,1994-08-01,left,2029-06-30,5000000.0,2026-12-22
+238266,Duje Ćaleta-Car,US Sassuolo,IT1,Centre-Back,1996-09-17,right,2028-06-30,2500000.0,2026-12-22
+691825,Edoardo Pieragnolo,US Sassuolo,IT1,Left-Back,2003-01-03,left,2029-06-30,2000000.0,2026-12-22
+520530,Fali Candé,US Sassuolo,IT1,Centre-Back,1998-01-24,left,2029-06-30,3000000.0,2026-12-22
+660746,Fedde Leysen,US Sassuolo,IT1,Centre-Back,2003-07-09,left,2027-06-30,7000000.0,2026-12-22
+323255,Giacomo Satalino,US Sassuolo,IT1,Goalkeeper,1999-05-20,right,2027-06-30,400000.0,2026-12-22
+982267,Ibrahim Sulemana,US Sassuolo,IT1,Defensive Midfield,2003-05-22,right,2027-06-30,6000000.0,2026-12-22
+490423,Ignace Van der Brempt,US Sassuolo,IT1,Right-Back,2002-04-01,right,2027-06-30,5000000.0,2026-12-22
+921655,Ismaël Koné,US Sassuolo,IT1,Central Midfield,2002-06-16,right,2030-06-30,23000000.0,2026-12-22
+546926,Jay Idzes,US Sassuolo,IT1,Centre-Back,2000-06-02,right,2029-06-30,12000000.0,2026-12-22
+567129,Josh Doig,US Sassuolo,IT1,Left-Back,2002-05-18,left,2028-06-30,4500000.0,2026-12-22
+647280,Kieron Bowie,US Sassuolo,IT1,Centre-Forward,2002-09-21,left,2027-06-30,7500000.0,2026-12-22
+564785,Kristian Thorstvedt,US Sassuolo,IT1,Central Midfield,1999-03-13,left,2027-06-30,10000000.0,2026-12-22
+655207,Laurs Skjellerup,US Sassuolo,IT1,Centre-Forward,2002-08-12,right,2029-06-30,1000000.0,2026-12-22
+724106,Luca Lipani,US Sassuolo,IT1,Defensive Midfield,2005-05-18,right,2031-06-30,7500000.0,2026-12-22
+74683,Nemanja Matić,US Sassuolo,IT1,Defensive Midfield,1988-08-01,left,2027-06-30,1500000.0,2026-12-22
+372720,Nicholas Pierini,US Sassuolo,IT1,Right Winger,1998-08-06,right,2027-06-30,1400000.0,2026-12-22
+646747,Rafa Obrador,US Sassuolo,IT1,Left-Back,2004-02-24,left,2027-06-30,4500000.0,2026-12-22
+345458,Sebastian Walukiewicz,US Sassuolo,IT1,Right-Back,2000-04-05,right,,4500000.0,2026-12-22
+538918,Sebastiano Esposito,US Sassuolo,IT1,Centre-Forward,2002-07-02,right,2027-06-30,14000000.0,2026-12-22
+919669,Simone Cinquegrano,US Sassuolo,IT1,Right-Back,2004-06-25,right,2032-06-30,2500000.0,2026-12-22
+543666,Stefano Turati,US Sassuolo,IT1,Goalkeeper,2001-09-05,right,2031-06-30,2500000.0,2026-12-22
+944570,Vasilije Adžić,US Sassuolo,IT1,Attacking Midfield,2006-05-12,right,2027-06-30,14000000.0,2026-12-22
+655525,Yeferson Paz,US Sassuolo,IT1,Right-Back,2002-06-13,right,2027-06-30,400000.0,2026-12-22
+397225,Alessandro Zanoli,Udinese Calcio,IT1,Right-Back,2000-10-03,right,2029-06-30,4000000.0,2026-12-22
+345452,Bartosz Mrozek,Udinese Calcio,IT1,Goalkeeper,2000-02-23,right,2030-06-30,1400000.0,2026-12-22
+81512,Christian Kabasele,Udinese Calcio,IT1,Centre-Back,1991-02-24,right,2027-06-30,750000.0,2026-12-22
+27807,Daniele Padelli,Udinese Calcio,IT1,Goalkeeper,1985-10-25,right,2027-06-30,150000.0,2026-12-22
+59016,David Alaba,Udinese Calcio,IT1,Centre-Back,1992-06-24,left,2027-06-30,2500000.0,2026-12-22
+342877,Enzo Ebosse,Udinese Calcio,IT1,Centre-Back,1999-03-11,left,2027-06-30,2800000.0,2026-12-22
+412616,Giorgi Chakvetadze,Udinese Calcio,IT1,Attacking Midfield,1999-08-29,right,2030-06-30,3000000.0,2026-12-22
+1078784,Giulio Vinciati,Udinese Calcio,IT1,Centre-Forward,2007-08-29,right,2029-06-30,500000.0,2026-12-22
+290017,Hassane Kamara,Udinese Calcio,IT1,Left-Back,1994-03-05,left,2028-06-30,2500000.0,2026-12-22
+1178488,Idrissa Gueye,Udinese Calcio,IT1,Centre-Forward,2006-09-16,right,2030-06-30,8000000.0,2026-12-22
+377243,Jakub Piotrowski,Udinese Calcio,IT1,Central Midfield,1997-10-04,right,2029-06-30,3000000.0,2026-12-22
+648032,James Abankwah,Udinese Calcio,IT1,Centre-Back,2004-01-16,right,2029-06-30,8000000.0,2026-12-22
+222855,Jesper Karlström,Udinese Calcio,IT1,Defensive Midfield,1995-06-21,right,2028-06-30,3500000.0,2026-12-22
+1118347,Juan Arizala,Udinese Calcio,IT1,Left Midfield,2005-10-10,left,2030-06-30,3500000.0,2026-12-22
+361068,Jurgen Ekkelenkamp,Udinese Calcio,IT1,Central Midfield,2000-04-05,right,2029-06-30,12000000.0,2026-12-22
+412660,Keinan Davis,Udinese Calcio,IT1,Centre-Forward,1998-02-13,left,2031-06-30,8500000.0,2026-12-22
+897505,Lazar Jovanović,Udinese Calcio,IT1,Right Winger,2006-11-30,left,2031-06-30,6000000.0,2026-12-22
+924857,Lennon Miller,Udinese Calcio,IT1,Central Midfield,2006-08-25,right,2030-06-30,9000000.0,2026-12-22
+340353,Maduka Okoye,Udinese Calcio,IT1,Goalkeeper,1999-08-28,right,2028-06-30,8500000.0,2026-12-22
+1058354,Matteo Palma,Udinese Calcio,IT1,Centre-Back,2008-03-13,right,2031-06-30,8000000.0,2026-12-22
+336125,Mërgim Vojvoda,Udinese Calcio,IT1,Right-Back,1995-02-01,right,2028-06-30,2200000.0,2026-12-22
+632831,Nicolò Bertola,Udinese Calcio,IT1,Centre-Back,2003-03-23,right,2030-06-30,6000000.0,2026-12-22
+392085,Nicolò Zaniolo,Udinese Calcio,IT1,Second Striker,1999-07-02,left,2029-06-30,15000000.0,2026-12-22
+524010,Oier Zarraga,Udinese Calcio,IT1,Central Midfield,1999-01-04,right,2027-06-30,1500000.0,2026-12-22
+463665,Oumar Solet,Udinese Calcio,IT1,Centre-Back,2000-02-07,right,2027-06-30,18000000.0,2026-12-22
+268429,Sandi Lovrić,Udinese Calcio,IT1,Central Midfield,1998-03-28,right,2027-06-30,3500000.0,2026-12-22
+834752,Unai Gómez,Udinese Calcio,IT1,Attacking Midfield,2003-05-25,left,2031-06-30,4000000.0,2026-12-22
+375877,Vakoun Bayo,Udinese Calcio,IT1,Centre-Forward,1997-01-10,right,2028-06-30,2000000.0,2026-12-22
+607034,Akor Adams,Venezia FC,IT1,Centre-Forward,2000-01-29,right,2030-06-30,13000000.0,2026-12-22
+903706,Albion Rrahmani,Venezia FC,IT1,Centre-Forward,2000-08-31,both,2029-06-30,6500000.0,2026-12-22
+1371198,Ale Gomes,Venezia FC,IT1,Centre-Back,2008-02-14,right,2031-06-30,1500000.0,2026-12-22
+494805,Alessio Pozzi,Venezia FC,IT1,Goalkeeper,2000-12-14,right,2030-06-30,400000.0,2026-12-22
+184894,Alfred Duncan,Venezia FC,IT1,Central Midfield,1993-03-10,left,2027-06-30,500000.0,2026-12-22
+364206,Andrea Adorante,Venezia FC,IT1,Centre-Forward,2000-02-05,right,2028-06-30,4500000.0,2026-12-22
+917375,Antoine Hainaut,Venezia FC,IT1,Right Midfield,2002-02-18,right,2030-06-30,5000000.0,2026-12-22
+467563,Armel Bella-Kotchap,Venezia FC,IT1,Centre-Back,2001-12-11,right,2030-06-30,6000000.0,2026-12-22
+370998,Bartol Franjić,Venezia FC,IT1,Centre-Back,2000-01-14,left,,1000000.0,2026-12-22
+552223,Filip Stanković,Venezia FC,IT1,Goalkeeper,2002-02-25,right,2030-06-30,10000000.0,2026-12-22
+504209,Gianluca Busio,Venezia FC,IT1,Defensive Midfield,2002-05-28,right,2028-06-30,7000000.0,2026-12-22
+439914,John Yeboah,Venezia FC,IT1,Second Striker,2000-06-23,left,2030-06-30,5000000.0,2026-12-22
+707809,Joël Schingtienne,Venezia FC,IT1,Centre-Back,2002-08-14,right,2031-06-30,4200000.0,2026-12-22
+121985,Juan Jesus,Venezia FC,IT1,Centre-Back,1991-06-10,left,2027-06-30,1000000.0,2026-12-22
+527698,Kike Pérez,Venezia FC,IT1,Central Midfield,1997-02-14,left,2027-06-30,2500000.0,2026-12-22
+1148082,Kornel Lisman,Venezia FC,IT1,Left Winger,2006-02-20,right,2030-06-30,1800000.0,2026-12-22
+1126888,Lamine Fanne,Venezia FC,IT1,Central Midfield,2004-01-30,right,2030-06-30,1500000.0,2026-12-22
+307800,Lion Lauberbach,Venezia FC,IT1,Centre-Forward,1998-02-15,left,2029-06-30,2200000.0,2026-12-22
+1130743,Lorenzo Berardi,Venezia FC,IT1,Left Midfield,2006-04-05,left,2031-06-30,800000.0,2026-12-22
+241923,Lorenzo Montipò,Venezia FC,IT1,Goalkeeper,1996-02-20,right,2028-06-30,1000000.0,2026-12-22
+282169,Marin Šverko,Venezia FC,IT1,Centre-Back,1998-02-04,left,2028-06-30,1500000.0,2026-12-22
+744621,Matteo Dagasso,Venezia FC,IT1,Central Midfield,2004-04-01,left,2030-06-30,3400000.0,2026-12-22
+155038,Matteo Grandi,Venezia FC,IT1,Goalkeeper,1992-10-12,right,2028-06-30,50000.0,2026-12-22
+1144700,Matías Moreno,Venezia FC,IT1,Centre-Back,2003-09-24,right,2027-06-30,6000000.0,2026-12-22
+250153,Pasquale Mazzocchi,Venezia FC,IT1,Right-Back,1995-07-27,right,2027-06-30,1500000.0,2026-12-22
+913660,Redouane Halhal,Venezia FC,IT1,Centre-Back,2003-03-05,right,2030-06-30,7000000.0,2026-12-22
+655009,Richie Sagrado,Venezia FC,IT1,Right Midfield,2004-01-30,right,2028-06-30,1500000.0,2026-12-22
+228444,Ridgeciano Haps,Venezia FC,IT1,Left Midfield,1993-06-12,left,2028-06-30,700000.0,2026-12-22
+1321938,Rufai Mohammed,Venezia FC,IT1,Centre-Back,2006-03-15,right,2027-06-30,350000.0,2026-12-22
+507486,Simon Sohm,Venezia FC,IT1,Central Midfield,2001-04-11,right,2027-06-30,7000000.0,2026-12-22
+487836,Simone Panada,Venezia FC,IT1,Defensive Midfield,2002-06-02,right,2030-06-30,800000.0,2026-12-22
+367466,Thierry Correia,Venezia FC,IT1,Right Midfield,1999-03-09,right,2027-06-30,2200000.0,2026-12-22
+488996,Thórir Jóhann Helgason,Venezia FC,IT1,Central Midfield,2000-09-28,right,2029-06-30,1600000.0,2026-12-22
+334835,Toma Bašić,Venezia FC,IT1,Central Midfield,1996-11-25,left,2029-06-30,2200000.0,2026-12-22
+1066206,Toni Fernández,Venezia FC,IT1,Attacking Midfield,2008-07-15,left,2027-06-30,5000000.0,2026-12-22
 1156640,Aleks Stojakovic,GNK Dinamo Zagreb,KR1,Centre-Forward,2004-02-17,right,2030-06-30,1000000.0,2026-12-16
 458367,Arbër Hoxha,GNK Dinamo Zagreb,KR1,Left Winger,1998-10-06,right,2029-06-30,3000000.0,2026-12-16
 1267602,Borna Orlic,GNK Dinamo Zagreb,KR1,Centre-Back,2006-09-16,right,2027-06-30,100000.0,2026-12-16
