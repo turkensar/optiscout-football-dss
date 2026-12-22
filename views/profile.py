@@ -160,7 +160,7 @@ with c_val:
         st.caption(
             "Tahminler oyuncunun kendi değeri görülmeden yapıldı (çapraz doğrulama)."
             + (f" Performans değerinin ortanca hatası %{_err * 100:.0f}: kesin değil, bir yön gösterir." if _err else "")
-            + " Geçmiş sezonlar ve milli takım modelde yok."
+            + " Sakatlık geçmişi, potansiyel ve kulübün itibarı modelde yok."
         )
 with c_form:
     st.markdown("**📈 Form geçmişi**")
@@ -194,6 +194,7 @@ with c_form:
             f"({_arrow} {fs['change']:+.1f}), bu sürede +{fs['added_minutes']} dk. "
             + ("Dakika eklenmeden değişen skor, rolündeki diğer oyuncuların oynamasından kaynaklanır."
                if fs["added_minutes"] < 90 else "")
+            + " Tarihler kıyaslanabilsin diye yalnızca FBref metrikleriyle hesaplanır; güncel skordan birkaç puan, bazı oyuncularda daha fazla farklı olabilir; değişimin yönüne bakın."
         )
 
 with st.expander("📋 Bütün metrikler"):

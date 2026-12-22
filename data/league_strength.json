@@ -1,0 +1,214 @@
+{
+ "player_seasons": 72096,
+ "seasons": [
+  "2020-21",
+  "2026-27"
+ ],
+ "pairs": 16387,
+ "movers": 3068,
+ "games_end": "2026-07-06",
+ "leagues": {
+  "Brasileirão": {
+   "strength": 0.84,
+   "assumed": 0.75,
+   "player": 0.87,
+   "player_se": 0.04,
+   "movers": 256,
+   "club": null,
+   "club_se": null
+  },
+  "Primeira Liga": {
+   "strength": 0.83,
+   "assumed": 0.8,
+   "player": 0.86,
+   "player_se": 0.04,
+   "movers": 306,
+   "club": 0.79,
+   "club_se": 0.06
+  },
+  "Liga Profesional Argentina": {
+   "strength": 0.82,
+   "assumed": 0.7,
+   "player": 0.86,
+   "player_se": 0.05,
+   "movers": 192,
+   "club": null,
+   "club_se": null
+  },
+  "Belgian Pro League": {
+   "strength": 0.81,
+   "assumed": 0.8,
+   "player": 0.82,
+   "player_se": 0.03,
+   "movers": 350,
+   "club": 0.79,
+   "club_se": 0.05
+  },
+  "Danish Superliga": {
+   "strength": 0.81,
+   "assumed": 0.68,
+   "player": 0.77,
+   "player_se": 0.05,
+   "movers": 138,
+   "club": 0.98,
+   "club_se": 0.05
+  },
+  "Süper Lig": {
+   "strength": 0.8,
+   "assumed": 0.75,
+   "player": 0.84,
+   "player_se": 0.03,
+   "movers": 389,
+   "club": 0.71,
+   "club_se": 0.07
+  },
+  "Eredivisie": {
+   "strength": 0.8,
+   "assumed": 0.75,
+   "player": 0.8,
+   "player_se": 0.04,
+   "movers": 277,
+   "club": 0.83,
+   "club_se": 0.05
+  },
+  "Championship": {
+   "strength": 0.79,
+   "assumed": 0.75,
+   "player": 0.8,
+   "player_se": 0.03,
+   "movers": 623,
+   "club": null,
+   "club_se": null
+  },
+  "Super League Greece": {
+   "strength": 0.77,
+   "assumed": 0.7,
+   "player": 0.8,
+   "player_se": 0.05,
+   "movers": 202,
+   "club": 0.78,
+   "club_se": 0.05
+  },
+  "MLS": {
+   "strength": 0.75,
+   "assumed": 0.7,
+   "player": 0.77,
+   "player_se": 0.04,
+   "movers": 362,
+   "club": null,
+   "club_se": null
+  },
+  "Ekstraklasa": {
+   "strength": 0.74,
+   "assumed": 0.65,
+   "player": 0.78,
+   "player_se": 0.06,
+   "movers": 123,
+   "club": 0.73,
+   "club_se": 0.07
+  },
+  "Austrian Bundesliga": {
+   "strength": 0.73,
+   "assumed": 0.72,
+   "player": 0.78,
+   "player_se": 0.06,
+   "movers": 124,
+   "club": 0.65,
+   "club_se": 0.06
+  },
+  "Swiss Super League": {
+   "strength": 0.73,
+   "assumed": 0.7,
+   "player": 0.77,
+   "player_se": 0.06,
+   "movers": 178,
+   "club": 0.68,
+   "club_se": 0.05
+  },
+  "Scottish Premiership": {
+   "strength": 0.68,
+   "assumed": 0.65,
+   "player": 0.69,
+   "player_se": 0.05,
+   "movers": 147,
+   "club": 0.69,
+   "club_se": 0.05
+  },
+  "Croatian Football League": {
+   "strength": 0.67,
+   "assumed": 0.68,
+   "player": 0.72,
+   "player_se": 0.08,
+   "movers": 82,
+   "club": 0.58,
+   "club_se": 0.09
+  },
+  "Czech First League": {
+   "strength": 0.65,
+   "assumed": 0.68,
+   "player": 0.58,
+   "player_se": 0.12,
+   "movers": 32,
+   "club": 0.66,
+   "club_se": 0.05
+  },
+  "Serbian SuperLiga": {
+   "strength": 0.56,
+   "assumed": 0.65,
+   "player": null,
+   "player_se": null,
+   "movers": 17,
+   "club": 0.49,
+   "club_se": 0.07
+  }
+ },
+ "big5_gaps": {
+  "La Liga": 0.88,
+  "Bundesliga": 0.84,
+  "Serie A": 0.88,
+  "Ligue 1": 0.82
+ },
+ "validation": {
+  "cut": 2025,
+  "GA": {
+   "n": 933,
+   "none": {
+    "error": 1.811,
+    "to_big5": 0.78,
+    "from_big5": 1.26
+   },
+   "assumed": {
+    "error": 1.684,
+    "to_big5": 1.04,
+    "from_big5": 0.92
+   },
+   "calibrated": {
+    "error": 1.663,
+    "to_big5": 1.01,
+    "from_big5": 0.95
+   },
+   "gain": 0.021,
+   "gain_t": 1.9
+  },
+  "SH": {
+   "n": 667,
+   "none": {
+    "error": 3.264,
+    "to_big5": 0.83,
+    "from_big5": 1.18
+   },
+   "assumed": {
+    "error": 3.111,
+    "to_big5": 1.11,
+    "from_big5": 0.87
+   },
+   "calibrated": {
+    "error": 3.029,
+    "to_big5": 1.07,
+    "from_big5": 0.9
+   },
+   "gain": 0.082,
+   "gain_t": 1.7
+  }
+ }
+}

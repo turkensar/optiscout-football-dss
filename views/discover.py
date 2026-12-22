@@ -105,7 +105,8 @@ if not _movers.empty:
             "Son iki veri güncellemesi arasında OptiScout skoru en çok değişen oyuncular. "
             "Yalnızca bu arada en az 90 dakika oynamış ve toplamda en az 450 dakikası olanlar "
             "listelenir. Skorlar form geçmişinden (`data/history/`) gelir ve sabit ayarlarla "
-            "hesaplanır; yukarıdaki filtrelerden etkilenmez."
+            "hesaplanır; yukarıdaki filtrelerden etkilenmez. Tarihler kıyaslanabilsin diye yalnızca FBref "
+            "metrikleri kullanılır; bu yüzden güncel OptiScout skorundan birkaç puan ya da daha fazla farklı olabilir."
         )
         _cols = ["Player", "Squad", "League", "Score_Group", "OptiScout_Score_prev", "OptiScout_Score", "Change"]
         _ren = {"OptiScout_Score_prev": "Önceki", "OptiScout_Score": "Şimdi", "Change": "Değişim"}

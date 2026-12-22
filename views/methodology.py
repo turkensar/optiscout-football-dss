@@ -23,15 +23,16 @@ for _line in _text.splitlines():
 _shown = [s for s in _sections if not any(k in s[0] for k in _skip)]
 if not _shown:
     st.info("README bulunamadı.")
-# Geriye dönük test raporu (scripts/backtest.py): modelin sınandığı sonuçlar, olumsuz olanlar dahil
-try:
-    with open(os.path.join(os.path.dirname(_readme), "data", "backtest_report.md"), encoding="utf-8") as _fh:
-        _backtest = _fh.read().split("\n", 1)[1]
-except (OSError, IndexError):
-    _backtest = ""
-if _backtest:
-    with st.expander("🧪 Geriye Dönük Test: Model Gerçekten İşe Yarıyor mu?", expanded=False):
-        st.markdown(_backtest.replace("\n## ", "\n#### "))
+# Betiklerin ürettiği raporlar: modelin sınandığı sonuçlar (olumsuz olanlar dahil) ve ölçülen katsayılar
+for _file, _label in (("backtest_report.md", "🧪 Geriye Dönük Test: Model Gerçekten İşe Yarıyor mu?"),
+                      ("league_strength.md", "🌍 Lig Katsayıları Nasıl Ölçüldü?")):
+    try:
+        with open(os.path.join(os.path.dirname(_readme), "data", _file), encoding="utf-8") as _fh:
+            _report = _fh.read().split("\n", 1)[1]
+    except (OSError, IndexError):
+        continue
+    with st.expander(_label, expanded=False):
+        st.markdown(_report.replace("\n## ", "\n#### "))
 for _sec in _shown:
     _title = _sec[0][3:].strip()
     with st.expander(_title, expanded=False):

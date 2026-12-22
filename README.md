@@ -397,15 +397,25 @@ $$\text{OptiScout} = 50 + (\text{ham skor} - 50) \cdot \sqrt{\min(1,\ \text{daki
 
 Big-5'e ek olarak 17 lig vardır. Her biri FBref'in oyuncu tablolarından gelir ve `scripts/add_league.py` ile ana veri biçimine çevrilir. İlk dördü yerleşiktir; diğerleri `update_leagues.py --html-dir` ile kaydedilmiş sayfalardan **otomatik tanınır** (lig numarası ve adı sayfa adresinden, ülke "Governing Country" satırından okunur) ve `data/extra_leagues.json`'a kaydedilir.
 
+**Katsayılar ölçülür, varsayılmaz** (`scripts/calibrate_leagues.py` → `data/league_strength.json`; tablo `data/league_strength.md` dosyasında ve Metodoloji sayfasında). Üç kaynak, belirsizliklerine göre ağırlıklandırılıp birleştirilir:
+
+1. **Oyuncu ölçümü:** 2020-21'den beri 22 lig arasındaki 3.068 lig değişikliğinde oyuncunun gol+asist ve şut üretiminin ne kadar değiştiği. Ortalamaya dönüş, yaş, mevki ve takım değiştirmenin etkisi yerinde kalan oyunculardan öğrenilip ayrılır; ligin gol ortamı da (Bundesliga'da çok, Arjantin'de az gol) güç farkı sayılmaz.
+2. **Kulüp ölçümü:** maç sonuçlarından (transfermarkt-datasets, CC0) kulüplerin hücum ve savunma gücü; ligleri Avrupa kupası maçları birbirine bağlar. UEFA dışı ligler ve Championship için yoktur.
+3. **Eski varsayım** (`ASSUMED_LEAGUE_STRENGTH`): zayıf ağırlıkla; verisi az olan ligi uçlardan korur.
+
 | Lig | Katsayı ($f$) | Lig | Katsayı ($f$) |
 | :--- | :---: | :--- | :---: |
-| Primeira Liga | 0.80 | Championship | 0.75 |
-| Belçika Pro League | 0.80 | Brasileirão | 0.75 |
-| Süper Lig | 0.75 | Avusturya Bundesliga | 0.72 |
-| Eredivisie | 0.75 | Arjantin, MLS, İsviçre, Yunanistan | 0.70 |
-| Danimarka, Çekya, Hırvatistan | 0.68 | İskoçya, Polonya, Sırbistan, Suudi | 0.65 |
+| Brasileirão | 0.84 | MLS | 0.75 |
+| Primeira Liga | 0.83 | Polonya | 0.74 |
+| Arjantin | 0.82 | Avusturya, İsviçre | 0.73 |
+| Belçika, Danimarka | 0.81 | İskoçya | 0.68 |
+| Süper Lig, Eredivisie | 0.80 | Hırvatistan | 0.67 |
+| Championship | 0.79 | Çekya | 0.65 |
+| Yunanistan | 0.77 | Sırbistan | 0.56 |
 
-Ek liglerin katsayıları Opta kulüp ortalamaları ve UEFA ülke sıralamasına dayanan kaba varsayımlardır; kenar çubuğundan ayarlanabilir.
+**Doğrulama:** katsayılar yalnızca 2025 öncesi transferlerle hesaplanıp sonrasında lig değiştirenlerde sınandı. Katsayı hiç kullanılmazsa Big-5'e gelenler beklenenin %22 altında üretiyor; ölçülen katsayılarla gol+asistte gerçek / beklenen oranı 1,01 (eski varsayımla 1,04), şutta 1,07 (1,11). Eski varsayımlara göre iyileşme her iki ölçüde de var ama küçük ve istatistiksel olarak sınırda (t = 1,9 ve 1,7).
+
+Katsayılar kenar çubuğundan değiştirilebilir.
 
 ```bash
 # her lig klasöründe: stats.csv keepers.csv shooting.csv playingtime.csv misc.csv
@@ -419,10 +429,10 @@ python scripts/build_market_values.py   # Transfermarkt eşleştirmesini tüm li
 
 **Çözüm, iki adım:**
 
-1. **Lig katsayısı ($f$):** Ek ligin üretim metrikleri sıralamadan önce katsayıyla ölçeklenir. Gol, asist, şut, top kapma ve artı/eksi gibi yüksek olması iyi metrikler $f$ ile çarpılır; yenilen gol $f$'ye bölünür. Kalecinin gol yeme oranı da $(100 - \text{kurtarış}\%) / f$ olarak büyütülür. Varsayılan $f = 0.75$'tir ve kenar çubuğundan değiştirilebilir. Bu değer bir varsayımdır: Opta güç sıralamasında Süper Lig kulüp ortalaması ~78, Big-5 ligleri ~85 ve üzeridir. Bu fark, İngiltere'de Championship ile Premier League arasındaki farka yakındır.
+1. **Lig katsayısı ($f$):** Ek ligin üretim metrikleri sıralamadan önce katsayıyla ölçeklenir. Gol, asist, şut, top kapma ve artı/eksi gibi yüksek olması iyi metrikler $f$ ile çarpılır; yenilen gol $f$'ye bölünür. Kalecinin gol yeme oranı da $(100 - \text{kurtarış}\%) / f$ olarak büyütülür. Süper Lig için ölçülen değer $f = 0.80$'dir ve kenar çubuğundan değiştirilebilir.
 2. **Referans havuzu:** Yüzdelik dilimler, z-skorlar, küçük örneklem ön bilgisi ve itibar skoru yalnızca Big-5 oyuncularının dağılımından hesaplanır. Ek ligin oyuncuları bu dağılıma yerleştirilir. Sonuç olarak yeni bir lig eklemek ya da katsayıyı değiştirmek **Big-5 oyuncularının skorlarını hiç değiştirmez**; bu durum testlerle güvenceye alınmıştır.
 
-Varsayılan katsayılarla en iyi 100 oyuncuda Süper Lig'den 5, Portekiz'den 5, Belçika'dan 2 oyuncu bulunur; Big-5 ortalamaları değişmez.
+Ölçülen katsayılarla en iyi 100 oyuncunun 86'sı Big-5'ten, 5'i Süper Lig'den, 5'i Brezilya'dan gelir (Aralık 2026); Big-5 skorları ek lig katsayılarından etkilenmez.
 
 
 **Big-5 içi farklar (yumuşak katsayı).** Big-5 ligleri de kendi aralarında küçük bir katsayı alır: Premier League 1.00, La Liga ve Bundesliga 0.98, Serie A ve Ligue 1 0.97. Farklar bilinçli olarak %2-3 ile sınırlıdır, çünkü lig katsayısı ligin *ortalama* rakip gücünü ölçer, takımın kendi gücünü değil: PSG ile Ligue 1'in son sırasındaki takım aynı indirimi alır ve kulüplerin Şampiyonlar Ligi performansı FBref verisinde yoktur. Daha sert bir katsayı (ör. Ligue 1 0.92) PSG'nin elit oyuncularını haksız biçimde aşağı çekerdi. Ek liglerin katsayıları Big-5 *ortalamasına* göre tanımlıdır ve uygulanırken Big-5 katsayılarının ortalamasıyla çarpılır; böylece anlamları değişmez.
@@ -454,7 +464,7 @@ python -m pytest -q
 Cloudflare otomatik açılan pencereyi doğrulamada takarsa yedek yol: sayfaları kendi tarayıcında açıp tek bir klasöre kaydet, sonra `python scripts/update_leagues.py --html-dir <klasör>` çalıştır. Kaydetmenin iki yolu da çalışır: **Ctrl+U** ile kaynak kodunu açıp **Ctrl+S** (`.html`), ya da doğrudan **Ctrl+S → "Web sayfası, tek dosya"** (`.mhtml`). Betik hangi sayfanın hangi lig ve tabloya ait olduğunu kendisi tanır; dosya adları önemli değildir ve aynı sayfanın birden fazla kaydı varsa en yenisini kullanır. Yalnızca bir ligi güncellemek için `--league super_lig` eklenir; tarih yalnızca güncellenen lig için yazılır.
 
 
-**Form geçmişi (`data/history/`).** Veri dosyaları her güncellemede üzerine yazıldığı için, her güncellemeden sonra oyuncu skorlarının küçük bir anlık görüntüsü (`<veri tarihi>.csv.gz`, ~110 KB) saklanır: oyuncu, kulüp, lig, rol, dakika, gol/asist, OptiScout skoru ve alt skorlar. Görüntüler sabit ayarlarla (en az 90 dakika, varsayılan lig katsayıları) alınır ki farklı tarihlerdeki skorlar kıyaslanabilsin; veri değişmediyse yeni dosya yazılmaz. Haftalık iş ve `update_leagues.py` bunu kendiliğinden yapar (elle: `python scripts/snapshot.py`). İlk üç nokta (11 Kasım, 17 Kasım, 1 Aralık) repo geçmişindeki veri dosyalarından bugünkü kodla yeniden hesaplanmıştır. Bu geçmiş, Oyuncu Keşfi sayfasındaki "formu yükselenler ve düşenler" listesini ve Karşılaştır sayfasındaki oyuncu form grafiklerini besler.
+**Form geçmişi (`data/history/`).** Veri dosyaları her güncellemede üzerine yazıldığı için, her güncellemeden sonra oyuncu skorlarının küçük bir anlık görüntüsü (`<veri tarihi>.csv.gz`, ~110 KB) saklanır: oyuncu, kulüp, lig, rol, dakika, gol/asist, OptiScout skoru ve alt skorlar. Görüntüler sabit ayarlarla (en az 90 dakika, varsayılan lig katsayıları) alınır ki farklı tarihlerdeki skorlar kıyaslanabilsin; veri değişmediyse yeni dosya yazılmaz. Haftalık iş ve `update_leagues.py` bunu kendiliğinden yapar (elle: `python scripts/snapshot.py`). İlk üç nokta (11 Kasım, 17 Kasım, 1 Aralık) repo geçmişindeki veri dosyalarından bugünkü kodla yeniden hesaplanmıştır. Bu geçmiş, Oyuncu Keşfi sayfasındaki "formu yükselenler ve düşenler" listesini ve Karşılaştır sayfasındaki oyuncu form grafiklerini besler. Skorlar tarihler arasında kıyaslanabilsin diye yalnızca FBref metrikleriyle hesaplanır (FotMob/Sofascore eski tarihlerde yoktur). **Skor yöntemi değişince** (ağırlık, lig katsayısı, güven düzeltmesi) geçmiş `python scripts/snapshot.py --rebuild` ile bugünkü kodla yeniden üretilir; yoksa yöntem farkı form değişimi gibi görünür. `tests/test_history.py` bunu denetler.
 
 ---
 

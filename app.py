@@ -44,11 +44,12 @@ with _advanced:
     st.caption(
         "Bir ligdeki üretim (gol, şut, top kapma, artı/eksi) Big-5 ile kıyaslanmadan önce bu katsayıyla "
         "çarpılır. 1.00: Big-5 ortalaması seviyesinde. Premier League = 1.00; Big-5 içindeki farklar bilinçli "
-        "olarak küçüktür (%2-3). Varsayımdır; Opta güç sıralamasındaki kulüp ortalamalarına dayanır."
+        "olarak küçüktür (%2-3). Ek liglerin katsayıları lig değiştiren oyunculardan ve Avrupa kupası "
+        "sonuçlarından ölçüldü; ayrıntı Metodoloji sayfasında."
     )
     for _lg in _extra:
         _f = st.slider(
-            f"{_lg}", 0.50, 1.00, float(DEFAULT_LEAGUE_STRENGTH.get(_lg, UNKNOWN_LEAGUE_STRENGTH)), 0.05,
+            f"{_lg}", 0.50, 1.00, float(DEFAULT_LEAGUE_STRENGTH.get(_lg, UNKNOWN_LEAGUE_STRENGTH)), 0.01,
             key=f"league_factor_{_lg}",
         )
         league_items.append((_lg, round(_f, 2)))

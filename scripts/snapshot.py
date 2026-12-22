@@ -5,7 +5,14 @@ form grafikleri icin gecmis birikir (veri dosyalari her hafta ustune yazildigi i
 baska turlu kaybolur).
 
 Anlik goruntu, uygulamadaki varsayilan ayarlarla degil SABIT ayarlarla alinir (min 90 dakika,
-varsayilan lig katsayilari) ki farkli tarihlerdeki skorlar birbiriyle kiyaslanabilsin.
+varsayilan lig katsayilari, yalnizca FBref metrikleri) ki farkli tarihlerdeki skorlar birbiriyle
+kiyaslanabilsin. FotMob/Sofascore metrikleri eski tarihlerde olmadigindan kullanilmaz; bu yuzden
+buradaki skor, uygulamadaki guncel OptiScout skorundan biraz farkli olabilir.
+
+SKOR YONTEMI DEGISINCE (agirliklar, lig katsayilari, guven duzeltmesi...) gecmis yeniden
+hesaplanmalidir; yoksa yontem farki "form degisimi" gibi gorunur:
+    python scripts/snapshot.py --rebuild
+Eski ham veriler git gecmisinden okunur (tam klon gerekir), skorlar bugunku kodla hesaplanir.
 
 Dosya adi verinin tarihidir: data_versions.json'daki en yeni tarih (Big-5 ya da herhangi bir
 ek lig). Ayni veri tarihi icin tekrar calisirsa (ör. yalnizca eslestirme iyilesti) dosya yenilenir.
@@ -20,7 +27,9 @@ import argparse
 import datetime as dt
 import glob
 import os
+import subprocess
 import sys
+import tempfile
 
 import pandas as pd
 
@@ -29,6 +38,10 @@ sys.path.insert(0, BASE_DIR)
 HISTORY_DIR = os.path.join(BASE_DIR, "data", "history")
 
 SNAPSHOT_MIN_MINUTES = 90
+LIGHT_NAME = "players_data_light-2026_2027.csv"
+# Ham veri hangi commit'te? Yazilmayan tarihler icin: anlik goruntu dosyasini EKLEYEN commit.
+REBUILD_COMMITS = {"2026-11-11": "98a35c8", "2026-11-17": "e96a4d7", "2026-12-01": "6d445e1",
+                   "2026-12-07": "b77a465", "2026-12-11": "9a23916", "2026-12-14": "25c7a9d"}
 SCORE_COLUMNS = ["OptiScout_Score", "Attacking_Score", "Creativity_Score", "Defensive_Score",
                  "Impact_Score", "Goalkeeping_Score"]
 COLUMNS = ["Player_ID", "Player", "Squad", "League", "Score_Group", "Age", "MP", "Min", "Gls", "Ast"] + SCORE_COLUMNS
@@ -50,7 +63,7 @@ def data_date() -> str:
 def build_snapshot(processor=None) -> pd.DataFrame:
     from data_processor import FootballDataProcessor
 
-    proc = processor or FootballDataProcessor()
+    proc = processor or FootballDataProcessor(external_metrics=False)
     df = proc.clean_and_engineer(min_minutes=SNAPSHOT_MIN_MINUTES)
     out = df[[c for c in COLUMNS if c in df.columns]].copy()
     for c in SCORE_COLUMNS:
@@ -88,11 +101,47 @@ def save_snapshot(snap: pd.DataFrame, date: str, history_dir: str = HISTORY_DIR,
     return path
 
 
+def _git(*args) -> bytes:
+    return subprocess.run(["git", "-C", BASE_DIR, *args], check=True, capture_output=True).stdout
+
+
+def rebuild(history_dir: str = HISTORY_DIR) -> list:
+    """Butun anlik goruntuleri, o tarihin ham verisi ve BUGUNKU skor koduyla yeniden uretir."""
+    from data_processor import FootballDataProcessor
+    done = []
+    for path in sorted(glob.glob(os.path.join(history_dir, "*.csv.gz"))):
+        date = os.path.basename(path).split(".")[0]
+        commit = REBUILD_COMMITS.get(date) or _git(
+            "log", "--diff-filter=A", "--format=%h", "-1", "--", f"data/history/{date}.csv.gz").decode().strip()
+        if not commit:
+            print(f"UYARI: {date} icin commit bulunamadi, dosya oldugu gibi kaldi.")
+            continue
+        with tempfile.TemporaryDirectory() as tmp:
+            leagues = os.path.join(tmp, "leagues")
+            os.makedirs(leagues)
+            with open(os.path.join(tmp, LIGHT_NAME), "wb") as fh:
+                fh.write(_git("show", f"{commit}:data/{LIGHT_NAME}"))
+            for name in _git("ls-tree", "--name-only", commit, "data/leagues/").decode().split("\n"):
+                if name.endswith(".csv"):
+                    with open(os.path.join(leagues, os.path.basename(name)), "wb") as fh:
+                        fh.write(_git("show", f"{commit}:{name}"))
+            snap = build_snapshot(FootballDataProcessor(
+                light_path=os.path.join(tmp, LIGHT_NAME), full_path=os.path.join(tmp, "yok.csv"),
+                leagues_dir=leagues, external_metrics=False))
+        snap.to_csv(path, index=False, compression={"method": "gzip", "mtime": 0})
+        print(f"{date} ({commit}): {len(snap)} oyuncu")
+        done.append(path)
+    return done
+
+
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--date", default=None, help="Varsayilan: verinin tarihi (data_versions.json)")
     parser.add_argument("--force", action="store_true", help="Veri degismemis olsa da yaz")
+    parser.add_argument("--rebuild", action="store_true", help="Butun gecmisi bugunku skor koduyla yeniden hesapla")
     args = parser.parse_args(argv)
+    if args.rebuild:
+        return 0 if rebuild() else 1
     snap = build_snapshot()
     path = save_snapshot(snap, args.date or data_date(), force=args.force)
     print(f"Form gecmisi: {os.path.relpath(path, BASE_DIR)} ({len(snap)} oyuncu)" if path

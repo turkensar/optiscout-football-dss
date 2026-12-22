@@ -149,11 +149,11 @@ PADJ_MIN, PADJ_MAX = 0.7, 1.4
 # Lig gücü katsayısı: skorlar bütün liglerin oyuncuları birlikte sıralanarak hesaplanır.
 # Daha zayıf bir ligde aynı üretim (gol, şut, top kapma, artı/eksi) daha az şey ifade
 # eder; bu ligin üretim metrikleri katsayıyla çarpılır (daha düşük olması iyi olanlar
-# bölünür). Big-5 ligleri referanstır (1.0). Süper Lig değeri bir VARSAYIMDIR:
-# Opta Power Rankings'te Süper Lig kulüp ortalaması ~78, Big-5 ~85 ve üzeri; bu fark
-# İngiltere Championship ile Premier League arasındaki farka yakındır. Uygulamada
-# kenar çubuğundan değiştirilebilir.
-DEFAULT_LEAGUE_STRENGTH = {
+# bölünür). Big-5 ortalaması referanstır (1.0). Katsayılar lig değiştiren oyunculardan ve
+# Avrupa kupası sonuçlarından ÖLÇÜLÜR (scripts/calibrate_leagues.py -> data/league_strength.json).
+# Aşağıdaki eski varsayımlar yalnızca ölçümü olmayan ligde kullanılır ve ölçümde zayıf bir
+# ön bilgi görevi görür. Uygulamada kenar çubuğundan değiştirilebilir.
+ASSUMED_LEAGUE_STRENGTH = {
     "Süper Lig": 0.75,
     "Primeira Liga": 0.80,       # Opta kulüp ortalaması ~80
     "Belgian Pro League": 0.80,  # son Opta sıralamasında Süper Lig'in üstünde
@@ -180,6 +180,20 @@ DEFAULT_LEAGUE_STRENGTH = {
     "Ligue 2": 0.68,
     "Segunda Division": 0.70,
 }
+LEAGUE_STRENGTH_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "league_strength.json")
+
+
+def load_league_strength(path: str = LEAGUE_STRENGTH_PATH) -> dict:
+    """Ölçülen lig katsayıları (lig adı -> katsayı); dosya yoksa boş sözlük."""
+    try:
+        with open(path, encoding="utf-8") as fh:
+            leagues = json.load(fh)["leagues"]
+        return {name: float(x["strength"]) for name, x in leagues.items()}
+    except (OSError, ValueError, KeyError, TypeError):
+        return {}
+
+
+DEFAULT_LEAGUE_STRENGTH = {**ASSUMED_LEAGUE_STRENGTH, **load_league_strength()}
 # Listede olmayan EK bir lig (Big-5 dışı) için temkinli varsayılan
 UNKNOWN_LEAGUE_STRENGTH = 0.75
 # Big-5 içi farklar (Premier League = 1.00). Bilinçli olarak YUMUŞAK tutulur: lig katsayısı
@@ -312,7 +326,11 @@ class FootballDataProcessor:
         leagues_dir: str = "data/leagues",
         overrides_path: str = "data/position_overrides.csv",
         contract_overrides_path: str = "data/contract_overrides.csv",
+        external_metrics: bool = True,
     ):
+        """`external_metrics=False`: FotMob ve Sofascore metrikleri kullanılmaz (form geçmişi için:
+        bu veriler eski tarihlerde yoktur, skorlar tarihler arasında kıyaslanamaz hale gelirdi)."""
+        self.external_metrics = external_metrics
         base_dir = os.path.dirname(os.path.abspath(__file__))
         self.light_path = os.path.join(base_dir, light_path) if not os.path.isabs(light_path) else light_path
         self.full_path = os.path.join(base_dir, full_path) if not os.path.isabs(full_path) else full_path
@@ -468,8 +486,8 @@ class FootballDataProcessor:
         # 7a. FotMob gelişmiş metrikleri (xG, xA, ceza sahası teması, çizgi kıran pas...).
         # Eşleşmeyen ya da FotMob'un listelemediği oyuncuda boş kalır; skorlamada o metrik
         # atlanır ve ağırlığı diğerlerine dağıtılır.
-        df = self._attach_fotmob(df)
-        df = self._attach_sofascore(df)
+        df = self._attach_fotmob(df, FOTMOB_PATH if self.external_metrics else "")
+        df = self._attach_sofascore(df, SOFASCORE_PATH if self.external_metrics else "")
         for metrics, denom in ((FOTMOB_METRICS, "FM_90s"), (SOFASCORE_METRICS, "SS_90s")):
             for src, (adj, p90) in metrics.items():
                 if src in df.columns:
@@ -814,13 +832,14 @@ class FootballDataProcessor:
         return df
 
     @staticmethod
-    def _attach_fotmob(df: pd.DataFrame) -> pd.DataFrame:
-        if not os.path.exists(FOTMOB_PATH):
+    def _attach_fotmob(df: pd.DataFrame, path: str = None) -> pd.DataFrame:
+        path = FOTMOB_PATH if path is None else path
+        if not os.path.exists(path):
             df["FM_90s"] = np.nan
             for col in FOTMOB_RATE_COLUMNS.values():
                 df[col] = np.nan
             return df
-        fm = pd.read_csv(FOTMOB_PATH).drop_duplicates("Row_Key")
+        fm = pd.read_csv(path).drop_duplicates("Row_Key")
         keep = ["Row_Key", "FM_Min"] + [c for c in FOTMOB_METRICS if c in fm.columns] \
             + [c for c in FOTMOB_RATE_COLUMNS if c in fm.columns]
         df = df.drop(columns=[c for c in keep if c != "Row_Key" and c in df.columns])
@@ -830,13 +849,14 @@ class FootballDataProcessor:
         return df
 
     @staticmethod
-    def _attach_sofascore(df: pd.DataFrame) -> pd.DataFrame:
-        if not os.path.exists(SOFASCORE_PATH):
+    def _attach_sofascore(df: pd.DataFrame, path: str = None) -> pd.DataFrame:
+        path = SOFASCORE_PATH if path is None else path
+        if not os.path.exists(path):
             df["SS_90s"] = np.nan
             for col in SOFASCORE_RATE_COLUMNS.values():
                 df[col] = np.nan
             return df
-        ss = pd.read_csv(SOFASCORE_PATH).drop_duplicates("Row_Key")
+        ss = pd.read_csv(path).drop_duplicates("Row_Key")
         keep = ["Row_Key", "SS_Min"] + [c for c in SOFASCORE_METRICS if c in ss.columns] \
             + [c for c in SOFASCORE_RATE_COLUMNS if c in ss.columns]
         df = df.drop(columns=[c for c in keep if c != "Row_Key" and c in df.columns])
