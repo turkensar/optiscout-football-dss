@@ -1,0 +1,302 @@
+{
+ "year": {
+  "seasons": [
+   "2022-23",
+   "2023-24",
+   "2024-25"
+  ],
+  "n": 6590,
+  "n_without_v1": 472,
+  "median_error": {
+   "basic": 0.454,
+   "rich": 0.353
+  },
+  "all": {
+   "n": 6590,
+   "median": -0.125,
+   "up": 0.223,
+   "down": 0.367
+  },
+  "quintiles": [
+   {
+    "group": "1 (en pahalı)",
+    "ratio": 0.49,
+    "n": 1319,
+    "median": -0.167,
+    "up": 0.193,
+    "down": 0.399
+   },
+   {
+    "group": "2",
+    "ratio": 0.75,
+    "n": 1317,
+    "median": -0.15,
+    "up": 0.194,
+    "down": 0.384
+   },
+   {
+    "group": "3",
+    "ratio": 1.0,
+    "n": 1318,
+    "median": -0.143,
+    "up": 0.219,
+    "down": 0.378
+   },
+   {
+    "group": "4",
+    "ratio": 1.3,
+    "n": 1317,
+    "median": -0.133,
+    "up": 0.226,
+    "down": 0.368
+   },
+   {
+    "group": "5 (en ucuz)",
+    "ratio": 1.98,
+    "n": 1319,
+    "median": -0.038,
+    "up": 0.284,
+    "down": 0.306
+   }
+  ],
+  "effects": [
+   {
+    "season": "2022-23",
+    "n": 2210,
+    "basic": {
+     "effect": 0.0347,
+     "t": 1.9,
+     "n": 2210
+    },
+    "rich": {
+     "effect": 0.1233,
+     "t": 5.7,
+     "n": 2210
+    },
+    "rating": {
+     "effect": 0.4433,
+     "t": 10.3,
+     "n": 2210
+    }
+   },
+   {
+    "season": "2023-24",
+    "n": 2152,
+    "basic": {
+     "effect": 0.0009,
+     "t": 0.0,
+     "n": 2152
+    },
+    "rich": {
+     "effect": 0.0633,
+     "t": 3.0,
+     "n": 2152
+    },
+    "rating": {
+     "effect": 0.2793,
+     "t": 6.3,
+     "n": 2152
+    }
+   },
+   {
+    "season": "2024-25",
+    "n": 2228,
+    "basic": {
+     "effect": -0.0329,
+     "t": -1.8,
+     "n": 2228
+    },
+    "rich": {
+     "effect": 0.0754,
+     "t": 3.7,
+     "n": 2228
+    },
+    "rating": {
+     "effect": 0.4002,
+     "t": 8.9,
+     "n": 2228
+    }
+   },
+   {
+    "season": "hepsi",
+    "n": 6590,
+    "basic": {
+     "effect": -0.0001,
+     "t": -0.0,
+     "n": 6590
+    },
+    "rich": {
+     "effect": 0.0876,
+     "t": 7.2,
+     "n": 6590
+    },
+    "rating": {
+     "effect": 0.3722,
+     "t": 14.7,
+     "n": 6590
+    }
+   }
+  ],
+  "growth": {
+   "test_season": "2024-25",
+   "all": {
+    "n": 2228,
+    "median": -0.125,
+    "up": 0.221,
+    "down": 0.368
+   },
+   "models": [
+    {
+     "model": "Yaş, değer, lig, mevki",
+     "rank_corr": 0.421,
+     "top10": {
+      "n": 223,
+      "median": 0.154,
+      "up": 0.466,
+      "down": 0.233
+     },
+     "bottom10": {
+      "n": 223,
+      "median": -0.333,
+      "up": 0.009,
+      "down": 0.744
+     }
+    },
+    {
+     "model": "+ temel istatistikler",
+     "rank_corr": 0.436,
+     "top10": {
+      "n": 223,
+      "median": 0.176,
+      "up": 0.475,
+      "down": 0.238
+     },
+     "bottom10": {
+      "n": 223,
+      "median": -0.375,
+      "up": 0.009,
+      "down": 0.776
+     }
+    },
+    {
+     "model": "+ FotMob metrikleri",
+     "rank_corr": 0.459,
+     "top10": {
+      "n": 223,
+      "median": 0.25,
+      "up": 0.52,
+      "down": 0.184
+     },
+     "bottom10": {
+      "n": 223,
+      "median": -0.375,
+      "up": 0.013,
+      "down": 0.776
+     }
+    }
+   ]
+  }
+ },
+ "next_update": {
+  "start": "2026-07-31",
+  "end": "2026-12-22",
+  "n": 3970,
+  "leagues": [
+   "Austrian Bundesliga",
+   "Belgian Pro League",
+   "Brasileirão",
+   "Bundesliga",
+   "Championship",
+   "Croatian Football League",
+   "Czech First League",
+   "Danish Superliga",
+   "Ekstraklasa",
+   "Eredivisie",
+   "La Liga",
+   "Liga Profesional Argentina",
+   "Ligue 1",
+   "Premier League",
+   "Primeira Liga",
+   "Scottish Premiership",
+   "Serbian SuperLiga",
+   "Serie A",
+   "Süper Lig"
+  ],
+  "all": {
+   "n": 3970,
+   "median": 0.0,
+   "up": 0.274,
+   "down": 0.154
+  },
+  "quintiles": [
+   {
+    "group": "1 (en pahalı)",
+    "ratio": 0.35,
+    "n": 794,
+    "median": -0.086,
+    "up": 0.17,
+    "down": 0.249
+   },
+   {
+    "group": "2",
+    "ratio": 0.6,
+    "n": 794,
+    "median": 0.0,
+    "up": 0.209,
+    "down": 0.157
+   },
+   {
+    "group": "3",
+    "ratio": 0.87,
+    "n": 794,
+    "median": 0.0,
+    "up": 0.256,
+    "down": 0.151
+   },
+   {
+    "group": "4",
+    "ratio": 1.24,
+    "n": 794,
+    "median": 0.0,
+    "up": 0.307,
+    "down": 0.132
+   },
+   {
+    "group": "5 (en ucuz)",
+    "ratio": 2.05,
+    "n": 794,
+    "median": 0.0,
+    "up": 0.429,
+    "down": 0.082
+   }
+  ],
+  "effect": {
+   "effect": 0.188,
+   "t": 15.9,
+   "n": 3970
+  },
+  "effect_score": {
+   "effect": 0.015,
+   "t": 19.1,
+   "n": 3970
+  },
+  "opportunities": {
+   "n": 147,
+   "median": 0.667,
+   "up": 0.721,
+   "down": 0.007
+  },
+  "opportunity_peers": {
+   "n": 2066,
+   "median": 0.0,
+   "up": 0.342,
+   "down": 0.091
+  },
+  "opportunity_good_peers": {
+   "n": 564,
+   "median": 0.167,
+   "up": 0.426,
+   "down": 0.027
+  }
+ }
+}

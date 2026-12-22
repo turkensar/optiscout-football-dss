@@ -37,11 +37,22 @@ else:
 
     st.info(
         f"**Bulgu:** Yalnızca yaş, lig ve rol bilgisi değerin R² = {mt['r2_context_only']:.2f} kadarını "
-        f"açıklıyor; bu sezonun performansı bunu sadece {mt['r2']:.2f}'ye çıkarıyor. Kulüp gücü eklenince "
-        f"{mt['r2_with_club']:.2f}'ye fırlıyor. Yani piyasa, sahadaki güncel performanstan çok kulübü ve "
-        "itibarı fiyatlıyor; fırsatlar tam bu boşlukta. Kulüp gücü fırsat modeline bilerek konmadı: "
+        f"açıklıyor; bu sezonun ve geçmiş sezonların performansı eklenince {mt['r2']:.2f}, kulüp gücü de "
+        f"eklenince {mt['r2_with_club']:.2f} oluyor. Kalan boşluk kulüp, itibar ve modelin göremediği "
+        "etkenlerdir; fırsatlar bu boşlukta aranır. Kulüp gücü fırsat modeline bilerek konmadı: "
         "konsaydı model \"küçük kulüpteki iyi oyuncu ucuzdur\" diye öğrenip aranan oyuncuları ıskalardı."
     )
+
+    # Geriye dönük testin özeti (scripts/backtest.py); ayrıntı Metodoloji sayfasında
+    bt = backtest_summary()
+    if bt:
+        st.caption(
+            f"🧪 **Sınandı:** Yaz değerleriyle bu listeye giren {bt['opportunities']['n']} oyuncu arasında, "
+            f"Transfermarkt'ın bir sonraki güncellemesinde en az %25 değerlenenlerin oranı "
+            f"%{bt['opportunities']['up'] * 100:.0f}; aynı derecede iyi oynayıp ucuz görünmeyenlerde "
+            f"%{bt['opportunity_good_peers']['up'] * 100:.0f}. "
+            "Bir yıl sonrası için etki çok daha küçüktür. Ayrıntı ve sınırlar: Metodoloji sayfası."
+        )
 
     f1, f2, f3, f4, f5 = st.columns([3, 2, 2, 2, 2])
     with f1:

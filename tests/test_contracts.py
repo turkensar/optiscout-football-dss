@@ -142,6 +142,22 @@ def test_contract_overrides_beat_transfermarkt(tmp_path):
     assert out["Est_Fee_EUR"].tolist() == pytest.approx([8e6, 15e6 * dp.FEE_FACTOR_RECENT_MOVE])
 
 
+@pytest.mark.parametrize("date,expected", [("", 30e6), ("2026-12-01", 30e6), ("2026-12-20", 8e6)])
+def test_manual_value_does_not_override_newer_live_value(tmp_path, monkeypatch, date, expected):
+    # Yazın girilen €8M, 16 Aralık'ta çekilen €30M'yi ezmesin; çekimden sonraki düzeltme geçerli olsun
+    live = tmp_path / "live.csv"
+    pd.DataFrame({"player_id": [7], "market_value_in_eur": [30e6], "scraped": ["2026-12-16"]}).to_csv(live, index=False)
+    monkeypatch.setattr(dp, "TM_LIVE_PATH", str(live))
+    ov = tmp_path / "ov.csv"
+    ov.write_text(f"Player,Squad,Contract_Expiry,Market_Value_EUR,Date\nA,Paris FC,2029-06-30,8000000,{date}\n",
+                  encoding="utf-8")
+    df = pd.DataFrame({"Player": ["A"], "Squad": ["Paris FC"], "TM_Player_ID": [7.0], "TM_Club": ["Paris FC"],
+                       "Market_Value_EUR": [30e6], "Moved_Since_Snapshot": [False]})
+    out = FootballDataProcessor(contract_overrides_path=str(ov))._apply_contract_overrides(df)
+    assert out["Market_Value_EUR"].iloc[0] == expected
+    assert out["Override_Expiry"].iloc[0] == pd.Timestamp("2029-06-30")   # tarih düzeltmesi hep geçerli
+
+
 @pytest.mark.parametrize("content,message", [
     ("Player,Squad,Contract_Expiry\nA,Paris FC,30.06.2029\n", "YYYY-MM-DD"),
     ("Player,Squad,Contract_Expiry\nA,Paris FC,2029-13-01\n", "YYYY-MM-DD"),

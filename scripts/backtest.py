@@ -1,0 +1,405 @@
+"""
+Değer modelinin geriye dönük testi: modelin "ucuz" dediği oyuncuların değeri sonra gerçekten arttı mı?
+
+İki ayrı sınav yapılır; sonuç `data/backtest_report.json` ve `.md` dosyalarına yazılır (yalnızca özet
+tablolar; oyuncu bazında ham veri repoya girmez).
+
+A) Bir yıl sonrası (3 sezon, 12 Avrupa ligi): 1 Temmuz'da, o güne kadar bilinen bilgiyle değer tahmini
+   yapılır ve oyuncunun BİR YIL SONRAKİ Transfermarkt değerine bakılır. "Basit" model yalnızca yaş,
+   dakika, gol+asist gibi temel bilgileri; "gelişmiş" model bunlara ek olarak FotMob metriklerini
+   (reyting, xG, xA, pas, dribling...) kullanır. Yaz güncellemesi sezonu zaten fiyatlamıştır; bu yüzden
+   zor olan sınav budur.
+B) Bir sonraki güncelleme (canlı modelin özellikleri): yaz değerleri + sonbahar performansıyla tahmin
+   yapılır ve Transfermarkt'ın kış güncellemesine bakılır. "Model, piyasa güncellenmeden önce doğru yönü
+   görebiliyor mu?" sorusudur.
+
+Kullanım (birkaç dakika sürer, ağ gerekir):
+    python scripts/backtest.py
+    python scripts/backtest.py --only year            # yalnızca A
+    python scripts/backtest.py --tm-dir indirilen/    # Transfermarkt tabloları yerelden okunur
+
+B sınavı yalnızca performans verisi değer çekiminden ÖNCEKİ tarihliyse geçerlidir; betik bunu lig lig
+denetler ve sonraki tarihli ligleri dışarıda bırakır. FotMob dosyasının tarihi tutulmadığından gerekirse
+`--fotmob` ile o tarihteki sürüm verilir (ör. `git show <commit>:data/fotmob_players.csv`).
+"""
+
+import argparse
+import json
+import os
+import sys
+
+import numpy as np
+import pandas as pd
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if BASE_DIR not in sys.path:
+    sys.path.insert(0, BASE_DIR)
+
+DATA_DIR = os.path.join(BASE_DIR, "data")
+R2 = "https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data"
+SEASONS_PATH = os.path.join(DATA_DIR, "fotmob_history_seasons.json")
+JSON_PATH = os.path.join(DATA_DIR, "backtest_report.json")
+MD_PATH = os.path.join(DATA_DIR, "backtest_report.md")
+
+MIN_VALUE_EUR = 5e5      # altındaki değerler kaba yuvarlanır
+MIN_MINUTES = 900
+MOVE = 0.25              # "belirgin" değer artışı / düşüşü
+VALUE_WINDOW_DAYS = 200  # bir tarihteki değer: en fazla bu kadar eski son kayıt
+Q_LABELS = ["1 (en pahalı)", "2", "3", "4", "5 (en ucuz)"]
+BASIC = ["Age", "Age2", "P1_Min", "P1_GA90", "P1_Apps", "P1_MnMP", "P2_Min", "P2_GA90", "P2_MnMP",
+         "Career_Min", "NT_Min", "Height"]
+CAT = ["League", "Pos"]
+
+
+# ---------------------------------------------------------------- istatistik yardımcıları
+def ols_effect(d: pd.DataFrame, y: str, x: str, controls: list, cats: list) -> dict:
+    """y ~ x + kontroller; x'in etkisi ve değişen varyansa dayanıklı (HC1) t değeri."""
+    d = d.dropna(subset=[y, x] + controls)
+    dummies = [pd.get_dummies(d[c].astype(str), drop_first=True, dtype=float) for c in cats]
+    X = np.column_stack([np.ones(len(d)), d[x].to_numpy(float), d[controls].to_numpy(float)]
+                        + [m.to_numpy() for m in dummies])
+    yv = d[y].to_numpy(float)
+    inv = np.linalg.pinv(X.T @ X)
+    beta = inv @ X.T @ yv
+    e = yv - X @ beta
+    cov = inv @ ((X * e[:, None] ** 2).T @ X) @ inv * len(d) / (len(d) - X.shape[1])
+    return {"effect": round(float(beta[1]), 4), "t": round(float(beta[1] / np.sqrt(cov[1, 1])), 1), "n": int(len(d))}
+
+
+def summarize(chg: pd.Series) -> dict:
+    return {"n": int(len(chg)), "median": round(float(chg.median()), 3),
+            "up": round(float((chg >= MOVE).mean()), 3), "down": round(float((chg <= -MOVE).mean()), 3)}
+
+
+def quintiles(d: pd.DataFrame, group: str = None) -> list:
+    """Fırsat katsayısına göre beş eşit grup (varsa her kohort kendi içinde) ve değer değişimleri."""
+    def cut(s):
+        return pd.qcut(s.rank(method="first"), 5, labels=False)
+    q = d.groupby(group)["Ratio"].transform(cut) if group else cut(d["Ratio"])
+    return [{"group": Q_LABELS[i], "ratio": round(float(d.loc[q == i, "Ratio"].median()), 2),
+             **summarize(d.loc[q == i, "Chg"])} for i in range(5)]
+
+
+def values_at(val: pd.DataFrame, when: pd.Timestamp) -> pd.Series:
+    """Oyuncu -> `when` tarihindeki son değeri (sonraki kayıtlar görülmez)."""
+    d = val[(val["date"] <= when) & (val["date"] >= when - pd.Timedelta(days=VALUE_WINDOW_DAYS))]
+    return d.sort_values("date").drop_duplicates("player_id", keep="last").set_index("player_id")["market_value_in_eur"]
+
+
+def _add_change(d: pd.DataFrame) -> pd.DataFrame:
+    d["Chg"] = d["V1"] / d["V0"] - 1
+    d["LogChg"] = np.log(d["V1"] / d["V0"])
+    d["LogV0"] = np.log(d["V0"])
+    d["AgeBand"] = pd.cut(d["Age"], [0, 21, 25, 29, 60], labels=["<=21", "22-25", "26-29", "30+"]).astype(str)
+    return d
+
+
+# ---------------------------------------------------------------- A) bir yıl sonrası
+def load_tm(tm_dir: str = None) -> dict:
+    root = tm_dir or R2
+    def path(n):
+        return os.path.join(root, n) if tm_dir else f"{root}/{n}"
+    app = pd.read_csv(path("appearances.csv.gz"), usecols=["game_id", "player_id", "player_name", "date",
+                                                           "competition_id", "goals", "assists", "minutes_played"])
+    games = pd.read_csv(path("games.csv.gz"), usecols=["game_id", "season", "competition_type"])
+    app = app.merge(games, on="game_id")
+    app["date"] = pd.to_datetime(app["date"])
+    app["ga"] = app["goals"] + app["assists"]
+    val = pd.read_csv(path("player_valuations.csv.gz"), parse_dates=["date"])
+    players = pd.read_csv(path("players.csv.gz"), parse_dates=["date_of_birth"]).set_index("player_id")
+    return {"app": app, "val": val, "players": players}
+
+
+def fetch_fotmob_history(season: int) -> pd.DataFrame:
+    from scripts.update_fotmob_players import fetch_league_players
+    with open(SEASONS_PATH, encoding="utf-8") as f:
+        leagues = json.load(f)["leagues"]
+    frames = []
+    for cfg in leagues.values():
+        d = fetch_league_players(cfg["fotmob"], cfg["seasons"][str(season)])
+        if d.empty:
+            print(f"UYARI: FotMob {cfg['tm']} {season} boş")
+            continue
+        frames.append(d.assign(comp=cfg["tm"]))
+    fm = pd.concat(frames, ignore_index=True)
+    rate = [c for c in fm.columns if c.endswith("_Pct") or c in ("FM_Rating", "FM_Acc_Pass_p90")]
+    for c in fotmob_cols(fm):
+        if c not in rate:
+            fm[c] = fm[c] / fm["FM_Min"].clip(lower=1) * 90
+    return fm
+
+
+def fotmob_cols(fm: pd.DataFrame) -> list:
+    return [c for c in fm.columns if c.startswith("FM_") and c not in ("FM_Min", "FM_MP")]
+
+
+def match_fotmob(fm: pd.DataFrame, app: pd.DataFrame, season: int) -> pd.Series:
+    """FotMob satırı -> Transfermarkt oyuncu no: aynı ligde isim benzerliği + dakika yakınlığı."""
+    from scipy.optimize import linear_sum_assignment
+    from scripts.build_market_values import name_score, normalize
+    lg = app[(app["season"] == season) & (app["competition_type"] == "domestic_league")]
+    tm = lg.groupby(["competition_id", "player_id"]).agg(m=("minutes_played", "sum"),
+                                                         name=("player_name", "first")).reset_index()
+    out = pd.Series(np.nan, index=fm.index)
+    for comp, f in fm.groupby("comp"):
+        t = tm[tm["competition_id"] == comp].reset_index(drop=True)
+        tn, mins = [normalize(str(x)) for x in t["name"]], t["m"].to_numpy(float)
+        score = np.zeros((len(f), len(t)))
+        for i, (name, m) in enumerate(zip((normalize(str(x)) for x in f["FotMob_Name"]), f["FM_Min"].fillna(0))):
+            gap = np.abs(mins - m)
+            for k in np.where(gap <= max(1200, 0.5 * m))[0]:
+                if name == tn[k]:
+                    s = 1.0
+                else:  # isim tam tutmuyorsa dakika da neredeyse aynı olmalı
+                    s = name_score(name, tn[k])[1] if gap[k] <= max(150, 0.10 * m) else 0
+                if s >= 0.8:
+                    score[i, k] = s - gap[k] / 5000
+        for i, k in zip(*linear_sum_assignment(-score)):
+            if score[i, k] >= 0.7:
+                out[f.index[i]] = t["player_id"][k]
+    return out
+
+
+def cohort(tm: dict, season: int, fm: pd.DataFrame) -> pd.DataFrame:
+    """`season` bittikten sonraki 1 Temmuz'da bilinenler + bir yıl sonraki değer (V1)."""
+    app, players = tm["app"], tm["players"]
+    t0, t1 = pd.Timestamp(f"{season + 1}-07-01"), pd.Timestamp(f"{season + 2}-06-30")
+    league = app["competition_type"] == "domestic_league"
+
+    def block(s, pre):
+        g = app[league & (app["season"] == s)].groupby("player_id")
+        m = g["minutes_played"].sum()
+        return pd.DataFrame({f"{pre}_Min": m, f"{pre}_Apps": g.size(), f"{pre}_MnMP": m / g.size(),
+                             f"{pre}_GA90": np.where(m >= 450, g["ga"].sum() / m.clip(lower=1) * 90, np.nan)})
+
+    d = block(season, "P1").join(block(season - 1, "P2"), how="left")
+    d["Career_Min"] = app[league & (app["season"] <= season)].groupby("player_id")["minutes_played"].sum()
+    nt = (app["competition_type"] == "national_team_competition") & (app["date"] < t0) \
+        & (app["date"] >= t0 - pd.Timedelta(days=920))
+    d["NT_Min"] = app[nt].groupby("player_id")["minutes_played"].sum()
+    d["NT_Min"] = d["NT_Min"].fillna(0)
+    by = app[league & (app["season"] == season)].groupby(["player_id", "competition_id"])["minutes_played"].sum()
+    d["League"] = by.reset_index().sort_values("minutes_played").drop_duplicates("player_id", keep="last") \
+        .set_index("player_id")["competition_id"]
+    d["Age"] = ((t0 - players["date_of_birth"]).dt.days / 365.25).reindex(d.index)
+    d["Age2"] = d["Age"] ** 2
+    d["Pos"] = players["sub_position"].reindex(d.index).fillna("?")
+    d["Height"] = players["height_in_cm"].reindex(d.index)
+    d["V0"], d["V1"] = values_at(tm["val"], t0), values_at(tm["val"], t1)
+    x = fm[fm["player_id"].notna()].sort_values("FM_Min").drop_duplicates("player_id", keep="last")
+    d = d.join(x.set_index("player_id")[fotmob_cols(fm)])
+    keep = (d["P1_Min"] >= MIN_MINUTES) & (d["V0"] >= MIN_VALUE_EUR) & d["Age"].between(16, 34) \
+        & d["League"].isin(set(fm["comp"])) & d["FM_Rating"].notna()
+    return d[keep].assign(Season=season).rename_axis("player_id").reset_index()
+
+
+def _oof(d: pd.DataFrame, num: list) -> np.ndarray:
+    from sklearn.model_selection import KFold, cross_val_predict
+    from value_model import _make_gb_model
+    return cross_val_predict(_make_gb_model(num, CAT), d[num + CAT], np.log(d["V0"]),
+                             cv=KFold(5, shuffle=True, random_state=42))
+
+
+def run_year(tm: dict, seasons: list, fotmob_loader=fetch_fotmob_history) -> dict:
+    from value_model import _make_gb_model
+    parts, fm_cols = [], None
+    for s in seasons:
+        fm = fotmob_loader(s)
+        fm["player_id"] = match_fotmob(fm, tm["app"], s)
+        played = fm["FM_Min"] >= MIN_MINUTES
+        print(f"{s}-{(s + 1) % 100:02d}: FotMob eşleşmesi %{fm.loc[played, 'player_id'].notna().mean() * 100:.0f}")
+        parts.append(cohort(tm, s, fm))
+        fm_cols = [c for c in fotmob_cols(fm) if fm_cols is None or c in fm_cols]
+    d = pd.concat(parts, ignore_index=True)
+    # Her sezonda bulunan metrikler (bir sezonda hiç yoksa kohortlar kıyaslanamaz)
+    fm_cols = [c for c in fm_cols if d.groupby("Season")[c].nunique().min() > 20]
+    rich = BASIC + fm_cols
+    for name, num in (("LogPred_Basic", BASIC), ("LogPred", rich)):
+        d[name] = np.nan
+        for _, g in d.groupby("Season"):
+            d.loc[g.index, name] = _oof(g, num)
+    err = {k: float(np.median(np.abs(np.exp(d[c] - np.log(d["V0"])) - 1)))
+           for k, c in (("basic", "LogPred_Basic"), ("rich", "LogPred"))}
+    n_all = len(d)
+    d = _add_change(d[d["V1"].notna()].copy())
+    d["Ratio"] = np.exp(d["LogPred"] - d["LogV0"])
+    ctl, cats = ["LogV0", "Age"], ["AgeBand", "League", "Pos"]
+    effects = []
+    for label, g in [(f"{s}-{(s + 1) % 100:02d}", g) for s, g in d.groupby("Season")] + [("hepsi", d)]:
+        c = cats + (["Season"] if label == "hepsi" else [])
+        effects.append({"season": label, "n": int(len(g)),
+                        "basic": ols_effect(g, "LogChg", "LogPred_Basic", ctl, c),
+                        "rich": ols_effect(g, "LogChg", "LogPred", ctl, c),
+                        "rating": ols_effect(g, "LogChg", "FM_Rating", ctl, c)})
+
+    # Değer artışını doğrudan öğrenen model: önceki sezonlarla eğit, son sezonda sına
+    last = max(seasons)
+    tr, te = d[d["Season"] < last], d[d["Season"] == last].copy()
+    growth = []
+    if len(tr) and len(te):
+        for label, num in (("Yaş, değer, lig, mevki", ["Age", "LogV0"]), ("+ temel istatistikler", ["LogV0"] + BASIC),
+                           ("+ FotMob metrikleri", ["LogV0"] + rich)):
+            m = _make_gb_model(num, CAT)
+            m.set_params(histgradientboostingregressor__max_iter=150,
+                         histgradientboostingregressor__min_samples_leaf=60)
+            h = pd.Series(m.fit(tr[num + CAT], tr["LogChg"]).predict(te[num + CAT]), index=te.index)
+            growth.append({"model": label, "rank_corr": round(float(h.corr(te["LogChg"], method="spearman")), 3),
+                           "top10": summarize(te.loc[h >= h.quantile(0.9), "Chg"]),
+                           "bottom10": summarize(te.loc[h <= h.quantile(0.1), "Chg"])})
+    return {"seasons": [f"{s}-{(s + 1) % 100:02d}" for s in sorted(seasons)], "n": int(len(d)), "n_without_v1": n_all - len(d),
+            "median_error": {k: round(v, 3) for k, v in err.items()}, "all": summarize(d["Chg"]),
+            "quintiles": quintiles(d, "Season"), "effects": effects,
+            "growth": {"test_season": f"{last}-{(last + 1) % 100:02d}", "all": summarize(te["Chg"]), "models": growth}}
+
+
+# ---------------------------------------------------------------- B) bir sonraki güncelleme
+def fresh_leagues(versions: dict) -> set:
+    """Performans verisi, değer çekiminden sonraki tarihli OLMAYAN ligler (test geleceği görmesin)."""
+    from data_processor import TM_CODE_TO_LEAGUE
+    dates = versions.get("leagues") or {}
+    ok = set()
+    for code, scraped in (versions.get("transfermarkt_live") or {}).items():
+        league = TM_CODE_TO_LEAGUE.get(code)
+        if not league:
+            continue
+        slug = league.lower().replace(" ", "_").replace("ü", "u").replace("ã", "a")
+        # Big-5 ligleri "leagues" altında değil, big5_updated tarihindedir
+        perf = max(str(dates.get(slug, versions.get("big5_updated", ""))), str(versions.get("sofascore_updated", "")))
+        if perf <= str(scraped):
+            ok.add(league)
+    return ok
+
+
+def run_next_update(tm: dict, start: str) -> dict:
+    from sklearn.model_selection import GroupKFold, cross_val_predict
+    import value_model as vmod
+    from data_processor import TM_LIVE_PATH, FootballDataProcessor, load_data_versions
+    versions = load_data_versions()
+    live = pd.read_csv(TM_LIVE_PATH).drop_duplicates("player_id", keep="last").set_index("player_id")
+    df = FootballDataProcessor().clean_and_engineer(min_minutes=270)
+    if "Is_Current_Club" in df.columns:
+        df = df[df["Is_Current_Club"]]
+    df = df.assign(V0=df["TM_Player_ID"].map(values_at(tm["val"], pd.Timestamp(start))),
+                   V1=df["TM_Player_ID"].map(live["market_value_in_eur"]))
+    df["Market_Value_EUR"] = df["V0"]      # model yalnızca eski değerleri görür
+    vm = vmod.MarketValueModel(df)
+    t = vm.train
+    # Sözleşme bilgisi güncel çekimden gelebilir (kışın uzatılan sözleşme): sızıntı olmasın diye yok
+    num = vmod.NUM_FEATURES + [c for c in vmod.EXTRA_PERF_FEATURES + vmod.PREV_FEATURES
+                               if c in t.columns and t[c].nunique() > 1]
+    folds = list(GroupKFold(vmod.N_FOLDS).split(t, vm.y, vm._groups()))
+    t["LogPred"] = cross_val_predict(vmod._make_gb_model(num, vmod.CAT_FEATURES), t[num + vmod.CAT_FEATURES],
+                                     vm.y, cv=folds)
+    t["Ratio"] = np.exp(t["LogPred"]) / t["V0"]
+    vm.predictions = t.assign(Value_Ratio=t["Ratio"])
+    listed = vm.opportunities(min_value_eur=1e6, max_age=27, top_n=10 ** 6)
+    leagues = fresh_leagues(versions)
+    d = t[t["V1"].notna() & (t["V0"] >= MIN_VALUE_EUR) & t["League"].isin(leagues)]
+    d = _add_change(d.sort_values("Min").drop_duplicates("TM_Player_ID", keep="last").copy())
+    opp = d[d.index.isin(listed.index) & (d["Ratio"] >= 1.5)]
+    # İki kıyas grubu: aynı yaş/değer sınırındaki herkes ve yalnızca aynı derecede iyi oynayıp ucuz GÖRÜNMEYENLER.
+    # İkincisi katsayının kendi katkısını gösterir (listedekiler zaten iyi oynayan oyuncular).
+    peers = d[(d["Age"] <= 27) & (d["V0"] >= 1e6) & ~d.index.isin(opp.index)]
+    good = d[d.index.isin(listed.index) & (d["Ratio"] < 1.5)]
+    ctl, cats = ["LogV0", "Age"], ["AgeBand", "League", "Score_Group"]
+    return {"start": start, "end": max(versions["transfermarkt_live"].values()), "n": int(len(d)),
+            "leagues": sorted(d["League"].unique()), "all": summarize(d["Chg"]), "quintiles": quintiles(d),
+            "effect": ols_effect(d, "LogChg", "LogPred", ctl, cats),
+            "effect_score": ols_effect(d, "LogChg", "OptiScout_Score", ctl, cats),
+            "opportunities": summarize(opp["Chg"]), "opportunity_peers": summarize(peers["Chg"]),
+            "opportunity_good_peers": summarize(good["Chg"])}
+
+
+# ---------------------------------------------------------------- rapor
+def _pct(x, sign=False) -> str:
+    return f"{'+' if sign and x > 0 else '−' if x < 0 else ''}%{abs(x) * 100:.0f}"
+
+
+def _tr(x, digits=1) -> str:
+    return f"{x:.{digits}f}".replace(".", ",").replace("-", "−")
+
+
+def _qtable(rows: list) -> list:
+    out = ["| Modele göre | Fırsat katsayısı | Oyuncu | Ortanca değişim | %25+ artan | %25+ düşen |",
+           "| :--- | ---: | ---: | ---: | ---: | ---: |"]
+    return out + [f"| {r['group']} | {_tr(r['ratio'], 2)} | {r['n']} | {_pct(r['median'], True)} | {_pct(r['up'])} | "
+                  f"{_pct(r['down'])} |" for r in rows]
+
+
+def to_markdown(rep: dict) -> str:
+    L = ["# Geriye Dönük Test: Model Gerçekten İşe Yarıyor mu?", ""]
+    b, a = rep.get("next_update"), rep.get("year")
+    if b:
+        o, p, gp = b["opportunities"], b["opportunity_peers"], b["opportunity_good_peers"]
+        L += [f"## Bir sonraki Transfermarkt güncellemesi ({b['start']} → {b['end']})", "",
+              f"Yaz değerleri ve sonbahar performansıyla tahmin yapıldı, sonra kış değerlerine bakıldı "
+              f"({b['n']} oyuncu, {len(b['leagues'])} lig).", ""] + _qtable(b["quintiles"]) + [
+              "", "Değeri en az %25 artanların oranı (27 yaş ve altı, €1M ve üstü):", "",
+              "| Grup | Oyuncu | %25+ artan | Ortanca değişim |", "| :--- | ---: | ---: | ---: |",
+              f"| **Fırsat listesi** (rolünde en iyi %25, katsayı ≥ 1,5) | {o['n']} | **{_pct(o['up'])}** | {_pct(o['median'], True)} |",
+              f"| Aynı derecede iyi oynayan ama ucuz görünmeyen (katsayı < 1,5) | {gp['n']} | {_pct(gp['up'])} | {_pct(gp['median'], True)} |",
+              f"| Listede olmayan herkes | {p['n']} | {_pct(p['up'])} | {_pct(p['median'], True)} |", "",
+              f"- Yaş, lig, rol ve başlangıç değeri sabit tutulunca etki {_tr(b['effect']['effect'], 2)} "
+              f"(t = {_tr(b['effect']['t'])}). OptiScout skoru tek başına daha güçlü bir gösterge "
+              f"(t = {_tr(b['effect_score']['t'])}).", ""]
+    if a:
+        L += [f"## Bir yıl sonrası ({', '.join(a['seasons'])} sezonları)", "",
+              f"Her sezonun bitiminde, 1 Temmuz'da bilinenlerle tahmin yapıldı; bir yıl sonraki değere bakıldı "
+              f"({a['n']} oyuncu-sezon, 12 Avrupa ligi).", ""] + _qtable(a["quintiles"]) + [
+              "", "Yaş, lig, mevki ve başlangıç değeri sabit tutulunca etkiler (t > 2 anlamlı sayılır):", "",
+              "| Sezon | Basit model | Gelişmiş model (FotMob metrikleriyle) | Yalnızca FotMob reytingi |",
+              "| :--- | ---: | ---: | ---: |"]
+        L += [f"| {e['season']} | {_tr(e['basic']['effect'], 3)} (t {_tr(e['basic']['t'])}) | "
+              f"{_tr(e['rich']['effect'], 3)} (t {_tr(e['rich']['t'])}) | t {_tr(e['rating']['t'])} |" for e in a["effects"]]
+        g = a["growth"]
+        if g["models"]:
+            L += ["", f"**Değer artışını doğrudan öğrenen model** (önceki sezonlarla eğitildi, {g['test_season']} sezonunda "
+                  f"sınandı; o sezonda en az %25 değerlenenlerin genel oranı {_pct(g['all']['up'])}):", "",
+                  "| Girdiler | Sıralama korelasyonu | İlk %10'da %25+ artan | Son %10'da %25+ artan |",
+                  "| :--- | ---: | ---: | ---: |"]
+            L += [f"| {m['model']} | {_tr(m['rank_corr'], 2)} | {_pct(m['top10']['up'])} | {_pct(m['bottom10']['up'])} |"
+                  for m in g["models"]]
+        L += [""]
+    L += ["## Nasıl okunmalı", "",
+          "- Ölçülen şey Transfermarkt değeridir; gerçek bonservis ya da sahadaki başarı değildir.",
+          "- Kış testindeki sinyalin bir kısmı, Transfermarkt'ın modelin de gördüğü sonbahar performansına tepki "
+          "vermesidir: modelin asıl becerisi, piyasa güncellenmeden önce doğru yönü görmektir.",
+          "- Bir yıl sonrası için etki küçüktür (yaz güncellemesi sezonu zaten fiyatlamıştır); genç yaş, tek başına "
+          "çok daha güçlü bir değer artışı göstergesidir.",
+          "- Son değeri bulunmayan oyuncular (ligi bırakan, kapsam dışına giden) sayılmadı; sonuçlar bu yüzden "
+          "biraz iyimser olabilir.", ""]
+    return "\n".join(L)
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--only", choices=["year", "next"])
+    ap.add_argument("--tm-dir", help="appearances/games/players/player_valuations .csv.gz dosyalarının klasörü")
+    ap.add_argument("--seasons", type=int, nargs="+", default=[2022, 2023, 2024])
+    ap.add_argument("--start", default="2026-07-31", help="B sınavının başlangıç değer tarihi")
+    ap.add_argument("--fotmob", help="B sınavı için o tarihteki fotmob_players.csv")
+    args = ap.parse_args(argv)
+    try:
+        with open(JSON_PATH, encoding="utf-8") as f:
+            rep = json.load(f)
+    except (OSError, ValueError):
+        rep = {}
+    tm = load_tm(args.tm_dir)
+    if args.only != "next":
+        rep["year"] = run_year(tm, args.seasons)
+    if args.only != "year":
+        if args.fotmob:
+            import data_processor
+            data_processor.FOTMOB_PATH = args.fotmob
+        rep["next_update"] = run_next_update(tm, args.start)
+    with open(JSON_PATH, "w", encoding="utf-8") as f:
+        json.dump(rep, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    with open(MD_PATH, "w", encoding="utf-8") as f:
+        f.write(to_markdown(rep))
+    print(f"Yazildi: {JSON_PATH}, {MD_PATH}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

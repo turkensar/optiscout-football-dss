@@ -1,0 +1,17 @@
+{
+  "_aciklama": "Geriye donuk test (scripts/backtest.py) icin gecmis sezonlarin FotMob istatistik numaralari; anahtar sezonun baslangic yili (2024 = 2024-25). Kaynak: ligin FotMob Stats sayfasindaki sezon baglantilari.",
+  "leagues": {
+    "premier_league": {"tm": "GB1", "fotmob": 47, "seasons": {"2024": 23685, "2023": 20720, "2022": 17664}},
+    "la_liga": {"tm": "ES1", "fotmob": 87, "seasons": {"2024": 23686, "2023": 21053, "2022": 17852}},
+    "serie_a": {"tm": "IT1", "fotmob": 55, "seasons": {"2024": 23819, "2023": 20956, "2022": 17866}},
+    "bundesliga": {"tm": "L1", "fotmob": 54, "seasons": {"2024": 23794, "2023": 20946, "2022": 17801}},
+    "ligue_1": {"tm": "FR1", "fotmob": 53, "seasons": {"2024": 23724, "2023": 20868, "2022": 17810}},
+    "eredivisie": {"tm": "NL1", "fotmob": 57, "seasons": {"2024": 23691, "2023": 21111, "2022": 17789}},
+    "primeira_liga": {"tm": "PO1", "fotmob": 61, "seasons": {"2024": 23826, "2023": 21251, "2022": 17953}},
+    "super_lig": {"tm": "TR1", "fotmob": 71, "seasons": {"2024": 23864, "2023": 21459, "2022": 17938}},
+    "belgian_pro_league": {"tm": "BE1", "fotmob": 40, "seasons": {"2024": 23650, "2023": 20957, "2022": 17862}},
+    "scottish_premiership": {"tm": "SC1", "fotmob": 64, "seasons": {"2024": 23758, "2023": 21119, "2022": 17806}},
+    "super_league_greece": {"tm": "GR1", "fotmob": 135, "seasons": {"2024": 23900, "2023": 21439, "2022": 18045}},
+    "danish_superliga": {"tm": "DK1", "fotmob": 46, "seasons": {"2024": 23624, "2023": 20962, "2022": 17703}}
+  }
+}

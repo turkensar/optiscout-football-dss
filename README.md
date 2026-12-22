@@ -274,7 +274,7 @@ Sözleşmesi biten oyuncuya rol primi uygulanmaz (kulübün pazarlık gücü yok
 
 **Veri tarihinden sonra kulüp değiştirenler.** FBref'teki kulüp ile Transfermarkt'taki kulüp farklıysa oyuncu anlık görüntüden sonra transfer olmuştur ve kayıtlı sözleşme eski kulübe aittir. Bu oyuncularda sözleşme tarihi kullanılmaz, indirim uygulanmaz ("Yaz transferi – sözleşme bilgisi güncel değil") ve bedel en az piyasa değerinin 1.2 katıdır (`FEE_FACTOR_RECENT_MOVE`; kilit oyuncuda ×1.4). Gerekçe: yeni imza atmış bir oyuncunun kulübü onu hemen satmak zorunda değildir ve az önce ödediği bedelin üstünü ister. 1.2 bir varsayımdır. Kulüp adları sadeleştirilerek karşılaştırılır; adı hiç benzemeyen kulüpler için kadronun çoğunluğunda görülen Transfermarkt adı da aynı kulüp sayılır. Yükselen takımlarda Transfermarkt kulübü yıllar öncesinin kaydı olabilir: bu oyuncular da "yaz transferi" görünür, yani 1.2 çarpanı bazılarında bedeli olduğundan yüksek gösterebilir.
 
-**Elle düzeltme.** Bilinen transfer ve uzatmalar `data/contract_overrides.csv` dosyasına yazılır; bu değerler Transfermarkt verisini ve yukarıdaki kuralı ezer. Boş bırakılan alan değiştirilmez.
+**Elle düzeltme.** Bilinen transfer ve uzatmalar `data/contract_overrides.csv` dosyasına yazılır; bu değerler Transfermarkt verisini ve yukarıdaki kuralı ezer. Boş bırakılan alan değiştirilmez. Tek istisna: oyuncunun güncel Transfermarkt çekiminde değeri varsa elle girilen **değer** kullanılmaz (yazın girilen tahmin, sonradan çekilen gerçek değeri ezmesin). Çekimden sonraki bir düzeltme için `Date` (YYYY-MM-DD) sütunu eklenir.
 
 ```csv
 Player,Squad,Contract_Expiry,Market_Value_EUR,Note
@@ -321,6 +321,14 @@ Bir **gradient boosting** modeli (HistGradientBoosting), oyuncunun bu sezonki pe
 **Geçmiş sezonlar** (`scripts/build_prev_seasons.py`, `data/prev_seasons.csv`): [transfermarkt-datasets](https://github.com/dcaribou/transfermarkt-datasets) (CC0) maç kayıtlarından son iki tamamlanan sezonun lig dakikası ve gol+asist üretimi, toplam lig dakikası ve son ~2,5 yıldaki milli takım turnuvası dakikası (Dünya Kupası, EURO, Copa América...). Veri seti ~14 Avrupa ligini kapsar (Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Primeira Liga, Süper Lig, Belçika, İskoçya, Yunanistan, Danimarka, Rusya, Ukrayna); Championship, MLS, Güney Amerika ve Orta/Doğu Avrupa liglerinden gelen oyuncularda boş kalır ve model onlar için bu bilgi olmadan tahmin eder (eğitim oyuncularının ~%49'unda geçmiş sezon verisi var). Veri güncellemesinde yeniden üretilir.
 
 Hata ligden lige değişir: Premier League'de en düşük, büyük kulüp primlerinin yüksek olduğu Portekiz, Yunanistan, İskoçya ve Süper Lig'de en yüksektir. **Bulgu:** Bu sezonun performansı piyasa değerinin ancak bir kısmını açıklar; değeri asıl belirleyen kulüp, lig, itibar ve geçmiş sezonlardır. Piyasanın güncel performansı yeterince fiyatlamaması, fırsat tespitinin dayandığı boşluktur (*Moneyball* yaklaşımı). Geçmiş sezonlar hatayı %47'den %43'e indirdi; kalan hatanın büyük kısmı kulüp itibarı (bilerek modelde değil) ve geçmiş sezon verisi olmayan liglerdir.
+
+### 🧪 Geriye dönük test: model gerçekten işe yarıyor mu?
+
+`scripts/backtest.py` modeli iki ayrı sınava sokar; tablolar `data/backtest_report.md` dosyasında ve uygulamanın Metodoloji sayfasındadır.
+
+* **Bir sonraki güncelleme (Temmuz → Aralık 2026, 3.970 oyuncu, 19 lig):** model yalnızca yaz değerlerini ve sonbahar performansını gördü. Fırsat listesine giren 147 oyuncunun %72'sinin değeri Transfermarkt'ın kış güncellemesinde en az %25 arttı; aynı derecede iyi oynayıp ucuz görünmeyenlerde bu oran %43, listede olmayan herkeste %34.
+* **Bir yıl sonrası (2022-23, 2023-24, 2024-25 bitimi, 6.590 oyuncu-sezon, 12 lig):** yalnızca yaş, dakika ve gol+asist kullanan basit modelin "ucuz" dediği oyuncularda sonraki değer artışına dair **hiçbir sinyal yok** (t ≈ 0). FotMob metrikleri eklenince etki her üç sezonda da anlamlı ama **küçük** (t = 3,0-5,7).
+* **Sonuç:** modelin asıl becerisi, piyasa güncellenmeden önce doğru yönü görmektir; uzun vadeli değer artışı için genç yaş ve reyting, fırsat katsayısından daha güçlü göstergelerdir. Ölçülen şey Transfermarkt değeridir, gerçek bonservis ya da sahadaki başarı değildir.
 
 Bu nedenle liste bir **karar değil, ön elemedir**: sakatlık geçmişi, potansiyel ve sezonun ilk haftalarındaki şans faktörü modelde yoktur.
 

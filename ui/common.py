@@ -151,6 +151,17 @@ def cached_transfer_frontier(min_minutes: int, score_mix: tuple, leagues: tuple,
         style_fit=cached_style_fit(club) if style_weight else None, style_weight=style_weight, **kwargs)
 
 
+@st.cache_data(show_spinner=False)
+def backtest_summary() -> dict:
+    """Değer modelinin son "bir sonraki güncelleme" sınavı (data/backtest_report.json) ya da boş sözlük."""
+    try:
+        with open(os.path.join(_APP_DIR, "data", "backtest_report.json"), encoding="utf-8") as fh:
+            rep = json.load(fh).get("next_update") or {}
+    except (OSError, ValueError):
+        return {}
+    return rep if {"start", "opportunities", "opportunity_good_peers"} <= set(rep) else {}
+
+
 @st.cache_data(max_entries=32, show_spinner=False)
 def cached_own_squad(min_minutes, score_mix: tuple, club: str) -> pd.DataFrame:
     """Kulübün mevcut kadrosu (süre filtresinin altındaki kendi oyuncuları dahil)."""

@@ -701,6 +701,11 @@ class FootballDataProcessor:
 
         Sütunlar: Player, Squad, Contract_Expiry (YYYY-MM-DD)[, Market_Value_EUR, Note].
         Squad boşsa tüm kulüplerde uygulanır. Boş bırakılan alan değiştirilmez.
+
+        Elle girilen DEĞER, oyuncunun güncel Transfermarkt çekiminde (tm_live_values.csv) değeri varsa
+        kullanılmaz: yazın girilen bir tahmin, sonradan çekilen gerçek değeri ezmesin. Çekimden sonra
+        yapılan bir düzeltme için isteğe bağlı `Date` (YYYY-MM-DD) sütunu yazılır; tarih çekimden
+        yeniyse elle girilen değer geçerlidir.
         """
         df["Contract_Source"] = np.select(
             [df["Moved_Since_Snapshot"], df["TM_Club"].notna()],
@@ -716,6 +721,10 @@ class FootballDataProcessor:
             raise ValueError(f"{path}: eksik sütun(lar) {sorted(missing)}")
         if "Market_Value_EUR" not in ov.columns:
             ov["Market_Value_EUR"] = ""
+        if "Date" not in ov.columns:
+            ov["Date"] = ""
+        live_dates = self._live_value_dates()
+        scraped = pd.to_numeric(df["TM_Player_ID"], errors="coerce").map(live_dates).fillna("").astype(str)
         df["Market_Value_EUR"] = df["Market_Value_EUR"].astype(float)
         for row in ov.itertuples(index=False):
             player, squad = row.Player.strip(), row.Squad.strip()
@@ -737,11 +746,22 @@ class FootballDataProcessor:
             if expiry is not None:
                 df.loc[mask, "Override_Expiry"] = expiry
             if value is not None:
-                df.loc[mask, "Market_Value_EUR"] = float(value)
+                newer = mask & ((scraped == "") | (scraped < row.Date.strip()))
+                df.loc[newer, "Market_Value_EUR"] = float(value)
             if expiry is not None or value is not None:
                 df.loc[mask, "Contract_Source"] = "Elle düzeltme"
                 self.has_market_values |= bool(value is not None and mask.any())
         return df
+
+    @staticmethod
+    def _live_value_dates() -> dict:
+        """Güncel Transfermarkt çekiminde değeri olan oyuncular: oyuncu no -> çekim tarihi."""
+        try:
+            live = pd.read_csv(TM_LIVE_PATH, usecols=["player_id", "market_value_in_eur", "scraped"])
+        except (ValueError, OSError):
+            return {}
+        live = live.dropna()
+        return dict(zip(live["player_id"].astype(float), live["scraped"].astype(str)))
 
     @staticmethod
     def _attach_contract_costs(df: pd.DataFrame) -> pd.DataFrame:
