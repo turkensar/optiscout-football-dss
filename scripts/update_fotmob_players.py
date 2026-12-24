@@ -1,7 +1,10 @@
 """
 FotMob oyuncu istatistikleri: xG, xA, xGOT, yaratilan sans, buyuk firsat yaratma, rakip ceza
 sahasinda topla bulusma, cizgi kiran pas, top kazanma, onde top kazanma, savunma aksiyonu,
-pas ve dribbling basarisi, kalecide onlenen gol ve FotMob reytingi.
+pas ve dribbling basarisi, kalecide onlenen gol ve FotMob reytingi. Ayrica skora girmeyen, yalnizca
+oyuncu profilinde gosterilen ayrintilar: mudahale, pas arasi, uzaklastirma, blok, suta yol acan
+hata, kacirilan buyuk sans, kazandirilan/yaptirilan penalti, isabetli uzun top, kalecide yuksek top
+alma ve kaleden cikis.
 
 Kaynak: data.fotmob.com lig istatistik dosyalari (tarayici gerekmez). Lig ve sezon numaralari
 data/fotmob_leagues.json'dadir (update_team_style.py ile ortak).
@@ -10,10 +13,13 @@ Eslestirme: FotMob takimi -> FBref kulubu (update_team_style.match_clubs), sonra
 icinde oyuncu adlari (build_market_values.name_score + macar algoritmasi). Cikti FBref'in
 Row_Key'i ile data/fotmob_players.csv'ye yazilir; data_processor bunu oyuncu verisine ekler.
 
-Kapsam: FotMob "toplam" listelerinde (xG, xA, sans...) yer almayan ama dakikasi olan oyuncu 0
-sayilir. "90 dakika basina" listeleri yalnizca belli bir sureyi gecenleri icerir: esigi gecip
-listede olmayan 0, esigin altindaki bos (bilinmiyor) kalir. Oranlar (pas %, reyting) hic
-doldurulmaz.
+Kapsam (0 ile "bilinmiyor" karistirilmaz):
+  - "Toplam" listelerinde (xG, xA, sans, hata...) yer almayan ama dakikasi olan oyuncu 0 sayilir.
+    Lig bu listeyi hic vermiyorsa (ör. Hirvatistan, Cekya ve Sirbistan'da xG) herkes bos kalir.
+  - "90 dakika basina" listeleri yalnizca takiminin maclarinin yaklasik yarisinda oynayanlari icerir
+    (esik dakika degil MAC sayisidir). Esigi gecip listede olmayan 0, gecmeyen bos kalir. Esigi
+    gecenler isabetli pas listesinden okunur: oynayan herkesin en az bir isabetli pasi vardir.
+  - Oranlar (pas %, reyting) ve yalnizca kalecilere ozgu onlenen gol hic doldurulmaz.
 
 Kullanim:
     python scripts/update_fotmob_players.py
@@ -42,26 +48,42 @@ OUT_PATH = os.path.join(DATA_DIR, "fotmob_players.csv")
 
 # dosya -> (sutun, alan, tur)
 #   alan: "value" (StatValue) ya da "sub" (SubStatValue)
-#   tur : "total" toplam sayi (listede yoksa 0), "rate" oran/ortalama (yoksa bos),
-#         "per90" 90 dk basina (toplama cevrilir: deger x dakika / 90; yoksa bos)
+#   tur : "count" toplam sayi: lig bu listeyi veriyorsa listede olmayan 0, vermiyorsa herkes bos
+#         "count90" 90'lik listeden toplam: listede olmayan, mac esigini gectiyse 0, gecmediyse bos
+#         "per90" count90 gibi, ama toplam verilmez; 90'lik degerden hesaplanir (deger x dakika / 90)
+#         "per90count" per90 gibi, tam sayiya yuvarlanir. Kaleciler bu listede hic yoktur (0 degil,
+#         bilinmiyor): bos kalir
+#         "rate" oran, ortalama ya da yalnizca listedekiler icin anlamli deger (yoksa bos)
 PLAYER_STATS = {
-    "expected_goals": [("FM_xG", "value", "total")],
-    "expected_assists": [("FM_xA", "value", "total")],
-    "expected_goalsontarget": [("FM_xGOT", "value", "total")],
-    "total_att_assist": [("FM_Chances", "value", "total")],
-    "big_chance_created": [("FM_BigChances_Created", "value", "total")],
-    "touches_in_opp_box": [("FM_Box_Touches", "sub", "total90")],
-    "lbp_total": [("FM_Line_Breaking", "sub", "total90")],
-    "ball_recovery": [("FM_Recoveries", "sub", "total90")],
-    "defensive_contributions": [("FM_Def_Actions", "sub", "total90")],
+    "expected_goals": [("FM_xG", "value", "count")],
+    "expected_assists": [("FM_xA", "value", "count")],
+    "expected_goalsontarget": [("FM_xGOT", "value", "count")],
+    "total_att_assist": [("FM_Chances", "value", "count")],
+    "big_chance_created": [("FM_BigChances_Created", "value", "count")],
+    "touches_in_opp_box": [("FM_Box_Touches", "sub", "count90")],
+    "lbp_total": [("FM_Line_Breaking", "sub", "count90")],
+    "ball_recovery": [("FM_Recoveries", "sub", "count90")],
+    "defensive_contributions": [("FM_Def_Actions", "sub", "count90")],
     "poss_won_att_3rd": [("FM_Poss_Won_Att3rd", "value", "per90")],
     "won_contest": [("FM_Dribbles", "value", "per90"), ("FM_Dribble_Pct", "sub", "rate")],
     "accurate_pass": [("FM_Acc_Pass_p90", "value", "rate"), ("FM_Pass_Pct", "sub", "rate")],
-    "accurate_long_balls": [("FM_Long_Ball_Pct", "sub", "rate")],
-    "_goals_prevented": [("FM_Goals_Prevented", "value", "total90")],
+    "accurate_long_balls": [("FM_Long_Ball_Pct", "sub", "rate"), ("FM_Acc_Long_Balls", "value", "per90count")],
+    "_goals_prevented": [("FM_Goals_Prevented", "value", "rate")],
     "rating": [("FM_Rating", "value", "rate")],
+    # Profil ayrintilari (skora girmez; data_processor.FOTMOB_DETAIL)
+    "total_tackle": [("FM_Tackles", "sub", "count90")],
+    "interception": [("FM_Interceptions", "sub", "count90")],
+    "effective_clearance": [("FM_Clearances", "sub", "count90")],
+    "outfielder_block": [("FM_Blocks", "sub", "count90")],
+    "error_lead_to_shot": [("FM_Errors_Shot", "value", "count")],
+    "big_chance_missed": [("FM_BigChances_Missed", "value", "count")],
+    "penalty_won": [("FM_Pens_Won", "value", "count")],
+    "penalty_conceded": [("FM_Pens_Conceded", "value", "count")],
+    "total_high_claim": [("FM_High_Claims", "sub", "count90")],
+    "total_keeper_sweeper": [("FM_Sweeper", "sub", "count90")],
 }
-# total90: 90'lik listeden gelen toplam (alt deger); listede yoksa bos
+QUALIFIER_STAT = "accurate_pass"  # mac esigini gecen herkes bu listededir (bkz. "count90")
+KEEPER_STAT = "total_high_claim"  # yalnizca kaleciler; 22 ligin hepsinde var
 
 
 def fetch_league_players(league_id: int, season_id: int, pause: float = 0.3) -> pd.DataFrame:
@@ -74,33 +96,33 @@ def fetch_league_players(league_id: int, season_id: int, pause: float = 0.3) -> 
         rows[r["ParticiantId"]] = {"FotMob_Player_Id": r["ParticiantId"], "FotMob_Name": r["ParticipantName"],
                                    "FotMob_Team": r.get("TeamName"), "FM_Min": r.get("StatValue"),
                                    "FM_MP": r.get("SubStatValue")}
-    for stat, outs in PLAYER_STATS.items():
+    lists = {}
+    for stat in PLAYER_STATS:
         time.sleep(pause)
-        j = fetch_json(base + stat + ".json")
+        lists[stat] = fetch_json(base + stat + ".json")
+    qualified, keepers = ({r["ParticiantId"] for r in lists[s]["TopLists"][0]["StatList"]} if lists.get(s) else set()
+                          for s in (QUALIFIER_STAT, KEEPER_STAT))
+    for stat, outs in PLAYER_STATS.items():
+        j = lists[stat]
+        if not j:
+            continue  # lig bu istatistigi vermiyor: 0 degil, bilinmiyor
         seen = set()
-        if j:
-            for r in j["TopLists"][0]["StatList"]:
-                pid = r["ParticiantId"]
-                if pid not in rows:
-                    continue
-                seen.add(pid)
-                for col, field, kind in outs:
-                    v = r.get("StatValue" if field == "value" else "SubStatValue")
-                    if kind == "per90" and v is not None:
-                        v = v * (r.get("MinutesPlayed") or 0) / 90.0
-                    rows[pid][col] = v
-        # Listede olmayanlar: toplam listelerinde 0. 90'lik listeler yalnizca bir sure esigini
-        # gecenleri icerir; esigi (listedeki en dusuk dakika) gecip listede olmayan da 0'dir
-        # (ör. ceza sahasina hic girmeyen stoper), esigin altindaki bilinmez (bos).
-        listed_mins = [r.get("MinutesPlayed") or 0 for r in (j["TopLists"][0]["StatList"] if j else [])]
-        threshold = min(listed_mins) if listed_mins else None
-        for col, field, kind in outs:
-            for pid in rows.keys() - seen:
-                if kind == "total":
-                    rows[pid].setdefault(col, 0.0)
-                elif kind in ("total90", "per90") and threshold is not None \
-                        and (rows[pid].get("FM_Min") or 0) >= threshold:
-                    rows[pid].setdefault(col, 0.0)
+        for r in j["TopLists"][0]["StatList"]:
+            pid = r["ParticiantId"]
+            if pid not in rows:
+                continue
+            seen.add(pid)
+            for col, field, kind in outs:
+                v = r.get("StatValue" if field == "value" else "SubStatValue")
+                if kind in ("per90", "per90count") and v is not None:
+                    v = v * (r.get("MinutesPlayed") or 0) / 90.0
+                    if kind == "per90count":
+                        v = float(round(v))
+                rows[pid][col] = v
+        zero_for = {"count": set(rows), "count90": qualified, "per90": qualified, "per90count": qualified - keepers}
+        for col, _, kind in outs:
+            for pid in (zero_for.get(kind, set()) & rows.keys()) - seen:
+                rows[pid].setdefault(col, 0.0)
     return pd.DataFrame(rows.values())
 
 

@@ -237,6 +237,14 @@ FOTMOB_METRICS = {
 # Oran/ortalama sütunları olduğu gibi gösterilir (skora girmez)
 FOTMOB_RATE_COLUMNS = {"FM_Pass_Pct": "Pass_Pct", "FM_Dribble_Pct": "Dribble_Pct",
                        "FM_Rating": "FotMob_Rating", "FM_Acc_Pass_p90": "Acc_Pass_p90"}
+# Yalnızca oyuncu profilinde gösterilen FotMob toplamları -> _p90 görüntü adı. Bilerek _adj sütunu
+# üretilmez: skora, benzerliğe ve değer modeline girmezler (etkileri henüz test edilmedi).
+FOTMOB_DETAIL = {
+    "FM_Tackles": "Tackles_p90", "FM_Interceptions": "Interceptions_p90", "FM_Clearances": "Clearances_p90",
+    "FM_Blocks": "Blocks_p90", "FM_Errors_Shot": "Errors_Shot_p90", "FM_Pens_Conceded": "Pens_Conceded_p90",
+    "FM_Pens_Won": "Pens_Won_p90", "FM_BigChances_Missed": "BigChances_Missed_p90",
+    "FM_Acc_Long_Balls": "Acc_Long_Balls_p90", "FM_High_Claims": "High_Claims_p90", "FM_Sweeper": "Sweeper_p90",
+}
 
 # Sofascore toplamları (scripts/import_sofascore.py): ikili mücadele, hava topu, top kaybı,
 # son üçte birde isabetli pas
@@ -495,6 +503,11 @@ class FootballDataProcessor:
                     df[p90] = (df[src] / df[denom].where(df[denom] > 0)).round(2)
                 else:
                     df[adj] = df[p90] = np.nan
+        # Profil ayrıntıları tek seferde eklenir (sütun sütun eklemek tabloyu parçalar, yavaşlatır).
+        # Eski veri dosyasında ya da form geçmişinde sütun yoksa boş kalır.
+        detail = df.reindex(columns=list(FOTMOB_DETAIL))
+        per90 = detail.div(df["FM_90s"].where(df["FM_90s"] > 0), axis=0).round(2).rename(columns=FOTMOB_DETAIL)
+        df = pd.concat([df.drop(columns=[c for c in FOTMOB_DETAIL if c in df.columns]), detail, per90], axis=1).copy()
 
         per90_map = {
             "Gls_adj": "Gls",
@@ -841,7 +854,7 @@ class FootballDataProcessor:
             return df
         fm = pd.read_csv(path).drop_duplicates("Row_Key")
         keep = ["Row_Key", "FM_Min"] + [c for c in FOTMOB_METRICS if c in fm.columns] \
-            + [c for c in FOTMOB_RATE_COLUMNS if c in fm.columns]
+            + [c for c in FOTMOB_RATE_COLUMNS if c in fm.columns] + [c for c in FOTMOB_DETAIL if c in fm.columns]
         df = df.drop(columns=[c for c in keep if c != "Row_Key" and c in df.columns])
         df = df.merge(fm[keep], on="Row_Key", how="left")
         df["FM_90s"] = df["FM_Min"] / 90.0

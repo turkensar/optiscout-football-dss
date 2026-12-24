@@ -212,8 +212,15 @@ boşluk FotMob'un sezon istatistik dosyalarıyla doldurulur (`scripts/update_fot
 - **Skora katkı:** Hücumda xG (%25) ve ceza sahası teması (%15); yaratıcılıkta xA (%20), yaratılan şans
   (%15) ve çizgi kıran pas (%15); savunmada top kazanma (%20) ve önde top kazanma (%20); kalecilikte
   önlenen gol (%30). Bu metrikler de diğerleri gibi küçük örneklem ve lig gücü düzeltmesinden geçer.
+- **Yalnızca profilde gösterilenler:** müdahale, pas arası, uzaklaştırma, blok, şuta yol açan hata,
+  yaptırılan ve kazandırılan penaltı, kaçırılan büyük şans, isabetli uzun top; kalecide yüksek top alma ve
+  kaleden çıkış. Bunlar skora, benzerliğe ve değer modeline girmez (`data_processor.FOTMOB_DETAIL`).
+  Şuta yol açan hata Arjantin ve Çekya'da verilmiyor. FotMob 90 dakikalık listelere yalnızca takımının
+  maçlarının yaklaşık yarısında oynayanları alır; sınırın altındaki oyuncuda bu metrikler boştur.
 - **Eksik veri:** FotMob'un listelemediği oyuncuda o metrik atlanır ve ağırlığı diğer metriklere dağılır
-  (50 sayılmaz). PPDA hiçbir ücretsiz kaynakta tüm ligler için yok; önde pres için "son üçte birde top
+  (ne 0 ne 50 sayılır). İki durum vardır: takımının maçlarının yaklaşık yarısından azında oynayanlar (çizgi kıran
+  pas, ceza sahası teması, top kazanma...) ve FotMob'un o istatistiği hiç vermediği ligler (Hırvatistan, Çekya ve
+  Sırbistan'da xG, xA ve önlenen gol; Arjantin'de ceza sahası teması ve önde top kazanma). PPDA hiçbir ücretsiz kaynakta tüm ligler için yok; önde pres için "son üçte birde top
   kazanma" kullanılır.
 
 ## 🥊 Sofascore Metrikleri (ikili mücadele, hava topu, top kaybı)
@@ -306,28 +313,28 @@ Bir **gradient boosting** modeli (HistGradientBoosting), oyuncunun bu sezonki pe
 * **Kulüp gücü performans değerine bilerek konmadı:** Takım arkadaşlarının ortalama değeri (oyuncunun kendisi hariç) eklenince hata düşer; ama model "küçük kulüpteki iyi oyuncu ucuzdur" diye öğrenir ve tam da aranan gizli cevherleri ıskalar. Kulüp gücüyle ayrı bir **kulüp dahil tahmin** de üretilir ve profilde gösterilir; ikisi arasındaki fark kulübün ve itibarın fiyata etkisidir.
 * **Model seçimi:** Gradient boosting yaş x performans, lig x performans gibi etkileşimleri yakalar ve eksik metrikleri (FotMob/Sofascore'da olmayan oyuncu) kendisi işler. Yorumlanabilir etkiler ("+10 skor puanı değeri yüzde kaç artırır?") için doğrusal Ridge modeli ayrıca eğitilir.
 
-**Sonuçlar (5 katlı gruplu çapraz doğrulama, 6.845 oyuncu, Aralık 2026):**
+**Sonuçlar (5 katlı gruplu çapraz doğrulama, 6.857 oyuncu, Aralık 2026):**
 
 | Model | R² (log değer) | Ortanca hata |
 | :--- | :---: | :---: |
 | Yalnızca yaş + lig + rol | 0.55 | – |
-| Doğrusal model (Ridge, eski fırsat modeli) | 0.69 | %54 |
+| Doğrusal model (Ridge, eski fırsat modeli) | 0.70 | %53 |
 | + sözleşme süresi, FotMob/Sofascore ve ek metrikler, gradient boosting | 0.76 | %47 |
-| + geçmiş iki sezon ve milli takım (**fırsat modeli**) | 0.80 | **%43** |
+| + geçmiş iki sezon ve milli takım (**fırsat modeli**) | 0.80 | **%42** |
 | + kulüp gücü ve Avrupa kupası dakikası (**kulüp dahil tahmin**) | 0.85 | %35 |
 
 €500K altındaki değerler Transfermarkt'ta kaba yuvarlandığından (bu dilimde hata ~%100) fırsat modelinin hatası onlarsız %40'tır. Takımın gücüne bağlı metrikler (ham +/-, takıma etki, Avrupa kupası dakikası) hatayı biraz daha düşürür ama kulüp gücüyle aynı sorunu taşır (küçük kulüpteki iyi oyuncuyu ucuz sayar); bu yüzden fırsat modelinde yoktur.
 
 **Geçmiş sezonlar** (`scripts/build_prev_seasons.py`, `data/prev_seasons.csv`): [transfermarkt-datasets](https://github.com/dcaribou/transfermarkt-datasets) (CC0) maç kayıtlarından son iki tamamlanan sezonun lig dakikası ve gol+asist üretimi, toplam lig dakikası ve son ~2,5 yıldaki milli takım turnuvası dakikası (Dünya Kupası, EURO, Copa América...). Veri seti ~14 Avrupa ligini kapsar (Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Primeira Liga, Süper Lig, Belçika, İskoçya, Yunanistan, Danimarka, Rusya, Ukrayna); Championship, MLS, Güney Amerika ve Orta/Doğu Avrupa liglerinden gelen oyuncularda boş kalır ve model onlar için bu bilgi olmadan tahmin eder (eğitim oyuncularının ~%49'unda geçmiş sezon verisi var). Veri güncellemesinde yeniden üretilir.
 
-Hata ligden lige değişir: Premier League'de en düşük, büyük kulüp primlerinin yüksek olduğu Portekiz, Yunanistan, İskoçya ve Süper Lig'de en yüksektir. **Bulgu:** Bu sezonun performansı piyasa değerinin ancak bir kısmını açıklar; değeri asıl belirleyen kulüp, lig, itibar ve geçmiş sezonlardır. Piyasanın güncel performansı yeterince fiyatlamaması, fırsat tespitinin dayandığı boşluktur (*Moneyball* yaklaşımı). Geçmiş sezonlar hatayı %47'den %43'e indirdi; kalan hatanın büyük kısmı kulüp itibarı (bilerek modelde değil) ve geçmiş sezon verisi olmayan liglerdir.
+Hata ligden lige değişir: Premier League'de en düşük, büyük kulüp primlerinin yüksek olduğu Portekiz, Yunanistan, İskoçya ve Süper Lig'de en yüksektir. **Bulgu:** Bu sezonun performansı piyasa değerinin ancak bir kısmını açıklar; değeri asıl belirleyen kulüp, lig, itibar ve geçmiş sezonlardır. Piyasanın güncel performansı yeterince fiyatlamaması, fırsat tespitinin dayandığı boşluktur (*Moneyball* yaklaşımı). Geçmiş sezonlar hatayı %47'den %43'e, FotMob'daki eksik verinin 0 sayılması hatasının düzeltilmesi %42'ye indirdi; kalan hatanın büyük kısmı kulüp itibarı (bilerek modelde değil) ve geçmiş sezon verisi olmayan liglerdir.
 
 ### 🧪 Geriye dönük test: model gerçekten işe yarıyor mu?
 
 `scripts/backtest.py` modeli iki ayrı sınava sokar; tablolar `data/backtest_report.md` dosyasında ve uygulamanın Metodoloji sayfasındadır.
 
-* **Bir sonraki güncelleme (Temmuz → Aralık 2026, 3.970 oyuncu, 19 lig):** model yalnızca yaz değerlerini ve sonbahar performansını gördü. Fırsat listesine giren 147 oyuncunun %72'sinin değeri Transfermarkt'ın kış güncellemesinde en az %25 arttı; aynı derecede iyi oynayıp ucuz görünmeyenlerde bu oran %43, listede olmayan herkeste %34.
-* **Bir yıl sonrası (2022-23, 2023-24, 2024-25 bitimi, 6.590 oyuncu-sezon, 12 lig):** yalnızca yaş, dakika ve gol+asist kullanan basit modelin "ucuz" dediği oyuncularda sonraki değer artışına dair **hiçbir sinyal yok** (t ≈ 0). FotMob metrikleri eklenince etki her üç sezonda da anlamlı ama **küçük** (t = 3,0-5,7).
+* **Bir sonraki güncelleme (Temmuz → Aralık 2026, 3.970 oyuncu, 19 lig):** model yalnızca yaz değerlerini ve sonbahar performansını gördü. Fırsat listesine giren 135 oyuncunun %74'ünün değeri Transfermarkt'ın kış güncellemesinde en az %25 arttı; aynı derecede iyi oynayıp ucuz görünmeyenlerde bu oran %43, listede olmayan herkeste %34.
+* **Bir yıl sonrası (2022-23, 2023-24, 2024-25 bitimi, 6.590 oyuncu-sezon, 12 lig):** yalnızca yaş, dakika ve gol+asist kullanan basit modelin "ucuz" dediği oyuncularda sonraki değer artışına dair **hiçbir sinyal yok** (t ≈ 0). FotMob metrikleri eklenince etki her üç sezonda da anlamlı ama **küçük** (t = 3,2-5,9).
 * **Sonuç:** modelin asıl becerisi, piyasa güncellenmeden önce doğru yönü görmektir; uzun vadeli değer artışı için genç yaş ve reyting, fırsat katsayısından daha güçlü göstergelerdir. Ölçülen şey Transfermarkt değeridir, gerçek bonservis ya da sahadaki başarı değildir.
 
 Bu nedenle liste bir **karar değil, ön elemedir**: sakatlık geçmişi, potansiyel ve sezonun ilk haftalarındaki şans faktörü modelde yoktur.

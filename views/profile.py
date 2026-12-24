@@ -197,6 +197,30 @@ with c_form:
             + " Tarihler kıyaslanabilsin diye yalnızca FBref metrikleriyle hesaplanır; güncel skordan birkaç puan, bazı oyuncularda daha fazla farklı olabilir; değişimin yönüne bakın."
         )
 
+# ---- FotMob ayrıntıları (skora girmez)
+st.markdown("**🔎 Ayrıntılı metrikler**")
+detail = pp.detail_table(df, row_key)
+if detail.empty:
+    st.caption("Bu oyuncu için FotMob ayrıntısı yok.")
+else:
+    st.dataframe(
+        detail[["Label", "Total", "Per90", "Percentile", "Direction"]].rename(columns={
+            "Label": "Metrik", "Total": "Sezon toplamı", "Per90": "90 dk başına", "Percentile": "Yüzdelik",
+            "Direction": "Nasıl okunur"}),
+        hide_index=True, width="stretch", key="profile_detail",
+        column_config={
+            "90 dk başına": st.column_config.NumberColumn(format="%.2f"),
+            "Yüzdelik": st.column_config.ProgressColumn(
+                min_value=0, max_value=100, format="%d",
+                help="Rolündeki oyuncular içinde, 90 dakika başına. Az olan iyi metriklerde ters çevrilir.")},
+    )
+    _few = "" if detail["Metric"].isin(["FM_Tackles", "FM_High_Claims"]).any() else (
+        " Müdahale, uzaklaştırma gibi sayıları FotMob yalnızca takımının maçlarının yaklaşık yarısında "
+        "oynayanlar için verir; bu oyuncu o sınırın altında.")
+    st.caption("Kaynak: FotMob. OptiScout skoruna girmez. \"Takıma bağlı\" olanlar iyi ya da kötü diye "
+               "okunmamalı: çok savunma yapan takımın stoperi daha çok uzaklaştırır, çok pozisyona giren "
+               "forvet daha çok kaçırır." + _few)
+
 with st.expander("📋 Bütün metrikler"):
     st.dataframe(
         table[["Group", "Label", "Value_Text", "Percentile", "Peers"]].rename(columns={

@@ -130,7 +130,10 @@ def fetch_fotmob_history(season: int) -> pd.DataFrame:
 
 
 def fotmob_cols(fm: pd.DataFrame) -> list:
-    return [c for c in fm.columns if c.startswith("FM_") and c not in ("FM_Min", "FM_MP")]
+    """Gelişmiş modelin FotMob girdileri. Yalnızca profilde gösterilen ayrıntılar (FOTMOB_DETAIL) skorda ve
+    canlı modelde olmadığı için burada da yoktur."""
+    from data_processor import FOTMOB_DETAIL
+    return [c for c in fm.columns if c.startswith("FM_") and c not in ("FM_Min", "FM_MP", *FOTMOB_DETAIL)]
 
 
 def match_fotmob(fm: pd.DataFrame, app: pd.DataFrame, season: int) -> pd.Series:
