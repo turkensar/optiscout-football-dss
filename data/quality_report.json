@@ -1,11 +1,11 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-24",
  "summary": {
-  "rows": 10758,
-  "players": 10327,
+  "rows": 10773,
+  "players": 10341,
   "value_%": 86.1,
-  "multi_club_players": 429,
-  "left_club_rows": 486
+  "multi_club_players": 430,
+  "left_club_rows": 488
  },
  "leagues": [
   {
@@ -43,12 +43,12 @@
   },
   {
    "League": "Bundesliga",
-   "Rows": 436,
+   "Rows": 440,
    "Clubs": 18,
-   "Value_%": 87.2,
-   "SubPos_%": 87.4,
-   "FotMob_%": 62.6,
-   "Sofascore_%": 98.2,
+   "Value_%": 87.3,
+   "SubPos_%": 87.5,
+   "FotMob_%": 62.0,
+   "Sofascore_%": 97.3,
    "Multi_Club_Rows": 18,
    "Left_Club": 6
   },
@@ -120,14 +120,14 @@
   },
   {
    "League": "La Liga",
-   "Rows": 503,
+   "Rows": 511,
    "Clubs": 20,
-   "Value_%": 87.7,
-   "SubPos_%": 88.1,
-   "FotMob_%": 53.9,
-   "Sofascore_%": 88.5,
-   "Multi_Club_Rows": 19,
-   "Left_Club": 13
+   "Value_%": 86.9,
+   "SubPos_%": 87.7,
+   "FotMob_%": 53.0,
+   "Sofascore_%": 86.5,
+   "Multi_Club_Rows": 20,
+   "Left_Club": 15
   },
   {
    "League": "Liga Profesional Argentina",
@@ -137,7 +137,7 @@
    "SubPos_%": 89.0,
    "FotMob_%": 33.6,
    "Sofascore_%": 83.6,
-   "Multi_Club_Rows": 182,
+   "Multi_Club_Rows": 183,
    "Left_Club": 97
   },
   {
@@ -164,12 +164,12 @@
   },
   {
    "League": "Premier League",
-   "Rows": 472,
+   "Rows": 474,
    "Clubs": 20,
    "Value_%": 98.1,
    "SubPos_%": 98.1,
-   "FotMob_%": 65.0,
-   "Sofascore_%": 98.5,
+   "FotMob_%": 64.8,
+   "Sofascore_%": 98.1,
    "Multi_Club_Rows": 38,
    "Left_Club": 10
   },
@@ -179,7 +179,7 @@
    "Clubs": 18,
    "Value_%": 85.3,
    "SubPos_%": 85.7,
-   "FotMob_%": 59.4,
+   "FotMob_%": 60.5,
    "Sofascore_%": 95.0,
    "Multi_Club_Rows": 23,
    "Left_Club": 19
@@ -208,12 +208,12 @@
   },
   {
    "League": "Serie A",
-   "Rows": 518,
+   "Rows": 519,
    "Clubs": 20,
    "Value_%": 93.8,
    "SubPos_%": 94.8,
-   "FotMob_%": 60.2,
-   "Sofascore_%": 97.9,
+   "FotMob_%": 60.1,
+   "Sofascore_%": 97.7,
    "Multi_Club_Rows": 36,
    "Left_Club": 22
   },
@@ -252,164 +252,51 @@
   }
  ],
  "changes": {
-  "new_matches": 25,
-  "lost_matches": 2,
-  "changed_values": 352,
-  "unusual_jumps": [
-   {
-    "Row_Key": "Jacobo Ramón|2005|Como",
-    "Before": 30000000.0,
-    "After": 65000000.0
-   },
-   {
-    "Row_Key": "Diego Moreira|2004|Milan",
-    "Before": 25000000.0,
-    "After": 60000000.0
-   },
-   {
-    "Row_Key": "Alphadjo Cissè|2006|Milan",
-    "Before": 6000000.0,
-    "After": 40000000.0
-   },
-   {
-    "Row_Key": "Gustavo Varela|2005|Monza",
-    "Before": 3000000.0,
-    "After": 28000000.0
-   },
-   {
-    "Row_Key": "Martin Baturina|2003|Como",
-    "Before": 30000000.0,
-    "After": 55000000.0
-   },
-   {
-    "Row_Key": "Lucas Da Cunha|2001|Como",
-    "Before": 20000000.0,
-    "After": 40000000.0
-   },
-   {
-    "Row_Key": "Gonçalo Ramos|2001|Milan",
-    "Before": 30000000.0,
-    "After": 50000000.0
-   },
-   {
-    "Row_Key": "Alieu Njie|2005|Torino",
-    "Before": 3000000.0,
-    "After": 18000000.0
-   },
-   {
-    "Row_Key": "Alieu Njie|2005|Fiorentina",
-    "Before": 3000000.0,
-    "After": 18000000.0
-   },
-   {
-    "Row_Key": "Gustav Isaksen|2001|Lazio",
-    "Before": 15000000.0,
-    "After": 30000000.0
-   },
-   {
-    "Row_Key": "Alessandro Romano|2006|Cagliari",
-    "Before": 500000.0,
-    "After": 15000000.0
-   },
-   {
-    "Row_Key": "Farés Ghedjemis|2002|Frosinone",
-    "Before": 600000.0,
-    "After": 15000000.0
-   },
-   {
-    "Row_Key": "Reda Belahyane|2004|Lazio",
-    "Before": 6800000.0,
-    "After": 20000000.0
-   },
-   {
-    "Row_Key": "Romano Floriani|2003|Lazio",
-    "Before": 2500000.0,
-    "After": 15000000.0
-   },
-   {
-    "Row_Key": "Antonio Raimondo|2004|Frosinone",
-    "Before": 3000000.0,
-    "After": 15000000.0
-   },
-   {
-    "Row_Key": "Christos Mandas|2001|Lazio",
-    "Before": 8000000.0,
-    "After": 20000000.0
-   },
-   {
-    "Row_Key": "Tijjani Noslin|1999|Lazio",
-    "Before": 8000000.0,
-    "After": 20000000.0
-   },
-   {
-    "Row_Key": "Lorenzo Palmisani|2004|Frosinone",
-    "Before": 200000.0,
-    "After": 12000000.0
-   },
-   {
-    "Row_Key": "Giorgi Kvernadze|2003|Frosinone",
-    "Before": 4000000.0,
-    "After": 15000000.0
-   },
-   {
-    "Row_Key": "Paul Mendy|2007|Cagliari",
-    "Before": 7000000.0,
-    "After": 18000000.0
-   },
-   {
-    "Row_Key": "Milutin Osmajić|1999|Genoa",
-    "Before": 2000000.0,
-    "After": 12000000.0
-   },
-   {
-    "Row_Key": "Milutin Osmajić|1999|Preston",
-    "Before": 2000000.0,
-    "After": 12000000.0
-   }
-  ]
+  "new_matches": 11,
+  "lost_matches": 1,
+  "changed_values": 0,
+  "unusual_jumps": []
  },
  "source_age_days": {
-  "big5_updated": 8,
-  "transfermarkt_snapshot": 169,
-  "sofascore_updated": 6,
-  "fbref:austrian_bundesliga": 11,
-  "fbref:belgian_pro_league": 11,
-  "fbref:brasileirao": 11,
-  "fbref:championship": 11,
-  "fbref:croatian_football_league": 11,
-  "fbref:czech_first_league": 11,
-  "fbref:danish_superliga": 11,
-  "fbref:ekstraklasa": 11,
-  "fbref:eredivisie": 11,
-  "fbref:liga_profesional_argentina": 11,
-  "fbref:mls": 11,
-  "fbref:primeira_liga": 11,
-  "fbref:scottish_premiership": 11,
-  "fbref:serbian_superliga": 11,
-  "fbref:super_league_greece": 11,
-  "fbref:super_lig": 11,
-  "fbref:swiss_super_league": 11,
-  "transfermarkt_live:A1": 6,
-  "transfermarkt_live:ARG1": 6,
-  "transfermarkt_live:BE1": 0,
-  "transfermarkt_live:BRA1": 6,
-  "transfermarkt_live:DK1": 6,
-  "transfermarkt_live:ES1": 6,
-  "transfermarkt_live:FR1": 6,
-  "transfermarkt_live:GB1": 5,
-  "transfermarkt_live:GB2": 6,
-  "transfermarkt_live:IT1": 0,
-  "transfermarkt_live:KR1": 6,
-  "transfermarkt_live:L1": 6,
-  "transfermarkt_live:NL1": 6,
-  "transfermarkt_live:PL1": 6,
-  "transfermarkt_live:PO1": 6,
-  "transfermarkt_live:SC1": 6,
-  "transfermarkt_live:SER1": 6,
-  "transfermarkt_live:TR1": 0,
-  "transfermarkt_live:TS1": 6
+  "big5_updated": 1,
+  "transfermarkt_snapshot": 171,
+  "sofascore_updated": 8,
+  "fbref:austrian_bundesliga": 13,
+  "fbref:belgian_pro_league": 13,
+  "fbref:brasileirao": 13,
+  "fbref:championship": 13,
+  "fbref:croatian_football_league": 13,
+  "fbref:czech_first_league": 13,
+  "fbref:danish_superliga": 13,
+  "fbref:ekstraklasa": 13,
+  "fbref:eredivisie": 13,
+  "fbref:liga_profesional_argentina": 13,
+  "fbref:mls": 13,
+  "fbref:primeira_liga": 13,
+  "fbref:scottish_premiership": 13,
+  "fbref:serbian_superliga": 13,
+  "fbref:super_league_greece": 13,
+  "fbref:super_lig": 13,
+  "fbref:swiss_super_league": 13,
+  "transfermarkt_live:A1": 8,
+  "transfermarkt_live:ARG1": 8,
+  "transfermarkt_live:BE1": 2,
+  "transfermarkt_live:BRA1": 8,
+  "transfermarkt_live:DK1": 8,
+  "transfermarkt_live:ES1": 8,
+  "transfermarkt_live:FR1": 8,
+  "transfermarkt_live:GB1": 7,
+  "transfermarkt_live:GB2": 8,
+  "transfermarkt_live:IT1": 2,
+  "transfermarkt_live:KR1": 8,
+  "transfermarkt_live:L1": 8,
+  "transfermarkt_live:NL1": 8,
+  "transfermarkt_live:PL1": 8,
+  "transfermarkt_live:PO1": 8,
+  "transfermarkt_live:SC1": 8,
+  "transfermarkt_live:SER1": 8,
+  "transfermarkt_live:TR1": 2,
+  "transfermarkt_live:TS1": 8
  },
- "warnings": [
-  "22 oyuncunun piyasa değeri olağan dışı değişti (>%60 ve ≥ €10M); kontrol edin."
- ]
+ "warnings": []
 }
