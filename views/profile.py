@@ -221,6 +221,31 @@ else:
                "okunmamalı: çok savunma yapan takımın stoperi daha çok uzaklaştırır, çok pozisyona giren "
                "forvet daha çok kaçırır." + _few)
 
+_pages = pp.load_pages()
+_pt = pp.page_table(df, row_key, _pages)
+if not _pt.empty:
+    st.markdown(f"**🔬 Ek ayrıntılar** ({info['league']} oyuncularıyla kıyas)")
+    st.dataframe(
+        _pt[["Label", "Total", "Per90", "Percentile", "Direction"]].rename(columns={
+            "Label": "Metrik", "Total": "Sezon toplamı", "Per90": "90 dk başına", "Percentile": "Yüzdelik",
+            "Direction": "Nasıl okunur"}),
+        hide_index=True, width="stretch", key="profile_pages",
+        column_config={
+            "Sezon toplamı": st.column_config.NumberColumn(format="%.1f"),
+            "90 dk başına": st.column_config.NumberColumn(format="%.2f"),
+            "Yüzdelik": st.column_config.ProgressColumn(
+                min_value=0, max_value=100, format="%d",
+                help="Aynı ligde aynı roldeki oyuncular içinde. Az olan iyi metriklerde ters çevrilir.")},
+    )
+    _me = _pages[_pages["Row_Key"] == row_key].iloc[0]
+    _goals = pp.goal_breakdown(row_key, _pages)
+    if _goals:
+        st.markdown(f"⚽ {_goals}")
+    _cp = _me.get("FP_Cross_Pct")
+    st.caption((f"Orta isabeti %{_cp:.0f}. " if pd.notna(_cp) else "")
+               + f"Kaynak: FotMob oyuncu sayfası, {pd.Timestamp(_me['Date']):%d.%m.%Y}. Skora girmez; "
+                 "haftalık güncellemeyle yenilenmez.")
+
 with st.expander("📋 Bütün metrikler"):
     st.dataframe(
         table[["Group", "Label", "Value_Text", "Percentile", "Peers"]].rename(columns={

@@ -7,6 +7,8 @@ Alt skorlar (Hücum, Yaratıcılık...) zaten rol içi 0-100 yüzdeliktir; istat
 ikili mücadele %...) burada yüzdeliğe çevrilir. "Az olan iyi" metriklerde (top kaybı, yenilen
 gol) sıralama ters çevrilir.
 """
+import os
+
 import numpy as np
 import pandas as pd
 
@@ -40,7 +42,14 @@ DETAIL_GK = [("FM_High_Claims", "Yüksek top alma", "+"), ("FM_Sweeper", "Kalede
 DETAIL_DEFENSIVE = _D_DEF + _D_ERR + _D_LONG + _D_ATT
 DETAIL_ATTACKING = _D_ATT + _D_LONG + _D_DEF + _D_ERR
 _ATTACKING_ROLES = {"AM", "W", "ST", "FW"}
-DIRECTION_TR = {"+": "çok olan iyi", "-": "az olan iyi", "~": "takıma bağlı"}
+DIRECTION_TR = {"+": "çok olan iyi", "-": "az olan iyi", "~": "takıma bağlı", "-~": "az olan iyi, takıma bağlı"}
+
+# Oyuncu sayfalarından okunan ek ayrıntılar (scripts/update_fotmob_pages.py; şimdilik yalnızca Süper Lig)
+PAGES_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "fotmob_pages.csv")
+PAGE_GK = [("FP_Errors_Goal", "Gole yol açan hata", "-")]
+PAGE_OUTFIELD = [("FP_npxG", "Penaltısız xG", "+"), ("FP_Crosses", "İsabetli orta", "+"),
+                 ("FP_Dribbled_Past", "Çalım yeme", "-"), ("FP_OnPitch_GA", "Sahadayken yenen gol", "-~"),
+                 ("FP_OnPitch_xGA", "Sahadayken rakibin xG'si", "-~")]
 
 
 def pick_row(df: pd.DataFrame, row_key: str) -> pd.Series:
@@ -119,6 +128,53 @@ def detail_table(pool: pd.DataFrame, row_key: str) -> pd.DataFrame:
     out = pd.DataFrame(rows, columns=["Metric", "Label", "Total", "Per90", "Percentile", "Direction", "Peers"])
     out["Percentile"] = out["Percentile"].astype(float).round(0)
     return out
+
+
+def load_pages(path: str = None) -> pd.DataFrame:
+    """data/fotmob_pages.csv ya da dosya yoksa boş tablo."""
+    try:
+        return pd.read_csv(path or PAGES_PATH).drop_duplicates("Row_Key")
+    except (OSError, ValueError):
+        return pd.DataFrame(columns=["Row_Key", "League_Folder", "Date", "FP_Min"])
+
+
+def page_table(pool: pd.DataFrame, row_key: str, pages: pd.DataFrame) -> pd.DataFrame:
+    """Oyuncu sayfası ayrıntıları (detail_table ile aynı sütunlar). Kıyas, aynı lig ve roldeki,
+    havuzda (süre filtresini geçen) olan oyuncularladır; oyuncunun verisi yoksa boş tablo."""
+    cols = ["Metric", "Label", "Total", "Per90", "Percentile", "Direction", "Peers"]
+    me = pages[pages["Row_Key"] == row_key]
+    if me.empty:
+        return pd.DataFrame(columns=cols)
+    me, p = me.iloc[0], pick_row(pool, row_key)
+    same = pool[pool["Score_Group"] == p.get("Score_Group")]["Row_Key"]
+    peers = pages[pages["Row_Key"].isin(same) & (pages["League_Folder"] == me["League_Folder"])]
+    rows = []
+    for col, label, direction in (PAGE_GK if role_of(p) == "GK" else PAGE_OUTFIELD):
+        if col not in pages.columns or pd.isna(me[col]) or not me["FP_Min"] > 0:
+            continue
+        rate = peers[col] / peers["FP_Min"] * 90
+        x, n = me[col] / me["FP_Min"] * 90, int(rate.notna().sum())
+        rows.append({"Metric": col, "Label": label, "Total": round(float(me[col]), 1), "Per90": round(float(x), 2),
+                     "Percentile": _percentile(rate, x, direction[0] != "-") if n >= MIN_PEERS else np.nan,
+                     "Direction": DIRECTION_TR[direction], "Peers": n})
+    out = pd.DataFrame(rows, columns=cols)
+    out["Percentile"] = out["Percentile"].astype(float).round(0)
+    return out
+
+
+def goal_breakdown(row_key: str, pages: pd.DataFrame) -> str:
+    """Gollerin atılış biçimi: '11 gol: 11 sol ayak · 1 ceza sahası dışından, 1 penaltı'. Gol yoksa boş metin."""
+    me = pages[pages["Row_Key"] == row_key]
+    if me.empty or "FP_Goals" not in me.columns or not me.iloc[0]["FP_Goals"] > 0:
+        return ""
+    r = me.iloc[0]
+
+    def parts(items):
+        return ", ".join(f"{int(r[c])} {t}" for c, t in items if r[c] > 0)
+    how = parts([("FP_Goals_Left", "sol ayak"), ("FP_Goals_Right", "sağ ayak"), ("FP_Goals_Head", "kafa")])
+    where = parts([("FP_Goals_OutBox", "ceza sahası dışından"), ("FP_Goals_FK", "serbest vuruştan"),
+                   ("FP_Goals_Pen", "penaltı")])
+    return f"{int(r['FP_Goals'])} gol: " + " · ".join(x for x in (how, where) if x)
 
 
 def strengths_weaknesses(table: pd.DataFrame, n: int = 4) -> tuple:

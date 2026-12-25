@@ -217,6 +217,10 @@ boşluk FotMob'un sezon istatistik dosyalarıyla doldurulur (`scripts/update_fot
   kaleden çıkış. Bunlar skora, benzerliğe ve değer modeline girmez (`data_processor.FOTMOB_DETAIL`).
   Şuta yol açan hata Arjantin ve Çekya'da verilmiyor. FotMob 90 dakikalık listelere yalnızca takımının
   maçlarının yaklaşık yarısında oynayanları alır; sınırın altındaki oyuncuda bu metrikler boştur.
+- **Oyuncu sayfalarından gelenler (yalnızca Süper Lig):** çalım yeme, isabetli orta, penaltısız xG, oyuncu
+  sahadayken yenen gol ve rakibin xG'si, gollerin atılış biçimi, kalecide gole yol açan hata
+  (`scripts/update_fotmob_pages.py` → `data/fotmob_pages.csv`). Profilde gösterilir, skora girmez. Her oyuncunun
+  sayfası tek tek ve yavaş okunduğu için haftalık işe bağlı değildir; elle yenilenir.
 - **Eksik veri:** FotMob'un listelemediği oyuncuda o metrik atlanır ve ağırlığı diğer metriklere dağılır
   (ne 0 ne 50 sayılır). İki durum vardır: takımının maçlarının yaklaşık yarısından azında oynayanlar (çizgi kıran
   pas, ceza sahası teması, top kazanma...) ve FotMob'un o istatistiği hiç vermediği ligler (Hırvatistan, Çekya ve
