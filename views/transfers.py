@@ -177,8 +177,8 @@ else:
             revenue_m = plan["sale_revenue_eur"] / 1e6
             net_m = plan["spent_eur"] / 1e6 - revenue_m
             k3.metric(
-                "Harcanan" + (" (net)" if revenue_m > 0 else ""),
-                fmt_value(net_m if revenue_m > 0 else plan["spent_eur"] / 1e6),
+                "Kasaya kalan" if net_m < 0 else "Harcanan" + (" (net)" if revenue_m > 0 else ""),
+                fmt_value(abs(net_m) if revenue_m > 0 else plan["spent_eur"] / 1e6),
                 delta=(f"alım {fmt_value(plan['spent_eur'] / 1e6)} − satış {fmt_value(revenue_m)}"
                        if revenue_m > 0 else f"{fmt_value(plan_budget_m - plan['spent_eur'] / 1e6)} kaldı"),
                 delta_color="off",

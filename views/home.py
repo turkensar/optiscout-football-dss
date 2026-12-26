@@ -54,7 +54,7 @@ with c1:
 
 with c2:
     st.markdown("**💎 Öne çıkan fırsatlar**")
-    st.caption("Rolünde ilk %25, piyasa değeri performansına göre tahminin en altında kalanlar.")
+    st.caption("Rolünde ilk %25, model tahmini piyasa değerinin en az 1,5 katı olanlar.")
     if has_values:
         vm = cached_value_model(data_key)
         opp = vm.opportunities(min_value_eur=1e6, max_age=27, leagues=list(selected_leagues), top_n=8)

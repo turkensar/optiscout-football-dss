@@ -295,7 +295,7 @@ def run_next_update(tm: dict, start: str) -> dict:
                                      vm.y, cv=folds)
     t["Ratio"] = np.exp(t["LogPred"]) / t["V0"]
     vm.predictions = t.assign(Value_Ratio=t["Ratio"])
-    listed = vm.opportunities(min_value_eur=1e6, max_age=27, top_n=10 ** 6)
+    listed = vm.opportunities(min_value_eur=1e6, max_age=27, top_n=10 ** 6, min_ratio=0)
     leagues = fresh_leagues(versions)
     d = t[t["V1"].notna() & (t["V0"] >= MIN_VALUE_EUR) & t["League"].isin(leagues)]
     d = _add_change(d.sort_values("Min").drop_duplicates("TM_Player_ID", keep="last").copy())

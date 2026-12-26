@@ -673,6 +673,19 @@ class FootballDataProcessor:
         # Güncel Transfermarkt kadrosuna göre kulüpten ayrılmış oyuncu hiçbir kulüpte "güncel" değil
         return flag & ~left
 
+    @staticmethod
+    def _split_same_name_players(df: pd.DataFrame) -> pd.DataFrame:
+        """Adı ve doğum yılı aynı ama Transfermarkt numarası farklı olanlar ayrı kişidir (ör. PSG'nin
+        ve Genoa'nın Vitinha'sı): kimliklerine numara eklenir. Numarası bilinmeyen satır ortak
+        kimlikte kalır. Row_Key değişmez; diğer veri dosyaları ona göre eşleşir."""
+        if "Player_ID" not in df.columns:
+            return df
+        tm = pd.to_numeric(df["TM_Player_ID"], errors="coerce")
+        clash = (tm.groupby(df["Player_ID"]).transform("nunique") > 1) & tm.notna()
+        if clash.any():
+            df.loc[clash, "Player_ID"] += "#" + tm[clash].astype(int).astype(str)
+        return df
+
     def _attach_market_values(self, df: pd.DataFrame) -> pd.DataFrame:
         if os.path.exists(self.market_path):
             mv = pd.read_csv(self.market_path)
@@ -692,6 +705,7 @@ class FootballDataProcessor:
             df["TM_Contract_Expiry"] = np.nan
             df["TM_Foot"] = None
             df["TM_Height_cm"] = np.nan
+        df = self._split_same_name_players(df)
         df["Moved_Since_Snapshot"] = moved_since_snapshot(df)
         df["Left_Club"] = self._left_club_by_live_tm(df)
         df = self._apply_contract_overrides(df)

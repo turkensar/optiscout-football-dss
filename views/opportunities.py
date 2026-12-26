@@ -76,7 +76,7 @@ else:
         )
     quantile = {"Rolünde en iyi %10": 0.9, "Rolünde en iyi %25": 0.75, "Rolünde en iyi %50": 0.5}[perf_label]
 
-    opp = vm.opportunities(
+    _filters = dict(
         min_value_eur=opp_min_value * 1e6,
         min_minutes=450,
         performance_quantile=quantile,
@@ -84,10 +84,17 @@ else:
         roles=opp_roles or None,
         leagues=list(selected_leagues),
         contract_statuses=["free", "last_year"] if only_expiring else None,
-        top_n=25,
     )
+    opp = vm.opportunities(top_n=25, **_filters)
+    _all = vm.opportunities(top_n=10 ** 6, min_ratio=0, **_filters)
+    _n_all = len(vm.opportunities(top_n=10 ** 6, **_filters))
+    _other = len(_all) - _n_all
 
-    st.markdown(f"**{len(opp)} fırsat oyuncu** (en az 450 dakika; fırsat katsayısı = tahmini değer / gerçek değer)")
+    st.markdown(f"**{len(opp)} fırsat oyuncu**" + (f" (toplam {_n_all} içinden ilk 25)" if _n_all > len(opp) else "")
+                + " · en az 450 dakika, fırsat katsayısı (tahmini değer / gerçek değer) en az 1,5")
+    if _other:
+        st.caption(f"Bu filtrelere uyan {_other} oyuncu da iyi oynuyor ama değerine yakın ya da pahalı "
+                   "(katsayı 1,5'in altında), bu yüzden listede yok.")
     if opp.empty:
         st.write("Bu filtrelerle fırsat oyuncu bulunamadı.")
     else:

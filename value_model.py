@@ -62,6 +62,7 @@ PREV_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "pr
 PREV_FEATURES = ["P1_Min", "P1_GA90", "P1_Apps", "P2_Min", "P2_GA90", "Career_Min", "NT_Min"]
 # Avrupa kupası dakikası kulübün gücüne bağlıdır: yalnızca kulüp dahil tahminde kullanılır
 CLUB_ONLY_FEATURES = ["Europe_Min"]
+UNDERPRICED_RATIO = 1.5  # fırsat eşiği: tahmin, piyasa değerinin en az bu katı (geriye dönük testteki tanım)
 LOW_VALUE_EUR = 5e5  # bu değerin altı Transfermarkt'ta kaba yuvarlanır; hata ayrıca onlarsız raporlanır
 SUB_SCORES = ["Attacking_Score", "Creativity_Score", "Defensive_Score", "Goalkeeping_Score"]
 N_FOLDS = 5
@@ -252,11 +253,14 @@ class MarketValueModel:
         top_n: int = 25,
         leagues: list = None,
         contract_statuses: list = None,
+        min_ratio: float = UNDERPRICED_RATIO,
     ) -> pd.DataFrame:
         """
         Fırsat oyuncuları: rolünde üst dilimde performans gösteren (varsayılan: rol içi
         en iyi %25) ama piyasa değeri tahminin çok altında kalan oyuncular.
         `min_value_eur` çok düşük ve güvenilmez değerleri (ör. €200K) dışlar.
+        `min_ratio`: tahmin / gerçek değer en az bu kadar olmalı (yuvarlanmamış oranla). 0 verilirse
+        ucuz olmayanlar da döner. Kulübünden ayrılmış oyuncunun eski kulüp satırı listeye girmez.
         """
         p = self.predictions
         threshold = p.groupby("Score_Group")["OptiScout_Score"].transform(
@@ -268,6 +272,10 @@ class MarketValueModel:
             & (p["Age"] <= max_age)
             & (p["OptiScout_Score"] >= threshold)
         )
+        if min_ratio > 0:
+            mask &= p["Pred_Value_EUR"] / p["Market_Value_EUR"] >= min_ratio
+        if "Is_Current_Club" in p.columns:
+            mask &= p["Is_Current_Club"].astype(bool)
         if roles:
             mask &= p["Score_Group"].isin(roles)
         # Bütün filtreler sıralamadan ÖNCE uygulanır: aksi halde dünya genelindeki ilk N'e

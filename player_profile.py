@@ -14,6 +14,7 @@ import pandas as pd
 
 from data_processor import FOTMOB_DETAIL, ROLE_GROUP_LABELS, applicable_sub_scores
 from headtohead import ROLE_STATS, SUB_LABELS, tr_num
+from value_model import UNDERPRICED_RATIO
 
 # Radara ve güçlü/zayıf yönlere girebilmesi için rol grubunda en az bu kadar değer olmalı
 MIN_PEERS = 15
@@ -217,7 +218,7 @@ def header(row: pd.Series) -> dict:
 
 
 # ---- Değer tahmini ve form geçmişi (profil kutuları)
-UNDERPRICED_RATIO = 1.5   # model tahmini piyasa değerinin bu katı ve üstü: değerinin altında
+# UNDERPRICED_RATIO (1,5) value_model'den gelir: fırsat listesi ve profil aynı eşiği kullanır
 OVERPRICED_RATIO = 0.67   # bu kat ve altı: performansına göre pahalı
 
 

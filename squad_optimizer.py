@@ -422,7 +422,8 @@ class SquadOptimizer:
         # Kisit 5: Butce (toplam piyasa degeri)
         budget_row = None
         if cost is not None and budget_eur is not None:
-            budget_row = add_row(all_vars, cost[var_player], 0.0, budget_eur)
+            # Alt sınır yok: satış geliri alımı aşabilir (net harcama eksi olur, para kasada kalır)
+            budget_row = add_row(all_vars, cost[var_player], -np.inf, budget_eur)
 
         # Kisit 6: Dis transfer sayisi
         if external_mask is not None and max_external is not None:

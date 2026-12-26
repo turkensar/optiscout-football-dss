@@ -92,12 +92,12 @@ def cached_similar_players(min_minutes: int, target_key: str, top_n: int, max_ag
 OWN_SQUAD_MIN_MINUTES = 90
 
 
-def _optimizer(min_minutes, score_mix: tuple, leagues: tuple = None, own_pool: bool = False) -> SquadOptimizer:
+def _optimizer(min_minutes, score_mix: tuple, own_pool: bool = False) -> SquadOptimizer:
     """Karar skoru eklenmiş havuzla optimizer kurar. score_mix = (form ağırlığı, hoca tercihi ağırlığı).
-    own_pool=True: kulüp kadrosu süre filtresinden muaf (bkz. SquadOptimizer.own_squad)."""
+    own_pool=True: kulüp kadrosu süre filtresinden muaf (bkz. SquadOptimizer.own_squad).
+    Skor her zaman bütün liglerle hesaplanır; lig filtresi yalnızca adayları süzer (optimize_starting_xi
+    `selected_leagues`). Önce süzülseydi piyasa değeri yüzdeliği değişir, aynı oyuncunun skoru oynardı."""
     df, _, _ = load_processed_data(min_minutes)
-    if leagues is not None:
-        df = df[df["League"].isin(leagues)]
     form_w, coach_w = score_mix
     pool = None
     if own_pool:
@@ -111,7 +111,7 @@ def _optimizer(min_minutes, score_mix: tuple, leagues: tuple = None, own_pool: b
 
 @st.cache_data(max_entries=64, show_spinner="Optimum 11 hesaplanıyor...")
 def cached_optimize(min_minutes: int, score_mix: tuple, leagues: tuple, excluded_squads: tuple, **kwargs):
-    return _optimizer(min_minutes, score_mix, leagues).optimize_starting_xi(
+    return _optimizer(min_minutes, score_mix).optimize_starting_xi(
         selected_leagues=list(leagues), excluded_squads=list(excluded_squads), **kwargs
     )
 
@@ -119,7 +119,7 @@ def cached_optimize(min_minutes: int, score_mix: tuple, leagues: tuple, excluded
 @st.cache_data(max_entries=16, show_spinner="Bütçe eğrisi hesaplanıyor...")
 def cached_frontier(min_minutes: int, score_mix: tuple, leagues: tuple, excluded_squads: tuple,
                     budgets: tuple, **kwargs):
-    return _optimizer(min_minutes, score_mix, leagues).budget_frontier(
+    return _optimizer(min_minutes, score_mix).budget_frontier(
         list(budgets), selected_leagues=list(leagues), excluded_squads=list(excluded_squads), **kwargs
     )
 
@@ -339,6 +339,8 @@ def fmt_value(v) -> str:
         return "?"
     if abs(v) < 0.0005:
         return "€0"
+    if v < 0:
+        return "−" + fmt_value(-v)
     return f"€{v:,.0f}M" if v >= 1 else f"€{v * 1000:,.0f}K"
 
 
