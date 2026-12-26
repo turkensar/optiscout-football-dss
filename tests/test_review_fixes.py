@@ -97,3 +97,55 @@ def test_split_keeps_transferred_player_together():
 def test_negative_net_spend_is_readable():
     from ui.common import fmt_value
     assert fmt_value(-6) == "−€6M" and fmt_value(-0.5) == "−€500K" and fmt_value(6) == "€6M"
+
+
+# ---- 2. adım: skor düzeltmeleri
+def test_on_off_is_neutral_without_bench_time(df):
+    """Hep sahada olan oyuncunun kenardaki birkaç dakikası skorunu oynatmaz (ör. −89,64)."""
+    always = df[df["Min%"] > 98]
+    assert len(always) > 50 and always["On-Off"].abs().max() > 20
+    assert always["OnOff_adj"].abs().max() < 0.5
+    half = df[df["Min%"].between(40, 60) & (df["Min"] > 600) & (df["On-Off"].abs() > 1)]
+    assert (half["OnOff_adj"].abs() > 0.05).all()
+
+
+def test_penalties_do_not_raise_attacking_score():
+    """Aynı oyuncuya 5 penaltı golü eklemek hücum skorunu artırmaz."""
+    proc = FootballDataProcessor(external_metrics=False)
+    base = proc.clean_and_engineer(270)
+    key = base[(base["Score_Group"] == "ST") & (base["PK"] == 0) & base["Is_Reference"]].iloc[0]["Row_Key"]
+    raw = proc.load_raw_data()
+    row = (raw["Player"] + "|" + pd.to_numeric(raw["Born"], errors="coerce").fillna(0).astype(int).astype(str) + "|"
+           + raw["Squad"]) == key
+    assert row.sum() == 1
+    for col in ("Gls", "PK", "PKatt", "G+A"):
+        raw.loc[row, col] = pd.to_numeric(raw.loc[row, col]) + 5
+    proc.load_raw_data = lambda: raw
+    after = proc.clean_and_engineer(270).set_index("Row_Key").loc[key]
+    before = base.set_index("Row_Key").loc[key]
+    assert after["Gls"] == before["Gls"] + 5
+    assert after["Attacking_Score"] == before["Attacking_Score"]
+
+
+def test_estimated_npxg_matches_real_one(df):
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "fotmob_pages.csv")
+    m = df.merge(pd.read_csv(path)[["Row_Key", "FP_npxG", "FP_Min"]], on="Row_Key").dropna(subset=["FP_npxG", "FM_npxG"])
+    m = m[(m["FP_Min"] - m["FM_Min"]).abs() < 5]  # iki dosya aynı maçları kapsıyorsa
+    if len(m) < 50:
+        pytest.skip("oyuncu sayfaları eski")
+    assert m["FM_npxG"].corr(m["FP_npxG"]) > 0.98
+    assert (m["FM_npxG"] - m["FP_npxG"]).abs().mean() < 0.1
+
+
+def test_rates_use_exact_minutes(df):
+    osi = df[df["Gls"] >= 5]
+    assert ((osi["Gls"] * 90 / osi["Min"]).round(2) - osi["Gls_p90"]).abs().max() < 0.011
+
+
+def test_rank_of_player_above_the_whole_reference():
+    from data_processor import _rank_fraction
+    assert _rank_fraction(3, 0, 3, [False])[0] == 1.0                      # üç referansı da geçti
+    assert _rank_fraction(0, 0, 3, [False])[0] == 0.25                     # dört kişide sonuncu
+    ref = pd.Series([1, 2, 2, 5])
+    left, right = ref.searchsorted(ref, "left"), ref.searchsorted(ref, "right")
+    assert list(_rank_fraction(left, right - left, 4, [True] * 4)) == ref.rank(pct=True).tolist()

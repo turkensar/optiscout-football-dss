@@ -70,6 +70,7 @@ PLAYER_STATS = {
     "accurate_long_balls": [("FM_Long_Ball_Pct", "sub", "rate"), ("FM_Acc_Long_Balls", "value", "per90count")],
     "_goals_prevented": [("FM_Goals_Prevented", "value", "rate")],
     "rating": [("FM_Rating", "value", "rate")],
+    "goals": [("FM_Pen_Goals", "sub", "count")],  # penaltisiz xG icin (data_processor._non_penalty_xg)
     # Profil ayrintilari (skora girmez; data_processor.FOTMOB_DETAIL)
     "total_tackle": [("FM_Tackles", "sub", "count90")],
     "interception": [("FM_Interceptions", "sub", "count90")],

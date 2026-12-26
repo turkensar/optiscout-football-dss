@@ -51,7 +51,7 @@ player_table(
         "Age_Group_Pct": st.column_config.NumberColumn("Yaş grubu %", format="%.0f",
                                                        help="Aynı rol ve yaş grubundaki oyuncular arasında yüzdelik"),
         "Form_Trend": st.column_config.NumberColumn("Form eğilimi", format="%+.1f",
-                                                    help="Veri geçmişindeki ilk ve son anlık görüntü arasındaki OptiScout değişimi"),
+                                                    help="Veri geçmişindeki ilk ve son anlık görüntü arasındaki OptiScout değişimi. Arada en az 90 yeni dakika oynamayanda boştur."),
         "Min_Share": st.column_config.NumberColumn("Forma payı %", format="%.0f"),
     },
 )

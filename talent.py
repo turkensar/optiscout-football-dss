@@ -10,7 +10,8 @@ bir potansiyel tahmini değil, bugünkü durumun özetidir:
   arasında OptiScout sırası. 19 yaşındaki bir stoper 30 yaşındaki stoperlerle değil, kendi
   yaşıtlarıyla kıyaslanır.
 * Form eğilimi: veri geçmişindeki (data/history) ilk ve son anlık görüntü arasındaki OptiScout
-  değişimi (yalnızca o tarihlerde en az 180 dk oynamışsa). Geçmişi olmayan oyuncu nötr (50) sayılır.
+  değişimi (yalnızca o tarihlerde en az 180 dk ve arada en az 90 yeni dk oynamışsa). Oynamadan değişen
+  skor, rol havuzu değiştiği içindir; form sayılmaz. Eğilimi bilinmeyen oyuncu nötr (50) sayılır.
 * Forma payı: kulübünde oynanabilecek dakikaların yüzde kaçını aldığı (FBref Min%); genç oyuncuya
   hocanın verdiği güven.
 """
@@ -19,6 +20,7 @@ import pandas as pd
 
 W_AGE, W_TREND, W_SHARE = 0.6, 0.2, 0.2
 TREND_MIN_MINUTES = 180
+TREND_NEW_MINUTES = 90  # iki tarih arasında en az bu kadar oynamış olmalı (Oyuncu Keşfi ile aynı eşik)
 
 
 def _rank_pct(s: pd.Series) -> pd.Series:
@@ -37,7 +39,8 @@ def form_trend(history: pd.DataFrame) -> pd.DataFrame:
         "Form_Trend": (last["OptiScout_Score"] - first["OptiScout_Score"]).round(1),
         "Trend_From": first["Date"], "Trend_To": last["Date"],
     })
-    out = out[out["Trend_From"] < out["Trend_To"]]
+    played = (last["Min"] - first["Min"]) >= TREND_NEW_MINUTES
+    out = out[(out["Trend_From"] < out["Trend_To"]) & played]
     return out.reset_index()
 
 

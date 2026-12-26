@@ -16,7 +16,10 @@ SHRINK_SHOTS = 10.0        # G/Sh icin
 SHRINK_SHOTS_FACED = 20.0  # Save% icin
 SHRINK_MATCHES = 5.0       # CS% icin
 CONFIDENCE_MINUTES = 900.0  # bu dakikadan sonra skor tam guvenle verilir (bkz. _apply_confidence)
-SHRINK_ONOFF_MINUTES = 900.0  # On-Off icin (cok gurultulu oldugundan daha guclu cekim)
+# On-Off icin: etkin sureye (sahada x kenarda / toplam) gore cekim. Aralik 2026 verisinde On-Off'un
+# varyansi ~360 / etkin sure: farkin neredeyse tamami sans. 0,35 gol/90'lik makul bir oyuncu etkisi
+# icin 360 / 0,35^2 ~ 2.900 dakika.
+SHRINK_ONOFF_MINUTES = 2900.0
 
 VALID_POSITIONS = ["GK", "DF", "MF", "FW"]
 
@@ -212,10 +215,10 @@ BIG5_LEAGUE_STRENGTH = {
 }
 # Katsayının uygulandığı "yüksek olması iyi" metrikler
 LEAGUE_SCALED_METRICS = [
-    "Gls_adj", "Ast_adj", "GA_non_pk_adj", "Sh_adj", "SoT_adj", "Crs_adj", "TklW_adj",
+    "Gls_adj", "NPG_adj", "Ast_adj", "GA_non_pk_adj", "Sh_adj", "SoT_adj", "Crs_adj", "TklW_adj",
     "Int_adj", "Def_Actions_adj", "Fld_adj", "G_Sh_adj", "PlusMinus_adj", "OnOff_adj",
     # FotMob gelişmiş metrikleri (data/fotmob_players.csv)
-    "xG_adj", "xA_adj", "Chances_adj", "Box_Touches_adj", "Line_Breaking_adj",
+    "xG_adj", "npxG_adj", "xA_adj", "Chances_adj", "Box_Touches_adj", "Line_Breaking_adj",
     "Recoveries_adj", "Poss_Won_Att3rd_adj", "Goals_Prevented_adj",
     # Sofascore metrikleri (data/sofascore_players.csv)
     "Duels_Won_adj", "Aerials_Won_adj", "Final_Third_Passes_adj",
@@ -226,6 +229,7 @@ FOTMOB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "
 TM_LIVE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "tm_live_values.csv")
 FOTMOB_METRICS = {
     "FM_xG": ("xG_adj", "xG_p90"),
+    "FM_npxG": ("npxG_adj", "npxG_p90"),  # hesaplanır: bkz. _non_penalty_xg
     "FM_xA": ("xA_adj", "xA_p90"),
     "FM_Chances": ("Chances_adj", "Chances_p90"),
     "FM_Box_Touches": ("Box_Touches_adj", "Box_Touches_p90"),
@@ -454,8 +458,9 @@ class FootballDataProcessor:
             if col in df.columns:
                 df[col] = pd.to_numeric(df[col], errors="coerce").fillna(0.0)
 
-        df["90s_safe"] = df["90s"].replace(0, np.nan)
-        df["90s_safe"] = df["90s_safe"].fillna(df["Min"] / 90.0).clip(lower=0.5)
+        # FBref'in "90s" sütunu tek ondalığa yuvarlıdır (553 dk = 6,1); oranlar gerçek dakikadan
+        # hesaplanır. Çok kısa sürede oran patlamasın diye payda en az yarım maçtır.
+        df["90s_safe"] = (df["Min"] / 90.0).clip(lower=0.5)
 
         # 6. Ham "Per 90" Metrikleri (tablolarda gosterim icin)
         # DIKKAT: FBref'teki "G+A-PK" sutunu toplam degil, zaten 90 dakika basina
@@ -511,6 +516,7 @@ class FootballDataProcessor:
 
         per90_map = {
             "Gls_adj": "Gls",
+            "NPG_adj": "G-PK",
             "Ast_adj": "Ast",
             "GA_non_pk_adj": "NPGA",
             "Sh_adj": "Sh",
@@ -535,8 +541,11 @@ class FootballDataProcessor:
         if self.has_impact:
             df["PlusMinus_adj"] = self._shrink_rate(df, "+/-", "90s_safe", k90)
             df["OnGA_adj"] = self._shrink_rate(df, "onGA", "90s_safe", k90)
-            # On-Off zaten 90 dk başına bir fark ve çok gürültülü: 0'a doğru güçlü çekilir
-            df["OnOff_adj"] = df["On-Off"].fillna(0.0) * (df["Min"] / (df["Min"] + SHRINK_ONOFF_MINUTES))
+            # On-Off iki sürenin farkıdır: hep sahada olan oyuncuda "kenardayken" birkaç dakikaya
+            # dayanır ve ±90'a çıkar. Güven, kısa olan süreyle sınırlı etkin süreden gelir.
+            share = (pd.to_numeric(df["Min%"], errors="coerce") / 100.0).clip(0, 1) if "Min%" in df.columns else 0.0
+            effective = (df["Min"] * (1.0 - share)).fillna(0.0)
+            df["OnOff_adj"] = df["On-Off"].fillna(0.0) * effective / (effective + SHRINK_ONOFF_MINUTES)
         else:
             df["PlusMinus_adj"] = df["OnGA_adj"] = df["OnOff_adj"] = 0.0
         df["G_Sh_adj"] = self._shrink_rate(df, "G-PK", "Sh", SHRINK_SHOTS)
@@ -867,6 +876,7 @@ class FootballDataProcessor:
                 df[col] = np.nan
             return df
         fm = pd.read_csv(path).drop_duplicates("Row_Key")
+        fm["FM_npxG"] = _non_penalty_xg(fm, df)
         keep = ["Row_Key", "FM_Min"] + [c for c in FOTMOB_METRICS if c in fm.columns] \
             + [c for c in FOTMOB_RATE_COLUMNS if c in fm.columns] + [c for c in FOTMOB_DETAIL if c in fm.columns]
         df = df.drop(columns=[c for c in keep if c != "Row_Key" and c in df.columns])
@@ -1024,10 +1034,9 @@ class FootballDataProcessor:
             else:
                 below = n - right
             # Referans satiri: pandas ile birebir ayni -> (alttakiler + (esitler + 1) / 2) / n.
-            # Disaridan gelen satir: referansa eklenmis gibi -> (alttakiler + (esitler + 1) / 2) / (n + 1).
-            is_ref_row = ref_rows.to_numpy()
-            denom = np.where(is_ref_row, n, n + 1)
-            rank_vals = (below + (ties + 1.0) / 2.0) / denom
+            # Disaridan gelen satir: referansa eklenmis gibi; kendisi de esitlerden biri sayilir
+            # -> (alttakiler + (esitler + 2) / 2) / (n + 1).
+            rank_vals = _rank_fraction(below, ties, n, ref_rows.to_numpy())
             rank = pd.Series(rank_vals * 100.0, index=sub.index).where(col.notna()).clip(0, 100).fillna(50.0)
             ref_series = col[ref_rows]
             mu, std = ref_series.mean(), ref_series.std(ddof=0)
@@ -1053,9 +1062,10 @@ class FootballDataProcessor:
             return (num / den.where(den > 0)).fillna(50.0)
 
         parts = {
-            # FotMob: xG (şut kalitesi) ve rakip ceza sahasında topla buluşma (tehlikeli bölge)
-            "att": wavg([(0.30, "GA_non_pk_adj", True), (0.15, "Gls_adj", True), (0.10, "SoT_adj", True),
-                         (0.05, "G_Sh_adj", True), (0.25, "xG_adj", True), (0.15, "Box_Touches_adj", True)]),
+            # FotMob: xG (şut kalitesi) ve rakip ceza sahasında topla buluşma (tehlikeli bölge).
+            # Gol ve xG penaltısızdır: penaltıcı olmak takım tercihidir, hücum üretimi değil.
+            "att": wavg([(0.30, "GA_non_pk_adj", True), (0.15, "NPG_adj", True), (0.10, "SoT_adj", True),
+                         (0.05, "G_Sh_adj", True), (0.25, "npxG_adj", True), (0.15, "Box_Touches_adj", True)]),
             # FotMob: xA, yaratılan şans, çizgi kıran pas
             # Sofascore: son üçte birde isabetli pas ve top kaybı (az olan iyi)
             "cre": wavg([(0.50 * w, col, True) for col, w in cre_w.items()]
@@ -1088,6 +1098,27 @@ class FootballDataProcessor:
         # Role uygulanamayan alt skorlar bos (NaN) birakilir
         not_applicable = OUTFIELD_SUB_SCORES if group == "GK" else GK_SUB_SCORES
         df.loc[idx, not_applicable] = np.nan
+
+
+PENALTY_XG = 0.79  # bir penaltının xG'si (Opta/FotMob)
+
+
+def _non_penalty_xg(fm: pd.DataFrame, df: pd.DataFrame) -> pd.Series:
+    """Penaltısız xG = xG − 0,79 × kullanılan penaltı. Atılan penaltı FotMob'un gol listesinden (xG ile
+    aynı maçlar), kaçırılan FBref'ten gelir. Süper Lig'de oyuncu sayfalarındaki gerçek değerle sınanır."""
+    if "FM_xG" not in fm.columns:
+        return pd.Series(np.nan, index=fm.index)
+    pens = df.drop_duplicates("Row_Key").set_index("Row_Key")[["PK", "PKatt"]].apply(pd.to_numeric, errors="coerce")
+    scored_fb, att = (fm["Row_Key"].map(pens[c]).fillna(0.0) for c in ("PK", "PKatt"))
+    scored = fm["FM_Pen_Goals"].fillna(scored_fb) if "FM_Pen_Goals" in fm.columns else scored_fb
+    return (fm["FM_xG"] - PENALTY_XG * (scored + (att - scored_fb).clip(lower=0))).clip(lower=0)
+
+
+def _rank_fraction(below, ties, n: int, is_ref) -> np.ndarray:
+    """Ortalama sıra / grup büyüklüğü (pandas rank(pct=True)). Referans satırı n kişilik gruptadır ve
+    `ties` onu da sayar; dışarıdan gelen satır gruba eklenir: n + 1 kişi, eşitler + kendisi."""
+    is_ref = np.asarray(is_ref, dtype=bool)
+    return (below + (ties + np.where(is_ref, 1.0, 2.0)) / 2.0) / np.where(is_ref, n, n + 1)
 
 
 def add_decision_score(df: pd.DataFrame, form_weight: float = 1.0, coach_weight: float = 0.0) -> pd.DataFrame:
@@ -1124,8 +1155,7 @@ def add_decision_score(df: pd.DataFrame, form_weight: float = 1.0, coach_weight:
             continue
         left = np.searchsorted(ref_vals, vals.to_numpy(), side="left")
         right = np.searchsorted(ref_vals, vals.to_numpy(), side="right")
-        denom = np.where(is_ref.loc[idx].to_numpy(), n, n + 1)
-        pct = (left + (right - left + 1.0) / 2.0) / denom * 100.0
+        pct = _rank_fraction(left, right - left, n, is_ref.loc[idx].to_numpy()) * 100.0
         rep.loc[idx] = np.where(vals.notna(), np.clip(pct, 0, 100), np.nan)
     d["Reputation_Score"] = rep.round(1)
     w = float(np.clip(form_weight, 0.0, 1.0))

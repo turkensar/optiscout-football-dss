@@ -35,6 +35,15 @@ def test_young_talents_cohort_and_ranking():
     assert t["Talent_Index"].is_monotonic_decreasing
 
 
+def test_trend_needs_new_minutes():
+    """Oynamadan değişen skor form sayılmaz: 89 yeni dakika yetmez, 90 yeter."""
+    hist = pd.DataFrame({"Player_ID": ["p0", "p0", "p1", "p1", "p2", "p2"],
+                         "Date": pd.to_datetime(["2026-11-01", "2026-12-01"] * 3),
+                         "Min": [800, 800, 700, 789, 700, 790], "OptiScout_Score": [50, 60, 50, 60, 50, 60]})
+    t = talent.form_trend(hist)
+    assert t["Player_ID"].tolist() == ["p2"]
+
+
 def test_young_talents_value_and_role_filters():
     t = talent.young_talents(_df(), None, max_age=21, min_minutes=600, max_value_eur=10e6, roles=["CB"])
     assert set(t["Player"]) == {"P0", "P1", "P2"}
