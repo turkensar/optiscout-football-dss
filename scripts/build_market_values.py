@@ -164,12 +164,19 @@ def apply_live_values(tm: pd.DataFrame, live_path: str = LIVE_PATH) -> pd.DataFr
     cols = ["current_club_name", "market_value_in_eur", "contract_expiration_date", "sub_position", "foot"]
     upd = live.set_index("player_id")
     hit = tm["player_id"].isin(upd.index)
+    # Kulubu degismis oyuncunun eski sozlesmesi eski kulubune aittir; canlida yazmiyorsa bos kalir
+    live_club = tm.loc[hit, "player_id"].map(upd["current_club_name"])
+    old_club = tm.loc[hit, "current_club_name"] if "current_club_name" in tm.columns else live_club
+    changed = pd.Series([isinstance(o, str) and isinstance(n, str) and club_similarity(n, o) < 0.8
+                         for o, n in zip(old_club, live_club)], index=live_club.index, dtype=bool)
     for col in cols:
         if col not in tm.columns:
             tm[col] = pd.NA
         new_vals = tm.loc[hit, "player_id"].map(upd[col])
         # Bos gelen alan (ör. sozlesmesi yazmayan oyuncu) eski degeri silmez; deger ise her zaman yenilenir
         keep_old = new_vals.isna() & (col != "market_value_in_eur")
+        if col == "contract_expiration_date":
+            keep_old &= ~changed
         tm.loc[hit, col] = new_vals.where(~keep_old, tm.loc[hit, col]).to_numpy()
     if "last_season" in tm.columns:
         tm.loc[hit, "last_season"] = tm["last_season"].max()
@@ -186,7 +193,9 @@ def load_transfermarkt(path: str, live_path: str = LIVE_PATH) -> pd.DataFrame:
     tm = apply_live_values(pd.read_csv(path), live_path)
     season_ok = tm["last_season"] >= VALUE_MIN_SEASON if "last_season" in tm.columns else True
     tm["value_ok"] = tm["market_value_in_eur"].notna() & season_ok
-    tm["birth_year"] = pd.to_datetime(tm["date_of_birth"], errors="coerce").dt.year
+    # Kaggle "1978-06-09 00:00:00", canlı liste "2005-05-15" yazar. pandas biçimi ilk satırdan
+    # çıkarıp diğerlerini boş saydığından yalnızca gün kısmı okunur.
+    tm["birth_year"] = pd.to_datetime(tm["date_of_birth"].astype("string").str[:10], errors="coerce").dt.year
     tm = tm[tm["birth_year"].notna()].copy()
     tm["birth_year"] = tm["birth_year"].astype(int)
     tm["norm_name"] = tm["name"].map(normalize)

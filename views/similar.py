@@ -24,11 +24,26 @@ with c2:
 with c3:
     top_n_sim = st.slider("Listelenecek Oyuncu Sayısı", 5, 20, 10)
 
+ref_row = df[df["Row_Key"] == target_key].iloc[0]
+_side = PlayerSimilarityEngine.SIDES.get(ref_row.get("TM_Sub_Position"))
+_foot = ref_row.get("TM_Foot") if ref_row.get("TM_Foot") in ("left", "right") else None
+_modes = {"prefer": "Aynısı öne çıksın", "only": "Yalnızca aynısı", "any": "Fark etmez"}
+side_mode = foot_mode = "any"
+f1, f2 = st.columns(2)
+if _side:
+    with f1:
+        side_mode = st.radio(f"Kanat yönü ({FOOT_TR[_side].lower()})", list(_modes), format_func=_modes.get,
+                             horizontal=True, key="sim_side")
+if _foot:
+    _default = PlayerSimilarityEngine.default_foot_mode(ref_row.get("Score_Group"))
+    with f2:
+        foot_mode = st.radio(f"Baskın ayak ({FOOT_TR[_foot].lower()})", list(_modes), format_func=_modes.get,
+                             index=list(_modes).index(_default), horizontal=True, key=f"sim_foot_{_default}")
+
 similar_df = cached_similar_players(
-    data_key, target_key, top_n_sim, sim_max_age, tuple(selected_leagues), team_style_weight
+    data_key, target_key, top_n_sim, sim_max_age, tuple(selected_leagues), team_style_weight, side_mode, foot_mode
 )
 
-ref_row = df[df["Row_Key"] == target_key].iloc[0]
 st.info(
     f"**Referans Oyuncu:** {ref_row['Player']} ({ref_row['Squad']} - {ref_row['League']}) | "
     f"**Rol:** {ROLE_GROUP_LABELS.get(ref_row['Score_Group'], ref_row['Score_Group'])} | **Yaş:** {int(ref_row['Age'])} | "
@@ -38,10 +53,11 @@ st.info(
 col_table, col_radar = st.columns([3, 2])
 with col_table:
     sim_cols = [
-        "Player", "Squad", "Age", "Similarity_Score", "Style_Score", "Level_Score", "OptiScout_Score",
+        "Player", "Squad", "Age", "TM_Sub_Position", "TM_Foot", "Similarity_Score", "Style_Score", "Level_Score", "OptiScout_Score",
         "Gls_p90", "Ast_p90",
     ] + (["Team_Style_Fit"] if team_style_weight else []) + (["Market_Value_M"] if has_values else [])
     sim_view = similar_df[sim_cols].copy()
+    sim_view["TM_Foot"] = sim_view["TM_Foot"].map(FOOT_TR).fillna("—")
     if "Team_Style_Fit" in sim_view:
         sim_view["Team_Style_Fit"] = (sim_view["Team_Style_Fit"] * 100).round(0)
     player_table(sim_view, similar_df["Row_Key"], key="tbl_similar", hide_index=True)
@@ -49,6 +65,8 @@ with col_table:
         "**Stil:** profilin yönü (kosinüs benzerliği; 100 aynı profil, 0 ilişkisiz, negatif zıt). "
         "**Seviye:** üretim hacminin yakınlığı (aynı yönde ama çok daha üretken bir yıldız düşük alır). "
         "**Benzerlik** = Stil × (0,65 + 0,35 × Seviye)."
+        + (" Kanat yönü ve ayak benzerlik puanını değiştirmez; \"öne çıksın\" seçiliyken ters olan aday "
+           "sıralamada %15 geriler." if "prefer" in (side_mode, foot_mode) else "")
         + (f" **Takım stili:** adayın takımının, {ref_row['Squad']}'ın oyun stiline uyumu (0-100); "
            "sıralama benzerlik × takım stili çarpanıyla yapılır." if team_style_weight else "")
     )

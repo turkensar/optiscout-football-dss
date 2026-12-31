@@ -820,7 +820,8 @@ class FootballDataProcessor:
     @staticmethod
     def _attach_contract_costs(df: pd.DataFrame) -> pd.DataFrame:
         """Sözleşme bitişinden tahmini transfer maliyeti (Est_Fee_EUR) üretir."""
-        expiry = pd.to_datetime(df["TM_Contract_Expiry"], errors="coerce")
+        # Dosyada iki tarih biçimi var ("2029-06-30" ve "2026-06-30 00:00:00"); yalnızca gün kısmı okunur
+        expiry = pd.to_datetime(df["TM_Contract_Expiry"].astype("string").str[:10], errors="coerce")
         # Veri tarihinden önce bitmiş görünen sözleşmeler eskimiş kayıttır (yenilenmiş olabilir)
         expiry = expiry.where(expiry >= TM_SNAPSHOT_DATE)
         # Veri tarihinden sonra kulüp değiştirenin TM sözleşmesi eski kulübe aittir

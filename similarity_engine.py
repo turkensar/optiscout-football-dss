@@ -70,8 +70,34 @@ class PlayerSimilarityEngine:
         "AM": ["MF", "FW"], "W": ["MF", "FW"], "ST": ["FW"],
     }
 
+    # Koridor: hangi kanatta oynadığı. Stoper, merkez orta saha, forvet ve kalecide yoktur.
+    SIDES = {"Left Winger": "left", "Left Midfield": "left", "Left-Back": "left",
+             "Right Winger": "right", "Right Midfield": "right", "Right-Back": "right"}
+    PREFERENCES = ("any", "prefer", "only")
+    MISMATCH = 0.85   # "prefer": tersi olan adayın sıralama çarpanı
+    UNKNOWN = 0.93    # "prefer": bilgisi olmayan adayın çarpanı (ikisinin ortası)
+
     def __init__(self, df: pd.DataFrame):
         self.df = df.copy()
+
+    @staticmethod
+    def default_foot_mode(score_group) -> str:
+        """Ayak kanat, bek ve stoperde belirleyicidir; diğer rollerde istenmedikçe hesaba katılmaz."""
+        return "prefer" if score_group in ("W", "FB", "CB") else "any"
+
+    @classmethod
+    def _preference_factor(cls, target, values: pd.Series, mode: str) -> pd.Series:
+        """Sıralama çarpanı: eşleşen 1, ters MISMATCH, bilinmeyen UNKNOWN; "only"de eşleşmeyen 0.
+        Hedefin bilgisi yoksa ya da "both" ise tercih uygulanmaz; çift ayaklı aday her ayağa uyar."""
+        if mode not in cls.PREFERENCES:
+            raise ValueError(f"tercih {cls.PREFERENCES} olmali: {mode}")
+        one = pd.Series(1.0, index=values.index)
+        if mode == "any" or target not in ("left", "right"):
+            return one
+        ok = values.isin([target, "both"])
+        if mode == "only":
+            return one.where(ok, 0.0)
+        return one.where(ok, cls.MISMATCH).where(values.notna(), cls.UNKNOWN)
 
     def _get_feature_weights(self, pos_key: str, features: list) -> np.ndarray:
         """Seçili pozisyon grubu için metrik ağırlık vektörünü döndürür."""
@@ -90,6 +116,9 @@ class PlayerSimilarityEngine:
         gamma: float = 0.25,
         style_fit: dict = None,
         team_style_weight: float = 0.0,
+        side: str = "any",
+        foot: str = "any",
+        current_only: bool = True,
     ) -> pd.DataFrame:
         """
         Hibrit `Similarity_Score` (-100 ile 100 arası):
@@ -106,6 +135,11 @@ class PlayerSimilarityEngine:
         `team_style_weight` verilirse sıralama, benzerlik x (1 + ağırlık·(uyum − 0.5)) ile
         yapılır; benzer oynayan takımlardaki adaylar hafifçe öne çıkar. Benzerlik skoru
         değişmez; "Team_Style_Fit" sütunu eklenir.
+
+        `side` (kanat yönü) ve `foot` (baskın ayak) tercihi: "any" fark etmez, "prefer" aynısı öne
+        çıkar, "only" yalnızca aynısı. Yön kanat ve bekte, ayak bütün rollerde anlamlıdır. Benzerlik
+        skoru yine değişmez, yalnızca sıralama ve süzme etkilenir. `current_only`: oyuncunun ayrıldığı
+        kulüpteki satırı önerilmez.
         """
         if style_weight < 0 or level_weight < 0 or style_weight + level_weight <= 0:
             raise ValueError("style_weight ve level_weight negatif olamaz, toplamlari pozitif olmali")
@@ -179,8 +213,19 @@ class PlayerSimilarityEngine:
         if exclude_same_squad:
             results = results[results["Squad"] != target_row["Squad"]]
 
+        if current_only and "Is_Current_Club" in results.columns:
+            results = results[results["Is_Current_Club"].astype(bool)]
+
+        pref = pd.Series(1.0, index=results.index)
+        if "TM_Sub_Position" in results.columns:
+            pref *= self._preference_factor(self.SIDES.get(target_row.get("TM_Sub_Position")),
+                                            results["TM_Sub_Position"].map(self.SIDES), side)
+        if "TM_Foot" in results.columns:
+            pref *= self._preference_factor(target_row.get("TM_Foot"), results["TM_Foot"], foot)
+        results, pref = results[pref > 0].copy(), pref[pref > 0]
+
         results["Team_Style_Fit"] = pd.to_numeric(results["Squad"].map(style_fit or {}), errors="coerce")
-        mult = 1.0 + team_style_weight * (results["Team_Style_Fit"].fillna(0.5) - 0.5)
+        mult = pref * (1.0 + team_style_weight * (results["Team_Style_Fit"].fillna(0.5) - 0.5))
         results["_rank"] = np.where(results["Similarity_Score"] > 0,
                                     results["Similarity_Score"] * mult, results["Similarity_Score"])
         # Sezon içinde kulüp değiştiren oyuncu iki kez önerilmesin: kişi başına en iyi satır

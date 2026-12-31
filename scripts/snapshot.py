@@ -41,7 +41,8 @@ SNAPSHOT_MIN_MINUTES = 90
 LIGHT_NAME = "players_data_light-2026_2027.csv"
 # Ham veri hangi commit'te? Yazilmayan tarihler icin: anlik goruntu dosyasini EKLEYEN commit.
 REBUILD_COMMITS = {"2026-11-11": "98a35c8", "2026-11-17": "e96a4d7", "2026-12-01": "6d445e1",
-                   "2026-12-07": "b77a465", "2026-12-11": "9a23916", "2026-12-14": "25c7a9d"}
+                   "2026-12-07": "b77a465", "2026-12-11": "9a23916", "2026-12-14": "25c7a9d",
+                   "2027-01-01": "c6869d2"}
 SCORE_COLUMNS = ["OptiScout_Score", "Attacking_Score", "Creativity_Score", "Defensive_Score",
                  "Impact_Score", "Goalkeeping_Score"]
 COLUMNS = ["Player_ID", "Player", "Squad", "League", "Score_Group", "Age", "MP", "Min", "Gls", "Ast"] + SCORE_COLUMNS

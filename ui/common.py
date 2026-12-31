@@ -77,14 +77,20 @@ def cached_style_fit(club: str) -> dict:
 
 @st.cache_data(max_entries=64, show_spinner=False)
 def cached_similar_players(min_minutes: int, target_key: str, top_n: int, max_age: int, leagues: tuple,
-                           team_style_weight: float = 0.0):
+                           team_style_weight: float = 0.0, side: str = "prefer", foot: str | None = None):
     df, _, _ = load_processed_data(min_minutes)
     target_squad = df.loc[df["Row_Key"] == target_key, "Squad"]
+    if foot is None:  # role göre varsayılan
+        group = df.loc[df["Row_Key"] == target_key, "Score_Group"]
+        foot = PlayerSimilarityEngine.default_foot_mode(group.iloc[0] if len(group) else None)
     fit = cached_style_fit(target_squad.iloc[0]) if len(target_squad) else {}
     return PlayerSimilarityEngine(df).find_similar_players(
         target_key=target_key, top_n=top_n, max_age=max_age, leagues=list(leagues),
-        style_fit=fit, team_style_weight=team_style_weight,
+        style_fit=fit, team_style_weight=team_style_weight, side=side, foot=foot,
     )
+
+
+FOOT_TR = {"left": "Sol", "right": "Sağ", "both": "Çift"}
 
 
 # Kulübün kendi kadrosu için alt süre eşiği: süre filtresine takılan kendi oyuncuları da mevcut
@@ -230,7 +236,7 @@ def cached_history():
 # Tablolarda kod adları yerine okunur Türkçe başlıklar gösterilir
 COLUMN_LABELS = {
     "Player": "Oyuncu", "Squad": "Kulüp", "League": "Lig", "Age": "Yaş", "Min": "Dakika",
-    "Score_Group": "Rol", "TM_Sub_Position": "Alt Mevki (TM)", "Assigned_Role": "Görev",
+    "Score_Group": "Rol", "TM_Sub_Position": "Alt Mevki (TM)", "TM_Foot": "Ayak", "Assigned_Role": "Görev",
     "Gls": "Gol", "Ast": "Asist", "Gls_p90": "Gol/90", "Ast_p90": "Asist/90",
     "xG_p90": "xG/90", "xA_p90": "xA/90", "Chances_p90": "Şans/90", "Box_Touches_p90": "Ceza Sah. Temas/90",
     "Line_Breaking_p90": "Çizgi Kıran Pas/90", "Recoveries_p90": "Top Kazanma/90",
