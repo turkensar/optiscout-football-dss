@@ -52,9 +52,9 @@ EXTRA_PERF_FEATURES = [
     "Line_Breaking_p90", "Recoveries_p90", "Duels_Won_p90", "Aerials_Won_p90", "GA_non_pk_p90", "Pass_Pct",
     # Dakika payı (hocanın güveni), temel üretim, top sürme / ikili, kaleci ve fiziksel bilgi.
     # Takımın gücüne bağlı metrikler (maç başı puan, ham +/-, takıma etki) bilerek yok: küçük kulüp
-    # oyuncusunu cezalandırırlar. On-Off takımın gücünden bağımsızdır (oyuncu varken/yokken farkı).
+    # oyuncusunu cezalandırırlar. On-Off da yok: yalnızca gürültü (bkz. data_processor.IMPACT_WEIGHTS).
     "Min%", "Mn/MP", "Gls_p90", "Ast_p90", "Sh/90", "Dribble_Pct", "Ground_Duel_Pct", "Poss_Lost_p90",
-    "Final_Third_Passes_p90", "Goals_Prevented_p90", "Save%", "Discipline_Score", "On-Off", "TM_Height_cm",
+    "Final_Third_Passes_p90", "Goals_Prevented_p90", "Save%", "Discipline_Score", "TM_Height_cm",
 ]
 # Geçmiş sezonlar (scripts/build_prev_seasons.py, transfermarkt-datasets): ~14 Avrupa ligi + milli takım.
 # Kapsam dışındaki liglerden gelenlerde boş kalır; gradient boosting eksik değeri kendisi işler.

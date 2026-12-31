@@ -322,9 +322,9 @@ Bir **gradient boosting** modeli (HistGradientBoosting), oyuncunun bu sezonki pe
 | Model | R² (log değer) | Ortanca hata |
 | :--- | :---: | :---: |
 | Yalnızca yaş + lig + rol | 0.55 | – |
-| Doğrusal model (Ridge, eski fırsat modeli) | 0.70 | %53 |
+| Doğrusal model (Ridge, eski fırsat modeli) | 0.71 | %52 |
 | + sözleşme süresi, FotMob/Sofascore ve ek metrikler, gradient boosting | 0.76 | %47 |
-| + geçmiş iki sezon ve milli takım (**fırsat modeli**) | 0.80 | **%43** |
+| + geçmiş iki sezon ve milli takım (**fırsat modeli**) | 0.80 | **%42** |
 | + kulüp gücü ve Avrupa kupası dakikası (**kulüp dahil tahmin**) | 0.85 | %35 |
 
 €500K altındaki değerler Transfermarkt'ta kaba yuvarlandığından (bu dilimde hata ~%100) fırsat modelinin hatası onlarsız %40'tır. Takımın gücüne bağlı metrikler (ham +/-, takıma etki, Avrupa kupası dakikası) hatayı biraz daha düşürür ama kulüp gücüyle aynı sorunu taşır (küçük kulüpteki iyi oyuncuyu ucuz sayar); bu yüzden fırsat modelinde yoktur.
@@ -337,7 +337,7 @@ Hata ligden lige değişir: Premier League'de en düşük, büyük kulüp primle
 
 `scripts/backtest.py` modeli iki ayrı sınava sokar; tablolar `data/backtest_report.md` dosyasında ve uygulamanın Metodoloji sayfasındadır.
 
-* **Bir sonraki güncelleme (Temmuz → Aralık 2026, 3.970 oyuncu, 19 lig):** model yalnızca yaz değerlerini ve sonbahar performansını gördü. Fırsat listesine giren 135 oyuncunun %74'ünün değeri Transfermarkt'ın kış güncellemesinde en az %25 arttı; aynı derecede iyi oynayıp ucuz görünmeyenlerde bu oran %43, listede olmayan herkeste %34.
+* **Bir sonraki güncelleme (Temmuz → Aralık 2026, 3.974 oyuncu, 19 lig):** model yalnızca yaz değerlerini ve ilk değer çekiminin yapıldığı günün performans verisini (git geçmişinden) gördü. Fırsat listesine giren 145 oyuncunun %71'inin değeri Transfermarkt'ın kış güncellemesinde en az %25 arttı; aynı derecede iyi oynayıp ucuz görünmeyenlerde bu oran %43, listede olmayan herkeste %34.
 * **Bir yıl sonrası (2022-23, 2023-24, 2024-25 bitimi, 6.590 oyuncu-sezon, 12 lig):** yalnızca yaş, dakika ve gol+asist kullanan basit modelin "ucuz" dediği oyuncularda sonraki değer artışına dair **hiçbir sinyal yok** (t ≈ 0). FotMob metrikleri eklenince etki her üç sezonda da anlamlı ama **küçük** (t = 3,2-5,9).
 * **Sonuç:** modelin asıl becerisi, piyasa güncellenmeden önce doğru yönü görmektir; uzun vadeli değer artışı için genç yaş ve reyting, fırsat katsayısından daha güçlü göstergelerdir. Ölçülen şey Transfermarkt değeridir, gerçek bonservis ya da sahadaki başarı değildir.
 
@@ -362,7 +362,7 @@ FBref yalnızca dört geniş mevki verir (`GK`, `DF`, `MF`, `FW`). Bu kaba ayrı
 
 **Alt skorlar:** Hücum = penaltısız gol+asist (%30), penaltısız xG (%25), penaltısız gol (%15), ceza sahasında topla buluşma (%15), isabetli şut (%10), şut başına gol (%5). Yaratıcılık = asist (%30), xA (%20), yaratılan şans (%15), çizgi kıran pas (%15), faul yaptırma (%12,5), son bölgeye pas (%10), top kaybı (%10, az olan iyi), orta (%7,5); toplam %120 olduğu için 1,2'ye bölünür. Eksik metriğin ağırlığı oyuncunun diğer metriklerine dağılır. Penaltısız xG = xG − 0,79 × kullanılan penaltı (Süper Lig'de gerçek değerle korelasyonu 0,999). Bekler için ortaların ağırlığı %30'dur, çünkü orta yalnızca bekler için anlamlı bir yaratıcılık göstergesidir; aksi halde çok orta yapan bir kanat oyuncusu, içe kat eden bir dribling oyuncusunu geride bırakır. Savunma = savunma aksiyonu toplamı (%30), top kapma (%15), araya girme (%15), top kazanma (%20), önde top kazanma (%20), kazanılan ikili mücadele (%15), hava topu (%10); toplam %125 olduğu için 1,25'e bölünür.
 
-**Takıma Etki:** Oyuncu sahadayken takımın sonuçlarından hesaplanır: 90 dakikada gol farkı (%40), sahadayken yenen gol (%35, az olan iyi) ve sahadayken/sahada değilken takımın performans farkı (On-Off, %25). Top kapma ve araya girme sayısı bir stoperin değerini tek başına yakalayamaz; takımın o oyuncu sahadayken gol yememesi çok daha güçlü bir sinyaldir. On-Off çok gürültülü olduğu için sıfıra doğru güçlü şekilde çekilir. On-Off'a güven, oyuncunun sahada ve kenarda geçirdiği sürelerden kısa olanına bağlıdır: hep sahada olan oyuncuda neredeyse sıfırlanır. Ölçümde On-Off farklarının neredeyse tamamı şans çıktı; tek başına yorumlanmamalı.
+**Takıma Etki:** Oyuncu sahadayken takımın sonuçlarından hesaplanır: 90 dakikada gol farkı (%53) ve sahadayken yenen gol (%47, az olan iyi). Top kapma ve araya girme sayısı bir stoperin değerini tek başına yakalayamaz; takımın o oyuncu sahadayken gol yememesi çok daha güçlü bir sinyaldir. **On-Off** (sahadayken / kenardayken farkı) Aralık 2026'da çıkarıldı: bir dönemdeki değeri sonraki maçlardakini hiç öngörmüyordu (1.194 oyuncu, korelasyon 0,01) ve çıkarılınca geriye dönük test iyileşti. Takıma etki takımın gücüyle yüksek ilişkilidir (kalecilerde 0,76): güçlü takımın oyuncusu olduğundan iyi görünebilir.
 
 **Topa sahip olma düzeltmesi (PAdj):** Topu çok elinde tutan takımların (Arsenal, PSG, Manchester City) oyuncuları daha az savunma yapmak zorunda kalır ve ham top kapma/araya girme sayıları onları haksız yere düşük gösterir. Veride topa sahip olma oranı olmadığından, takımın 90 dakikada yaptığı toplam savunma aksiyonu vekil olarak kullanılır: her oyuncunun savunma aksiyonları `lig ortalaması / takım değeri` katsayısıyla (0.7–1.4 arası) ölçeklenir. Örneğin Arsenal ~1.27, Crystal Palace ~0.75 katsayı alır.
 
@@ -424,7 +424,7 @@ Big-5'e ek olarak 17 lig vardır. Her biri FBref'in oyuncu tablolarından gelir 
 | Championship | 0.79 | Çekya | 0.65 |
 | Yunanistan | 0.77 | Sırbistan | 0.56 |
 
-**Doğrulama:** katsayılar yalnızca 2025 öncesi transferlerle hesaplanıp sonrasında lig değiştirenlerde sınandı. Katsayı hiç kullanılmazsa Big-5'e gelenler beklenenin %22 altında üretiyor; ölçülen katsayılarla gol+asistte gerçek / beklenen oranı 1,01 (eski varsayımla 1,04), şutta 1,07 (1,11). Eski varsayımlara göre iyileşme her iki ölçüde de var ama küçük ve istatistiksel olarak sınırda (t = 1,9 ve 1,7).
+**Doğrulama:** katsayılar yalnızca 2025 öncesi transferlerle hesaplanıp sonrasında lig değiştirenlerde sınandı. Katsayı hiç kullanılmazsa Big-5'e gelenler beklenenin %22 altında üretiyor; ölçülen katsayılarla gol+asistte gerçek / beklenen oranı 1,01 (eski varsayımla 1,04), şutta 1,07 (1,11). Eski varsayımlara göre iyileşme her iki ölçüde de var ama küçük ve istatistiksel olarak sınırda (t = 2,1 ve 1,6).
 
 Katsayılar kenar çubuğundan değiştirilebilir.
 
@@ -506,7 +506,7 @@ Bir ligin eşleşme oranı 10 puandan fazla düşerse, oyuncu kaydı %20'den faz
 ## ⚠️ Bilinen Sınırlamalar
 
 * **xG/xA kapsamı:** FBref artık gelişmiş Opta metriklerini yayınlamıyor; xG ve xA FotMob'dan gelir. Hırvatistan, Çekya ve Sırbistan'da verilmediği için oradaki skorlar gol, asist ve şut gibi temel istatistiklere dayanır.
-* **Bedel ve etki varsayımları:** Takıma etki metrikleri takımın genel gücünden de etkilenir (iyi takımda oynayan oyuncunun gol farkı yüksektir); bu yüzden takımın gücünden bağımsız olan On-Off da kullanılır. Topa sahip olma düzeltmesi gerçek topa sahip olma oranı yerine bir vekil kullanır. Kilit oyuncu eşiği (%65) ve rol çarpanları (×1.4 / ×0.75) varsayımdır. %15 ve %60 oranları sektör pratiğine dayalı varsayımlardır; sözleşme tarihleri Transfermarkt verisinin tarihine aittir ve sonrasında yapılan uzatmaları içermez. Veriden önce bitmiş görünen sözleşmeler eskimiş kayıt sayılır ve tam bedel uygulanır.
+* **Bedel ve etki varsayımları:** Takıma etki metrikleri takımın genel gücünden de etkilenir (iyi takımda oynayan oyuncunun gol farkı yüksektir). Topa sahip olma düzeltmesi gerçek topa sahip olma oranı yerine bir vekil kullanır. Kilit oyuncu eşiği (%65) ve rol çarpanları (×1.4 / ×0.75) varsayımdır. %15 ve %60 oranları sektör pratiğine dayalı varsayımlardır; sözleşme tarihleri Transfermarkt verisinin tarihine aittir ve sonrasında yapılan uzatmaları içermez. Veriden önce bitmiş görünen sözleşmeler eskimiş kayıt sayılır ve tam bedel uygulanır.
 * **Değer modeli:** Geçmiş sezon verisi yalnızca ~14 Avrupa ligi için var; sakatlık geçmişi ve milli takım maçlarının turnuva dışı olanları (eleme, hazırlık) yok. Ortanca hata %43'tür. Fırsat listesi bir ön eleme aracıdır.
 * **Transfer planı varsayımları:** Maaşlar modele dahil değildir. Satış kararlarında model yalnızca ilk 11'in gücüne bakar; kadro derinliğini ve oyuncunun varlık değerini hesaba katmaz (ör. ilk 11'i çok az iyileştirmek için değerli bir oyuncuyu satabilir), bu yüzden satış sayısı sınırlı tutulmalıdır. Maliyet olarak piyasa değeri ya da sözleşme durumuna göre tahmini bedel kullanılır. Kulüp kadrosu süre filtresinden muaftır: en az 90 dakika oynamış bütün güncel oyuncular mevcut 11'e aday olur (transfer adayları ise süre filtresini geçmelidir). Hiç oynamamış / sakat oyuncular kadroda görünmez.
 * **Penaltısız, dakika başına üretim:** Skorlar toplam gol sayısını değil penaltısız 90 dakika başına üretimi ödüllendirir. Bu yüzden örneğin penaltı golleri olan ve çok oynayan bir yıldız, daha az oynayıp yüksek oranla gol atan bir oyuncunun gerisinde kalabilir.

@@ -18,15 +18,18 @@ Kullanım (birkaç dakika sürer, ağ gerekir):
     python scripts/backtest.py --only year            # yalnızca A
     python scripts/backtest.py --tm-dir indirilen/    # Transfermarkt tabloları yerelden okunur
 
-B sınavı yalnızca performans verisi değer çekiminden ÖNCEKİ tarihliyse geçerlidir; betik bunu lig lig
-denetler ve sonraki tarihli ligleri dışarıda bırakır. FotMob dosyasının tarihi tutulmadığından gerekirse
-`--fotmob` ile o tarihteki sürüm verilir (ör. `git show <commit>:data/fotmob_players.csv`).
+B sınavı yalnızca performans verisi değer çekiminden ÖNCEKİ tarihliyse geçerlidir. Bu yüzden FBref, FotMob
+ve Sofascore dosyaları güncel halleriyle değil, ilk değer çekiminin yapıldığı gün depoda duran sürümleriyle
+okunur (git geçmişi gerekir); lig tarihleri ayrıca denetlenir. Rapor kullanılan commit'i yazar.
 """
 
 import argparse
+import contextlib
 import json
 import os
+import subprocess
 import sys
+import tempfile
 
 import numpy as np
 import pandas as pd
@@ -40,6 +43,7 @@ R2 = "https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data"
 SEASONS_PATH = os.path.join(DATA_DIR, "fotmob_history_seasons.json")
 JSON_PATH = os.path.join(DATA_DIR, "backtest_report.json")
 MD_PATH = os.path.join(DATA_DIR, "backtest_report.md")
+LIGHT_PATH = "data/players_data_light-2026_2027.csv"
 
 MIN_VALUE_EUR = 5e5      # altındaki değerler kaba yuvarlanır
 MIN_MINUTES = 900
@@ -273,13 +277,78 @@ def fresh_leagues(versions: dict) -> set:
     return ok
 
 
+def _git(*args) -> bytes:
+    return subprocess.run(["git", "-C", BASE_DIR, *args], check=True, capture_output=True).stdout
+
+
+def data_commit_before(date: str) -> str:
+    """İstatistik dosyasının `date` gününün sonunda depoda duran sürümü."""
+    out = _git("log", "-1", "--format=%h", f"--before={date} 23:59:59 +0000", "--", LIGHT_PATH).decode().strip()
+    if not out:
+        raise ValueError(f"{date} tarihinden önce veri commit'i yok (sığ klon olabilir)")
+    return out
+
+
+def unknown_not_zero(fm: pd.DataFrame) -> pd.DataFrame:
+    """25 Aralık 2026 öncesi FotMob dosyalarında bilinmeyen değerler 0 yazılmıştı; boşa çevrilir.
+    Maç eşiğini geçmeyenin isabetli pası boştur; xG vermeyen ligde herkesin xG'si 0'dır."""
+    fm = fm.copy()
+    below = fm["FM_Acc_Pass_p90"].isna()
+    cols = ["FM_Box_Touches", "FM_Line_Breaking", "FM_Recoveries", "FM_Def_Actions", "FM_Poss_Won_Att3rd",
+            "FM_Dribbles", "FM_Goals_Prevented"]
+    fm.loc[below, [c for c in cols if c in fm.columns]] = np.nan
+    for c in ("FM_xG", "FM_xA", "FM_xGOT", "FM_Goals_Prevented"):
+        if c in fm.columns:
+            fm.loc[fm.groupby("League_Folder")[c].transform(lambda s: s.fillna(0).abs().max()) == 0, c] = np.nan
+    return fm
+
+
+@contextlib.contextmanager
+def data_as_of(commit: str):
+    """Oyuncu istatistikleri, FotMob, Sofascore ve veri tarihleri `commit` anındaki haliyle: (işleyici, tarihler)."""
+    import data_processor as dp
+    saved = dp.FOTMOB_PATH, dp.SOFASCORE_PATH
+    with tempfile.TemporaryDirectory() as tmp:
+        def put(path, name=None):
+            out = os.path.join(tmp, name or os.path.basename(path))
+            with open(out, "wb") as fh:
+                fh.write(_git("show", f"{commit}:{path}"))
+            return out
+        os.makedirs(os.path.join(tmp, "leagues"))
+        for path in _git("ls-tree", "--name-only", commit, "data/leagues/").decode().split("\n"):
+            if path.endswith(".csv"):
+                put(path, os.path.join("leagues", os.path.basename(path)))
+        light, fotmob = put(LIGHT_PATH), put("data/fotmob_players.csv")
+        # Sofascore dosyası depoya birkaç gün sonra eklendi; toplandığı tarih data_versions.json'dadır
+        # (`sofascore_updated`) ve fresh_leagues onu değer çekimiyle karşılaştırır
+        first = _git("log", "--format=%h", "--reverse", "--", "data/sofascore_players.csv").decode().split()[0]
+        in_commit = _git("ls-tree", "--name-only", commit, "data/sofascore_players.csv").strip()
+        sofa = os.path.join(tmp, "sofascore_players.csv")
+        with open(sofa, "wb") as fh:
+            fh.write(_git("show", f"{commit if in_commit else first}:data/sofascore_players.csv"))
+        unknown_not_zero(pd.read_csv(fotmob)).to_csv(fotmob, index=False)
+        with open(put("data/data_versions.json"), encoding="utf-8") as fh:
+            versions = json.load(fh)
+        dp.FOTMOB_PATH, dp.SOFASCORE_PATH = fotmob, sofa
+        try:
+            yield dp.FootballDataProcessor(light_path=light, full_path=os.path.join(tmp, "yok.csv"),
+                                           leagues_dir=os.path.join(tmp, "leagues")), versions
+        finally:
+            dp.FOTMOB_PATH, dp.SOFASCORE_PATH = saved
+
+
 def run_next_update(tm: dict, start: str) -> dict:
     from sklearn.model_selection import GroupKFold, cross_val_predict
     import value_model as vmod
-    from data_processor import TM_LIVE_PATH, FootballDataProcessor, load_data_versions
-    versions = load_data_versions()
+    from data_processor import TM_LIVE_PATH, load_data_versions
+    scraped = load_data_versions()["transfermarkt_live"]
+    # Bütün performans verisi (FBref, FotMob, Sofascore) ilk değer çekiminden önceki depo sürümünden
+    commit = data_commit_before(min(scraped.values()))
     live = pd.read_csv(TM_LIVE_PATH).drop_duplicates("player_id", keep="last").set_index("player_id")
-    df = FootballDataProcessor().clean_and_engineer(min_minutes=270)
+    with data_as_of(commit) as (proc, versions):
+        df = proc.clean_and_engineer(min_minutes=270)
+    versions["transfermarkt_live"] = scraped
+    versions.setdefault("sofascore_updated", load_data_versions().get("sofascore_updated", ""))
     if "Is_Current_Club" in df.columns:
         df = df[df["Is_Current_Club"]]
     df = df.assign(V0=df["TM_Player_ID"].map(values_at(tm["val"], pd.Timestamp(start))),
@@ -305,7 +374,7 @@ def run_next_update(tm: dict, start: str) -> dict:
     peers = d[(d["Age"] <= 27) & (d["V0"] >= 1e6) & ~d.index.isin(opp.index)]
     good = d[d.index.isin(listed.index) & (d["Ratio"] < 1.5)]
     ctl, cats = ["LogV0", "Age"], ["AgeBand", "League", "Score_Group"]
-    return {"start": start, "end": max(versions["transfermarkt_live"].values()), "n": int(len(d)),
+    return {"start": start, "data_commit": commit, "end": max(versions["transfermarkt_live"].values()), "n": int(len(d)),
             "leagues": sorted(d["League"].unique()), "all": summarize(d["Chg"]), "quintiles": quintiles(d),
             "effect": ols_effect(d, "LogChg", "LogPred", ctl, cats),
             "effect_score": ols_effect(d, "LogChg", "OptiScout_Score", ctl, cats),
@@ -380,7 +449,6 @@ def main(argv=None) -> int:
     ap.add_argument("--tm-dir", help="appearances/games/players/player_valuations .csv.gz dosyalarının klasörü")
     ap.add_argument("--seasons", type=int, nargs="+", default=[2022, 2023, 2024])
     ap.add_argument("--start", default="2026-07-31", help="B sınavının başlangıç değer tarihi")
-    ap.add_argument("--fotmob", help="B sınavı için o tarihteki fotmob_players.csv")
     args = ap.parse_args(argv)
     try:
         with open(JSON_PATH, encoding="utf-8") as f:
@@ -391,9 +459,6 @@ def main(argv=None) -> int:
     if args.only != "next":
         rep["year"] = run_year(tm, args.seasons)
     if args.only != "year":
-        if args.fotmob:
-            import data_processor
-            data_processor.FOTMOB_PATH = args.fotmob
         rep["next_update"] = run_next_update(tm, args.start)
     with open(JSON_PATH, "w", encoding="utf-8") as f:
         json.dump(rep, f, ensure_ascii=False, indent=1)

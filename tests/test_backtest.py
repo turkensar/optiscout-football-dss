@@ -63,3 +63,17 @@ def test_committed_report_is_complete_and_aggregate_only():
     with open(os.path.join(BASE, "data", "backtest_report.md"), encoding="utf-8") as f:
         assert f.read() == md                          # .md, .json'dan üretilmiştir
     assert "%nan" not in md and " nan " not in md      # ("sınandı" kelimesi serbest)
+
+
+def test_old_fotmob_files_unknown_is_not_zero():
+    fm = pd.DataFrame({"League_Folder": ["a", "a", "b"], "FM_Acc_Pass_p90": [30.0, np.nan, 20.0],
+                       "FM_Recoveries": [40.0, 0.0, 0.0], "FM_xG": [1.2, 0.0, 0.0]})
+    out = bt.unknown_not_zero(fm)
+    assert out["FM_Recoveries"].isna().tolist() == [False, True, False]   # eşiğin altı: bilinmiyor
+    assert out["FM_xG"].isna().tolist() == [False, False, True]           # b ligi xG vermiyor
+
+
+def test_report_uses_data_from_before_the_scrape():
+    with open(os.path.join(BASE, "data", "backtest_report.json"), encoding="utf-8") as f:
+        nxt = json.load(f)["next_update"]
+    assert nxt["data_commit"] and len(nxt["leagues"]) >= 19

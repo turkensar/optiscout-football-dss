@@ -127,11 +127,16 @@ def birth_years(d: pd.DataFrame, players: pd.DataFrame) -> pd.Series:
 
 
 # ---------------------------------------------------------------- 1) oyuncu ölçümü
-def pairs(d: pd.DataFrame, col: str) -> pd.DataFrame:
-    """Aynı oyuncunun art arda iki sezonu (aynı ya da farklı ligde)."""
+def pairs(d: pd.DataFrame, col: str, before: float = None) -> pd.DataFrame:
+    """Aynı oyuncunun art arda iki sezonu (aynı ya da farklı ligde).
+
+    `before`: lig-mevki ortalamaları yalnızca bu tarihten önce başlayan sezonlardan hesaplanır
+    (doğrulamada girdiler sınav döneminin üretimini görmesin).
+    """
     x = d[(d["min"] >= MIN_MINUTES) & d[col].notna() & d["P"].isin(POSITIONS + ["ST"])].copy()
-    g = x.groupby(["lig", "P"])
-    x["mu"] = g[col].transform("sum") / g["n90"].transform("sum")
+    ref = x if before is None else x[x["t"] < before]
+    g = ref.groupby(["lig", "P"])[[col, "n90"]].sum()
+    x["mu"] = (g[col] / g["n90"]).reindex(pd.MultiIndex.from_frame(x[["lig", "P"]])).to_numpy()
     x["shr"] = (x[col] + SHRINK_90S * x["mu"]) / (x["n90"] + SHRINK_90S)
     x = x.sort_values(["pid", "t"])
     n = x.groupby("pid").shift(-1)
@@ -260,9 +265,11 @@ def combine(player: pd.DataFrame, club: pd.DataFrame, assumed: pd.Series) -> pd.
     return np.exp((logs.fillna(0) * w).sum(axis=1) / w.sum(axis=1)).clip(*LIMITS)
 
 
-def validate(d: pd.DataFrame, qs: dict, games: pd.DataFrame, assumed: pd.Series, cut: float) -> dict:
-    """Katsayılar yalnızca `cut` öncesiyle hesaplanır; sonrasında lig değiştirenlerde sınanır."""
+def validate(d: pd.DataFrame, games: pd.DataFrame, assumed: pd.Series, cut: float) -> dict:
+    """Katsayılar yalnızca `cut` öncesiyle hesaplanır; sonrasında lig değiştirenlerde sınanır.
+    Lig-mevki ortalamaları da `cut` öncesinden gelir ve sınav döneminde sabit kalır."""
     old = d[d["t"] < cut]
+    qs = {c: pairs(d, c, before=cut) for c in METRICS}
     qtr = {c: q[q["t2"] < cut] for c, q in qs.items()}
     new = combine(player_strength(old, qtr), club_strength(games, pd.Timestamp(f"{int(cut)}-01-01"), 4), assumed)
     sets = {"none": assumed * 0 + 1, "assumed": assumed, "calibrated": new}
@@ -317,7 +324,7 @@ def build(raw: pd.DataFrame, games: pd.DataFrame, players: pd.DataFrame, cut: fl
     q = qs["GA"]
     return {"player_seasons": int(len(d)), "seasons": [min(d["sezon"]), max(d["sezon"])],
             "pairs": int(len(q)), "movers": int((q["lig"] != q["l2"]).sum()), "games_end": str(games["date"].max().date()),
-            "leagues": leagues, "big5_gaps": big5_gaps(qs, d), "validation": validate(d, qs, games, assumed, cut)}
+            "leagues": leagues, "big5_gaps": big5_gaps(qs, d), "validation": validate(d, games, assumed, cut)}
 
 
 # ---------------------------------------------------------------- rapor

@@ -28,12 +28,12 @@ Katsayılar yalnızca 2025 öncesiyle hesaplanıp sonraki transferlerde sınand�
 
 | Üretim | Katsayılar | Tahmin hatası | Big-5'e gidenler: gerçek / beklenen | Big-5'ten çıkanlar: gerçek / beklenen |
 | :--- | :--- | ---: | ---: | ---: |
-| Gol+asist (933 transfer) | katsayı yok | 1,811 | 0,78 | 1,26 |
-| Gol+asist (933 transfer) | eski varsayım | 1,684 | 1,04 | 0,92 |
-| Gol+asist (933 transfer) | **ölçülen** | 1,663 | 1,01 | 0,95 |
-| Şut (667 transfer) | katsayı yok | 3,264 | 0,83 | 1,18 |
-| Şut (667 transfer) | eski varsayım | 3,111 | 1,11 | 0,87 |
-| Şut (667 transfer) | **ölçülen** | 3,029 | 1,07 | 0,90 |
+| Gol+asist (920 transfer) | katsayı yok | 1,818 | 0,78 | 1,26 |
+| Gol+asist (920 transfer) | eski varsayım | 1,691 | 1,04 | 0,92 |
+| Gol+asist (920 transfer) | **ölçülen** | 1,669 | 1,01 | 0,95 |
+| Şut (659 transfer) | katsayı yok | 3,263 | 0,83 | 1,18 |
+| Şut (659 transfer) | eski varsayım | 3,113 | 1,11 | 0,87 |
+| Şut (659 transfer) | **ölçülen** | 3,036 | 1,07 | 0,90 |
 
 ## Sınırlar
 

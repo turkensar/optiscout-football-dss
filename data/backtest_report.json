@@ -199,8 +199,9 @@
  },
  "next_update": {
   "start": "2026-07-31",
+  "data_commit": "25c7a9d",
   "end": "2026-12-22",
-  "n": 3970,
+  "n": 3974,
   "leagues": [
    "Austrian Bundesliga",
    "Belgian Pro League",
@@ -223,80 +224,80 @@
    "Süper Lig"
   ],
   "all": {
-   "n": 3970,
+   "n": 3974,
    "median": 0.0,
    "up": 0.274,
-   "down": 0.154
+   "down": 0.155
   },
   "quintiles": [
    {
     "group": "1 (en pahalı)",
     "ratio": 0.35,
-    "n": 794,
+    "n": 795,
     "median": -0.083,
-    "up": 0.174,
-    "down": 0.244
+    "up": 0.171,
+    "down": 0.242
    },
    {
     "group": "2",
     "ratio": 0.6,
-    "n": 794,
+    "n": 795,
     "median": 0.0,
-    "up": 0.199,
-    "down": 0.175
+    "up": 0.189,
+    "down": 0.161
    },
    {
     "group": "3",
     "ratio": 0.86,
     "n": 794,
     "median": 0.0,
-    "up": 0.261,
-    "down": 0.145
+    "up": 0.267,
+    "down": 0.166
    },
    {
     "group": "4",
-    "ratio": 1.24,
-    "n": 794,
+    "ratio": 1.22,
+    "n": 795,
     "median": 0.0,
-    "up": 0.321,
+    "up": 0.317,
     "down": 0.113
    },
    {
     "group": "5 (en ucuz)",
-    "ratio": 2.07,
-    "n": 794,
-    "median": 0.0,
-    "up": 0.417,
-    "down": 0.094
+    "ratio": 2.04,
+    "n": 795,
+    "median": 0.053,
+    "up": 0.428,
+    "down": 0.091
    }
   ],
   "effect": {
-   "effect": 0.1866,
-   "t": 15.7,
-   "n": 3970
+   "effect": 0.1955,
+   "t": 16.7,
+   "n": 3974
   },
   "effect_score": {
    "effect": 0.0146,
-   "t": 19.3,
-   "n": 3970
+   "t": 20.1,
+   "n": 3974
   },
   "opportunities": {
-   "n": 135,
-   "median": 0.6,
-   "up": 0.741,
-   "down": 0.007
+   "n": 145,
+   "median": 0.5,
+   "up": 0.71,
+   "down": 0.0
   },
   "opportunity_peers": {
-   "n": 2078,
+   "n": 2069,
    "median": 0.0,
    "up": 0.343,
-   "down": 0.09
+   "down": 0.091
   },
   "opportunity_good_peers": {
-   "n": 560,
+   "n": 537,
    "median": 0.167,
-   "up": 0.427,
-   "down": 0.032
+   "up": 0.426,
+   "down": 0.034
   }
  }
 }

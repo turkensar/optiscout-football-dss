@@ -55,3 +55,13 @@ def test_app_uses_calibrated_values_and_report_is_in_sync():
 
 def test_missing_file_falls_back_to_assumptions(tmp_path):
     assert dp.load_league_strength(str(tmp_path / "yok.json")) == {}
+
+
+def test_validation_inputs_do_not_see_the_future():
+    """Sınav döneminin üretimi değişince önceki çiftlerin girdileri değişmez."""
+    def inputs(future):
+        d = pd.DataFrame({"pid": [1, 1, 1], "lig": "super_lig", "team": "A", "P": "ST", "born": 2000.0, "min": 900.0,
+                          "n90": 10.0, "t": [2023.6, 2024.6, 2025.6], "GA": [5, 4, future]})
+        q = cal.pairs(d, "GA", before=2025)
+        return q[q["t2"] < 2025][["mu", "shr"]].to_numpy()
+    assert np.array_equal(inputs(0), inputs(20))

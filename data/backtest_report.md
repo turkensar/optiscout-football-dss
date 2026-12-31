@@ -2,25 +2,25 @@
 
 ## Bir sonraki Transfermarkt güncellemesi (2026-07-31 → 2026-12-22)
 
-Yaz değerleri ve sonbahar performansıyla tahmin yapıldı, sonra kış değerlerine bakıldı (3970 oyuncu, 19 lig).
+Yaz değerleri ve sonbahar performansıyla tahmin yapıldı, sonra kış değerlerine bakıldı (3974 oyuncu, 19 lig).
 
 | Modele göre | Fırsat katsayısı | Oyuncu | Ortanca değişim | %25+ artan | %25+ düşen |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| 1 (en pahalı) | 0,35 | 794 | −%8 | %17 | %24 |
-| 2 | 0,60 | 794 | %0 | %20 | %18 |
-| 3 | 0,86 | 794 | %0 | %26 | %14 |
-| 4 | 1,24 | 794 | %0 | %32 | %11 |
-| 5 (en ucuz) | 2,07 | 794 | %0 | %42 | %9 |
+| 1 (en pahalı) | 0,35 | 795 | −%8 | %17 | %24 |
+| 2 | 0,60 | 795 | %0 | %19 | %16 |
+| 3 | 0,86 | 794 | %0 | %27 | %17 |
+| 4 | 1,22 | 795 | %0 | %32 | %11 |
+| 5 (en ucuz) | 2,04 | 795 | +%5 | %43 | %9 |
 
 Değeri en az %25 artanların oranı (27 yaş ve altı, €1M ve üstü):
 
 | Grup | Oyuncu | %25+ artan | Ortanca değişim |
 | :--- | ---: | ---: | ---: |
-| **Fırsat listesi** (rolünde en iyi %25, katsayı ≥ 1,5) | 135 | **%74** | +%60 |
-| Aynı derecede iyi oynayan ama ucuz görünmeyen (katsayı < 1,5) | 560 | %43 | +%17 |
-| Listede olmayan herkes | 2078 | %34 | %0 |
+| **Fırsat listesi** (rolünde en iyi %25, katsayı ≥ 1,5) | 145 | **%71** | +%50 |
+| Aynı derecede iyi oynayan ama ucuz görünmeyen (katsayı < 1,5) | 537 | %43 | +%17 |
+| Listede olmayan herkes | 2069 | %34 | %0 |
 
-- Yaş, lig, rol ve başlangıç değeri sabit tutulunca etki 0,19 (t = 15,7). OptiScout skoru tek başına daha güçlü bir gösterge (t = 19,3).
+- Yaş, lig, rol ve başlangıç değeri sabit tutulunca etki 0,20 (t = 16,7). OptiScout skoru tek başına daha güçlü bir gösterge (t = 20,1).
 
 ## Bir yıl sonrası (2022-23, 2023-24, 2024-25 sezonları)
 

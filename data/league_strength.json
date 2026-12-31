@@ -171,44 +171,44 @@
  "validation": {
   "cut": 2025,
   "GA": {
-   "n": 933,
+   "n": 920,
    "none": {
-    "error": 1.811,
+    "error": 1.818,
     "to_big5": 0.78,
     "from_big5": 1.26
    },
    "assumed": {
-    "error": 1.684,
+    "error": 1.691,
     "to_big5": 1.04,
     "from_big5": 0.92
    },
    "calibrated": {
-    "error": 1.663,
+    "error": 1.669,
     "to_big5": 1.01,
     "from_big5": 0.95
    },
-   "gain": 0.021,
-   "gain_t": 1.9
+   "gain": 0.022,
+   "gain_t": 2.1
   },
   "SH": {
-   "n": 667,
+   "n": 659,
    "none": {
-    "error": 3.264,
+    "error": 3.263,
     "to_big5": 0.83,
     "from_big5": 1.18
    },
    "assumed": {
-    "error": 3.111,
+    "error": 3.113,
     "to_big5": 1.11,
     "from_big5": 0.87
    },
    "calibrated": {
-    "error": 3.029,
+    "error": 3.036,
     "to_big5": 1.07,
     "from_big5": 0.9
    },
-   "gain": 0.082,
-   "gain_t": 1.7
+   "gain": 0.077,
+   "gain_t": 1.6
   }
  }
 }

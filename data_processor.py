@@ -16,10 +16,6 @@ SHRINK_SHOTS = 10.0        # G/Sh icin
 SHRINK_SHOTS_FACED = 20.0  # Save% icin
 SHRINK_MATCHES = 5.0       # CS% icin
 CONFIDENCE_MINUTES = 900.0  # bu dakikadan sonra skor tam guvenle verilir (bkz. _apply_confidence)
-# On-Off icin: etkin sureye (sahada x kenarda / toplam) gore cekim. Aralik 2026 verisinde On-Off'un
-# varyansi ~360 / etkin sure: farkin neredeyse tamami sans. 0,35 gol/90'lik makul bir oyuncu etkisi
-# icin 360 / 0,35^2 ~ 2.900 dakika.
-SHRINK_ONOFF_MINUTES = 2900.0
 
 VALID_POSITIONS = ["GK", "DF", "MF", "FW"]
 
@@ -216,7 +212,7 @@ BIG5_LEAGUE_STRENGTH = {
 # Katsayının uygulandığı "yüksek olması iyi" metrikler
 LEAGUE_SCALED_METRICS = [
     "Gls_adj", "NPG_adj", "Ast_adj", "GA_non_pk_adj", "Sh_adj", "SoT_adj", "Crs_adj", "TklW_adj",
-    "Int_adj", "Def_Actions_adj", "Fld_adj", "G_Sh_adj", "PlusMinus_adj", "OnOff_adj",
+    "Int_adj", "Def_Actions_adj", "Fld_adj", "G_Sh_adj", "PlusMinus_adj",
     # FotMob gelişmiş metrikleri (data/fotmob_players.csv)
     "xG_adj", "npxG_adj", "xA_adj", "Chances_adj", "Box_Touches_adj", "Line_Breaking_adj",
     "Recoveries_adj", "Poss_Won_Att3rd_adj", "Goals_Prevented_adj",
@@ -286,6 +282,11 @@ ROLE_WEIGHTS = {
 CREATIVITY_WEIGHTS_DEFAULT = {"Ast_adj": 0.60, "Crs_adj": 0.15, "Fld_adj": 0.25}
 CREATIVITY_WEIGHTS_WIDE_DEF = {"Ast_adj": 0.45, "Crs_adj": 0.30, "Fld_adj": 0.25}
 CREATIVITY_WEIGHTS = {"FB": CREATIVITY_WEIGHTS_WIDE_DEF, "DF": CREATIVITY_WEIGHTS_WIDE_DEF}
+
+# Takıma etki: oyuncu sahadayken takımın 90 dakikadaki gol farkı ve yediği gol. On-Off (sahada / kenarda
+# farkı) Aralık 2026'da çıkarıldı: bir dönemdeki değeri sonraki maçlardakini hiç öngörmüyor (1.194 oyuncu,
+# korelasyon 0,01) ve çıkarılınca geriye dönük test iyileşiyor.
+IMPACT_WEIGHTS = {"PlusMinus_adj": (0.53, True), "OnGA_adj": (0.47, False)}
 
 # Metrik puani = (1 - Z_BLEND) x yuzdelik dilim + Z_BLEND x olceklenmis z-skor.
 # Yuzdelik dilim tek basina buyuklugu ezer (15 gol ile 4 gol ayni "%99" olur);
@@ -537,19 +538,18 @@ class FootballDataProcessor:
 
         # Takıma etki: oyuncu sahadayken takımın sonuçları (FBref "playing time" tablosu).
         # Eski veri dosyalarında bu sütunlar yoksa etki skoru nötr kalır.
-        self.has_impact = all(c in df.columns for c in ["+/-", "onGA", "On-Off"])
+        self.has_impact = all(c in df.columns for c in ["+/-", "onGA"])
         if self.has_impact:
             df["PlusMinus_adj"] = self._shrink_rate(df, "+/-", "90s_safe", k90)
             df["OnGA_adj"] = self._shrink_rate(df, "onGA", "90s_safe", k90)
-            # On-Off iki sürenin farkıdır: hep sahada olan oyuncuda "kenardayken" birkaç dakikaya
-            # dayanır ve ±90'a çıkar. Güven, kısa olan süreyle sınırlı etkin süreden gelir.
-            share = (pd.to_numeric(df["Min%"], errors="coerce") / 100.0).clip(0, 1) if "Min%" in df.columns else 0.0
-            effective = (df["Min"] * (1.0 - share)).fillna(0.0)
-            df["OnOff_adj"] = df["On-Off"].fillna(0.0) * effective / (effective + SHRINK_ONOFF_MINUTES)
         else:
-            df["PlusMinus_adj"] = df["OnGA_adj"] = df["OnOff_adj"] = 0.0
+            df["PlusMinus_adj"] = df["OnGA_adj"] = 0.0
         df["G_Sh_adj"] = self._shrink_rate(df, "G-PK", "Sh", SHRINK_SHOTS)
-        df["SavePct_adj"] = 100.0 * self._shrink_rate(df, "Saves", "SoTA", SHRINK_SHOTS_FACED)
+        # FBref'in tanımı: gol olmayan isabetli şut / isabetli şut (savunmanın çizgiden çıkardığı 1-2 şut
+        # "Saves"te yoktur; Saves / SoTA kullanılsaydı profildeki Save% ile skor farklı olurdu)
+        df["_Stopped"] = df["SoTA"] - df["GA"]
+        df["SavePct_adj"] = 100.0 * self._shrink_rate(df, "_Stopped", "SoTA", SHRINK_SHOTS_FACED)
+        df = df.drop(columns="_Stopped")
         df["CSPct_adj"] = 100.0 * self._shrink_rate(df, "CS", "MP", SHRINK_MATCHES)
 
         # 7b. Lig gücü: zayıf liglerdeki üretim, ortak sıralamaya girmeden önce indirilir
@@ -1081,8 +1081,7 @@ class FootballDataProcessor:
             "gk": wavg([(0.30, "SavePct_adj", True), (0.20, "CSPct_adj", True), (0.15, "GA90_adj", False),
                         (0.05, "Saves_adj", True), (0.30, "Goals_Prevented_adj", True)]),
             "disc": pct("Discipline_adj"),
-            "imp": 0.40 * pct("PlusMinus_adj") + 0.35 * pct("OnGA_adj", ascending=False)
-                   + 0.25 * pct("OnOff_adj"),
+            "imp": sum(w * pct(c, ascending=asc) for c, (w, asc) in IMPACT_WEIGHTS.items()),
         }
         overall = sum(weights.get(k, 0.0) * v for k, v in parts.items())
 

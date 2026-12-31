@@ -100,13 +100,18 @@ def test_negative_net_spend_is_readable():
 
 
 # ---- 2. adım: skor düzeltmeleri
-def test_on_off_is_neutral_without_bench_time(df):
-    """Hep sahada olan oyuncunun kenardaki birkaç dakikası skorunu oynatmaz (ör. −89,64)."""
-    always = df[df["Min%"] > 98]
-    assert len(always) > 50 and always["On-Off"].abs().max() > 20
-    assert always["OnOff_adj"].abs().max() < 0.5
-    half = df[df["Min%"].between(40, 60) & (df["Min"] > 600) & (df["On-Off"].abs() > 1)]
-    assert (half["OnOff_adj"].abs() > 0.05).all()
+def test_on_off_does_not_affect_scores(df):
+    """On-Off tekrarlanmayan bir gürültü; hiçbir değeri skoru değiştirmez."""
+    proc = FootballDataProcessor()
+    raw = proc.load_raw_data()
+    raw["On-Off"] = 50.0
+    proc.load_raw_data = lambda: raw
+    pd.testing.assert_series_equal(proc.clean_and_engineer(270)["OptiScout_Score"], df["OptiScout_Score"])
+
+
+def test_keeper_save_rate_uses_fbref_definition(df):
+    gk = df[(df["Score_Group"] == "GK") & (df["SoTA"] > 0)]
+    assert (100 * (gk["SoTA"] - gk["GA"]) / gk["SoTA"] - gk["Save%"]).abs().max() < 0.06
 
 
 def test_penalties_do_not_raise_attacking_score():
