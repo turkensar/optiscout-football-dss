@@ -173,6 +173,10 @@ def apply_live_values(tm: pd.DataFrame, live_path: str = LIVE_PATH) -> pd.DataFr
         if col not in tm.columns:
             tm[col] = pd.NA
         new_vals = tm.loc[hit, "player_id"].map(upd[col])
+        if col != "market_value_in_eur":
+            # Bos sutun sayisal okunur, hepsi bos map() de Int64 dondurur; metinle birlesmez (pandas 3.1 hata verir)
+            tm[col] = tm[col].astype(object)
+            new_vals = new_vals.astype(object).where(new_vals.notna(), None)
         # Bos gelen alan (ör. sozlesmesi yazmayan oyuncu) eski degeri silmez; deger ise her zaman yenilenir
         keep_old = new_vals.isna() & (col != "market_value_in_eur")
         if col == "contract_expiration_date":
