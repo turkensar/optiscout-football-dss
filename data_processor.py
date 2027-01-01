@@ -13,7 +13,9 @@ SEASON_START_YEAR = 2026
 # 5 maclik sanal veriyle cekilir. Cok oynayan oyuncu neredeyse hic etkilenmez.
 SHRINK_MINUTES = 450.0
 SHRINK_SHOTS = 10.0        # G/Sh icin
-SHRINK_SHOTS_FACED = 20.0  # Save% icin
+# Save% icin. 22 ligin 2021-2026 kaleci sezonlarinda gercek fark cok kucuktur (~1,8 puan), gerisi sans;
+# 150 isabetli sutluk on bilgi bir sonraki sezonu 20'den daha iyi ongoruyor.
+SHRINK_SHOTS_FACED = 150.0
 SHRINK_MATCHES = 5.0       # CS% icin
 CONFIDENCE_MINUTES = 900.0  # bu dakikadan sonra skor tam guvenle verilir (bkz. _apply_confidence)
 
@@ -215,7 +217,7 @@ LEAGUE_SCALED_METRICS = [
     "Int_adj", "Def_Actions_adj", "Fld_adj", "G_Sh_adj", "PlusMinus_adj",
     # FotMob gelişmiş metrikleri (data/fotmob_players.csv)
     "xG_adj", "npxG_adj", "xA_adj", "Chances_adj", "Box_Touches_adj", "Line_Breaking_adj",
-    "Recoveries_adj", "Poss_Won_Att3rd_adj", "Goals_Prevented_adj",
+    "Recoveries_adj", "Poss_Won_Att3rd_adj",
     # Sofascore metrikleri (data/sofascore_players.csv)
     "Duels_Won_adj", "Aerials_Won_adj", "Final_Third_Passes_adj",
 ]
@@ -267,7 +269,7 @@ MIN_ROLE_GROUP = 20
 # imp = Takıma Etki (oyuncu sahadayken takımın sonuçları). Savunma rollerinde daha
 # ağırdır: bir stoperin değerini top kapma sayısından çok takımın gol yememesi gösterir.
 ROLE_WEIGHTS = {
-    "GK": {"gk": 0.70, "imp": 0.25, "disc": 0.05},
+    "GK": {"gk": 0.85, "imp": 0.10, "disc": 0.05},
     "CB": {"def": 0.40, "imp": 0.30, "cre": 0.05, "att": 0.10, "disc": 0.15},
     "FB": {"def": 0.30, "imp": 0.20, "cre": 0.30, "att": 0.05, "disc": 0.15},
     "DM": {"def": 0.35, "imp": 0.25, "cre": 0.20, "att": 0.05, "disc": 0.15},
@@ -287,6 +289,16 @@ CREATIVITY_WEIGHTS = {"FB": CREATIVITY_WEIGHTS_WIDE_DEF, "DF": CREATIVITY_WEIGHT
 # farkı) Aralık 2026'da çıkarıldı: bir dönemdeki değeri sonraki maçlardakini hiç öngörmüyor (1.194 oyuncu,
 # korelasyon 0,01) ve çıkarılınca geriye dönük test iyileşiyor.
 IMPACT_WEIGHTS = {"PlusMinus_adj": (0.53, True), "OnGA_adj": (0.47, False)}
+
+# Kalecilik alt skoru. FotMob: önlenen gol (xGOT'a göre kurtarılan fazladan gol). Ağırlık kaleciyle birlikte
+# yeni kulübe giden ölçülerde. 90 dk'da kurtarış yok: takımda kalan kalecide tekrarlanıyor (korelasyon 0,44),
+# takım değiştirende hiç (-0,04); yani kaleciyi değil önündeki savunmayı anlatıyor.
+GK_WEIGHTS = {"SavePct_adj": (0.35, True), "Goals_Prevented_adj": (0.45, True),
+              "CSPct_adj": (0.10, True), "GA90_adj": (0.10, False)}
+# Lig gücünün kurtarışa etkisi: gol yeme oranı / katsayı^0,25. Lig değiştiren 112 kalecide ölçülen üs 0,16
+# (%95 aralık -0,02 ile 0,34); saha oyuncularının üretimindeki gibi 1 değil.
+GK_LEAGUE_EXPONENT = 0.25
+MIN_LEAGUE_KEEPERS = 8  # önlenen gol lig ortalaması için
 
 # Metrik puani = (1 - Z_BLEND) x yuzdelik dilim + Z_BLEND x olceklenmis z-skor.
 # Yuzdelik dilim tek basina buyuklugu ezer (15 gol ile 4 gol ayni "%99" olur);
@@ -315,7 +327,7 @@ BROAD_WEIGHTS = {
     "FW": {"att": 0.55, "imp": 0.20, "cre": 0.20, "disc": 0.05},
     "MF": {"att": 0.25, "imp": 0.20, "cre": 0.30, "def": 0.20, "disc": 0.05},
     "DF": {"att": 0.10, "imp": 0.20, "cre": 0.10, "def": 0.45, "disc": 0.15},
-    "GK": {"gk": 0.70, "imp": 0.25, "disc": 0.05},
+    "GK": {"gk": 0.85, "imp": 0.10, "disc": 0.05},
 }
 
 
@@ -547,9 +559,7 @@ class FootballDataProcessor:
         df["G_Sh_adj"] = self._shrink_rate(df, "G-PK", "Sh", SHRINK_SHOTS)
         # FBref'in tanımı: gol olmayan isabetli şut / isabetli şut (savunmanın çizgiden çıkardığı 1-2 şut
         # "Saves"te yoktur; Saves / SoTA kullanılsaydı profildeki Save% ile skor farklı olurdu)
-        df["_Stopped"] = df["SoTA"] - df["GA"]
-        df["SavePct_adj"] = 100.0 * self._shrink_rate(df, "_Stopped", "SoTA", SHRINK_SHOTS_FACED)
-        df = df.drop(columns="_Stopped")
+        self._keeper_rates(df)
         df["CSPct_adj"] = 100.0 * self._shrink_rate(df, "CS", "MP", SHRINK_MATCHES)
 
         # 7b. Lig gücü: zayıf liglerdeki üretim, ortak sıralamaya girmeden önce indirilir
@@ -944,12 +954,44 @@ class FootballDataProcessor:
         for col in LEAGUE_INVERSE_METRICS:
             if col in df.columns:
                 df[col] = df[col] / factor
-        # Kurtarış yüzdesi: kalecinin "gol yeme oranı" (100 - kurtarış%) zayıf ligde büyütülür
+        # Kurtarış yüzdesi: kalecinin "gol yeme oranı" (100 - kurtarış%) zayıf ligde biraz büyütülür
         if "SavePct_adj" in df.columns:
-            df["SavePct_adj"] = (100.0 - (100.0 - df["SavePct_adj"]) / factor).clip(lower=0.0)
+            df["SavePct_adj"] = (100.0 - (100.0 - df["SavePct_adj"]) / factor ** GK_LEAGUE_EXPONENT).clip(lower=0.0)
+        if "Goals_Prevented_adj" in df.columns and "GA90_adj" in df.columns:
+            # Aynı etki gol cinsinden: ortalama yenen gol x üs x ln(katsayı)
+            ref_gk = df["Primary_Pos"] == "GK"
+            if "Is_Reference" in df.columns and (ref_gk & df["Is_Reference"]).any():
+                ref_gk &= df["Is_Reference"]  # ek lig eklemek Big-5 skorlarını değiştirmesin
+            mean_ga = df.loc[ref_gk, "GA90_adj"].mean()
+            df["Goals_Prevented_adj"] += GK_LEAGUE_EXPONENT * np.log(factor) * mean_ga
         if "CSPct_adj" in df.columns:
             df["CSPct_adj"] = df["CSPct_adj"] * factor
         return df
+
+    @staticmethod
+    def _keeper_rates(df: pd.DataFrame) -> None:
+        """Kurtarış yüzdesi ve önlenen gol, kalecinin KENDİ liginin ortalamasına göre ölçülür.
+
+        Gol yeme oranı (yenen gol / isabetli şut) lig ortalamasına doğru çekilir, sonra Big-5 ortalamasına
+        taşınır: ligler arasındaki şut kalitesi farkı (ör. Arjantin'de isabetli şutun %27'si, Hollanda'da %36'sı
+        gol) kaleciye yazılmaz. Lig gücü ayrıca `_league_adjust` içinde uygulanır."""
+        df["SavePct_adj"] = np.nan
+        gk = df["Primary_Pos"] == "GK"
+        if not gk.any():
+            return
+        k = df[gk]
+        lg = k.groupby("League")[["GA", "SoTA"]].sum()
+        ref = k[k["Is_Reference"]] if "Is_Reference" in k.columns and k["Is_Reference"].any() else k
+        ref_rate = ref["GA"].sum() / max(ref["SoTA"].sum(), 1.0)
+        league_rate = k["League"].map(lg["GA"] / lg["SoTA"].where(lg["SoTA"] > 0)).fillna(ref_rate)
+        rate = (k["GA"] + SHRINK_SHOTS_FACED * league_rate) / (k["SoTA"] + SHRINK_SHOTS_FACED)
+        rel = (rate / league_rate.where(league_rate > 0)).fillna(1.0)
+        df.loc[gk, "SavePct_adj"] = 100.0 * (1.0 - rel * ref_rate)
+        if "FM_Goals_Prevented" in df.columns:
+            g = k["Goals_Prevented_adj"].where(k["FM_Goals_Prevented"].notna())
+            by = g.groupby(k["League"])
+            center = by.transform("mean").where(by.transform("count") >= MIN_LEAGUE_KEEPERS, 0.0)
+            df.loc[gk, "Goals_Prevented_adj"] = k["Goals_Prevented_adj"] - center
 
     @staticmethod
     def _shrink_rate(df: pd.DataFrame, num: str, denom: str, k: float) -> pd.Series:
@@ -1078,9 +1120,7 @@ class FootballDataProcessor:
             "def": wavg([(0.30, "Def_Actions_adj", True), (0.15, "TklW_adj", True), (0.15, "Int_adj", True),
                          (0.20, "Recoveries_adj", True), (0.20, "Poss_Won_Att3rd_adj", True),
                          (0.15, "Duels_Won_adj", True), (0.10, "Aerials_Won_adj", True)]),
-            # FotMob: önlenen gol (xGOT'a göre kurtarılan fazladan gol)
-            "gk": wavg([(0.30, "SavePct_adj", True), (0.20, "CSPct_adj", True), (0.15, "GA90_adj", False),
-                        (0.05, "Saves_adj", True), (0.30, "Goals_Prevented_adj", True)]),
+            "gk": wavg([(w, c, asc) for c, (w, asc) in GK_WEIGHTS.items()]),
             "disc": pct("Discipline_adj"),
             "imp": sum(w * pct(c, ascending=asc) for c, (w, asc) in IMPACT_WEIGHTS.items()),
         }

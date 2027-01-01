@@ -82,15 +82,18 @@ with col_radar:
 
         if ref_row["Score_Group"] == "GK":
             # Kaleci: alt metrikler rol içi metrik puanları (yüzdelik + z-skor karışımı)
-            radar_cats = ["SavePct_score", "CSPct_score", "GA90_score", "Saves_score", "Discipline_Score", "OptiScout_Score"]
-            radar_labels = ["Kurtarış %", "Gol Yemeden %", "Az Gol Yeme", "Kurtarış Sayısı", "Disiplin", "Genel Skor"]
+            radar_cats = ["SavePct_score", "CSPct_score", "GA90_score", "GoalsPrev_score", "Discipline_Score", "OptiScout_Score"]
+            radar_labels = ["Kurtarış %", "Gol Yemeden %", "Az Gol Yeme", "Önlenen Gol", "Disiplin", "Genel Skor"]
             gk_pool = df[df["Score_Group"] == "GK"].set_index("Row_Key")
             ref_row, comp_row = ref_row.copy(), comp_row.copy()
             for src, dst, asc in [("SavePct_adj", "SavePct_score", True), ("CSPct_adj", "CSPct_score", True),
-                                  ("GA90_adj", "GA90_score", False), ("Saves_adj", "Saves_score", True)]:
+                                  ("GA90_adj", "GA90_score", False), ("Goals_Prevented_adj", "GoalsPrev_score", True)]:
                 pct_rank = (gk_pool[src].rank(pct=True, ascending=asc) * 100).round(1)
                 ref_row[dst] = pct_rank.get(ref_row["Row_Key"], 50.0)
                 comp_row[dst] = pct_rank.get(comp_row["Row_Key"], 50.0)
+            # Önlenen gol verisi olmayan liglerde (ör. Sırbistan) o eksen çizilmez
+            keep = [i for i, c in enumerate(radar_cats) if ref_row[c] == ref_row[c] and comp_row[c] == comp_row[c]]
+            radar_cats, radar_labels = [radar_cats[i] for i in keep], [radar_labels[i] for i in keep]
         else:
             radar_cats = ["Attacking_Score", "Creativity_Score", "Defensive_Score", "Discipline_Score", "OptiScout_Score"]
             radar_labels = ["Hücum", "Yaratıcılık", "Savunma", "Disiplin", "Genel Skor"]

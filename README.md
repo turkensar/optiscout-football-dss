@@ -211,7 +211,7 @@ boşluk FotMob'un sezon istatistik dosyalarıyla doldurulur (`scripts/update_fot
   oyuncuların ligine göre %89-100'ü eşleşir.
 - **Skora katkı:** Hücumda xG (%25) ve ceza sahası teması (%15); yaratıcılıkta xA (%20), yaratılan şans
   (%15) ve çizgi kıran pas (%15); savunmada top kazanma (%20) ve önde top kazanma (%20); kalecilikte
-  önlenen gol (%30). Bu metrikler de diğerleri gibi küçük örneklem ve lig gücü düzeltmesinden geçer.
+  önlenen gol (%45). Bu metrikler de diğerleri gibi küçük örneklem ve lig gücü düzeltmesinden geçer.
 - **Yalnızca profilde gösterilenler:** müdahale, pas arası, uzaklaştırma, blok, şuta yol açan hata,
   yaptırılan ve kazandırılan penaltı, kaçırılan büyük şans, isabetli uzun top; kalecide yüksek top alma ve
   kaleden çıkış. Bunlar skora, benzerliğe ve değer modeline girmez (`data_processor.FOTMOB_DETAIL`).
@@ -351,7 +351,7 @@ FBref yalnızca dört geniş mevki verir (`GK`, `DF`, `MF`, `FW`). Bu kaba ayrı
 
 | Rol | Savunma | Takıma Etki | Yaratıcılık | Hücum | Disiplin |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| Kaleci (GK) | — (kalecilik 0.70) | 0.25 | — | — | 0.05 |
+| Kaleci (GK) | — (kalecilik 0.85) | 0.10 | — | — | 0.05 |
 | Stoper (CB) | 0.40 | 0.30 | 0.05 | 0.10 | 0.15 |
 | Bek (FB) | 0.30 | 0.20 | 0.30 | 0.05 | 0.15 |
 | Ön Libero (DM) | 0.35 | 0.25 | 0.20 | 0.05 | 0.15 |
@@ -368,7 +368,7 @@ FBref yalnızca dört geniş mevki verir (`GK`, `DF`, `MF`, `FW`). Bu kaba ayrı
 
 **Yüzdelik dilim + z-skor:** Her metrik puanı, yüzdelik dilim ile ölçeklenmiş z-skorun yarı yarıya karışımıdır. Yalnızca yüzdelik dilim kullanılsaydı 15 gol ile 4 gol aynı "%99'luk dilim" sayılır ve fark kaybolurdu. z-skor ise oyuncunun ortalamadan ne kadar uzak olduğunu korur (aşırı uç değerlerin etkisini sınırlamak için ±3 standart sapmada kesilir). Bu yüzden skorlar 0–100 aralığının tamamını kullanmaz; rol içindeki en iyi oyuncular genellikle 75–85 aralığındadır.
 
-Kaleciler kurtarış yüzdesi, gol yemeden biten maç oranı, 90 dakikada yenen gol ve kurtarış sayısıyla puanlanır. Alt mevkisi bilinmeyen oyuncular ile 20'den az oyuncu içeren rol grupları (ör. dakika filtresi çok yüksek seçildiğinde) FBref'in geniş mevki grubu içinde puanlanır; `Score_Group` sütunu her oyuncunun hangi grupta puanlandığını gösterir. Benzerlik motoru da aynı rol gruplarını kullanır, böylece bir kanat oyuncusunun alternatifleri FBref etiketinden bağımsız olarak diğer kanatlar arasından aranır. Arama sayfasında **kanat yönü** ve **baskın ayak** için "aynısı öne çıksın" (varsayılan; ters olan aday sıralamada %15 geriler), "yalnızca aynısı" ve "fark etmez" seçilebilir (ayak kaleci, orta saha ve santrforda varsayılan olarak hesaba katılmaz); benzerlik puanının kendisi değişmez. Oyuncunun ayrıldığı kulüpteki satırı önerilmez.
+Kaleciler ağırlıkla önlenen gol (%45) ve kurtarış yüzdesiyle (%35), daha az da gol yemeden biten maç oranı ve 90 dakikada yenen golle (%10'ar) puanlanır. Ağırlıklar 22 ligin 2021-2026 sezonlarındaki kalecilerle seçildi (2.311 kaleci sezonu): 90 dakikada kurtarış, takım değiştiren kalecide hiç tekrarlanmadığı (korelasyon −0,04) için skordan çıktı; yenen gol ve gol yemeden bitirme büyük ölçüde savunmayı anlatır. Kurtarış yüzdesi ve önlenen gol kalecinin kendi liginin ortalamasına göre ölçülür. Lig gücü kurtarışa saha oyuncularındaki kadar değil, 0,25 üssüyle uygulanır (lig değiştiren 112 kalecide ölçülen 0,16; %95 aralık −0,02 ile 0,34). Tek sezonluk kalecilik verisi yine de çok gürültülüdür: bir sonraki sezonla ilişkisi 0,1-0,2 düzeyindedir. Alt mevkisi bilinmeyen oyuncular ile 20'den az oyuncu içeren rol grupları (ör. dakika filtresi çok yüksek seçildiğinde) FBref'in geniş mevki grubu içinde puanlanır; `Score_Group` sütunu her oyuncunun hangi grupta puanlandığını gösterir. Benzerlik motoru da aynı rol gruplarını kullanır, böylece bir kanat oyuncusunun alternatifleri FBref etiketinden bağımsız olarak diğer kanatlar arasından aranır. Arama sayfasında **kanat yönü** ve **baskın ayak** için "aynısı öne çıksın" (varsayılan; ters olan aday sıralamada %15 geriler), "yalnızca aynısı" ve "fark etmez" seçilebilir (ayak kaleci, orta saha ve santrforda varsayılan olarak hesaba katılmaz); benzerlik puanının kendisi değişmez. Oyuncunun ayrıldığı kulüpteki satırı önerilmez.
 
 ---
 
@@ -440,7 +440,7 @@ python scripts/build_market_values.py   # Transfermarkt eşleştirmesini tüm li
 
 **Çözüm, iki adım:**
 
-1. **Lig katsayısı ($f$):** Ek ligin üretim metrikleri sıralamadan önce katsayıyla ölçeklenir. Gol, asist, şut, top kapma ve artı/eksi gibi yüksek olması iyi metrikler $f$ ile çarpılır; yenilen gol $f$'ye bölünür. Kalecinin gol yeme oranı da $(100 - \text{kurtarış}\%) / f$ olarak büyütülür. Süper Lig için ölçülen değer $f = 0.80$'dir ve kenar çubuğundan değiştirilebilir.
+1. **Lig katsayısı ($f$):** Ek ligin üretim metrikleri sıralamadan önce katsayıyla ölçeklenir. Gol, asist, şut, top kapma ve artı/eksi gibi yüksek olması iyi metrikler $f$ ile çarpılır; yenilen gol $f$'ye bölünür. Kalecinin gol yeme oranı daha yumuşak düzeltilir: $(100 - \text{kurtarış}\%) / f^{0,25}$. Süper Lig için ölçülen değer $f = 0.80$'dir ve kenar çubuğundan değiştirilebilir.
 2. **Referans havuzu:** Yüzdelik dilimler, z-skorlar, küçük örneklem ön bilgisi ve itibar skoru yalnızca Big-5 oyuncularının dağılımından hesaplanır. Ek ligin oyuncuları bu dağılıma yerleştirilir. Sonuç olarak yeni bir lig eklemek ya da katsayıyı değiştirmek **Big-5 oyuncularının skorlarını hiç değiştirmez**; bu durum testlerle güvenceye alınmıştır.
 
 Ölçülen katsayılarla en iyi 100 oyuncunun 86'sı Big-5'ten, 5'i Süper Lig'den, 5'i Brezilya'dan gelir (Aralık 2026); Big-5 skorları ek lig katsayılarından etkilenmez.
@@ -511,7 +511,7 @@ Bir ligin eşleşme oranı 10 puandan fazla düşerse, oyuncu kaydı %20'den faz
 * **Transfer planı varsayımları:** Maaşlar modele dahil değildir. Satış kararlarında model yalnızca ilk 11'in gücüne bakar; kadro derinliğini ve oyuncunun varlık değerini hesaba katmaz (ör. ilk 11'i çok az iyileştirmek için değerli bir oyuncuyu satabilir), bu yüzden satış sayısı sınırlı tutulmalıdır. Maliyet olarak piyasa değeri ya da sözleşme durumuna göre tahmini bedel kullanılır. Kulüp kadrosu süre filtresinden muaftır: en az 90 dakika oynamış bütün güncel oyuncular mevcut 11'e aday olur (transfer adayları ise süre filtresini geçmelidir). Hiç oynamamış / sakat oyuncular kadroda görünmez.
 * **Penaltısız, dakika başına üretim:** Skorlar toplam gol sayısını değil penaltısız 90 dakika başına üretimi ödüllendirir. Bu yüzden örneğin penaltı golleri olan ve çok oynayan bir yıldız, daha az oynayıp yüksek oranla gol atan bir oyuncunun gerisinde kalabilir.
 * **Rol verisi:** Roller Transfermarkt'ın tek bir "ana" alt mevkisine dayanır; birden fazla rolde oynayan oyuncular yalnızca ana rolünde puanlanır (MILP'de diğer rollere uygunluk katsayısıyla yerleştirilebilir). Rol ağırlıkları uzman görüşüne dayalı varsayımlardır.
-* **Takım ve lig bağlamı:** Savunma aksiyonları topa sahip olma oranından, kaleci metrikleri takım savunmasından etkilenir. Big-5 ligleri arasındaki farklar yalnızca yumuşak bir katsayıyla (%2-3) yansıtılır; her lig için tek bir lig katsayısı kullanılır ve bu katsayı her metrik ve her rol için aynıdır (gerçekte ligler arası fark mevkiye göre değişebilir).
+* **Takım ve lig bağlamı:** Savunma aksiyonları topa sahip olma oranından, kaleci metrikleri takım savunmasından etkilenir. Big-5 ligleri arasındaki farklar yalnızca yumuşak bir katsayıyla (%2-3) yansıtılır; her lig için tek bir lig katsayısı kullanılır ve bu katsayı kaleciler dışında her metrik ve her rol için aynıdır (gerçekte ligler arası fark mevkiye göre değişebilir).
 * **Piyasa değeri tarihi:** Transfermarkt verisi 6 Temmuz 2026'da donmuştur (kaynak proje güncellemeleri durdurdu); yaz transferleri ve sözleşme uzatmaları yoktur. Ayrıca Transfermarkt değerleri kendi içinde yılda yalnızca birkaç kez revize edilir. Tarih kenar çubuğunda görünür. Piyasa değeri bir tahmindir, gerçek bonservis bedeli değildir.
 * **Oyuncu kimliği:** Veride benzersiz oyuncu ID'si yok; kimlik `isim + doğum yılı` ile kurulur. İkisi de aynı olan farklı oyuncular (ör. iki "Vitinha") Transfermarkt numarasıyla ayrılır; numarası bilinmeyen kayıtlarda bu ayrım yapılamaz. Yaşı ve doğum yılı boş olan oyuncular analizden çıkarılır. Sezon içinde kulüp değiştiren oyuncunun her kulüpteki istatistiği ayrı satırdır; yalnızca güncel kulüp satırı (`Is_Current_Club`: Transfermarkt kulübüyle uyuşan, yoksa en çok oynadığı) kadro değerine, kulübün mevcut 11'ine ve transfer adaylarına girer; benzer oyuncu listesinde kişi bir kez görünür.
 
