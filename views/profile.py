@@ -153,6 +153,13 @@ with c_val:
         v3.metric("Fırsat katsayısı", f"{_ratio:.2f}×",
                   help="Performans değeri / piyasa değeri. 1,5 ve üstü: performansına göre ucuz; 0,67 ve altı: pahalı.")
         st.markdown(f":{_color}[**{_verdict}**]")
+        _g = cached_growth(data_key)
+        _g = _g[_g["Row_Key"] == row_key]
+        if len(_g):
+            st.markdown(f"📈 Bir yıl içinde değerinin en az %25 **artma olasılığı %{_g['P_Up'].iloc[0]:.0f}**, "
+                        f"düşme olasılığı %{_g['P_Down'].iloc[0]:.0f}",
+                        help="Geçmiş yıllarda benzer durumdaki oyuncuların (yaş, değer, mevki, oynama payı, gol+asist, "
+                             "takım) oranı. Genel ortalama: artma %27, düşme %32. Ayrıntı: Piyasa Fırsatları sayfası.")
         _mt = _vm.metrics
         if pd.notna(pred.get("Pred_Club_EUR")):
             _club_eff = pred["Pred_Club_EUR"] / pred["Pred_Value_EUR"] - 1

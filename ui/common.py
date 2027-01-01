@@ -25,6 +25,7 @@ try:
     from scripts.import_tm_live import TM_LEAGUES as TM_LEAGUE_NAMES
 except ImportError:  # betik yoksa adlar kod olarak gosterilir
     TM_LEAGUE_NAMES = {}
+from value_growth import GrowthModel, load_report as load_growth_report
 from value_model import MarketValueModel
 
 
@@ -252,7 +253,7 @@ COLUMN_LABELS = {
     "Sofascore_Rating": "Sofascore Puanı",
     "Def_Actions_p90": "Savunma Aks./90", "GA_non_pk_p90": "PS'siz G+A/90",
     "OptiScout_Score": "OptiScout", "Effective_Score": "Rol Skoru", "Score_Confidence": "Güven %",
-    "OptiScout_Raw": "Ham Skor",
+    "OptiScout_Raw": "Ham Skor", "P_Up": "Artma %", "P_Down": "Düşme %",
     "Similarity_Score": "Benzerlik", "Team_Style_Fit": "Takım Stili", "Style_Score": "Stil", "Level_Score": "Seviye", "Market_Value_M": "Piyasa Değeri",
     "Role_Fit": "Rol Uyumu", "Improvement": "Kazanç",
     "Pred_Value_M": "Tahmini Değer", "Value_Ratio": "Fırsat Katsayısı",
@@ -300,6 +301,8 @@ def show_table(frame, **kwargs):
         "Tahmini Bedel": st.column_config.NumberColumn(format="€%.1fM"),
         "Satış Geliri": st.column_config.NumberColumn(format="€%.1fM"),
         "Fırsat Katsayısı": st.column_config.NumberColumn(format="%.1fx"),
+        "Artma %": st.column_config.ProgressColumn(format="%%%d", min_value=0, max_value=100),
+        "Düşme %": st.column_config.NumberColumn(format="%%%d"),
         "Rol Uyumu": st.column_config.NumberColumn(format="%.2f"),
     }
     for col in ["OptiScout", "Rol Skoru", "Benzerlik", "Karar Skoru", "Kalıcı Kalite", "Takıma Etki", "Kazanç", "Hücum", "Yaratıcılık",
@@ -342,6 +345,20 @@ def player_table(frame, row_keys, key: str, **kwargs):
 def cached_value_model(min_minutes: int):
     df, _, _ = load_processed_data(min_minutes)
     return MarketValueModel(df).fit()
+
+
+@st.cache_data(max_entries=4, show_spinner="Değer artışı hesaplanıyor...")
+def cached_growth(min_minutes) -> pd.DataFrame:
+    """Uygun oyuncular + bir yıl içinde %25+ artma / düşme olasılığı, yüzde (value_growth.py)."""
+    df, _, _ = load_processed_data(min_minutes)
+    try:
+        out = GrowthModel().predict(df)
+    except (OSError, ValueError):  # eğitim tablosu yoksa sayfa yine de açılsın
+        return pd.DataFrame(columns=["Row_Key", "P_Up", "P_Down"])
+    for c in ("P_Up", "P_Down"):
+        out[c] = (out[c] * 100).round(0)
+    return out[["Row_Key", "Player", "Squad", "League", "Score_Group", "Play_Style_Label", "Age", "Min",
+                "OptiScout_Score", "Market_Value_EUR", "P_Up", "P_Down"]]
 
 
 def fmt_value(v) -> str:

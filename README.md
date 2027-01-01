@@ -345,6 +345,17 @@ Bu nedenle liste bir **karar değil, ön elemedir**: sakatlık geçmişi, potans
 
 ---
 
+## 📈 Değeri Artacaklar
+
+Fırsat modeli "bugün performansına göre ucuz mu?" diye sorar. Geriye dönük testte ucuzluk, **bir yıl sonraki** artışı zayıf öngördü. Bu yüzden artışı doğrudan öğrenen ayrı bir model kuruldu (`value_growth.py`).
+
+* **Eğitim:** 2014'ten bu yana her 5 Ocak'ta bilinenler (yaş, piyasa değeri, mevki, oynama payı, gol+asist, takımın averajı, kadronun değeri) ve bir yıl sonraki Transfermarkt değeri; 14 Avrupa ligi, 32 bin kayıt (transfermarkt-datasets, CC0). Tabloda oyuncu adı yoktur. Hedef: değerin en az %25 artması; ayrı bir model en az %25 düşmesini tahmin eder.
+* **Sınav:** 2019-2025 arasında her yıl yalnızca önceki yıllarla eğitildi (salgın indirimi nedeniyle Ocak 2020 hariç). En umutlu %10'un **%65'i** en az %25 değerlendi; genel oran %27, yalnızca en gençler seçilseydi %55. Olasılıklar gerçeğe yakındır: ortalama %65 dediklerinin %62'si arttı.
+* **Son sınav (Ocak → Aralık 2026):** en umutlu %10'un %80'i arttı, genel oran %34 (güncel değeri bulunan 2.256 oyuncu; ligden ayrılanlar sayılmadığı için biraz iyimser).
+* **Başka ligler:** Model lig adını bilerek kullanmaz. Bir lig eğitimden tamamen çıkarılıp yalnızca o ligde sınandığında sıralama başarısı en fazla 0,01 değişti (13 lig). Geçmiş sezonlar ve değer geçmişi de denendi, görülmemiş liglerde katkı vermediği için çıkarıldı.
+* **Sınırlar:** €30 milyonun üstünde iyimserdir (ortalama %30 dedi, %17 oldu). Yetenek raporu, sakatlık ve sözleşme görmez; OptiScout skorunun geçmiş yılları olmadığı için skor girdi değildir. Güncel piyasa değeri çekilmemiş ligler (MLS, Yunanistan, İsviçre) listelenmez.
+* **Yenileme:** `python scripts/build_growth_data.py` (yılda bir; sonuçlar `data/growth_report.json`).
+
 ## 🎯 Rol Bazlı Skorlama
 
 FBref yalnızca dört geniş mevki verir (`GK`, `DF`, `MF`, `FW`). Bu kaba ayrımda bir bek stoperlerle, bir kanat oyuncusu merkez orta sahalarla kıyaslanır. Veride FBref'in `MF` dediği 125'ten fazla kanat ve 60'tan fazla bek vardır. OptiScout, Transfermarkt alt mevkisini kullanarak her oyuncuyu bir **rol grubu** içinde puanlar ve her role ayrı ağırlıklar uygular:

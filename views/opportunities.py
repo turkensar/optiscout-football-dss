@@ -3,6 +3,68 @@ from ui import page_setup
 
 globals().update(page_setup())
 
+_list = st.radio("Liste", ["💎 Ucuz kalanlar", "📈 Değeri artacaklar"], horizontal=True, key="opp_list",
+                 help="Ucuz kalanlar: bugünkü performansına göre değeri düşük. Değeri artacaklar: benzer "
+                      "oyuncuların geçmişte bir yıl içinde değer kazanma oranına göre.")
+
+if _list == "📈 Değeri artacaklar":
+    st.subheader("📈 Değeri Artacaklar: Bir Yıl İçinde Değeri Yükselebilecekler")
+    st.markdown(
+        "Model, 2014'ten bu yana her ocak ayında **benzer durumdaki** oyuncuların (yaş, piyasa değeri, mevki, "
+        "oynama payı, gol+asist, takımının averajı, kadrosunun değeri) bir yıl sonraki Transfermarkt değerinden "
+        "öğrendi. Aşağıdaki oran, değerin **en az %25 artma** olasılığıdır."
+    )
+    gr = cached_growth(data_key)
+    rep = load_growth_report()
+    wf, latest = rep.get("walk_forward"), rep.get("latest")
+    if wf:
+        b1, b2, b3 = st.columns(3)
+        b1.metric("En umutlu %10'da gerçekten artan", f"%{wf['top10']['up'] * 100:.0f}",
+                  delta=f"genel oran %{wf['all_up'] * 100:.0f}", delta_color="off",
+                  help=f"{rep['years'][0]}-{rep['years'][1]} (salgın yılı 2020 hariç). Her yıl yalnızca önceki yıllarla eğitilip sınandı.")
+        b2.metric("Sadece en gençleri seçseydik", f"%{wf['youngest10_up'] * 100:.0f}",
+                  help="Modelin yaştan fazlasını gördüğünü gösteren kıyas.")
+        if latest:
+            b3.metric("Son sınav: Ocak → Aralık 2026", f"%{latest['top10']['up'] * 100:.0f}",
+                      delta=f"genel oran %{latest['all_up'] * 100:.0f}", delta_color="off",
+                      help="Güncel değeri bulunabilen oyuncularla; ligden ayrılanlar sayılmadığı için biraz iyimserdir.")
+    g1, g2, g3, g4 = st.columns([3, 2, 3, 2])
+    with g1:
+        g_roles = st.multiselect("Rol", [g for g in ROLE_GROUP_LABELS if g in set(gr["Score_Group"])],
+                                 format_func=lambda g: ROLE_GROUP_LABELS[g], placeholder="Tüm roller", key="grow_roles")
+    with g2:
+        g_age = st.slider("Maksimum Yaş", 17, 35, 25, key="grow_age")
+    with g3:
+        g_val = st.slider("Piyasa Değeri (milyon €)", 0.5, 50.0, (1.0, 50.0), 0.5, key="grow_value",
+                          help="Üst sınır 50'de bırakılırsa daha pahalı oyuncular da gelir.")
+    with g4:
+        g_score = st.slider("Minimum OptiScout", 0, 80, 0, 5, key="grow_score",
+                            help="Yalnızca şu an belli bir seviyede oynayanları görmek için.")
+    q = gr[gr["League"].isin(selected_leagues) & (gr["Age"] <= g_age) & (gr["OptiScout_Score"] >= g_score)
+           & (gr["Market_Value_EUR"] >= g_val[0] * 1e6)]
+    if g_val[1] < 50:
+        q = q[q["Market_Value_EUR"] <= g_val[1] * 1e6]
+    if g_roles:
+        q = q[q["Score_Group"].isin(g_roles)]
+    q = q.sort_values(["P_Up", "OptiScout_Score"], ascending=False)
+    st.markdown(f"**{len(q)} oyuncu**" + (" · ilk 30" if len(q) > 30 else "") + " · en az 450 dakika, değeri en az €500 bin")
+    if q.empty:
+        st.info("Bu filtrelerle oyuncu yok.")
+    else:
+        top = q.head(30).assign(Market_Value_M=q["Market_Value_EUR"] / 1e6)
+        player_table(top[["Player", "Squad", "Score_Group", "Play_Style_Label", "Age", "League", "OptiScout_Score",
+                          "Market_Value_M", "P_Up", "P_Down"]], top["Row_Key"], key="tbl_growth", hide_index=True)
+    st.caption(
+        "**Nasıl okunmalı:** %65 yazan 100 oyuncudan yaklaşık 65'inin değeri artar, 35'inin artmaz; tek oyuncu için "
+        "kesinlik değildir. Ölçülen Transfermarkt değeridir, bonservis ya da sahadaki başarı değil. Ucuz ve genç "
+        "oyuncuda %25 artış daha kolaydır; **€30 milyonun üstünde model iyimserdir**"
+        + (f" (geçmişte ortalama %{rep['expensive']['predicted'] * 100:.0f} dedi, %{rep['expensive']['up'] * 100:.0f} oldu)"
+           if rep.get("expensive") else "")
+        + ". Model yetenek raporlarını, sakatlığı ve sözleşmeyi görmez. Güncel piyasa değeri çekilmemiş liglerin "
+          "(MLS, Yunanistan, İsviçre) oyuncuları listede yoktur."
+    )
+    st.stop()
+
 st.subheader("💎 Fırsat Oyuncular: Performansına Göre Ucuz Kalanlar")
 st.markdown(
     "Bir regresyon modeli, oyuncunun **performansından, yaşından, ligi ve rolünden** "
