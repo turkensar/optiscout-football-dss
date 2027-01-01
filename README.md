@@ -217,10 +217,11 @@ boşluk FotMob'un sezon istatistik dosyalarıyla doldurulur (`scripts/update_fot
   kaleden çıkış. Bunlar skora, benzerliğe ve değer modeline girmez (`data_processor.FOTMOB_DETAIL`).
   Şuta yol açan hata Arjantin ve Çekya'da verilmiyor. FotMob 90 dakikalık listelere yalnızca takımının
   maçlarının yaklaşık yarısında oynayanları alır; sınırın altındaki oyuncuda bu metrikler boştur.
-- **Oyuncu sayfalarından gelenler (yalnızca Süper Lig):** çalım yeme, isabetli orta, penaltısız xG, oyuncu
+- **Oyuncu sayfalarından gelenler (yalnızca sayfaları okunan ligler; ilk olarak Süper Lig):** çalım yeme, isabetli orta, penaltısız xG, oyuncu
   sahadayken yenen gol ve rakibin xG'si, gollerin atılış biçimi, kalecide gole yol açan hata
   (`scripts/update_fotmob_pages.py` → `data/fotmob_pages.csv`). Profilde gösterilir, skora girmez. Her oyuncunun
-  sayfası tek tek ve yavaş okunduğu için haftalık işe bağlı değildir; elle yenilenir.
+  sayfası tek tek ve yavaş okunduğu için haftalık işe bağlı değildir; elle yenilenir. Uzun çekimde `--missing`
+  kullanılır (`--big5 --missing --min-minutes 270`): ara ara kaydeder, yarıda kesilirse aynı komut kaldığı yerden devam eder.
 - **Eksik veri:** FotMob'un listelemediği oyuncuda o metrik atlanır ve ağırlığı diğer metriklere dağılır
   (ne 0 ne 50 sayılır). İki durum vardır: takımının maçlarının yaklaşık yarısından azında oynayanlar (çizgi kıran
   pas, ceza sahası teması, top kazanma...) ve FotMob'un o istatistiği hiç vermediği ligler (Hırvatistan, Çekya ve
@@ -576,6 +577,7 @@ Uygulama çok sayfalıdır: soldaki menüden sayfa seçilir ve her sayfa yalnız
 * **Bütçe–iyileşme eğrisi ve strateji karşılaştırması** (`SquadOptimizer.transfer_frontier`): transfer planı bütçenin 0, ¼, ½, 1, 1½ ve 2 katıyla yeniden çözülür; harcanan para ile transfer sonrası 11'in skoru çizilir. Daha ucuz bir plan en az onun kadar iyiyse nokta verimsizdir (Pareto). Mevcut ayarlar; zorunlu mevkiler olmadan, yalnızca 23 yaş ve altı, satışa izin vererek gibi stratejilerle karşılaştırılabilir.
 * **Profilde değer tahmini ve form geçmişi:** değer modelinin oyuncunun kendi değerini görmeden yaptığı performans değeri, piyasa değeri ve fırsat katsayısı (tahmin / değer; 1,5 ve üstü "ucuz", 0,67 ve altı "pahalı"); ayrıca kulüp dahil tahmin ve kulüp etkisi (büyük kulüpte artı, küçük kulüpte eksi). Form geçmişi, her veri güncellemesinde `data/history`'ye yazılan anlık görüntülerden OptiScout skoru ve toplam dakika grafiğidir; dakika eklenmeden değişen skor gürültü olarak belirtilir.
 * **İzleme listesi** (`watchlist.py`): profilden ⭐ ile eklenir; not ve etiket tutulur. Streamlit Cloud'da kalıcı kayıt alanı olmadığından liste oturumdadır; JSON olarak indirilip sonra geri yüklenir (veri güncellemesinde oyuncu kimliği değişse bile ad + kulüple yeniden bulunur).
+* **Bellek:** Streamlit Community Cloud ~1 GB'ı aşan uygulamayı kapatır. Büyük tablolar önbellekte tek kopya tutulur ve sayfalara `ui.memory.share()` ile verilir; süreç boşalan belleği her çalıştırmanın sonunda sisteme iade eder (`ui/memory.py`).
 * Sayfalar kenar çubuğundaki ayarları `ui.page_setup()` ile alır; hesaplama modülleri (`data_processor.py`, `squad_optimizer.py`...) arayüzden bağımsızdır.
 
 ---

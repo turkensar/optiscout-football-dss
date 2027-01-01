@@ -76,7 +76,9 @@ class GrowthModel:
         train = train[~train["Year"].isin(SKIP_YEARS)]
         self.positions = sorted(train["Pos"].dropna().unique())
         x = encode(train, self.positions)
-        self.up, self.down = make_model().fit(x, train["Up"]), make_model().fit(x, train["Down"])
+        from threadpoolctl import threadpool_limits  # bkz. MarketValueModel.fit
+        with threadpool_limits(limits=1):
+            self.up, self.down = make_model().fit(x, train["Up"]), make_model().fit(x, train["Down"])
 
     def predict(self, df: pd.DataFrame, live_path: str = TM_LIVE_PATH) -> pd.DataFrame:
         """Uygun oyuncular + `P_Up`, `P_Down` (0-1)."""

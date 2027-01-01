@@ -19,6 +19,9 @@ st.set_page_config(
 
 from data_processor import (BIG5_LEAGUE_STRENGTH, DEFAULT_LEAGUE_STRENGTH,  # noqa: E402
                             UNKNOWN_LEAGUE_STRENGTH, load_data_versions)
+from ui import memory  # noqa: E402
+
+memory.setup()
 from ui.common import (TM_LEAGUE_NAMES, _refresh_caches_if_data_changed, extra_leagues,  # noqa: E402
                        load_processed_data, team_style)
 
@@ -115,7 +118,7 @@ team_style_weight = team_style_pct / 100.0
 cost_col = "Est_Fee_EUR" if use_contracts else "Market_Value_EUR"
 cost_label = "Tahmini Transfer Bedeli" if use_contracts else "Piyasa Değeri"
 cost_m_col = "Est_Fee_M" if use_contracts else "Market_Value_M"
-filtered_df = df[df["League"].isin(selected_leagues)].copy()
+filtered_df = memory.share(df) if len(selected_leagues) == len(all_leagues) else df[df["League"].isin(selected_leagues)].copy()
 
 with _basic:
     st.metric("Analiz Edilen Oyuncu Havuzu", f"{len(filtered_df)} Oyuncu")
@@ -205,4 +208,7 @@ _pages = {
     ],
 }
 
-st.navigation(_pages).run()
+try:
+    st.navigation(_pages).run()
+finally:
+    memory.release()

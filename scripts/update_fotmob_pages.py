@@ -14,6 +14,10 @@ Cikti: data/fotmob_pages.csv (yalnizca profil sayfasinda gosterilir, skora girme
 Kullanim:
     python scripts/update_fotmob_pages.py
     python scripts/update_fotmob_pages.py --league super_lig --min-minutes 90
+    python scripts/update_fotmob_pages.py --big5 --missing --min-minutes 270   # 5 buyuk lig, ~1-2 saat
+
+--missing: dosyada olmayanlari ceker ve her 50 oyuncuda bir kaydeder. Yarida kesilirse (Ctrl+C, internet,
+sitenin durdurmasi) okunanlar kaybolmaz; ayni komut kaldigi yerden devam eder.
 """
 
 import argparse
@@ -33,6 +37,8 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LISTS_PATH = os.path.join(BASE_DIR, "data", "fotmob_players.csv")
 OUT_PATH = os.path.join(BASE_DIR, "data", "fotmob_pages.csv")
 MINUTE_TOLERANCE = 200  # sayfa dogru ligi gosteriyorsa en fazla ~2 mac fark (liste daha eski olabilir)
+BIG5 = ["premier_league", "la_liga", "serie_a", "bundesliga", "ligue_1"]
+SAVE_EVERY = 50         # --missing ile calisirken ara kayit
 EXACT = 5               # sayfada once baska lig listeleniyorsa dakika birebir tutmali
 
 
@@ -109,15 +115,24 @@ def same_league(row: dict, league_id: int, minutes: float, matches: float) -> bo
     return abs(row["FP_Min"] - minutes) <= (MINUTE_TOLERANCE if first else EXACT)
 
 
+def save(old: pd.DataFrame, rows: list, path: str) -> None:
+    """Eski satirlar + yeni okunanlar. Once gecici dosyaya yazilir: kayit sirasinda kesilirse eski dosya bozulmaz."""
+    out = pd.concat([old, pd.DataFrame(rows)], ignore_index=True) if len(old) else pd.DataFrame(rows)
+    tmp = path + ".tmp"
+    out.sort_values(["League_Folder", "Row_Key"]).to_csv(tmp, index=False)
+    os.replace(tmp, path)
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--league", action="append", help="lig klasoru (varsayilan super_lig)")
+    ap.add_argument("--big5", action="store_true", help="5 buyuk lig")
     ap.add_argument("--min-minutes", type=int, default=90)
     ap.add_argument("--pause", type=float, default=1.5)
     ap.add_argument("--out", default=OUT_PATH)
     ap.add_argument("--missing", action="store_true", help="yalnizca dosyada olmayan oyunculari cek")
     args = ap.parse_args(argv)
-    leagues = args.league or ["super_lig"]
+    leagues = (args.league or []) + (BIG5 if args.big5 else []) or ["super_lig"]
     with open(os.path.join(BASE_DIR, "data", "fotmob_leagues.json"), encoding="utf-8") as fh:
         ids = {k: v[0] for k, v in json.load(fh)["leagues"].items()}
     lists = pd.read_csv(LISTS_PATH)
@@ -125,13 +140,16 @@ def main(argv=None) -> int:
     old = pd.read_csv(args.out) if os.path.exists(args.out) and args.missing else None
     if old is not None:
         todo = todo[~todo["Row_Key"].isin(old["Row_Key"])]
-    rows, skipped = [], []
+    elif args.missing:
+        old = pd.DataFrame()
+    print(f"{len(todo)} oyuncu okunacak, yaklasik {len(todo) * (args.pause + 1.2) / 60:.0f} dakika.", flush=True)
+    rows, skipped, stopped = [], [], None
     for n, r in enumerate(todo.itertuples(), 1):
         try:
             row = parse_page(fetch_page(int(r.FotMob_Player_Id)))
-        except Blocked as exc:
-            print(f"DURDU: FotMob istegi geri cevirdi ({exc}). Dosya degistirilmedi.", file=sys.stderr)
-            return 1
+        except (Blocked, KeyboardInterrupt) as exc:
+            stopped = f"FotMob istegi geri cevirdi ({exc})" if isinstance(exc, Blocked) else "elle durduruldu"
+            break
         except (OSError, ValueError, KeyError) as exc:
             row = {}
             print(f"UYARI: {r.Row_Key}: {exc}")
@@ -142,19 +160,33 @@ def main(argv=None) -> int:
                          "Date": dt.date.today().isoformat(), **row})
         else:
             skipped.append(r.Row_Key)
-        if n % 50 == 0:
-            print(f"{n}/{len(todo)}", flush=True)
-        time.sleep(args.pause)
+        if n % SAVE_EVERY == 0:
+            if old is not None and rows:
+                save(old, rows, args.out)
+            print(f"{n}/{len(todo)}" + (" (kaydedildi)" if old is not None else ""), flush=True)
+        try:
+            time.sleep(args.pause)
+        except KeyboardInterrupt:
+            stopped = "elle durduruldu"
+            break
+    if stopped:
+        if old is not None and rows:
+            save(old, rows, args.out)
+            print(f"DURDU: {stopped}. Okunan {len(rows)} oyuncu kaydedildi; ayni komut kaldigi yerden devam eder.",
+                  file=sys.stderr)
+        else:
+            print(f"DURDU: {stopped}. Dosya degistirilmedi.", file=sys.stderr)
+        return 1
+    if old is not None and len(todo) == 0:
+        print("Eksik oyuncu yok.")
+        return 0
     if not rows or (old is None and len(rows) < 0.8 * len(todo)):
         print(f"Oyuncularin yalnizca {len(rows)}/{len(todo)}'i okundu; dosya degistirilmedi.", file=sys.stderr)
         return 1
-    out = pd.DataFrame(rows)
-    if old is not None:
-        out = pd.concat([old, out], ignore_index=True)
-    elif os.path.exists(args.out):  # diger ligler korunur
-        old = pd.read_csv(args.out)
-        out = pd.concat([old[~old["League_Folder"].isin(leagues)], out], ignore_index=True)
-    out.sort_values(["League_Folder", "Row_Key"]).to_csv(args.out, index=False)
+    if old is None:
+        old = pd.read_csv(args.out) if os.path.exists(args.out) else pd.DataFrame()
+        old = old[~old["League_Folder"].isin(leagues)] if len(old) else old  # diger ligler korunur
+    save(old, rows, args.out)
     print(f"Yazildi: {args.out} ({len(rows)} oyuncu); atlanan {len(skipped)}: {skipped}")
     return 0
 

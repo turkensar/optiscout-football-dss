@@ -132,6 +132,14 @@ class MarketValueModel:
         self.club_features = list(NUM_FEATURES)
 
     def fit(self) -> "MarketValueModel":
+        """Tek çekirdekle eğitir: veri küçük olduğu için çok çekirdek kazandırmaz (11 sn yerine 13 sn), ama makine
+        meşgulken (Streamlit Cloud gibi paylaşımlı sunucular) iş parçacıkları birbirini bekler ve 67 sn'ye çıkar.
+        Tahminler birebir aynıdır."""
+        from threadpoolctl import threadpool_limits  # scikit-learn ile gelir
+        with threadpool_limits(limits=1):
+            return self._fit()
+
+    def _fit(self) -> "MarketValueModel":
         if len(self.train) < 50:
             raise ValueError("Model için yeterli piyasa değeri eşleşmesi yok")
         # Gruplu çapraz doğrulama: sezon içinde kulüp değiştiren oyuncunun iki kaydı aynı gruba

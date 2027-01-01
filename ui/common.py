@@ -25,13 +25,16 @@ try:
     from scripts.import_tm_live import TM_LEAGUES as TM_LEAGUE_NAMES
 except ImportError:  # betik yoksa adlar kod olarak gosterilir
     TM_LEAGUE_NAMES = {}
+from ui.memory import share
 from value_growth import GrowthModel, load_report as load_growth_report
 from value_model import MarketValueModel
 
 
 
-@st.cache_data
-def load_processed_data(data_key):
+# Büyük tablolar cache_resource'ta tek kopya tutulur (cache_data her çalıştırmada ve her oturumda yeni bir
+# kopya çıkarır); sayfalara share() ile verilir. max_entries: her süre/katsayı ayarı ayrı tablo demektir.
+@st.cache_resource(max_entries=3, show_spinner="Veri hazırlanıyor...")
+def _processed(data_key):
     """data_key = (minimum dakika, ((lig, katsayı), ...)). Tek bir anahtar olarak
     taşınır; böylece aşağıdaki önbellekli fonksiyonlar her iki ayar değişince de yenilenir."""
     if isinstance(data_key, (int, np.integer)):
@@ -45,6 +48,14 @@ def load_processed_data(data_key):
     df = tactical_role.attach(df)
     df["Play_Style_Label"] = df.apply(tactical_role.style_label, axis=1)
     return df, processor.source_file, processor.has_market_values
+
+
+def load_processed_data(data_key):
+    """(oyuncu tablosu, kaynak dosya, piyasa değeri var mı). Bkz. _processed."""
+    if isinstance(data_key, (int, np.integer)):
+        data_key = (int(data_key), ())
+    df, source, has_market_values = _processed(data_key)
+    return share(df), source, has_market_values
 
 
 @st.cache_data
@@ -187,9 +198,13 @@ def cached_club_xi(min_minutes: int, score_mix: tuple, club: str, formation: str
     return _optimizer(min_minutes, score_mix, own_pool=True).club_xi(club, formation)
 
 
-@st.cache_data(max_entries=8, show_spinner=False)
-def cached_decision_df(min_minutes: int, score_mix: tuple):
+@st.cache_resource(max_entries=2, show_spinner=False)
+def _decision_df(min_minutes, score_mix: tuple):
     return _optimizer(min_minutes, score_mix).df
+
+
+def cached_decision_df(min_minutes, score_mix: tuple):
+    return share(_decision_df(min_minutes, score_mix))
 
 
 # Streamlit önbelleği yalnızca fonksiyonun koduna ve argümanlarına bakar; veri dosyaları
@@ -198,7 +213,7 @@ def cached_decision_df(min_minutes: int, score_mix: tuple):
 # dosyalarının imzasına bakılır; değişmişse bütün önbellek temizlenir.
 _APP_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repo kökü
 _WATCHED_MODULES = ["data_processor.py", "squad_optimizer.py", "similarity_engine.py", "value_model.py",
-                    "headtohead.py", "team_style.py"]
+                    "headtohead.py", "team_style.py", "tactical_role.py", "value_growth.py"]
 
 
 def _data_signature() -> tuple:
@@ -230,13 +245,18 @@ def _refresh_caches_if_data_changed() -> None:
     # canlı bir uygulamaya ilk kez geldiğinde önceki sürümün eski sonuçları silinmiş olur.
     if state["sig"] != sig:
         st.cache_data.clear()
-        team_style.clear()
+        for cached in (team_style, _processed, _decision_df, _history, cached_value_model):
+            cached.clear()
     state["sig"] = sig
 
 
-@st.cache_data(show_spinner=False)
-def cached_history():
+@st.cache_resource(show_spinner=False)
+def _history():
     return h2h.load_history()
+
+
+def cached_history():
+    return share(_history())
 
 
 # Tablolarda kod adları yerine okunur Türkçe başlıklar gösterilir
@@ -341,8 +361,9 @@ def player_table(frame, row_keys, key: str, **kwargs):
     return event
 
 
-@st.cache_data(max_entries=8, show_spinner="Değer modeli eğitiliyor...")
-def cached_value_model(min_minutes: int):
+@st.cache_resource(max_entries=2, show_spinner="Değer modeli eğitiliyor...")
+def cached_value_model(min_minutes):
+    """Bütün oturumlar aynı nesneyi kullanır: sayfalar tablolarını değiştirmeden önce kopyalamalı."""
     df, _, _ = load_processed_data(min_minutes)
     return MarketValueModel(df).fit()
 

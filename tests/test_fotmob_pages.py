@@ -54,6 +54,31 @@ def test_stops_when_blocked_and_keeps_file(monkeypatch, tmp_path):
     assert fp.main(["--out", str(out), "--pause", "0"]) == 1 and out.read_text() == "eski"
 
 
+@pytest.mark.parametrize("error", [fp.Blocked("HTTP 429"), KeyboardInterrupt()])
+def test_missing_mode_keeps_progress_and_resumes(monkeypatch, tmp_path, error):
+    """Yarida kesilen cekim okunanlari kaydeder; ayni komut yalnizca kalanlari ceker."""
+    lists = tmp_path / "lists.csv"
+    pd.DataFrame({"Row_Key": [f"o{i}" for i in range(6)], "League_Folder": "premier_league",
+                  "FotMob_Player_Id": range(6), "FM_Min": 900, "FM_MP": 10}).to_csv(lists, index=False)
+    out, seen = tmp_path / "p.csv", []
+    pd.DataFrame([{"Row_Key": "eski", "League_Folder": "super_lig", "FP_Min": 500.0}]).to_csv(out, index=False)
+    monkeypatch.setattr(fp, "LISTS_PATH", str(lists))
+
+    def fetch(pid, stop_at=4):
+        if pid == stop_at and error is not None and not seen.count("durdu"):
+            seen.append("durdu")
+            raise error
+        seen.append(pid)
+        return _page({"goals": "0"})
+    monkeypatch.setattr(fp, "fetch_page", fetch)
+    args = ["--big5", "--missing", "--out", str(out), "--pause", "0"]
+    assert fp.main(args) == 1
+    assert set(pd.read_csv(out)["Row_Key"]) == {"eski", "o0", "o1", "o2", "o3"}
+    assert fp.main(args) == 0
+    assert seen == [0, 1, 2, 3, "durdu", 4, 5] and len(pd.read_csv(out)) == 7
+    assert fp.main(args) == 0 and not list(tmp_path.glob("*.tmp"))
+
+
 def test_page_table_compares_same_league_only():
     n = 20
     keys = [f"p{i}" for i in range(n)] + ["x"]
