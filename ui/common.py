@@ -18,6 +18,7 @@ from data_processor import (BIG5_LEAGUE_STRENGTH, DEFAULT_LEAGUE_STRENGTH, ROLE_
 from similarity_engine import PlayerSimilarityEngine
 import headtohead as h2h
 from squad_optimizer import SquadOptimizer
+import tactical_role
 from team_style import FEATURES as TEAM_STYLE_FEATURES, TeamStyle
 
 try:
@@ -40,6 +41,8 @@ def load_processed_data(data_key):
     strength.update(DEFAULT_LEAGUE_STRENGTH)
     strength.update(dict(league_items))
     df = processor.clean_and_engineer(min_minutes=min_minutes, league_strength=strength)
+    df = tactical_role.attach(df)
+    df["Play_Style_Label"] = df.apply(tactical_role.style_label, axis=1)
     return df, processor.source_file, processor.has_market_values
 
 
@@ -77,7 +80,8 @@ def cached_style_fit(club: str) -> dict:
 
 @st.cache_data(max_entries=64, show_spinner=False)
 def cached_similar_players(min_minutes: int, target_key: str, top_n: int, max_age: int, leagues: tuple,
-                           team_style_weight: float = 0.0, side: str = "prefer", foot: str | None = None):
+                           team_style_weight: float = 0.0, side: str = "prefer", foot: str | None = None,
+                           same_play_style: bool = False):
     df, _, _ = load_processed_data(min_minutes)
     target_squad = df.loc[df["Row_Key"] == target_key, "Squad"]
     if foot is None:  # role göre varsayılan
@@ -87,6 +91,7 @@ def cached_similar_players(min_minutes: int, target_key: str, top_n: int, max_ag
     return PlayerSimilarityEngine(df).find_similar_players(
         target_key=target_key, top_n=top_n, max_age=max_age, leagues=list(leagues),
         style_fit=fit, team_style_weight=team_style_weight, side=side, foot=foot,
+        same_play_style=same_play_style,
     )
 
 
@@ -236,7 +241,7 @@ def cached_history():
 # Tablolarda kod adları yerine okunur Türkçe başlıklar gösterilir
 COLUMN_LABELS = {
     "Player": "Oyuncu", "Squad": "Kulüp", "League": "Lig", "Age": "Yaş", "Min": "Dakika",
-    "Score_Group": "Rol", "TM_Sub_Position": "Alt Mevki (TM)", "TM_Foot": "Ayak", "Assigned_Role": "Görev",
+    "Score_Group": "Rol", "TM_Sub_Position": "Alt Mevki (TM)", "TM_Foot": "Ayak", "Play_Style_Label": "Oyun Tarzı", "Assigned_Role": "Görev",
     "Gls": "Gol", "Ast": "Asist", "Gls_p90": "Gol/90", "Ast_p90": "Asist/90",
     "xG_p90": "xG/90", "xA_p90": "xA/90", "Chances_p90": "Şans/90", "Box_Touches_p90": "Ceza Sah. Temas/90",
     "Line_Breaking_p90": "Çizgi Kıran Pas/90", "Recoveries_p90": "Top Kazanma/90",

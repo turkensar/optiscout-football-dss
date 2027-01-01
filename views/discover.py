@@ -40,12 +40,24 @@ view_df = filtered_df[filtered_df["Age"] <= max_age_tab1].copy()
 if pos_filter != "Tümü":
     view_df = view_df[view_df["Score_Group"] == pos_filter]
 
+if pos_filter in tactical_role.STYLES:
+    style_filter = st.multiselect(
+        "Oyun tarzı", list(tactical_role.STYLES[pos_filter]) + [tactical_role.ALL_ROUND],
+        placeholder="Hepsi", key=f"disc_style_{pos_filter}",
+        help="Oyuncunun rolündekilere göre neyi öne çıkardığı; ne kadar iyi olduğu değil. İkinci tarzı uyanlar da gelir.",
+    )
+    if style_filter:
+        view_df = view_df[view_df["Play_Style"].isin(style_filter) | view_df["Play_Style_2"].isin(style_filter)]
+        if view_df.empty:
+            st.info("Bu tarzda oyuncu yok. Yaş sınırını yükselt ya da başka tarz seç.")
+            st.stop()
+
 view_df = view_df.sort_values(by=sort_metric, ascending=False, na_position="last")
 
 role_title = "Tümü" if pos_filter == "Tümü" else ROLE_GROUP_LABELS[pos_filter]
 st.subheader(f"🏆 En Yüksek Performanslı Oyuncular ({role_title} | Yaş <= {max_age_tab1})")
 display_cols = [
-    "Player", "Squad", "League", "Score_Group", "TM_Sub_Position", "Age", "Min",
+    "Player", "Squad", "League", "Score_Group", "TM_Sub_Position", "Play_Style_Label", "Age", "Min",
     "Gls", "Ast", "xG_p90", "xA_p90", "Def_Actions_p90", "OptiScout_Score", "Score_Confidence"
 ] + (["Market_Value_M"] if has_values else [])
 player_table(view_df[[c for c in display_cols if c in view_df.columns]].head(25),

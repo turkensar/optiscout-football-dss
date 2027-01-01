@@ -119,6 +119,7 @@ class PlayerSimilarityEngine:
         side: str = "any",
         foot: str = "any",
         current_only: bool = True,
+        same_play_style: bool = False,
     ) -> pd.DataFrame:
         """
         Hibrit `Similarity_Score` (-100 ile 100 arası):
@@ -139,7 +140,8 @@ class PlayerSimilarityEngine:
         `side` (kanat yönü) ve `foot` (baskın ayak) tercihi: "any" fark etmez, "prefer" aynısı öne
         çıkar, "only" yalnızca aynısı. Yön kanat ve bekte, ayak bütün rollerde anlamlıdır. Benzerlik
         skoru yine değişmez, yalnızca sıralama ve süzme etkilenir. `current_only`: oyuncunun ayrıldığı
-        kulüpteki satırı önerilmez.
+        kulüpteki satırı önerilmez. `same_play_style`: yalnızca hedefle aynı ana oyun tarzındakiler
+        (bkz. tactical_role.py); hedefin belirgin bir tarzı yoksa uygulanmaz.
         """
         if style_weight < 0 or level_weight < 0 or style_weight + level_weight <= 0:
             raise ValueError("style_weight ve level_weight negatif olamaz, toplamlari pozitif olmali")
@@ -215,6 +217,10 @@ class PlayerSimilarityEngine:
 
         if current_only and "Is_Current_Club" in results.columns:
             results = results[results["Is_Current_Club"].astype(bool)]
+
+        style = target_row.get("Play_Style")
+        if same_play_style and isinstance(style, str) and style != "Çok yönlü":
+            results = results[results["Play_Style"] == style]
 
         pref = pd.Series(1.0, index=results.index)
         if "TM_Sub_Position" in results.columns:

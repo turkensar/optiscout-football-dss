@@ -372,6 +372,25 @@ Kaleciler ağırlıkla önlenen gol (%45) ve kurtarış yüzdesiyle (%35), daha 
 
 ---
 
+## 🎭 Oyun Tarzı (Taktik Rol)
+
+OptiScout skoru oyuncunun **ne kadar iyi**, oyun tarzı **nasıl bir oyuncu** olduğunu anlatır. Skora, benzerlik puanına ve değer modeline girmez (`tactical_role.py`).
+
+| Rol | Tarzlar |
+| :--- | :--- |
+| Stoper | Oyun kuran stoper, Ceza sahası stoperi, Öne çıkan stoper |
+| Bek | Hücumcu bek, Oyun kuran bek, Savunmacı bek |
+| Ön Libero | Oyun kuran ön libero, Top kazanan ön libero, Savunma önü çapa, Hücuma çıkan ön libero |
+| Merkez Orta Saha | Oyun kurucu, Top kazanan, Ceza sahasına koşan, Yaratıcı orta saha |
+| 10 Numara | Oyun kurucu 10 numara, Gölge forvet, Dripling yapan 10 numara, Presçi 10 numara |
+| Kanat | Çizgi kanadı, Golcü kanat, Oyun kurucu kanat, Bire bir kanat, Çalışkan kanat |
+| Santrfor | Pivot, Bitirici, Geriye gelen forvet, Hareketli forvet, Presçi forvet |
+
+* **Hesap:** Her tarz, onu anlatan metriklerin (aynı ligde aynı roldeki oyunculara göre z-skoru) ağırlıklı ortalamasıdır. Oyuncunun kendi ortalaması çıkarılır; böylece her şeyi çok yapan iyi oyuncu değil, neyi ötekilerden çok yaptığı görünür. Pas metriklerinde takım ortalamasının yarısı düşülür.
+* **Etiket:** Puanları birbirine yakın iki tarz birlikte yazılır ("Bitirici / Geriye gelen forvet"). Hiçbiri öne çıkmıyorsa "Çok yönlü" denir. En az 600 dakika ve FotMob/Sofascore verisi gerekir; kalecilerde yoktur.
+* **Kalıcı mı?** 2025-26 ile 2026-27 karşılaştırıldı (2.623 oyuncu, 22 lig): aynı oyuncu ertesi sezon role göre %48-64 oranında aynı etiketi alıyor; rastgele olsa %20-33 olurdu. Belirgin etiketlerde oran %54-72, kulüp değiştirenlerde %44-58. Bu sınavda geçmişi bulunmayan hava topu, orta ve ikili mücadele metrikleri kullanılamadı.
+* **Nerede?** Profilde grafik olarak, Oyuncu Keşfi'nde filtre olarak, Benzer Oyuncular'da sütun ve "yalnızca aynı oyun tarzı" seçeneği olarak.
+
 ## ⚖️ Güncel Form mu, Kalıcı Kalite mi? (Karar Skoru)
 
 Bu sezonun ilk 10 maçı gürültülüdür: elit bir stoper birkaç kötü maçla sıralamada geride görünebilir. Her şey yalnızca veri değildir; piyasa değeri ise oyuncunun yıllara yayılan performansını ve itibarını yansıtır. Kadro ve transfer kararlarında kullanılan **karar skoru** iki kaynağı karıştırır:

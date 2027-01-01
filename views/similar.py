@@ -40,20 +40,27 @@ if _foot:
         foot_mode = st.radio(f"Baskın ayak ({FOOT_TR[_foot].lower()})", list(_modes), format_func=_modes.get,
                              index=list(_modes).index(_default), horizontal=True, key=f"sim_foot_{_default}")
 
+_style = ref_row.get("Play_Style")
+same_style = False
+if isinstance(_style, str) and _style != tactical_role.ALL_ROUND:
+    same_style = st.checkbox(f"Yalnızca aynı oyun tarzı ({_style})", key="sim_play_style")
+
 similar_df = cached_similar_players(
-    data_key, target_key, top_n_sim, sim_max_age, tuple(selected_leagues), team_style_weight, side_mode, foot_mode
+    data_key, target_key, top_n_sim, sim_max_age, tuple(selected_leagues), team_style_weight, side_mode, foot_mode,
+    same_style,
 )
 
 st.info(
     f"**Referans Oyuncu:** {ref_row['Player']} ({ref_row['Squad']} - {ref_row['League']}) | "
-    f"**Rol:** {ROLE_GROUP_LABELS.get(ref_row['Score_Group'], ref_row['Score_Group'])} | **Yaş:** {int(ref_row['Age'])} | "
+    f"**Rol:** {ROLE_GROUP_LABELS.get(ref_row['Score_Group'], ref_row['Score_Group'])} | "
+    f"**Oyun tarzı:** {ref_row['Play_Style_Label']} | **Yaş:** {int(ref_row['Age'])} | "
     f"**OptiScout Skoru:** {ref_row['OptiScout_Score']}"
 )
 
 col_table, col_radar = st.columns([3, 2])
 with col_table:
     sim_cols = [
-        "Player", "Squad", "Age", "TM_Sub_Position", "TM_Foot", "Similarity_Score", "Style_Score", "Level_Score", "OptiScout_Score",
+        "Player", "Squad", "Age", "TM_Sub_Position", "TM_Foot", "Play_Style_Label", "Similarity_Score", "Style_Score", "Level_Score", "OptiScout_Score",
         "Gls_p90", "Ast_p90",
     ] + (["Team_Style_Fit"] if team_style_weight else []) + (["Market_Value_M"] if has_values else [])
     sim_view = similar_df[sim_cols].copy()

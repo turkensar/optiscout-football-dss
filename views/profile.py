@@ -115,6 +115,22 @@ with c_text:
     st.caption(f"Kıyas: {info['role']} rolündeki, süre filtresini (≥ {min_mins} dk) geçen oyuncular. "
                "FotMob/Sofascore verisi olmayan metrikler gösterilmez.")
 
+# ---- Oyun tarzı
+_styles = row.get("Play_Style_Scores")
+if isinstance(_styles, dict):
+    st.markdown(f"**🎭 Oyun tarzı: {row['Play_Style_Label']}**")
+    _names, _vals = list(_styles)[::-1], list(_styles.values())[::-1]
+    fig_style = go.Figure(go.Bar(
+        x=_vals, y=_names, orientation="h", marker_color=["#22c55e" if v > 0 else "#6b7280" for v in _vals],
+        hovertemplate="%{y}: %{x:+.2f}<extra></extra>"))
+    fig_style.update_layout(template="plotly_dark", height=70 + 34 * len(_names), margin=dict(l=10, r=10, t=10, b=30),
+                            xaxis=dict(title="Rolündeki ortalamaya göre", range=[-3, 3], zeroline=True))
+    st.plotly_chart(fig_style, key="profile_play_style")
+    st.caption("Oyuncunun ne kadar iyi olduğunu değil, rolündekilere göre neyi daha çok yaptığını gösterir; skora "
+               "girmez. Puanı birbirine yakın iki tarz birlikte yazılır, hiçbiri öne çıkmıyorsa \"Çok yönlü\" denir.")
+elif row["Score_Group"] in tactical_role.STYLES:
+    st.caption(f"🎭 Oyun tarzı: en az {tactical_role.MIN_MINUTES} dakika ve FotMob/Sofascore verisi gerektiği için belirlenemedi.")
+
 # ---- Değer tahmini + form geçmişi
 c_val, c_form = st.columns(2)
 with c_val:
