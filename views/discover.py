@@ -63,7 +63,7 @@ display_cols = [
 player_table(view_df[[c for c in display_cols if c in view_df.columns]].head(25),
              view_df["Row_Key"].head(25), key="tbl_discover", hide_index=True)
 st.caption("👤 Oyuncu profilini açmak için satırın solundaki kutuya tıkla.")
-st.caption("Güven: az dakika oynayan oyuncunun skoru ortalamaya (50) doğru çekilir; ~10 tam maçtan "
+st.caption("Güven: az dakika oynayan oyuncunun skoru liginin ortalamasına doğru çekilir; ~10 tam maçtan "
            "(900 dk) sonra %100 olur. Örn. 4 maçta parlayan bir forvet, 15 maçtır aynı seviyede "
            "oynayanın önüne geçmez.")
 

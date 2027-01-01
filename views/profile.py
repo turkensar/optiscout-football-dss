@@ -71,7 +71,7 @@ m1.metric("OptiScout", f"{info['score']:.1f}" if pd.notna(info["score"]) else "�
 conf = info["confidence"]
 m2.metric("Dakika", f"{info['minutes']:,}" if info["minutes"] is not None else "—",
           delta=f"güven %{conf:.0f}" if pd.notna(conf) else None, delta_color="off",
-          help="Güven: az dakikada skor ortalamaya (50) doğru çekilir; ~10 tam maçtan sonra %100.")
+          help="Güven: az dakikada skor liginin ortalamasına doğru çekilir; ~10 tam maçtan sonra %100.")
 m3.metric("Piyasa Değeri", fmt_value(info["value_eur"] / 1e6) if pd.notna(info["value_eur"]) else "—")
 m4.metric("Sözleşme", info["contract"] if isinstance(info["contract"], str) else "—",
           delta=info["contract_expiry"] if isinstance(info["contract_expiry"], str) else None, delta_color="off")

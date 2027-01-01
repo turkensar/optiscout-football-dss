@@ -17,6 +17,7 @@ SHRINK_SHOTS = 10.0        # G/Sh icin
 # 150 isabetli sutluk on bilgi bir sonraki sezonu 20'den daha iyi ongoruyor.
 SHRINK_SHOTS_FACED = 150.0
 SHRINK_MATCHES = 5.0       # CS% icin
+MIN_LEAGUE_PLAYERS = 30     # guven duzeltmesinde lig ortalamasi icin en az oyuncu; azsa 50 kullanilir
 CONFIDENCE_MINUTES = 900.0  # bu dakikadan sonra skor tam guvenle verilir (bkz. _apply_confidence)
 
 VALID_POSITIONS = ["GK", "DF", "MF", "FW"]
@@ -584,19 +585,25 @@ class FootballDataProcessor:
         df = self._compute_position_scores(df)
 
         # 10. Guven duzeltmesi: az dakikada asiri iyi (ya da kotu) gorunen oyuncunun skoru
-        # ortalamaya (50) cekilir. Dakika arttikca tam skoruna cikar.
+        # liginin ortalamasina cekilir. Dakika arttikca tam skoruna cikar.
         df = self._apply_confidence(df)
 
         return df.reset_index(drop=True)
 
     @staticmethod
     def _apply_confidence(df: pd.DataFrame) -> pd.DataFrame:
-        """OptiScout_Score = 50 + (ham skor - 50) x guven,  guven = sqrt(min(1, Min / esik)).
+        """OptiScout_Score = T + (ham skor - T) x guven,  guven = sqrt(min(1, Min / esik)).
+
+        T = oyuncunun ligindeki ham skorlarin dakika agirlikli ortalamasi (Big-5'te ~50, Süper Lig'de ~39).
+        Herkesi 50'ye cekmek zayif liglerde az oynayani duzenli oynayan takim arkadasinin ustune cikariyordu.
+        Kasim 2026'ya kadarki skorla SONRAKI maclarin performansi ongoruldugunde (900 dk alti, 1.146 gozlem)
+        korelasyon 50 ile 0,407, lig ortalamasiyla 0,440 (farkin %90 araligi +0,026 ile +0,040). Gecen sezonki
+        seviyeye cekmek de denendi; lig ortalamasinin ustune yalnizca 0,001 ekledigi icin kullanilmadi.
 
         Esik CONFIDENCE_MINUTES (900 dk ~ 10 tam mac); sezon basinda kimse bu kadar oynamamissa
         en cok oynayan oyuncunun dakikasinin %60'i alinir, boylece herkes topluca dusmez.
         Ham skor `OptiScout_Raw`, guven yuzdesi `Score_Confidence` sutunlarinda durur.
-        Ornek: 336 dk oynayan ve ham skoru 79 olan forvet ~68'e iner; 900+ dk oynayan degismez.
+        Ornek: Big-5'te 336 dk oynayan ve ham skoru 79 olan forvet ~68'e iner; 900+ dk oynayan degismez.
         """
         if df.empty or "OptiScout_Score" not in df.columns:
             return df
@@ -605,7 +612,12 @@ class FootballDataProcessor:
         conf = np.sqrt((mins / threshold).clip(0.0, 1.0))
         df["OptiScout_Raw"] = df["OptiScout_Score"]
         df["Score_Confidence"] = (100.0 * conf).round(0)
-        df["OptiScout_Score"] = (50.0 + (df["OptiScout_Raw"] - 50.0) * conf).round(1)
+        target = pd.Series(50.0, index=df.index)
+        if "League" in df.columns:
+            by = df["League"]
+            weighted = (df["OptiScout_Raw"] * mins).groupby(by).transform("sum") / mins.groupby(by).transform("sum")
+            target = weighted.where(mins.groupby(by).transform("count") >= MIN_LEAGUE_PLAYERS, 50.0).fillna(50.0)
+        df["OptiScout_Score"] = (target + (df["OptiScout_Raw"] - target) * conf).round(1)
         return df
 
     @staticmethod

@@ -95,7 +95,7 @@ def test_sofascore_metrics_attached_and_poss_lost_inverse(df):
 
 
 def test_confidence_pulls_low_minute_scores_toward_average():
-    """Az dakikalı oyuncunun skoru 50'ye çekilir; eşiği geçen oyuncu değişmez."""
+    """Lig bilgisi yokken az dakikalı oyuncunun skoru 50'ye çekilir; eşiği geçen oyuncu değişmez."""
     import pandas as pd
     from data_processor import FootballDataProcessor
     df = pd.DataFrame({"Min": [300, 900, 1500], "OptiScout_Score": [80.0, 80.0, 30.0]})
@@ -103,6 +103,28 @@ def test_confidence_pulls_low_minute_scores_toward_average():
     assert out.loc[0, "OptiScout_Score"] < 72 and out.loc[0, "OptiScout_Raw"] == 80.0
     assert out.loc[1, "OptiScout_Score"] == 80.0 and out.loc[2, "OptiScout_Score"] == 30.0
     assert out.loc[1, "Score_Confidence"] == 100
+
+
+def test_confidence_target_is_the_players_own_league():
+    """Aynı ham skor ve dakika: zayıf ligdeki oyuncu kendi liginin ortalamasına çekilir; küçük ligde 50 kullanılır."""
+    import pandas as pd
+    from data_processor import MIN_LEAGUE_PLAYERS, FootballDataProcessor
+    n = MIN_LEAGUE_PLAYERS
+    def league(name, level, size):
+        return [{"League": name, "Min": 1500.0, "OptiScout_Score": level}] * size \
+            + [{"League": name, "Min": 225.0, "OptiScout_Score": 60.0}]
+    df = pd.DataFrame(league("Guclu", 50.0, n) + league("Zayif", 30.0, n) + league("Kucuk", 30.0, 5))
+    out = FootballDataProcessor._apply_confidence(df)
+    low = out[out["Min"] == 225].set_index("League")["OptiScout_Score"]
+    assert abs(low["Guclu"] - 55) < 0.2 and abs(low["Zayif"] - 45) < 0.3 and low["Kucuk"] == 55.0
+    assert (out.loc[out["Min"] == 1500, "OptiScout_Score"] == out.loc[out["Min"] == 1500, "OptiScout_Raw"]).all()
+
+
+def test_low_minute_players_do_not_outscore_regulars_in_any_league(df):
+    """Az oynayanların lig ortalaması düzenli oynayanlarınkini geçmemeli (50'ye çekerken 3 ligde geçiyordu)."""
+    low = df[df["Min"] < 900].groupby("League")["OptiScout_Score"].mean()
+    reg = df[df["Min"] >= 900].groupby("League")["OptiScout_Score"].mean()
+    assert (low < reg + 1.0).all(), (low - reg).round(1).to_dict()
 
 
 def _fake_lists(monkeypatch, lists):
