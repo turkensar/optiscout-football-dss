@@ -60,8 +60,8 @@ if _list == "📈 Değeri artacaklar":
         "oyuncuda %25 artış daha kolaydır; **€30 milyonun üstünde model iyimserdir**"
         + (f" (geçmişte ortalama %{rep['expensive']['predicted'] * 100:.0f} dedi, %{rep['expensive']['up'] * 100:.0f} oldu)"
            if rep.get("expensive") else "")
-        + ". Model yetenek raporlarını, sakatlığı ve sözleşmeyi görmez. Güncel piyasa değeri çekilmemiş liglerin "
-          "(MLS, Yunanistan, İsviçre) oyuncuları listede yoktur."
+        + ". Model yetenek raporlarını, sakatlığı ve sözleşmeyi görmez. Güncel piyasa değeri "
+          "bulunamayan oyuncular listede yoktur."
     )
     st.stop()
 

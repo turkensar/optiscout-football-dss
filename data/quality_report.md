@@ -1,47 +1,43 @@
-# Veri Kalite Raporu · 2026-12-28
+# Veri Kalite Raporu · 2027-01-02
 
-- **Oyuncu kaydı:** 10,773 (10,352 farklı oyuncu)
-- **Piyasa değeri eşleşmesi:** %86.1
-- **Sezon içinde kulüp değiştiren oyuncu:** 419
-- **Güncel Transfermarkt kadrosuna göre kulübünden ayrılan satır:** 487
+- **Oyuncu kaydı:** 10,816 (10,397 farklı oyuncu)
+- **Piyasa değeri eşleşmesi:** %95.0
+- **Sezon içinde kulüp değiştiren oyuncu:** 417
+- **Güncel Transfermarkt kadrosuna göre kulübünden ayrılan satır:** 566
 
 ## ✅ Uyarı yok
-
-## Bir önceki güncellemeye göre
-
-- Yeni değer eşleşmesi: 0 · kaybolan: 1 · değeri değişen: 0
 
 ## Lig bazında
 
 | Lig | Kayıt | Kulüp | Değer % | Alt mevki % | FotMob % | Sofascore % | Çok kulüplü | Ayrılan |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Austrian Bundesliga | 299 | 12 | 78.3 | 78.6 | 62.2 | 98.7 | 10 | 11 |
-| Belgian Pro League | 458 | 18 | 86.0 | 86.7 | 59.2 | 97.4 | 28 | 27 |
-| Brasileirão | 773 | 20 | 86.0 | 88.7 | 35.4 | 92.1 | 101 | 43 |
-| Bundesliga | 440 | 18 | 87.3 | 87.5 | 62.0 | 97.3 | 17 | 6 |
-| Championship | 616 | 24 | 78.7 | 79.1 | 63.6 | 98.4 | 34 | 14 |
-| Croatian Football League | 273 | 10 | 81.7 | 82.8 | 54.2 | 98.9 | 13 | 12 |
-| Czech First League | 436 | 16 | 90.4 | 91.3 | 57.8 | 97.2 | 25 | 18 |
-| Danish Superliga | 319 | 12 | 83.7 | 84.0 | 58.9 | 94.0 | 38 | 31 |
-| Ekstraklasa | 454 | 18 | 83.9 | 84.4 | 59.0 | 97.4 | 15 | 16 |
-| Eredivisie | 450 | 18 | 86.2 | 87.1 | 60.7 | 98.7 | 28 | 25 |
-| La Liga | 511 | 20 | 86.9 | 87.7 | 53.0 | 86.5 | 20 | 15 |
-| Liga Profesional Argentina | 1092 | 30 | 88.4 | 89.0 | 33.6 | 83.6 | 183 | 97 |
-| Ligue 1 | 447 | 18 | 86.8 | 87.0 | 62.4 | 97.5 | 30 | 21 |
-| MLS | 914 | 30 | 88.9 | 91.0 | 39.8 | 94.3 | 118 | 28 |
-| Premier League | 474 | 20 | 98.1 | 98.1 | 67.3 | 98.1 | 38 | 10 |
-| Primeira Liga | 463 | 18 | 85.3 | 85.7 | 56.4 | 95.0 | 22 | 19 |
-| Scottish Premiership | 313 | 12 | 83.1 | 84.0 | 59.1 | 98.4 | 12 | 15 |
-| Serbian SuperLiga | 405 | 14 | 78.5 | 79.0 | 51.9 | 81.7 | 18 | 26 |
-| Serie A | 519 | 20 | 93.8 | 94.8 | 60.1 | 97.7 | 35 | 22 |
-| Super League Greece | 363 | 14 | 77.7 | 81.8 | 64.5 | 97.2 | 20 | 2 |
-| Swiss Super League | 310 | 12 | 77.4 | 83.5 | 57.7 | 97.7 | 18 | 8 |
-| Süper Lig | 444 | 18 | 90.5 | 90.5 | 63.7 | 97.5 | 17 | 21 |
+| Austrian Bundesliga | 300 | 12 | 94.7 | 95.3 | 61.7 | 97.7 | 10 | 12 |
+| Belgian Pro League | 467 | 18 | 97.0 | 97.6 | 58.0 | 95.5 | 28 | 27 |
+| Brasileirão | 773 | 20 | 88.7 | 91.5 | 35.4 | 92.1 | 99 | 49 |
+| Bundesliga | 440 | 18 | 98.0 | 98.2 | 62.0 | 97.3 | 17 | 6 |
+| Championship | 616 | 24 | 97.2 | 97.7 | 63.6 | 98.4 | 34 | 17 |
+| Croatian Football League | 280 | 10 | 91.4 | 93.9 | 52.9 | 96.4 | 13 | 12 |
+| Czech First League | 438 | 16 | 98.2 | 99.1 | 57.3 | 96.3 | 25 | 18 |
+| Danish Superliga | 319 | 12 | 92.8 | 93.1 | 58.9 | 94.0 | 38 | 31 |
+| Ekstraklasa | 456 | 18 | 96.3 | 97.4 | 58.8 | 96.9 | 15 | 18 |
+| Eredivisie | 461 | 18 | 94.8 | 96.5 | 59.2 | 96.3 | 28 | 27 |
+| La Liga | 511 | 20 | 93.5 | 94.3 | 53.0 | 86.5 | 20 | 15 |
+| Liga Profesional Argentina | 1092 | 30 | 93.0 | 93.7 | 33.6 | 83.6 | 183 | 104 |
+| Ligue 1 | 447 | 18 | 95.1 | 95.3 | 62.4 | 97.5 | 30 | 22 |
+| MLS | 914 | 30 | 94.2 | 94.5 | 39.8 | 94.3 | 118 | 66 |
+| Premier League | 474 | 20 | 99.2 | 99.2 | 67.3 | 98.1 | 38 | 10 |
+| Primeira Liga | 463 | 18 | 93.7 | 94.2 | 56.4 | 95.0 | 22 | 19 |
+| Scottish Premiership | 313 | 12 | 94.9 | 95.8 | 59.1 | 98.4 | 12 | 15 |
+| Serbian SuperLiga | 405 | 14 | 96.3 | 97.0 | 51.9 | 81.7 | 16 | 26 |
+| Serie A | 519 | 20 | 97.1 | 98.1 | 60.1 | 97.7 | 35 | 23 |
+| Super League Greece | 363 | 14 | 97.2 | 98.3 | 64.5 | 97.2 | 20 | 7 |
+| Swiss Super League | 315 | 12 | 96.8 | 97.5 | 56.8 | 96.2 | 18 | 21 |
+| Süper Lig | 450 | 18 | 96.9 | 96.9 | 62.9 | 95.8 | 17 | 21 |
 
 ## Kaynak yaşları
 
-- Big-5 (FBref/Kaggle): 5 gün
-- Transfermarkt Kaggle kopyası: 175 gün
-- Sofascore: 12 gün
-- Ek ligler (FBref): 17 gün (17 kaynak)
-- Güncel Transfermarkt (elle çekilen ligler): 6–12 gün (19 kaynak)
+- Big-5 (FBref/Kaggle): 10 gün
+- Transfermarkt Kaggle kopyası: 180 gün
+- Sofascore: 17 gün
+- Ek ligler (FBref): 0–22 gün (17 kaynak)
+- Güncel Transfermarkt (elle çekilen ligler): 0–17 gün (22 kaynak)

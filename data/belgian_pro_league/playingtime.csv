@@ -1,531 +1,537 @@
 ,,,,,,,Playing Time,Playing Time,Playing Time,Playing Time,Playing Time,Starts,Starts,Starts,Subs,Subs,Subs,Team Success,Team Success,Team Success,Team Success,Team Success,Team Success,,-additional
 Rk,Player,Nation,Pos,Squad,Age,Born,MP,Min,Mn/MP,Min%,90s,Starts,Mn/Start,Compl,Subs,Mn/Sub,unSub,PPM,onG,onGA,+/-,+/-90,On-Off,Matches,-9999
-1,Thelo Aasgaard,no NOR,MF,Anderlecht,24-223,2002,8,379,47,32.4,4.2,3,85,2,5,25,0,2.38,8,5,+3,+0.71,+0.60,Matches,c88a28b9
-2,Adnane Abid,be BEL,"FW,MF",Standard Liège,23-110,2003,13,1164,90,99.5,12.9,13,90,10,0,,0,1.62,23,17,+6,+0.46,+15.46,Matches,aa861653
-3,Kurt Abrahams,za RSA,"MF,FW",Beveren,29-346,1996,7,338,48,28.9,3.8,6,56,0,1,2,0,1.43,3,6,-3,-0.80,-0.15,Matches,ab130e74
-4,Tayo Adaramola,ie IRL,DF,Cercle Brugge,23-027,2003,3,59,20,5.0,0.7,1,12,0,2,24,0,1.00,0,3,-3,-4.58,-4.41,Matches,c150b220
-5,Emmanuel Addai,gh GHA,"MF,FW",OH Leuven,25-132,2001,5,326,65,27.9,3.6,4,70,0,1,45,2,1.60,5,4,+1,+0.28,+1.02,Matches,e0764d9d
-6,Noah Adedeji,be BEL,MF,Genk,21-175,2005,10,538,54,46.0,6.0,6,70,1,4,29,2,1.50,12,6,+6,+1.00,+1.00,Matches,9962d6f7
-7,Farouck Adekami,ci CIV,MF,Antwerp,20-126,2006,3,30,10,2.6,0.3,0,,0,3,10,2,1.33,1,0,+1,+3.00,+3.63,Matches,66ff36d9
-8,Shawn Adewoye,be BEL,DF,Lommel,26-165,2000,13,1001,77,85.6,11.1,11,85,8,2,32,0,1.23,14,15,-1,-0.09,-0.62,Matches,be98fc34
-9,Mohammed El Âdfaoui,be BEL,MF,Gent,18-286,2008,1,2,2,0.2,0.0,0,,0,1,2,1,0.00,0,0,0,0.00,-0.85,Matches,ce497519
-10,Bryan Adinany,mg MAD,FW,Kortrijk,26-273,2000,3,44,15,3.8,0.5,0,,0,3,15,0,0.00,0,2,-2,-4.09,-2.65,Matches,26bea588
-11,Jerry Afriyie,gh GHA,FW,Genk,20-001,2006,6,111,19,9.5,1.2,0,,0,6,19,2,1.50,1,4,-3,-2.43,-3.20,Matches,26375487
-12,Lawrence Agyekum,gh GHA,MF,Cercle Brugge,23-018,2003,2,33,17,2.8,0.4,0,,0,2,17,0,0.00,0,0,0,0.00,+0.40,Matches,414d77f9
-13,Jules Ahoka,cd COD,MF,Antwerp,20-217,2006,2,180,90,15.4,2.0,2,90,2,0,,0,3.00,5,1,+4,+2.00,+3.00,Matches,f470e8d1
-14,Marley Aké,fr FRA,"MF,FW",Zulte Waregem,25-340,2001,13,1056,81,90.3,11.7,13,81,6,0,,0,1.15,15,22,-7,-0.60,-1.39,Matches,414e1f69
-15,Babatunde Akinsola,ng NGA,MF,Cercle Brugge,23-276,2003,9,528,59,45.1,5.9,6,72,0,3,32,0,1.44,11,6,+5,+0.85,+2.25,Matches,733aab44
-16,Christian Akpan,ng NGA,"DF,MF",Genk,21-316,2005,1,19,19,1.6,0.2,0,,0,1,19,0,0.00,0,2,-2,-9.47,-10.10,Matches,1377ff7e
-17,Mamadou Aliou Diallo,sn SEN,DF,Gent,19-293,2007,0,,,,,0,,0,0,,9,,,,,,,Matches,f6ed9a13
-18,Tristen Alliet,be BEL,GK,Kortrijk,21-236,2005,2,180,90,15.4,2.0,2,90,2,0,,1,0.50,2,3,-1,-0.50,+1.23,Matches,042c7489
-19,Romeo Amane,ci CIV,MF,Anderlecht,23-294,2003,1,19,19,1.6,0.2,0,,0,1,19,2,3.00,0,0,0,0.00,-0.31,Matches,e134b9f9
-20,Kevin Amaro,uy URU,"DF,MF",Genk,22-283,2004,10,766,77,65.5,8.5,9,84,5,1,6,1,1.50,12,9,+3,+0.35,-0.32,Matches,25b92652
-21,Lukáš Ambros,cz CZE,"MF,FW",Anderlecht,22-189,2004,11,823,75,70.3,9.1,10,80,4,1,26,1,2.09,13,7,+6,+0.66,+1.17,Matches,cd682b6b
-22,Thierry Ambrose,gp GLP,"FW,MF",Kortrijk,29-258,1997,13,1046,80,89.4,11.6,13,80,7,0,,0,0.38,4,22,-18,-1.55,-0.10,Matches,2945f4b7
-23,David Amegnaglo,de GER,FW,Westerlo,21-317,2005,5,81,16,6.9,0.9,0,,0,5,16,3,0.80,0,4,-4,-4.44,-4.20,Matches,4d5174a9
-24,Matthew Anderson,sct SCO,"DF,MF",Kortrijk,22-320,2004,8,691,86,59.1,7.7,8,86,6,0,,0,0.25,4,16,-12,-1.56,-0.06,Matches,07b9a2c8
-25,Oliver Antman,fi FIN,"MF,FW",Anderlecht,25-118,2001,10,384,38,32.8,4.3,3,77,0,7,22,1,2.00,4,2,+2,+0.47,+0.24,Matches,c63d7d38
-26,Bill Antonio,zw ZIM,MF,Mechelen,24-099,2002,6,112,19,9.6,1.2,0,,0,6,19,3,0.67,0,3,-3,-2.41,-1.56,Matches,f00ea3e6
-27,Stredair Appuah,fr FRA,MF,Lommel,22-167,2004,13,950,73,81.2,10.6,13,73,1,0,,0,1.23,11,12,-1,-0.09,-0.50,Matches,42f0113f
-28,Dylan Aquino,ar ARG,MF,Union SG,21-190,2005,4,113,28,9.7,1.3,1,65,0,3,16,4,2.50,3,2,+1,+0.80,-1.33,Matches,dababecf
-29,Ryotaro Araki,jp JPN,MF,Sint-Truiden,24-316,2002,8,386,48,33.0,4.3,6,62,0,2,8,5,1.00,8,11,-3,-0.70,-1.04,Matches,9235708c
-30,Tiago Araújo,pt POR,"MF,DF",Gent,25-259,2001,13,1143,88,97.7,12.7,13,88,11,0,,0,2.15,20,10,+10,+0.79,-2.55,Matches,1b54edb3
-31,Dirk Asare,be BEL,MF,Zulte Waregem,22-160,2004,1,8,8,0.7,0.1,0,,0,1,8,0,3.00,0,0,0,0.00,+0.46,Matches,10556287
-32,Zalán Átrók,hu HUN,"MF,FW",Zulte Waregem,21-005,2005,13,596,46,50.9,6.6,7,69,0,6,19,0,1.15,9,13,-4,-0.60,-0.29,Matches,49a4a67b
-33,Lynnt Audoor,be BEL,MF,Club Brugge,23-059,2003,0,,,,,0,,0,0,,2,,,,,,,Matches,32feb0cf
-34,Ludwig Augustinsson,se SWE,DF,Anderlecht,32-234,1994,12,981,82,83.8,10.9,12,82,8,0,,0,2.17,12,7,+5,+0.46,+0.93,Matches,9fec8860
-35,Rachid Ayindé,bf BFA,DF,Gent,21-147,2005,3,28,9,2.4,0.3,0,,0,3,9,5,3.00,1,0,+1,+3.21,+2.43,Matches,43a636a6
-36,Adeshina Ayodele,ng NGA,FW,Mechelen,20-172,2006,4,110,28,9.4,1.2,1,28,0,3,27,0,0.50,3,3,0,0.00,+1.10,Matches,60275f8c
-37,Mouhamed El Bachir Ngom,sn SEN,DF,Gent,26-213,2000,7,566,81,48.4,6.3,7,81,6,0,,0,2.71,11,3,+8,+1.27,+0.83,Matches,a3d58caf
-38,Bilal Bafdili,be BEL,MF,Mechelen,22-130,2004,6,186,31,15.9,2.1,1,85,0,5,20,5,0.33,4,5,-1,-0.48,+0.61,Matches,40c9f265
-39,Michel-Ange Balikwisha,cd COD,MF,Gent,25-215,2001,6,361,60,30.9,4.0,4,81,2,2,18,0,2.67,7,2,+5,+1.25,+0.58,Matches,172bab0a
-40,William Balikwisha,cd COD,"FW,MF",OH Leuven,27-213,1999,13,939,72,80.3,10.4,10,88,7,3,21,0,1.00,12,18,-6,-0.58,-0.58,Matches,4fae547c
-41,Botond Balogh,hu HUN,DF,Westerlo,24-188,2002,3,125,42,10.7,1.4,1,90,1,2,18,6,0.33,2,8,-6,-4.32,-4.23,Matches,348bafd4
-42,Kaïs Barry,be BEL,DF,Anderlecht,20-306,2006,2,180,90,15.4,2.0,2,90,2,0,,5,1.50,2,5,-3,-1.50,-2.14,Matches,636686ac
-43,Norman Bassette,be BEL,FW,Westerlo,22-032,2004,13,970,75,82.9,10.8,13,75,2,0,,0,1.08,21,25,-4,-0.37,+0.98,Matches,9cd23b05
-44,Samed Baždar,ba BIH,FW,Sint-Truiden,22-314,2004,11,649,59,55.5,7.2,7,74,2,4,32,0,1.00,15,17,-2,-0.28,-0.62,Matches,e59c9d0d
-45,Sam Behaeghe,be BEL,DF,Cercle Brugge,21-272,2005,0,,,,,0,,0,0,,1,,,,,,,Matches,c3ff4bb2
-46,Lars Beirinckx,be BEL,,Lommel,,,2,19,10,1.6,0.2,0,,0,2,10,4,0.50,0,0,0,0.00,0.00,Matches,e097adc1
-47,Illyès Benachour,be BEL,MF,Sint-Truiden,19-336,2007,0,,,,,0,,0,0,,3,,,,,,,Matches,efcf53c6
-48,Quentin Benaets,be BEL,FW,La Louvière,23-107,2003,1,1,1,0.1,0.0,0,,0,1,1,5,3.00,0,0,0,0.00,+0.92,Matches,81d9466f
-49,László Bénes,sk SVK,MF,Gent,29-093,1997,5,216,43,18.5,2.4,2,72,0,3,24,3,2.40,4,3,+1,+0.42,-0.53,Matches,fe888e39
-50,Mauricio Benítez,ar ARG,MF,Antwerp,22-311,2004,7,330,47,28.2,3.7,4,68,1,3,20,1,0.29,5,7,-2,-0.55,-0.01,Matches,51831761
-51,Tawfik Bentayeb,ma MAR,FW,Anderlecht,24-331,2002,9,417,46,35.6,4.6,5,68,2,4,20,2,2.44,7,3,+4,+0.86,+0.86,Matches,9184e764
-52,Antoine Bernier,be BEL,MF,Charleroi,29-092,1997,4,311,78,26.6,3.5,4,78,1,0,,0,3.00,7,2,+5,+1.45,+0.61,Matches,cda90ea8
-53,Adriano Bertaccini,be BEL,"FW,MF",Anderlecht,26-120,2000,7,123,18,10.5,1.4,0,,0,7,18,0,2.14,5,2,+3,+2.20,+2.11,Matches,88d70d53
-54,Joshua Bethume,be BEL,MF,Anderlecht,17-181,2009,4,203,51,17.4,2.3,3,64,0,1,12,1,1.50,2,3,-1,-0.44,-0.91,Matches,3d0017cd
-55,Giulian Biancone,fr FRA,DF,Anderlecht,26-255,2000,10,827,83,70.7,9.2,10,83,8,0,,0,1.70,9,10,-1,-0.11,-1.42,Matches,de40e38c
-56,Aaron Bibout,cm CMR,FW,Genk,22-099,2004,13,280,22,23.9,3.1,1,56,0,12,19,0,1.46,4,6,-2,-0.64,-1.45,Matches,aab489b0
-57,Mateo Biondic,hr CRO,FW,Union SG,23-140,2003,7,511,73,43.7,5.7,6,81,1,1,28,1,2.43,15,3,+12,+2.11,+0.20,Matches,a3fee532
-58,Bouke Boersma,nl NED,FW,Mechelen,21-171,2005,6,335,56,28.6,3.7,3,82,0,3,30,0,0.83,5,8,-3,-0.81,+0.27,Matches,c57c5da4
-59,Keo Boets,be BEL,GK,Union SG,22-355,2003,0,,,,,0,,0,0,,2,,,,,,,Matches,b0f7f5d7
-60,Naoufal Bohamdi-Kamoni,be BEL,MF,Westerlo,19-113,2007,6,141,24,12.1,1.6,1,82,0,5,12,4,1.67,5,3,+2,+1.28,+2.06,Matches,379cb068
-61,Adama Bojang,gm GAM,FW,Charleroi,22-197,2004,10,191,19,16.3,2.1,1,57,0,9,15,2,2.20,3,0,+3,+1.41,+0.49,Matches,e606b6c0
-62,Viktor Boone,be BEL,DF,Beveren,28-320,1998,6,454,76,38.8,5.0,6,76,4,0,,0,0.83,6,9,-3,-0.59,+0.16,Matches,63554582
-63,Karol Borys,pl POL,MF,Westerlo,20-074,2006,1,11,11,0.9,0.1,0,,0,1,11,0,0.00,0,2,-2,-16.36,-15.98,Matches,4bf85184
-64,Louis Bostyn,be BEL,GK,Zulte Waregem,33-068,1993,7,585,84,50.0,6.5,7,84,6,0,,5,1.57,10,5,+5,+0.77,+2.46,Matches,e66a1ad7
-65,Amine Boukamir,ma MAR,MF,Charleroi,20-049,2006,12,847,71,72.4,9.4,12,71,2,0,,1,2.17,18,13,+5,+0.53,-1.70,Matches,07caccd9
-66,Mehdi Boukamir,ma MAR,DF,La Louvière,22-319,2004,4,214,54,18.3,2.4,2,90,2,2,17,9,1.50,5,5,0,0.00,+1.13,Matches,f949956e
-67,Myron van Brederode,nl NED,MF,Mechelen,23-158,2003,13,1170,90,100.0,13.0,13,90,13,0,,0,0.92,15,28,-13,-1.00,,Matches,485fbd1a
-68,Lucca Brughmans,be BEL,GK,Genk,18-177,2008,13,1170,90,100.0,13.0,13,90,13,0,,0,1.46,24,18,+6,+0.46,,Matches,b2e93cc1
-69,Christian Brüls,be BEL,"MF,FW",Beveren,38-072,1988,13,891,69,76.2,9.9,11,78,4,2,16,0,1.08,8,16,-8,-0.81,-0.49,Matches,b59d84e9
-70,Christian Burgess,eng ENG,DF,Gent,35-065,1991,9,765,85,65.4,8.5,9,85,8,0,,0,2.78,19,4,+15,+1.76,+2.65,Matches,f8766ef9
-71,Maxime Busi,be BEL,DF,Antwerp,27-058,1999,7,408,58,34.9,4.5,4,83,3,3,26,6,1.00,5,10,-5,-1.10,-0.87,Matches,7b082ec2
-72,Royer Caicedo,co COL,DF,Cercle Brugge,20-220,2006,8,640,80,54.7,7.1,7,90,7,1,10,5,1.63,12,12,0,0.00,+0.85,Matches,b1077f24
-73,Shandre Campbell,za RSA,"MF,FW",Kortrijk,21-149,2005,11,650,59,55.6,7.2,8,67,1,3,39,1,0.36,5,16,-11,-1.52,+0.03,Matches,79fc3546
-74,Yannick Cappelle,be BEL,DF,Zulte Waregem,23-157,2003,12,1059,88,90.5,11.8,12,88,9,0,,1,1.25,16,19,-3,-0.25,+2.18,Matches,2c51a1b3
-75,Vic Chambaere,be BEL,GK,Union SG,23-335,2003,1,90,90,7.7,1.0,1,90,1,0,,11,3.00,5,1,+4,+4.00,+2.17,Matches,93fcad19
-76,Ismaila Cheick Coulibaly,ml MLI,MF,La Louvière,25-351,2000,12,983,82,84.0,10.9,11,87,8,1,28,1,0.83,12,21,-9,-0.82,+0.62,Matches,d33e3242
-77,Nohim Chibani,fr FRA,DF,Union SG,23-066,2003,6,415,69,35.5,4.6,5,74,3,1,45,1,2.67,7,4,+3,+0.65,-2.09,Matches,ac5ff3e6
-78,Akpa Chukwu Hemsley,be BEL,FW,Zulte Waregem,21-344,2005,7,50,7,4.3,0.6,0,,0,7,7,6,1.43,2,1,+1,+1.80,+2.36,Matches,1573bc4b
-79,Ibrahima Cissé,sn SEN,FW,Gent,19-078,2007,10,327,33,27.9,3.6,4,65,0,6,11,0,2.20,8,3,+5,+1.38,+0.74,Matches,50ebf141
-80,Isaac Cissé,ci CIV,MF,Charleroi,20-062,2006,12,285,24,24.4,3.2,0,,0,12,24,1,2.42,8,4,+4,+1.26,+0.35,Matches,891cb392
-81,Thomas Claes,be BEL,MF,Zulte Waregem,22-260,2004,13,1094,84,93.5,12.2,12,89,9,1,29,0,1.15,14,21,-7,-0.58,-1.76,Matches,f8ee334c
-82,Antoine Colassin,be BEL,"FW,MF",Charleroi,25-288,2001,9,189,21,16.2,2.1,0,,0,9,21,4,2.11,7,2,+5,+2.38,+1.65,Matches,2dfd8f7b
-83,Louis Colman,be BEL,DF,Cercle Brugge,19-220,2007,0,,,,,0,,0,0,,5,,,,,,,Matches,7311179a
-84,Cameron Congreve,wls WAL,MF,Westerlo,22-321,2004,10,750,75,64.1,8.3,10,75,1,0,,0,1.00,13,19,-6,-0.72,-0.51,Matches,1a58621c
-85,Colin Coosemans,be BEL,GK,Anderlecht,34-130,1992,13,1170,90,100.0,13.0,13,90,13,0,,0,2.00,16,12,+4,+0.31,,Matches,cd7dade5
-86,Kobe Corbanie,be BEL,DF,Mechelen,21-215,2005,7,581,83,49.7,6.5,6,86,5,1,63,5,1.29,10,15,-5,-0.77,+0.45,Matches,9b909569
-87,Alvaro Cortes,es ESP,DF,Antwerp,21-269,2005,8,696,87,59.5,7.7,8,87,7,0,,0,0.63,10,17,-7,-0.91,-0.91,Matches,493e1869
-88,Niek Corthouts,be BEL,DF,Lommel,20-223,2006,8,129,16,11.0,1.4,0,,0,8,16,3,1.00,3,2,+1,+0.70,+0.78,Matches,e6c75b20
-89,Gaëtan Coucke,be BEL,GK,Cercle Brugge,28-008,1998,13,1170,90,100.0,13.0,13,90,13,0,,0,1.15,18,23,-5,-0.38,,Matches,c56ee8f7
-90,Samba Coulibaly,fr FRA,DF,Club Brugge,18-251,2008,0,,,,,0,,0,0,,5,,,,,,,Matches,3bd07b5a
-91,Marius Courcoul,fr FRA,MF,La Louvière,19-344,2007,11,726,66,62.1,8.1,10,72,3,1,6,0,0.91,9,16,-7,-0.87,+0.15,Matches,28ab7aba
-92,Arthur Cremer,be BEL,GK,Charleroi,26-115,2000,0,,,,,0,,0,0,,1,,,,,,,Matches,0e36665d
-93,Mihajlo Cvetković,rs SRB,FW,Anderlecht,19-335,2007,12,785,65,67.1,8.7,8,82,4,4,32,1,1.92,11,7,+4,+0.46,+0.46,Matches,a9be55c1
-94,Isaiah Dada-Mascoll,eng ENG,MF,Lommel,20-201,2006,6,197,33,16.8,2.2,2,58,0,4,21,6,1.17,7,3,+4,+1.83,+2.20,Matches,7edf54f7
-95,Matteo Dams,be BEL,DF,Club Brugge,22-277,2004,1,1,1,0.1,0.0,0,,0,1,1,7,3.00,0,1,-1,-90.00,-91.62,Matches,20002a46
-96,Pape Daouda Diongue,sn SEN,MF,Westerlo,20-179,2006,6,101,17,8.6,1.1,0,,0,6,17,2,2.00,6,2,+4,+3.56,+4.49,Matches,d4925a40
-97,Promise David,ca CAN,FW,Union SG,25-161,2001,1,59,59,5.0,0.7,1,59,0,0,,0,3.00,2,1,+1,+1.53,-0.50,Matches,dbe19468
-98,Sam De Grand,nl NED,DF,Lommel,22-067,2004,2,117,59,10.0,1.3,1,90,1,1,27,0,0.00,0,5,-5,-3.85,-4.27,Matches,e9acb98d
-99,Benoit De Jaegere,be BEL,DF,Zulte Waregem,22-243,2004,4,287,72,24.5,3.2,3,87,2,1,25,6,1.50,4,6,-2,-0.63,-0.22,Matches,3c35def9
-100,Gilles De Meyer,be BEL,DF,Gent,20-085,2006,2,40,20,3.4,0.4,0,,0,2,20,2,1.50,0,0,0,0.00,-0.88,Matches,8a700b32
-101,Kamiel Van De Perre,be BEL,MF,Union SG,22-302,2004,13,1142,88,97.6,12.7,13,88,10,0,,0,2.69,33,8,+25,+1.97,-1.24,Matches,28702d71
-102,Denzel De Roeve,be BEL,MF,Union SG,22-123,2004,11,336,31,28.7,3.7,1,90,1,10,25,0,2.82,13,1,+12,+3.21,+1.70,Matches,f5891ed1
-103,Guillaume De Schryver,be BEL,"FW,MF",Beveren,30-037,1996,4,50,13,4.3,0.6,0,,0,4,13,3,0.75,0,1,-1,-1.80,-1.16,Matches,4acdeee0
-104,Lenn De Smet,be BEL,MF,Kortrijk,22-243,2004,3,12,4,1.0,0.1,0,,0,3,4,7,1.33,0,0,0,0.00,+1.55,Matches,0e7b887d
-105,Liam De Smet,be BEL,MF,Kortrijk,22-243,2004,1,11,11,0.9,0.1,0,,0,1,11,2,0.00,0,0,0,0.00,+1.55,Matches,0a9fd118
-106,Ebbe De Vlaeminck,be BEL,GK,Kortrijk,21-037,2005,0,,,,,0,,0,0,,5,,,,,,,Matches,a15690d5
-107,Tibe De Vlieger,be BEL,MF,Gent,21-036,2005,10,635,64,54.3,7.1,6,87,5,4,29,0,2.50,14,4,+10,+1.42,+1.25,Matches,12d101ed
-108,August De Wannemacker,be BEL,MF,Genk,17-351,2008,3,32,11,2.7,0.4,0,,0,3,11,3,2.00,0,0,0,0.00,-0.47,Matches,31412ea5
-109,Ortwin De Wolf,be BEL,GK,Mechelen,29-232,1997,3,270,90,23.1,3.0,3,90,3,0,,10,2.00,4,3,+1,+0.33,+1.73,Matches,6ce46a59
-110,Max Dean,eng ENG,FW,Gent,22-293,2004,5,156,31,13.3,1.7,1,70,0,4,22,1,1.80,1,0,+1,+0.58,-0.31,Matches,6d0ea6d9
-111,Marco Decherf,fr FRA,MF,Mechelen,20-049,2006,7,350,50,29.9,3.9,5,67,1,2,9,0,1.43,5,6,-1,-0.26,+1.06,Matches,129debcc
-112,Massimo Decoene,be BEL,DF,Mechelen,22-303,2004,6,303,51,25.9,3.4,3,90,3,3,11,6,0.83,3,7,-4,-1.19,-0.25,Matches,933bf933
-113,Tristan Degreef,be BEL,MF,Anderlecht,21-326,2005,5,234,47,20.0,2.6,3,69,0,2,13,4,1.40,1,3,-2,-0.77,-1.35,Matches,d5e2d63a
-114,Brecht Dejaegere,be BEL,MF,Kortrijk,35-196,1991,12,906,76,77.4,10.1,11,78,2,1,45,0,0.33,5,17,-12,-1.19,+1.54,Matches,4ca4f601
-115,Martin Delavallée,be BEL,GK,Charleroi,22-268,2004,1,90,90,7.7,1.0,1,90,1,0,,12,3.00,1,0,+1,+1.00,0.00,Matches,6e9c13e6
-116,Mathias Delorge,be BEL,MF,Gent,22-133,2004,13,852,66,72.8,9.5,11,74,1,2,17,0,2.15,13,6,+7,+0.74,-0.39,Matches,337b736a
-117,Shaquil Delos,fr FRA,"MF,DF",La Louvière,27-178,1999,11,928,84,79.3,10.3,10,88,9,1,45,0,0.64,10,20,-10,-0.97,-0.23,Matches,96a7222e
-118,Boubakar Dembaga,fr FRA,DF,Charleroi,20-187,2006,2,13,7,1.1,0.1,0,,0,2,7,5,2.00,0,1,-1,-6.92,-8.01,Matches,5943b5fd
-119,Dani van den Heuvel,nl NED,GK,OH Leuven,23-197,2003,12,1080,90,92.3,12.0,12,90,12,0,,0,1.00,13,19,-6,-0.50,-0.50,Matches,8952e826
-120,Bahmed Deuff,mr MTN,MF,Antwerp,20-273,2006,7,532,76,45.5,5.9,7,76,3,0,,1,0.71,9,10,-1,-0.17,+0.68,Matches,907d12b6
-121,Niels Devalckeneer,be BEL,GK,Antwerp,22-208,2004,0,,,,,0,,0,0,,13,,,,,,,Matches,148a50a5
-122,Sieben Dewaele,be BEL,MF,Beveren,27-312,1999,13,1161,89,99.2,12.9,13,89,12,0,,0,1.08,14,23,-9,-0.70,-0.70,Matches,f3a033bc
-123,Ibrahima Diaby,gn GUI,MF,Cercle Brugge,19-269,2007,4,348,87,29.7,3.9,4,87,3,0,,0,0.50,5,7,-2,-0.52,-0.19,Matches,b5097bf3
-124,Mamadou Diakhon,sn SEN,"MF,FW",Club Brugge,21-080,2005,10,438,44,37.4,4.9,5,69,0,5,18,2,2.70,10,4,+6,+1.23,-0.49,Matches,331c5a98
-125,Ibrahim Diakité,gn GUI,"DF,MF",Cercle Brugge,23-041,2003,12,778,65,66.5,8.6,9,83,7,3,11,1,1.25,11,12,-1,-0.12,+0.80,Matches,d8c19a60
-126,Salim Diakité,ml MLI,DF,Zulte Waregem,26-191,2000,3,182,61,15.6,2.0,2,79,1,1,25,1,1.00,0,5,-5,-2.47,-2.38,Matches,e548cd88
-127,Daan Dierckx,be BEL,DF,Standard Liège,23-290,2003,5,42,8,3.6,0.5,0,,0,5,8,8,2.60,0,2,-2,-4.29,-4.84,Matches,3a35db3d
-128,Xander Dierckx,be BEL,MF,Antwerp,17-287,2009,10,576,58,49.2,6.4,7,74,2,3,19,1,1.10,8,14,-6,-0.94,-0.79,Matches,6cc372f8
-129,Tuur Dierickx,be BEL,MF,Zulte Waregem,19-126,2007,0,,,,,0,,0,0,,2,,,,,,,Matches,8da4f861
-130,Gora Diouf,sn SEN,DF,Mechelen,23-082,2003,3,146,49,12.5,1.6,2,59,1,1,29,4,0.00,2,5,-3,-1.85,-0.97,Matches,1b7844a8
-131,Junior Diouf,sn SEN,FW,Beveren,19-117,2007,0,,,,,0,,0,0,,2,,,,,,,Matches,08f40e32
-132,Oumar Diouf,sn SEN,FW,Sint-Truiden,23-210,2003,7,180,26,15.4,2.0,2,58,0,5,13,2,1.14,1,4,-3,-1.50,-1.77,Matches,1dbffebb
-133,Alouis Diriken,be BEL,DF,Sint-Truiden,22-341,2004,0,,,,,0,,0,0,,7,,,,,,,Matches,051e11ca
-134,Arnaud Dobbels,be BEL,GK,Zulte Waregem,21-312,2005,0,,,,,0,,0,0,,6,,,,,,,Matches,edf41315
-135,Salieu Drammeh,gm GAM,"FW,MF",Standard Liège,23-258,2003,12,677,56,57.9,7.5,7,78,5,5,26,1,1.67,16,9,+7,+0.93,+1.30,Matches,f195e2b9
-136,Axel Drouhin,fr FRA,DF,Kortrijk,26-267,2000,9,792,88,67.7,8.8,9,88,8,0,,0,0.56,5,15,-10,-1.14,+1.24,Matches,360c2156
-137,Quentin Durka,be BEL,GK,Standard Liège,19-287,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,f8eaad42
-138,Rafiu Durosinmi,ng NGA,FW,Genk,23-344,2003,13,1017,78,86.9,11.3,13,78,3,0,,0,1.46,21,12,+9,+0.80,+2.56,Matches,e7173214
-139,Noë Dussenne,be BEL,DF,OH Leuven,34-248,1992,9,691,77,59.1,7.7,8,86,6,1,1,3,0.89,7,13,-6,-0.78,-0.78,Matches,8b9b8e43
-140,Dennis Eckert,ir IRN,FW,Standard Liège,29-336,1997,13,937,72,80.1,10.4,12,76,1,1,30,0,1.62,18,13,+5,+0.48,+0.48,Matches,7f8fb807
-141,Mike Eerdhuijzen,nl NED,DF,Mechelen,26-151,2000,9,726,81,62.1,8.1,9,81,3,0,,0,0.89,9,20,-11,-1.36,-0.96,Matches,7c0ade01
-142,Dennis Egel,de GER,DF,Union SG,21-293,2005,1,1,1,0.1,0.0,0,,0,1,1,1,1.00,0,0,0,0.00,-2.00,Matches,e7a135ac
-143,Anosike Ementa,dk DEN,FW,Zulte Waregem,24-222,2002,13,1128,87,96.4,12.5,13,87,8,0,,0,1.15,16,22,-6,-0.48,-0.48,Matches,fbe39f7e
-144,Matthieu Epolo,cd COD,GK,Standard Liège,21-330,2005,12,1022,85,87.4,11.4,12,85,11,0,,0,1.67,21,16,+5,+0.44,+0.44,Matches,6ee69cca
-145,Jeppe Erenbjerg,dk DEN,MF,Genk,26-226,2000,12,691,58,59.1,7.7,8,75,1,4,23,1,1.50,11,11,0,0.00,-1.13,Matches,896537e7
-146,Timothy Eyoma,eng ENG,DF,Lommel,26-316,2000,13,1118,86,95.6,12.4,12,88,10,1,65,0,1.23,15,14,+1,+0.08,+1.81,Matches,449949f4
-147,Wagane Faye,sn SEN,DF,La Louvière,33-021,1993,10,856,86,73.2,9.5,10,86,7,0,,3,0.70,11,19,-8,-0.84,+0.31,Matches,7ec3c92c
-148,Fabio Ferraro,be BEL,DF,Westerlo,24-099,2002,5,230,46,19.7,2.6,3,62,0,2,22,2,0.20,1,11,-10,-3.91,-4.20,Matches,9818e273
-149,Elias Filet,fr FRA,FW,La Louvière,24-280,2002,13,588,45,50.3,6.5,7,67,1,6,20,0,0.77,9,16,-7,-1.07,-0.30,Matches,aff8b392
-150,Raul Florucz,at AUT,"FW,MF",Union SG,25-184,2001,13,610,47,52.1,6.8,7,71,1,6,19,0,2.69,17,6,+11,+1.62,-0.79,Matches,cdb0e589
-151,Lasse Flø,dk DEN,"DF,MF",Westerlo,21-057,2005,13,966,74,82.6,10.7,10,89,9,3,26,0,1.08,22,27,-5,-0.47,+0.42,Matches,aabf2f1f
-152,Ibrahim Fofana,ci CIV,MF,Westerlo,23-070,2003,12,989,82,84.5,11.0,11,87,9,1,29,1,1.17,25,26,-1,-0.09,+2.89,Matches,60758f27
-153,Modibo Fofana,ci CIV,"MF,FW",Antwerp,19-038,2007,13,707,54,60.4,7.9,8,72,2,5,26,0,0.92,12,18,-6,-0.76,-0.57,Matches,37112f45
-154,Alessandro Fontanarosa,it ITA,DF,OH Leuven,23-307,2003,1,1,1,0.1,0.0,0,,0,1,1,5,1.00,0,1,-1,-90.00,-89.62,Matches,8961065a
-155,Carlos Forbs,pt POR,MF,Club Brugge,22-267,2004,12,988,82,84.4,11.0,12,82,6,0,,0,2.33,30,10,+20,+1.82,+1.82,Matches,8a310070
-156,Marlon Fossey,us USA,"DF,MF",Standard Liège,28-093,1998,10,785,79,67.1,8.7,9,84,5,1,29,0,1.20,14,13,+1,+0.11,-0.82,Matches,c7b9e548
-157,Ryan Fosso,cm CMR,MF,Standard Liège,24-177,2002,10,405,41,34.6,4.5,4,79,3,6,15,2,1.90,10,7,+3,+0.67,+0.43,Matches,85adeca6
-158,Daam Foulon,be BEL,DF,Antwerp,27-263,1999,6,471,79,40.3,5.2,5,85,3,1,45,1,0.83,6,10,-4,-0.76,-0.38,Matches,658d44be
-159,Michael Frey,ch SUI,FW,Antwerp,32-145,1994,12,706,59,60.3,7.8,7,81,4,5,28,0,1.00,11,14,-3,-0.38,+0.39,Matches,33182cb8
-160,Leo Fuhr Hjelde,no NOR,DF,Mechelen,23-107,2003,1,37,37,3.2,0.4,1,37,0,0,,0,1.00,0,2,-2,-4.86,-3.99,Matches,d102b8a2
-161,Mohammed Fuseini,gh GHA,FW,Union SG,24-209,2002,2,121,61,10.3,1.3,1,90,1,1,31,0,2.00,3,0,+3,+2.23,+0.26,Matches,f360f047
-162,Brent Gabriël,be BEL,GK,Zulte Waregem,27-318,1999,7,585,84,50.0,6.5,6,90,6,1,45,1,0.57,6,17,-11,-1.69,-2.46,Matches,4413097c
-163,Wouter George,be BEL,MF,OH Leuven,24-283,2002,13,1092,84,93.3,12.1,13,84,6,0,,0,1.00,12,18,-6,-0.49,-0.49,Matches,605fe3e6
-164,Sebbe Gheerardyns,be BEL,DF,Cercle Brugge,21-334,2005,0,,,,,0,,0,0,,6,,,,,,,Matches,8e80d2a7
-165,Óscar Gil,es ESP,MF,OH Leuven,29-229,1997,11,924,84,79.0,10.3,11,84,7,0,,0,0.82,9,14,-5,-0.49,-0.12,Matches,6652cf96
-166,Nolan Gillot,fr FRA,"DF,MF",La Louvière,24-041,2002,9,574,64,49.1,6.4,6,84,4,3,24,0,0.67,8,15,-7,-1.10,-0.34,Matches,05ab7931
-167,Bruno Godeau,be BEL,DF,Beveren,34-215,1992,11,894,81,76.4,9.9,11,81,5,0,,2,0.91,11,19,-8,-0.81,-0.48,Matches,e0551ca0
-168,Jeff Godelaine,be BEL,FW,Antwerp,19-229,2007,1,11,11,0.9,0.1,0,,0,1,11,0,0.00,0,1,-1,-8.18,-7.72,Matches,af1d1f89
-169,Laurens Goemare,be BEL,MF,Standard Liège,20-248,2006,0,,,,,0,,0,0,,5,,,,,,,Matches,da3ff57b
-170,Lovro Golič,si SVN,DF,Mechelen,20-281,2006,0,,,,,0,,0,0,,1,,,,,,,Matches,d80b24a7
-171,Yoni Gomis,fr FRA,DF,Beveren,21-079,2005,11,765,70,65.4,8.5,7,89,6,4,35,1,1.18,11,16,-5,-0.59,+0.30,Matches,34d07afa
-172,Tristan Gooijer,nl NED,DF,Lommel,22-100,2004,8,293,37,25.0,3.3,3,61,0,5,22,1,1.38,1,7,-6,-1.84,-2.46,Matches,13b736e9
-173,Hyllarion Goore,ci CIV,MF,Gent,21-109,2005,9,457,51,39.1,5.1,5,75,1,4,21,0,1.78,6,4,+2,+0.39,-0.74,Matches,70627247
-174,Đorđe Gordić,rs SRB,FW,Lommel,22-036,2004,5,84,17,7.2,0.9,0,,0,5,17,8,1.60,2,0,+2,+2.14,+2.31,Matches,bbc82bcf
-175,Siad Gourville,dz ALG,DF,La Louvière,26-200,2000,5,248,50,21.2,2.8,3,72,2,2,16,5,1.40,6,6,0,0.00,+1.17,Matches,1fe81cc7
-176,Zsombor Gruber,hu HUN,FW,La Louvière,22-095,2004,12,667,56,57.0,7.4,6,75,1,6,37,0,0.83,8,14,-6,-0.81,+0.26,Matches,16adc81f
-177,Samuel Gueulette,rw RWA,MF,La Louvière,26-206,2000,1,1,1,0.1,0.0,0,,0,1,1,0,0.00,0,1,-1,-90.00,-89.15,Matches,dbcb288a
-178,Parfait Guiagon,ci CIV,MF,Charleroi,25-292,2001,1,73,73,6.2,0.8,1,73,0,0,,0,3.00,2,1,+1,+1.23,+0.25,Matches,5d8c77cf
-179,Patrik Gunnarsson,is ISL,GK,Kortrijk,26-026,2000,2,180,90,15.4,2.0,2,90,2,0,,7,0.00,0,6,-6,-3.00,-1.73,Matches,4d39152d
-180,Anouar Ait El Hadj,be BEL,"FW,MF",Union SG,24-235,2002,1,24,24,2.1,0.3,0,,0,1,24,5,1.00,0,0,0,0.00,-2.04,Matches,eb7f2e19
-181,El Hadji Seck,sn SEN,FW,Gent,19-331,2007,9,131,15,11.2,1.5,0,,0,9,15,4,1.78,5,2,+3,+2.06,+1.37,Matches,30bf6262
-182,Geoffry Hairemans,be BEL,"FW,MF",Antwerp,35-051,1991,2,28,14,2.4,0.3,0,,0,2,14,2,1.50,1,2,-1,-3.21,-2.74,Matches,64aaee47
-183,Youssef Hamdaoui,be BEL,FW,Antwerp,18-266,2008,3,79,26,6.8,0.9,0,,0,3,26,2,0.33,1,1,0,0.00,+0.58,Matches,b1f46941
-184,Fredrik Hammer,se SWE,MF,Mechelen,25-288,2001,12,1028,86,87.9,11.4,12,86,9,0,,0,1.00,13,22,-9,-0.79,+1.75,Matches,78eac916
-185,Youssef Hamoutahar,be BEL,FW,Union SG,20-196,2006,0,,,,,0,,0,0,,1,,,,,,,Matches,86605d73
-186,Lee Han-beom,kr KOR,DF,Club Brugge,24-177,2002,8,638,80,54.5,7.1,7,90,7,1,8,5,2.38,15,3,+12,+1.69,+0.34,Matches,071f2dd3
-187,Mohamed El Hankouri,ma MAR,"DF,FW",Standard Liège,29-163,1997,0,,,,,0,,0,0,,1,,,,,,,Matches,d3a7f047
-188,Kenan Haroun,be BEL,MF,Genk,20-159,2006,1,16,16,1.4,0.2,0,,0,1,16,1,3.00,1,0,+1,+5.63,+5.24,Matches,d61bb6e7
-189,Dogucan Haspolat,tr TUR,MF,Westerlo,26-303,2000,2,171,86,14.6,1.9,2,86,1,0,,0,0.00,0,3,-3,-1.58,-1.22,Matches,f0f64209
-190,Taiga Hata,jp JPN,DF,Sint-Truiden,24-325,2002,13,870,67,74.4,9.7,9,88,8,4,19,0,1.00,21,18,+3,+0.31,+1.21,Matches,3893611d
-191,Ibe Hautekiet,be BEL,DF,Standard Liège,24-242,2002,13,1169,90,99.9,13.0,13,90,12,0,,0,1.62,23,18,+5,+0.38,+0.38,Matches,2ca07ad3
-192,Nikki Havenaar,jp JPN,DF,Union SG,31-298,1995,9,533,59,45.6,5.9,6,83,5,3,13,2,2.56,12,4,+8,+1.35,-1.19,Matches,ebcd0318
-193,Tobias Hedl,at AUT,"MF,FW",Zulte Waregem,23-330,2003,13,836,64,71.5,9.3,10,77,2,3,22,0,1.15,11,16,-5,-0.54,-0.27,Matches,d7b39331
-194,Justin Heekeren,de GER,GK,Anderlecht,26-014,2000,0,,,,,0,,0,0,,13,,,,,,,Matches,309ff595
-195,Matteo Heremans,be BEL,MF,OH Leuven,20-337,2006,0,,,,,0,,0,0,,3,,,,,,,Matches,2be0d032
-196,Charles Herrmann,de GER,MF,Cercle Brugge,20-324,2006,3,90,30,7.7,1.0,1,58,0,2,16,0,2.00,2,0,+2,+2.00,+2.58,Matches,9ba728b8
-197,Daan Heymans,be BEL,"MF,FW",Genk,27-179,1999,12,621,52,53.1,6.9,6,86,3,6,18,0,1.58,14,8,+6,+0.87,+0.87,Matches,6d70c771
-198,Bryan Heynen,be BEL,MF,Genk,29-308,1997,13,1148,88,98.1,12.8,13,88,11,0,,0,1.46,24,17,+7,+0.55,+4.64,Matches,360e3062
-199,Niko Horvat,hr CRO,MF,Zulte Waregem,18-149,2008,0,,,,,0,,0,0,,2,,,,,,,Matches,5f1d0f8d
-200,Ilan Hurtevent,be BEL,MF,Union SG,21-200,2005,4,68,17,5.8,0.8,0,,0,4,17,2,3.00,4,0,+4,+5.29,+3.50,Matches,c08dd420
-201,Aaron Ibrahim,be BEL,DF,Antwerp,18-131,2008,1,68,68,5.8,0.8,1,68,0,0,,0,0.00,0,1,-1,-1.32,-0.83,Matches,13897351
-202,Chukwubuikem Ikwuemesi,ng NGA,FW,OH Leuven,25-128,2001,7,357,51,30.5,4.0,4,78,1,3,16,6,0.14,2,7,-5,-1.26,-1.15,Matches,c6db4f29
-203,Marco Ilaimaharitra,mg MAD,MF,Standard Liège,31-138,1995,5,120,24,10.3,1.3,1,89,0,4,8,3,2.00,2,3,-1,-0.75,-1.26,Matches,2ef25344
-204,Marko Ilić,rs SRB,GK,Kortrijk,28-311,1998,9,810,90,69.2,9.0,9,90,9,0,,0,0.44,4,17,-13,-1.44,+0.31,Matches,2010815f
-205,Mustapha Isah,ng NGA,FW,La Louvière,22-141,2004,13,1064,82,90.9,11.8,13,82,5,0,,0,0.77,13,23,-10,-0.85,+0.85,Matches,bc55e9d8
-206,Nelson Ishiwatari,jp JPN,MF,Sint-Truiden,21-215,2005,12,754,63,64.4,8.4,8,83,5,4,24,1,1.08,20,16,+4,+0.48,+1.34,Matches,ab2bc47e
-207,Joël Ito,be BEL,MF,La Louvière,28-259,1998,5,186,37,15.9,2.1,2,60,0,3,22,2,0.60,2,5,-3,-1.45,-0.63,Matches,638cfe49
-208,Junya Itō,jp JPN,MF,Genk,33-277,1993,13,950,73,81.2,10.6,12,79,4,1,8,0,1.46,24,16,+8,+0.76,+1.58,Matches,dbd3a428
-209,Nikola Ivezić,me MNE,GK,Lommel,23-254,2003,0,,,,,0,,0,0,,12,,,,,,,Matches,f898aaa5
-210,Nordin Jackers,be BEL,GK,Club Brugge,29-097,1997,0,,,,,0,,0,0,,5,,,,,,,Matches,a98a9189
-211,Laurent Jans,lu LUX,DF,Beveren,34-128,1992,12,1028,86,87.9,11.4,12,86,10,0,,0,1.17,13,18,-5,-0.44,+2.10,Matches,0fbb73c2
-212,Christophe Janssens,be BEL,DF,Beveren,28-277,1998,12,1041,87,89.0,11.6,12,87,10,0,,0,0.92,11,23,-12,-1.04,-3.13,Matches,63396eff
-213,Wolke Janssens,be BEL,DF,Sint-Truiden,31-334,1995,4,207,52,17.7,2.3,2,79,1,2,25,9,1.00,3,6,-3,-1.30,-1.58,Matches,6fe7f397
-214,Sylvester Jasper,bg BUL,"FW,MF",Standard Liège,25-089,2001,3,34,11,2.9,0.4,0,,0,3,11,8,1.33,2,2,0,0.00,-0.40,Matches,a9f04944
-215,Owen Jochmans,be BEL,GK,OH Leuven,23-317,2003,0,,,,,0,,0,0,,5,,,,,,,Matches,ef32c87b
-216,Andreas Jungdal,dk DEN,GK,Westerlo,24-292,2002,13,1170,90,100.0,13.0,13,90,13,0,,0,1.08,26,33,-7,-0.54,,Matches,66c6680a
-217,Heriberto Jurado,mx MEX,MF,Cercle Brugge,21-342,2005,0,,,,,0,,0,0,,2,,,,,,,Matches,7d014cb0
-218,Moïse Kaboré,bf BFA,"FW,MF",Beveren,19-356,2006,12,660,55,56.4,7.3,8,69,0,4,27,0,1.17,10,13,-3,-0.41,+0.65,Matches,17515a97
-219,Abdelkahar Kadri,dz ALG,MF,Gent,26-170,2000,8,458,57,39.1,5.1,7,64,0,1,11,5,1.63,6,4,+2,+0.39,-0.74,Matches,248e61fc
-220,Emmanuel Kakou,ci CIV,DF,Cercle Brugge,21-164,2005,9,581,65,49.7,6.5,7,81,4,2,6,3,1.00,6,15,-9,-1.39,-2.01,Matches,bb558d94
-221,Noah Kalonji,be BEL,MF,Anderlecht,17-233,2009,2,9,5,0.8,0.1,0,,0,2,5,2,3.00,0,0,0,0.00,-0.31,Matches,a1d34274
-222,Marco Kana,be BEL,MF,Anderlecht,24-125,2002,11,608,55,52.0,6.8,7,81,2,4,11,2,1.82,6,5,+1,+0.15,-0.33,Matches,adfdc73c
-223,Ibrahim Karamoko,fr FRA,DF,Standard Liège,25-141,2001,13,1124,86,96.1,12.5,13,86,11,0,,0,1.62,22,16,+6,+0.48,+2.44,Matches,550985aa
-224,Abdoul Karim Traoré,gn GUI,"FW,MF",OH Leuven,19-333,2007,6,291,49,24.9,3.2,4,56,0,2,35,0,0.67,2,5,-3,-0.93,-0.62,Matches,cad753bd
-225,Giorgi Kavlashvili,ge GEO,GK,Union SG,19-321,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,00947140
-226,Joris Kayembe,cd COD,DF,Genk,32-125,1994,12,989,82,84.5,11.0,12,82,6,0,,1,1.33,21,14,+7,+0.64,+1.13,Matches,4657faba
-227,Bryang Kayo,us USA,MF,OH Leuven,24-137,2002,2,19,10,1.6,0.2,0,,0,2,10,7,0.00,0,0,0,0.00,+0.47,Matches,84cc3a76
-228,Check Keita,ml MLI,DF,Charleroi,23-253,2003,11,988,90,84.4,11.0,11,90,10,0,,0,2.09,22,14,+8,+0.73,-1.74,Matches,c9f2f83a
-229,Sekou Keita,be BEL,FW,Union SG,20-223,2006,1,20,20,1.7,0.2,0,,0,1,20,1,3.00,0,0,0,0.00,-2.03,Matches,d6d5e7ef
-230,Zoumana Keita,de GER,DF,Anderlecht,21-025,2005,0,,,,,0,,0,0,,4,,,,,,,Matches,e7187ad9
-231,Stephane Keller,cm CMR,DF,Beveren,25-113,2001,4,298,75,25.5,3.3,3,90,3,1,28,2,1.00,1,3,-2,-0.60,+0.12,Matches,89d1e9fa
-232,Mory Kera,be BEL,MF,Charleroi,18-168,2008,4,165,41,14.1,1.8,2,68,0,2,15,8,2.00,3,1,+2,+1.09,+0.11,Matches,b66900ae
-233,Yassine Khalifi,ma MAR,MF,Charleroi,21-124,2005,12,994,83,85.0,11.0,12,83,7,0,,0,2.33,27,14,+13,+1.18,+1.18,Matches,092ff45c
-234,Jakob Kiilerich,dk DEN,DF,Zulte Waregem,26-215,2000,13,1170,90,100.0,13.0,13,90,13,0,,0,1.15,16,22,-6,-0.46,,Matches,6962bd71
-235,Seiji Kimura,jp JPN,DF,Westerlo,25-109,2001,13,1162,89,99.3,12.9,13,89,12,0,,0,1.08,25,31,-6,-0.46,+10.79,Matches,1a2063c6
-236,Maksim Kirejeŭ,by BLR,FW,Mechelen,22-155,2004,2,29,15,2.5,0.3,0,,0,2,15,6,0.00,0,1,-1,-3.10,-2.16,Matches,0b3a5f59
-237,Hervé Koffi,bf BFA,GK,Union SG,30-056,1996,12,1080,90,92.3,12.0,12,90,12,0,,1,2.67,29,7,+22,+1.83,-2.17,Matches,faf873a7
-238,Rudy Kohon,fr FRA,"DF,MF",Kortrijk,22-202,2004,7,543,78,46.4,6.0,6,88,4,1,15,4,0.14,1,13,-12,-1.99,-0.84,Matches,9cd28348
-239,Leo Kokubo,jp JPN,GK,Sint-Truiden,25-322,2001,13,1170,90,100.0,13.0,13,90,13,0,,0,1.00,27,27,0,0.00,,Matches,ac83bce2
-240,Don-Angelo Konadu,nl NED,FW,Lommel,20-222,2006,11,918,83,78.5,10.2,11,83,6,0,,0,1.36,14,12,+2,+0.20,+0.91,Matches,205bd649
-241,Cheick Konaté,ml MLI,DF,Beveren,22-253,2004,1,88,88,7.5,1.0,1,88,0,0,,4,0.00,1,3,-2,-2.05,-1.46,Matches,6ce2cdf0
-242,Valy Konaté,ci CIV,"MF,DF",Cercle Brugge,20-027,2006,10,853,85,72.9,9.5,10,85,5,0,,0,0.60,10,19,-9,-0.95,-2.09,Matches,c49b70ed
-243,Geoffrey Kondo,fr FRA,DF,Cercle Brugge,24-223,2002,12,1080,90,92.3,12.0,12,90,12,0,,0,1.25,16,18,-2,-0.17,+2.83,Matches,e3a5316a
-244,Elhadji Koné,ml MLI,FW,Cercle Brugge,20-342,2006,0,,,,,0,,0,0,,1,,,,,,,Matches,2bea64e5
-245,Mohamed Koné,ci CIV,GK,Charleroi,24-279,2002,12,1079,90,92.2,12.0,12,90,11,0,,0,2.17,27,15,+12,+1.00,+0.01,Matches,24f1fe8c
-246,Josué Kongolo,be BEL,DF,Genk,20-242,2006,13,1170,90,100.0,13.0,13,90,13,0,,0,1.46,24,18,+6,+0.46,,Matches,2230f979
-247,Tian Koren,si SVN,MF,Club Brugge,17-133,2009,5,33,7,2.8,0.4,0,,0,5,7,3,2.60,1,0,+1,+2.73,+1.22,Matches,be095bb9
-248,Krys Kouassi,fr FRA,FW,Cercle Brugge,19-278,2007,10,240,24,20.5,2.7,1,80,0,9,18,2,0.60,6,8,-2,-0.75,-0.46,Matches,0f5e3c6b
-249,Therence Koudou,fr FRA,MF,Mechelen,21-363,2004,12,1059,88,90.5,11.8,12,88,10,0,,1,1.00,13,26,-13,-1.10,-1.10,Matches,059a83b8
-250,Ilias Koutsoupias,gr GRE,MF,Anderlecht,25-215,2001,6,414,69,35.4,4.6,5,76,2,1,33,3,2.33,8,2,+6,+1.30,+1.54,Matches,d19203f5
-251,Mátyás Kovács,hu HUN,MF,La Louvière,23-157,2003,9,279,31,23.8,3.1,3,49,0,6,22,2,0.44,2,8,-6,-1.94,-1.33,Matches,c87076b1
-252,Goduine Koyalipou,cf CTA,FW,Kortrijk,26-299,2000,13,931,72,79.6,10.3,11,80,4,2,26,0,0.38,5,20,-15,-1.45,+0.43,Matches,2659a508
-253,Ondřej Kričfaluši,cz CZE,DF,Union SG,22-277,2004,7,462,66,39.5,5.1,5,90,5,2,6,1,3.00,16,2,+14,+2.73,+1.20,Matches,b68bcbda
-254,Léandre Kuavita,be BEL,MF,Beveren,22-194,2004,0,,,,,0,,0,0,,7,,,,,,,Matches,48a12f4d
-255,Reda Laalaoui,ma MAR,MF,Westerlo,21-214,2005,6,224,37,19.1,2.5,2,76,1,4,18,2,0.83,4,9,-5,-2.01,-1.82,Matches,d63b5ff1
-256,Boris lambert,be BEL,MF,Kortrijk,26-245,2000,10,562,56,48.0,6.2,7,74,2,3,14,2,0.40,2,15,-13,-2.08,-1.05,Matches,d81c072d
-257,Djibril Lamego,fr FRA,DF,La Louvière,23-289,2003,10,724,72,61.9,8.0,8,86,6,2,19,2,0.70,10,18,-8,-0.99,-0.19,Matches,63ce2500
-258,Guust Lamerand,be BEL,MF,Kortrijk,18-255,2008,0,,,,,0,,0,0,,2,,,,,,,Matches,51255903
-259,Bas Langenbick,be BEL,GK,Cercle Brugge,23-301,2003,0,,,,,0,,0,0,,5,,,,,,,Matches,e5562cfd
-260,Amando Lapage,be BEL,DF,Westerlo,22-033,2004,12,973,81,83.2,10.8,11,88,10,1,6,1,1.17,23,23,0,0.00,+3.20,Matches,431274e6
-261,Bill Lathouwers,be BEL,GK,Westerlo,27-084,1999,0,,,,,0,,0,0,,12,,,,,,,Matches,d8cb3228
-262,Dimitri Lavalée,be BEL,DF,Standard Liège,29-332,1997,2,98,49,8.4,1.1,1,90,1,1,8,1,1.50,1,2,-1,-0.92,-1.42,Matches,50e73475
-263,Tobias Lawal,at AUT,GK,Genk,26-187,2000,0,,,,,0,,0,0,,4,,,,,,,Matches,05160902
-264,Henry Lawrence,eng ENG,DF,Standard Liège,25-081,2001,8,463,58,39.6,5.1,5,83,3,3,17,5,2.00,10,7,+3,+0.58,+0.33,Matches,4f1e22a0
-265,Jamie Lawrence,de GER,DF,OH Leuven,24-031,2002,10,890,89,76.1,9.9,10,89,9,0,,2,1.30,11,12,-1,-0.10,+1.51,Matches,ab892a73
-266,Luke Le Roux,za RSA,MF,Cercle Brugge,26-276,2000,6,502,84,42.9,5.6,6,84,4,0,,0,2.00,10,8,+2,+0.36,+1.30,Matches,e30117aa
-267,Mohamed Lei Fofana,ci CIV,"DF,MF",Kortrijk,20-347,2005,6,444,74,37.9,4.9,5,87,3,1,11,4,0.33,4,8,-4,-0.81,+1.17,Matches,deda410d
-268,Félix Lemaréchal,fr FRA,MF,Club Brugge,23-126,2003,13,448,34,38.3,5.0,4,74,0,9,17,0,2.38,9,8,+1,+0.20,-2.17,Matches,8ca9415f
-269,Laurent Lemoine,be BEL,DF,Zulte Waregem,28-231,1998,11,990,90,84.6,11.0,11,90,11,0,,0,1.09,14,18,-4,-0.36,+0.64,Matches,70f1801b
-270,Matt Lendfers,be BEL,GK,Sint-Truiden,20-276,2006,0,,,,,0,,0,0,,13,,,,,,,Matches,0ceb5066
-271,Fedde Leysen,be BEL,DF,Union SG,23-155,2003,2,180,90,15.4,2.0,2,90,2,0,,0,2.00,5,1,+4,+2.00,0.00,Matches,19b3caf7
-272,Tobe Leysen,be BEL,GK,Genk,24-277,2002,0,,,,,0,,0,0,,9,,,,,,,Matches,098525c6
-273,Tobe Leysen,be BEL,GK,OH Leuven,24-277,2002,0,,,,,0,,0,0,,3,,,,,,,Matches,098525c6
-274,Yann Liénard,fr FRA,GK,Cercle Brugge,23-270,2003,0,,,,,0,,0,0,,9,,,,,,,Matches,5216036b
-275,Yago Lincoln,br BRA,DF,Cercle Brugge,23-315,2003,2,135,68,11.5,1.5,1,90,1,1,45,1,3.00,4,1,+3,+2.00,+2.70,Matches,54f1d0a6
-276,Enric Llansana,nl NED,MF,Anderlecht,25-243,2001,8,498,62,42.6,5.5,6,74,2,2,26,3,1.38,2,6,-4,-0.72,-1.79,Matches,6f095aa4
-277,Enrique Lofolomo,de GER,MF,Zulte Waregem,26-241,2000,13,1149,88,98.2,12.8,13,88,11,0,,0,1.15,16,21,-5,-0.39,+3.89,Matches,e20c42d6
-278,Malcolm Lohunanu-Mbasi,be BEL,FW,Mechelen,18-214,2008,12,640,53,54.7,7.1,8,71,1,4,17,1,1.00,8,14,-6,-0.84,+0.34,Matches,03d8d834
-279,Chris Lokesa,be BEL,"MF,FW",Beveren,22-034,2004,13,861,66,73.6,9.6,10,78,4,3,27,0,1.08,10,16,-6,-0.63,+0.25,Matches,f80083c8
-280,Thierry Lutonda,be BEL,"DF,MF",La Louvière,26-045,2000,12,713,59,60.9,7.9,8,73,3,4,32,1,0.58,10,16,-6,-0.76,+0.42,Matches,22367f92
-281,Ali Maamar,ma MAR,DF,Anderlecht,21-263,2005,13,1103,85,94.3,12.3,12,88,10,1,45,0,2.00,15,11,+4,+0.33,+0.33,Matches,a5f5698d
-282,Kevin Mac Allister,ar ARG,DF,Union SG,29-034,1997,6,517,86,44.2,5.7,6,86,5,0,,0,2.67,17,3,+14,+2.44,+0.78,Matches,0cb35466
-283,Gary Magnée,be BEL,"MF,DF",Cercle Brugge,27-060,1999,13,1047,81,89.5,11.6,11,88,10,2,42,0,1.15,16,19,-3,-0.26,+1.21,Matches,8396933c
-284,Noah Makembo,be BEL,FW,La Louvière,19-272,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,7a4afb17
-285,Jordi Makiese,be BEL,MF,Standard Liège,17-211,2009,1,3,3,0.3,0.0,0,,0,1,3,0,3.00,0,0,0,0.00,-0.39,Matches,a8eb26ab
-286,Abdoulie Manneh,gm GAM,MF,Cercle Brugge,22-073,2004,3,198,66,16.9,2.2,3,66,0,0,,0,1.00,5,2,+3,+1.36,+2.10,Matches,0d8ca6b3
-287,Jearl Margaritha,cw CUW,"MF,FW",Beveren,26-245,2000,11,729,66,62.3,8.1,8,79,1,3,32,1,1.00,9,11,-2,-0.25,+1.18,Matches,be915a68
-288,Luc Marijnissen,nl NED,DF,Mechelen,23-336,2003,11,671,61,57.4,7.5,7,86,5,4,18,1,1.09,6,13,-7,-0.94,+0.14,Matches,f1a2ebc1
-289,José Marsà,es ESP,DF,Mechelen,24-282,2002,12,1005,84,85.9,11.2,12,84,8,0,,0,1.00,13,21,-8,-0.72,+2.01,Matches,b4ecc6b6
-290,Viggo Martens,be BEL,"MF,FW",Cercle Brugge,19-341,2007,12,772,64,66.0,8.6,8,79,2,4,35,1,1.25,8,15,-7,-0.82,-1.27,Matches,88795d07
-291,Ken Masui,jp JPN,"MF,FW",Kortrijk,25-251,2001,9,499,55,42.6,5.5,6,68,0,3,31,3,0.44,3,8,-5,-0.90,+1.11,Matches,de5b8acf
-292,Kaito Matsuzawa,jp JPN,MF,Sint-Truiden,25-309,2001,12,508,42,43.4,5.6,5,72,1,7,21,1,1.00,12,12,0,0.00,0.00,Matches,65d74eaf
-293,Noah Mawete,be BEL,"DF,MF",Beveren,21-055,2005,0,,,,,0,,0,0,,1,,,,,,,Matches,ec92e917
-294,Lucas Mbamba,be BEL,DF,Westerlo,20-121,2006,8,374,47,32.0,4.2,4,74,2,4,20,3,0.50,7,11,-4,-0.96,-0.62,Matches,c9ff8f4c
-295,Jeremy Mbambi,be BEL,DF,Sint-Truiden,18-221,2008,0,,,,,0,,0,0,,3,,,,,,,Matches,1bc22065
-296,Malick Mbaye,sn SEN,"FW,MF",Zulte Waregem,22-249,2004,10,399,40,34.1,4.4,4,66,0,6,23,0,1.10,6,7,-1,-0.23,+0.36,Matches,6d2b0ada
-297,Loïc Mbe Soh,fr FRA,DF,Sint-Truiden,25-181,2001,2,180,90,15.4,2.0,2,90,2,0,,0,1.00,4,4,0,0.00,0.00,Matches,8f534f8e
-298,Freddy Mbemba,fr FRA,MF,Charleroi,23-360,2002,13,783,60,66.9,8.7,9,75,1,4,26,0,2.23,22,12,+10,+1.15,+0.45,Matches,fbf4efc9
-299,Youssoupha Mbodji,sn SEN,DF,Zulte Waregem,22-336,2004,7,258,37,22.1,2.9,2,90,2,5,16,3,0.71,2,5,-3,-1.05,-0.75,Matches,3434f4f6
-300,Nathanaël Mbuku,cd COD,MF,Sint-Truiden,24-270,2002,9,461,51,39.4,5.1,5,68,1,4,30,0,0.89,9,11,-2,-0.39,-0.64,Matches,46750e9c
-301,Brandon Mechele,be BEL,DF,Club Brugge,33-317,1993,13,1170,90,100.0,13.0,13,90,13,0,,0,2.38,33,13,+20,+1.54,,Matches,0a6dbbf7
-302,Yaimar Medina,ec ECU,"DF,MF",Genk,22-036,2004,6,106,18,9.1,1.2,0,,0,6,18,3,1.17,0,3,-3,-2.55,-3.31,Matches,1fe8ecf7
-303,Nayel Mehssatou,cl CHI,"DF,MF",Kortrijk,24-244,2002,8,369,46,31.5,4.1,3,82,1,5,24,3,0.38,2,9,-7,-1.71,-0.25,Matches,3cc3732e
-304,Bjorn Meijer,nl NED,DF,Club Brugge,23-268,2003,1,8,8,0.7,0.1,0,,0,1,8,0,3.00,0,0,0,0.00,-1.55,Matches,95f5aae8
-305,Carlos Mejia,ec ECU,"MF,FW",Antwerp,19-140,2007,10,483,48,41.3,5.4,5,65,0,5,32,0,1.20,13,11,+2,+0.37,+1.55,Matches,d8a150c3
-306,Ryan Merlen,fr FRA,MF,Sint-Truiden,24-214,2002,12,730,61,62.4,8.1,8,81,3,4,22,1,1.00,18,15,+3,+0.37,+0.98,Matches,ef731212
-307,Lennart Mertens,be BEL,FW,Beveren,34-119,1992,10,442,44,37.8,4.9,5,77,2,5,11,3,1.00,4,11,-7,-1.43,-1.18,Matches,465d2a8e
-308,Lucas Michal,fr FRA,MF,Cercle Brugge,21-173,2005,8,174,22,14.9,1.9,1,60,0,7,16,1,1.00,3,2,+1,+0.52,+1.06,Matches,0c7b1c91
-309,Simion Michez,be BEL,MF,Mechelen,24-305,2002,9,690,77,59.0,7.7,8,84,5,1,18,1,1.22,10,15,-5,-0.65,+0.85,Matches,f6a06050
-310,Yang Min-hyeok,kr KOR,MF,Westerlo,20-239,2006,6,102,17,8.7,1.1,0,,0,6,17,1,0.67,5,5,0,0.00,+0.59,Matches,fe3db176
-311,Nacho Miras,es ESP,GK,Mechelen,29-145,1997,10,900,90,76.9,10.0,10,90,10,0,,1,0.60,11,25,-14,-1.40,-1.73,Matches,b0ba77a5
-312,Robin Mirisola,be BEL,FW,Genk,20-003,2006,1,4,4,0.3,0.0,0,,0,1,4,3,0.00,0,0,0,0.00,-0.46,Matches,dee3f1e1
-313,Robin Mirisola,be BEL,FW,OH Leuven,20-003,2006,9,704,78,60.2,7.8,8,86,4,1,19,0,1.44,12,8,+4,+0.51,+2.44,Matches,dee3f1e1
-314,Nikola Mituljikić,rs SRB,MF,Zulte Waregem,23-325,2003,4,91,23,7.8,1.0,0,,0,4,23,6,1.75,2,2,0,0.00,+0.50,Matches,28e61ffe
-315,Relebohile Mofokeng,za RSA,"FW,MF",Union SG,22-049,2004,12,655,55,56.0,7.3,8,70,1,4,24,1,2.67,19,5,+14,+1.92,-0.17,Matches,25c3fb97
-316,Tobias Mohr,de GER,"MF,DF",Standard Liège,31-109,1995,9,180,20,15.4,2.0,2,66,0,7,7,4,1.78,3,5,-2,-1.00,-1.64,Matches,9ec9c8b6
-317,Lukas Mondele,be BEL,MF,Cercle Brugge,22-257,2004,13,683,53,58.4,7.6,7,81,2,6,19,0,1.15,6,20,-14,-1.84,-3.51,Matches,2e6bd80e
-318,Gustav Mortensen,dk DEN,DF,Standard Liège,22-267,2004,11,915,83,78.2,10.2,10,87,7,1,45,0,1.91,19,10,+9,+0.89,+2.30,Matches,9b73c630
-319,Arbnor Muja,al ALB,MF,Sint-Truiden,28-012,1998,7,263,38,22.5,2.9,2,73,0,5,24,0,1.14,7,5,+2,+0.68,+0.88,Matches,7767cb03
-320,Ahmed Mulumba,be BEL,FW,Charleroi,19-216,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,15fdc1aa
-321,Reno Münz,de GER,DF,Westerlo,21-070,2005,1,84,84,7.2,0.9,1,84,0,0,,2,0.00,2,3,-1,-1.07,-0.57,Matches,2a231b6b
-322,Harrison Murray-Campbell,eng ENG,"DF,MF",Kortrijk,20-129,2006,12,915,76,78.2,10.2,10,89,8,2,11,1,0.42,5,18,-13,-1.28,+1.19,Matches,1c70b3dd
-323,Sebastian Murru,be BEL,MF,OH Leuven,19-270,2007,0,,,,,0,,0,0,,5,,,,,,,Matches,462dd30e
-324,Visar Musliu,mk MKD,DF,Sint-Truiden,32-028,1994,11,970,88,82.9,10.8,11,88,10,0,,2,1.18,20,20,0,0.00,0.00,Matches,9d1f0c99
-325,Moussa N'Diaye,sn SEN,DF,Anderlecht,24-176,2002,3,74,25,6.3,0.8,0,,0,3,25,0,1.00,2,1,+1,+1.22,+0.97,Matches,b28edf04
-326,Ilyes Najim,fr FRA,FW,Beveren,24-092,2002,1,17,17,1.5,0.2,0,,0,1,17,0,0.00,0,0,0,0.00,+0.70,Matches,46ae6590
-327,Luis Narh,gh GHA,FW,Antwerp,18-351,2007,8,183,23,15.6,2.0,2,45,0,6,16,1,0.50,3,5,-2,-0.98,-0.53,Matches,a8b66bdb
-328,Gakū Nawata,jp JPN,FW,Charleroi,20-135,2006,7,144,21,12.3,1.6,0,,0,7,21,2,2.14,2,3,-1,-0.62,-1.85,Matches,aab9b7b4
-329,Joel Ndala,eng ENG,MF,Cercle Brugge,20-194,2006,1,25,25,2.1,0.3,0,,0,1,25,0,1.00,1,0,+1,+3.60,+4.07,Matches,e0767642
-330,Michée Ndembi,be BEL,DF,Westerlo,19-160,2007,1,90,90,7.7,1.0,1,90,1,0,,2,0.00,1,5,-4,-4.00,-3.75,Matches,20bad933
-331,James Ndjeungoue,cm CMR,DF,Kortrijk,23-251,2003,10,783,78,66.9,8.7,9,86,7,1,11,2,0.50,6,13,-7,-0.80,+2.22,Matches,271be4a9
-332,Steve Ngoura,fr FRA,FW,Cercle Brugge,21-292,2005,13,953,73,81.5,10.6,12,77,2,1,33,0,1.15,13,18,-5,-0.47,-0.47,Matches,731f1f5a
-333,Bernard Nguene,cm CMR,"FW,MF",Standard Liège,20-129,2006,9,490,54,41.9,5.4,7,68,0,2,7,2,1.33,9,6,+3,+0.55,+0.29,Matches,95915bb5
-334,Ousseynou Niang,sn SEN,MF,Union SG,25-060,2001,2,87,44,7.4,1.0,1,67,0,1,20,0,2.00,3,1,+2,+2.07,+0.07,Matches,29eeb7fa
-335,Ousseynou Niang,sn SEN,"MF,FW",Zulte Waregem,25-060,2001,6,319,53,27.3,3.5,3,73,1,3,34,2,0.67,2,5,-3,-0.85,-0.53,Matches,29eeb7fa
-336,Casper Nielsen,dk DEN,MF,Standard Liège,32-226,1994,8,694,87,59.3,7.7,8,87,7,0,,1,1.38,13,13,0,0.00,-0.95,Matches,f6a90edd
-337,Severin Nioule,ci CIV,FW,Charleroi,21-283,2005,0,,,,,0,,0,0,,1,,,,,,,Matches,66a6b154
-338,Timothée Nkada,fr FRA,FW,Standard Liège,27-144,1999,1,21,21,1.8,0.2,0,,0,1,21,1,1.00,0,2,-2,-8.57,-9.12,Matches,80d1adb3
-339,Patrick Nkoa,cm CMR,DF,La Louvière,27-153,1999,8,667,83,57.0,7.4,7,88,6,1,53,4,0.50,8,15,-7,-0.94,-0.05,Matches,70b98101
-340,Taishi Nozawa,jp JPN,GK,Antwerp,23-351,2002,13,1170,90,100.0,13.0,13,90,13,0,,0,0.92,20,27,-7,-0.54,,Matches,f7d2b7fe
-341,Bruny Nsimba,be BEL,FW,Standard Liège,26-250,2000,11,191,17,16.3,2.1,0,,0,11,17,2,1.55,3,5,-2,-0.94,-1.59,Matches,1a72c7ba
-342,Nachon Nsingi,be BEL,FW,La Louvière,25-231,2001,0,,,,,0,,0,0,,1,,,,,,,Matches,a373ffb1
-343,Erick Nunes,br BRA,"MF,DF",Cercle Brugge,22-285,2004,11,297,27,25.4,3.3,3,55,0,8,17,0,1.09,7,8,-1,-0.30,+0.11,Matches,5fdab099
-344,Roggerio Nyakossi,ch SUI,DF,OH Leuven,22-332,2004,11,966,88,82.6,10.7,11,88,7,0,,2,1.18,12,16,-4,-0.37,+0.51,Matches,2e64644b
-345,Sverre Nypan,no NOR,MF,Lommel,19-357,2006,8,495,62,42.3,5.5,7,66,3,1,33,0,1.13,6,8,-2,-0.36,-0.63,Matches,3dde85f2
-346,Mardochee Nzita,be BEL,DF,Charleroi,26-290,2000,12,896,75,76.6,10.0,10,88,7,2,11,0,2.17,17,11,+6,+0.60,-1.70,Matches,a037aeb5
-347,Elijah Odede,ng NGA,FW,Lommel,19-333,2007,0,,,,,0,,0,0,,6,,,,,,,Matches,bbf47c80
-348,Sixtus Ogbuehi,ng NGA,FW,Kortrijk,23-271,2003,8,186,23,15.9,2.1,1,73,0,7,16,2,0.50,1,3,-2,-0.97,+0.68,Matches,3d034807
-349,Takuya Ogiwara,jp JPN,MF,OH Leuven,27-018,1999,9,283,31,24.2,3.1,3,72,0,6,11,1,1.00,3,4,-1,-0.32,+0.19,Matches,b9feac8a
-350,Noa Ojea Cobiella,be BEL,MF,Anderlecht,17-123,2009,5,117,23,10.0,1.3,1,64,0,4,13,2,2.00,1,1,0,0.00,-0.34,Matches,06688c1a
-351,Yllan Okou,fr FRA,DF,La Louvière,23-353,2002,9,790,88,67.5,8.8,9,88,7,0,,2,0.67,8,19,-11,-1.25,-1.02,Matches,fa753b79
-352,Darius Olaru,ro ROU,MF,Union SG,28-283,1998,6,210,35,17.9,2.3,2,66,0,4,20,7,2.67,3,1,+2,+0.86,-1.39,Matches,9a129e64
-353,Victor Olatunji,ng NGA,FW,Beveren,27-097,1999,5,263,53,22.5,2.9,2,90,2,3,28,1,0.40,4,6,-2,-0.68,+0.01,Matches,743ffce1
-354,Aimé Omgba,nl NED,MF,Gent,24-050,2002,8,112,14,9.6,1.2,1,58,0,7,8,2,1.88,4,3,+1,+0.80,-0.05,Matches,0a3fa0cd
-355,Andrew Omobamidele,ie IRL,DF,Anderlecht,24-171,2002,4,253,63,21.6,2.8,2,90,2,2,37,3,3.00,5,1,+4,+1.42,+1.42,Matches,c393a6c4
-356,Jayden Onia Seke,be BEL,"MF,FW",Anderlecht,17-217,2009,5,279,56,23.8,3.1,3,63,0,2,45,5,2.00,5,5,0,0.00,-0.40,Matches,93c5a3b9
-357,Davis Opoku,be BEL,MF,OH Leuven,19-043,2007,13,909,70,77.7,10.1,9,84,4,4,38,0,1.00,13,15,-2,-0.20,+1.18,Matches,7d23db7d
-358,Amine Ouahabi,ma MAR,MF,Mechelen,18-160,2008,0,,,,,0,,0,0,,4,,,,,,,Matches,922c9cf0
-359,Zakaria El Ouahdi,ma MAR,DF,Genk,24-345,2001,4,335,84,28.6,3.7,4,84,2,0,,0,1.75,12,6,+6,+1.61,+1.61,Matches,a3d79d3c
-360,Kader Ouattara,bf BFA,FW,Cercle Brugge,21-199,2005,5,45,9,3.8,0.5,0,,0,5,9,2,1.40,1,3,-2,-4.00,-3.76,Matches,abe0019a
-361,Cheick Oumar Conde,gn GUI,MF,Beveren,26-138,2000,12,679,57,58.0,7.5,7,74,3,5,33,0,1.08,9,14,-5,-0.66,+0.07,Matches,2f88752d
-362,Dago Ourega,fr FRA,"DF,MF",Westerlo,22-066,2004,9,743,83,63.5,8.3,9,83,6,0,,0,1.56,23,16,+7,+0.85,+3.80,Matches,8e2df240
-363,Aiham Ousou,sy SYR,DF,Charleroi,26-336,2000,11,990,90,84.6,11.0,11,90,11,0,,0,2.27,25,14,+11,+1.00,0.00,Matches,2973a975
-364,Henry Oware,gh GHA,DF,Lommel,22-254,2004,3,128,43,10.9,1.4,2,59,0,1,11,0,0.67,2,1,+1,+0.70,+0.79,Matches,70497a05
-365,Halil Özdemir,tr TUR,MF,Mechelen,21-115,2005,2,27,14,2.3,0.3,0,,0,2,14,3,1.50,1,1,0,0.00,+1.02,Matches,3034f6ad
-366,Adrián Palacios,ve VEN,DF,Genk,22-187,2004,1,14,14,1.2,0.2,0,,0,1,14,0,1.00,0,1,-1,-6.43,-6.97,Matches,9a521513
-367,Tristan Panduro,dk DEN,MF,Zulte Waregem,18-335,2008,1,7,7,0.6,0.1,0,,0,1,7,6,1.00,0,0,0,0.00,+0.46,Matches,31b0e88a
-368,Maksim Paskotši,ee EST,DF,Gent,23-326,2003,9,650,72,55.6,7.2,6,90,5,3,37,4,2.00,11,7,+4,+0.55,-0.66,Matches,8bde9ba6
-369,Afonso Patrão,pt POR,FW,Westerlo,19-311,2007,0,,,,,0,,0,0,,3,,,,,,,Matches,df6d42ee
-370,Louis Patris,be BEL,MF,Union SG,25-187,2001,13,1080,83,92.3,12.0,13,83,7,0,,0,2.69,31,8,+23,+1.92,-1.08,Matches,9befa3cf
-371,Wilguens Paugain,ht HAI,DF,Zulte Waregem,25-109,2001,2,159,80,13.6,1.8,2,80,0,0,,1,2.00,2,1,+1,+0.57,+1.19,Matches,4385ee98
-372,Ivan Pavlic,be BEL,MF,Union SG,25-031,2001,1,2,2,0.2,0.0,0,,0,1,2,11,3.00,1,0,+1,+45.00,+43.07,Matches,810ac0e3
-373,Marcos Peano,ar ARG,GK,La Louvière,28-057,1998,13,1161,89,99.2,12.9,13,89,12,0,,0,0.77,15,26,-11,-0.85,+9.15,Matches,e40f365c
-374,Kjell Peersman,be BEL,GK,Gent,22-204,2004,0,,,,,0,,0,0,,13,,,,,,,Matches,9843fb13
-375,Joey Pelupessy,id IDN,MF,Lommel,33-210,1993,12,1009,84,86.2,11.2,12,84,9,0,,0,1.08,11,15,-4,-0.36,-2.59,Matches,f9575abf
-376,Léo Pétrot,fr FRA,DF,Anderlecht,29-240,1997,13,1125,87,96.2,12.5,13,87,12,0,,0,2.00,16,9,+7,+0.56,+6.56,Matches,00638016
-377,Patrick Pflücke,de GER,MF,Charleroi,30-011,1996,13,918,71,78.5,10.2,13,71,1,0,,0,2.23,22,11,+11,+1.08,+0.36,Matches,1baf075c
-378,Anthony Philips,be BEL,MF,Kortrijk,17-248,2009,7,346,49,29.6,3.8,4,72,1,3,19,2,0.14,2,10,-8,-2.08,-0.77,Matches,81883c5e
-379,Matthias Pieklak,be BEL,GK,Lommel,20-088,2006,13,1170,90,100.0,13.0,13,90,13,0,,0,1.23,16,16,0,0.00,,Matches,10f2ea83
-380,Lucas Pirard,be BEL,GK,Standard Liège,31-276,1995,2,145,73,12.4,1.6,1,90,1,1,55,11,0.50,2,2,0,0.00,-0.44,Matches,85f61a89
-381,Naël Piron,be BEL,DF,Charleroi,18-074,2008,0,,,,,0,,0,0,,1,,,,,,,Matches,53fcda1e
-382,Ewoud Pletinckx,be BEL,DF,OH Leuven,26-062,2000,12,919,77,78.5,10.2,10,90,10,2,10,0,1.00,11,18,-7,-0.69,-1.04,Matches,cdf68d61
-383,Suf Podgoreanu,il ISR,MF,Kortrijk,24-325,2002,5,191,38,16.3,2.1,2,60,0,3,24,3,0.60,0,3,-3,-1.41,+0.15,Matches,d697a2d0
-384,Snayder Porozo,ec ECU,FW,Antwerp,19-213,2007,11,539,49,46.1,6.0,6,63,0,5,32,1,0.55,12,18,-6,-1.00,-0.86,Matches,1fb22224
-385,Freddie Potts,eng ENG,MF,Club Brugge,23-090,2003,12,1065,89,91.0,11.8,12,89,9,0,,0,2.50,32,12,+20,+1.69,+1.69,Matches,86bf27f0
-386,Dennis Praet,be BEL,MF,Mechelen,32-211,1994,13,860,66,73.5,9.6,9,81,3,4,32,0,0.92,8,21,-13,-1.36,-1.36,Matches,86695068
-387,Joedrick Pupe,be BEL,DF,Sint-Truiden,29-190,1997,11,737,67,63.0,8.2,8,85,5,3,18,2,0.91,16,17,-1,-0.12,-0.33,Matches,5b57b3c7
-388,Théo Radelet,be BEL,GK,La Louvière,19-026,2007,1,7,7,0.6,0.1,0,,0,1,7,12,0.00,0,1,-1,-12.86,-12.01,Matches,e0637b60
-389,Benito Raman,be BEL,FW,Mechelen,32-034,1994,11,492,45,42.1,5.5,6,60,0,5,27,1,1.00,8,10,-2,-0.37,+1.09,Matches,867501bf
-390,Christiaan Ravych,be BEL,DF,Genk,24-134,2002,3,262,87,22.4,2.9,3,87,2,0,,6,1.33,6,4,+2,+0.69,+0.29,Matches,dd8c04a9
-391,Christiaan Ravych,be BEL,DF,Cercle Brugge,24-134,2002,3,270,90,23.1,3.0,3,90,3,0,,0,0.67,5,6,-1,-0.33,+0.07,Matches,dd8c04a9
-392,Oleg Reabciuk,md MDA,DF,Anderlecht,28-329,1998,1,90,90,7.7,1.0,1,90,1,0,,2,0.00,0,4,-4,-4.00,-4.67,Matches,6c249ea7
-393,Semm Renders,be BEL,DF,Antwerp,18-359,2007,8,575,72,49.1,6.4,8,72,2,0,,3,1.00,10,11,-1,-0.16,+0.75,Matches,42dacb37
-394,Alexander Reumers,be BEL,FW,Lommel,19-228,2007,3,59,20,5.0,0.7,0,,0,3,20,8,2.00,1,0,+1,+1.53,+1.61,Matches,26f1283a
-395,Tom Reyners,be BEL,MF,Lommel,26-235,2000,12,856,71,73.2,9.5,10,83,5,2,15,1,1.25,10,9,+1,+0.11,+0.39,Matches,c4cafe32
-396,Dante Rigo,be BEL,MF,Beveren,28-000,1998,1,4,4,0.3,0.0,0,,0,1,4,3,3.00,0,0,0,0.00,+0.69,Matches,223158da
-397,Jannik Robatsch,at AUT,DF,Beveren,21-348,2004,5,68,14,5.8,0.8,0,,0,5,14,6,0.80,0,0,0,0.00,+0.74,Matches,65592e65
-398,Milan Robberechts,be BEL,MF,Club Brugge,22-282,2004,3,30,10,2.6,0.3,0,,0,3,10,2,2.00,1,1,0,0.00,-1.58,Matches,81e4f7ff
-399,Lukas Rocha Torres,be BEL,FW,Cercle Brugge,21-283,2005,0,,,,,0,,0,0,,1,,,,,,,Matches,f6a1938a
-400,Jamie Roche,se SWE,MF,Kortrijk,25-250,2001,6,464,77,39.7,5.2,5,90,5,1,14,0,0.67,3,8,-5,-0.97,+0.94,Matches,dbdbddb0
-401,Kevin Rodríguez,ec ECU,FW,Union SG,26-282,2000,7,310,44,26.5,3.4,4,60,0,3,23,0,3.00,10,1,+9,+2.61,+0.83,Matches,189fb038
-402,Davy Roef,be BEL,GK,Gent,32-308,1994,13,1170,90,100.0,13.0,13,90,13,0,,0,2.15,21,10,+11,+0.85,,Matches,6fe2aba3
-403,Milan Roganović,me MNE,DF,Genk,21-044,2005,4,37,9,3.2,0.4,0,,0,4,9,3,0.80,0,2,-2,-4.86,-5.50,Matches,77489aa3
-404,Nicolas Rommens,be BEL,DF,Lommel,31-359,1994,6,258,43,22.1,2.9,2,79,1,4,25,2,1.50,7,1,+6,+2.09,+2.69,Matches,f1afb849
-405,Jakob Romsaas,no NOR,MF,Charleroi,22-209,2004,13,1021,79,87.3,11.3,12,84,8,1,17,0,2.23,23,11,+12,+1.06,+0.45,Matches,eeb03fcd
-406,Léandro Rousseau,be BEL,FW,La Louvière,23-157,2003,10,303,30,25.9,3.4,2,77,1,8,19,2,0.70,5,7,-2,-0.59,+0.44,Matches,c2159c0b
-407,Triston Rowe,eng ENG,DF,Charleroi,20-207,2006,9,389,43,33.2,4.3,3,90,3,6,20,0,1.89,12,5,+7,+1.62,+0.93,Matches,3fcc22d5
-408,Gilles Ruyssen,be BEL,DF,Kortrijk,32-176,1994,7,543,78,46.4,6.0,6,90,6,1,3,6,0.14,1,15,-14,-2.32,-1.46,Matches,87cc352c
-409,Kyriani Sabbe,be BEL,DF,Club Brugge,21-319,2005,12,924,77,79.0,10.3,12,77,3,0,,0,2.33,27,8,+19,+1.85,+1.48,Matches,585d0192
-410,Shunsuke Saito,jp JPN,MF,Westerlo,21-229,2005,13,940,72,80.3,10.4,12,76,2,1,27,0,1.08,19,27,-8,-0.77,-1.16,Matches,feee999b
-411,Isa Sakamoto,jp JPN,MF,Westerlo,23-107,2003,13,930,72,79.5,10.3,12,76,2,1,18,0,1.08,17,24,-7,-0.68,-0.68,Matches,1019bdce
-412,Ibrahim Salah,ma MAR,"MF,FW",Antwerp,25-103,2001,12,673,56,57.5,7.5,8,68,1,4,33,1,1.00,12,13,-1,-0.13,+0.95,Matches,cad3fd4d
-413,Mo Salah,be BEL,MF,Lommel,22-198,2004,2,29,15,2.5,0.3,0,,0,2,15,2,1.50,0,0,0,0.00,0.00,Matches,c1ff8108
-414,Nathan Saliba,ca CAN,MF,Anderlecht,22-307,2004,2,143,72,12.2,1.6,2,72,0,0,,0,1.50,0,2,-2,-1.26,-1.78,Matches,44cfc681
-415,Dikeni-Rafid Salifou,tg TOG,MF,Mechelen,23-186,2003,4,231,58,19.7,2.6,3,70,1,1,22,0,0.25,1,8,-7,-2.73,-2.15,Matches,e1830c52
-416,Mouhamadou Sall,sn SEN,DF,Zulte Waregem,19-051,2007,0,,,,,0,,0,0,,2,,,,,,,Matches,c0e199bc
-417,Matisse Samoise,be BEL,MF,Gent,25-020,2001,1,58,58,5.0,0.6,1,58,0,0,,1,0.00,0,2,-2,-3.10,-4.16,Matches,3dad12fc
-418,Cisse Sandra,be BEL,MF,Westerlo,22-360,2003,13,1155,89,98.7,12.8,13,89,11,0,,0,1.08,25,33,-8,-0.62,-6.62,Matches,2f33776f
-419,Killian Sardella,be BEL,DF,Anderlecht,24-223,2002,1,10,10,0.9,0.1,0,,0,1,10,0,3.00,1,0,+1,+9.00,+8.77,Matches,fd004d1e
-420,Emmanuel Sarfo,be BEL,DF,Genk,19-152,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,9a6a857a
-421,Nikolas Sattlberger,at AUT,DF,Genk,22-327,2004,4,113,28,9.7,1.3,1,90,1,3,8,6,1.25,1,3,-2,-1.59,-2.27,Matches,6d4b43a6
-422,Aurélien Scheidler,fr FRA,FW,Charleroi,28-190,1998,12,949,79,81.1,10.5,12,79,4,0,,0,2.17,22,13,+9,+0.85,-0.78,Matches,bc9479b9
-423,Luca Schelfhout,be BEL,DF,Antwerp,19-083,2007,6,333,56,28.5,3.7,4,67,0,2,33,5,1.17,4,6,-2,-0.54,0.00,Matches,645680e3
-424,Johannes Schenk,de GER,GK,Beveren,23-332,2003,13,1111,85,95.0,12.3,13,85,12,0,,0,1.08,14,22,-8,-0.65,+0.88,Matches,5b74bf2b
-425,Lucas Schoofs,be BEL,MF,Lommel,29-342,1997,13,1140,88,97.4,12.7,13,88,12,0,,0,1.23,15,16,-1,-0.08,-3.08,Matches,2a4828b3
-426,Rob Schoofs,be BEL,MF,Union SG,32-263,1994,8,272,34,23.2,3.0,2,80,1,6,19,2,2.75,11,2,+9,+2.98,+1.27,Matches,28871569
-427,Siebe Schrijvers,be BEL,MF,OH Leuven,30-146,1996,12,1053,88,90.0,11.7,12,88,10,0,,0,1.08,14,18,-4,-0.34,+1.20,Matches,746fec7d
-428,Christopher Scott,de GER,MF,Antwerp,24-187,2002,9,480,53,41.0,5.3,4,75,0,5,36,2,0.56,3,15,-12,-2.25,-2.90,Matches,2723ce5d
-429,Ilias Sebaoui,be BEL,MF,Sint-Truiden,25-068,2001,13,1121,86,95.8,12.5,13,86,8,0,,0,1.00,26,26,0,0.00,0.00,Matches,66b52562
-430,Ralf Seuntjens,nl NED,FW,Lommel,37-238,1989,4,208,52,17.8,2.3,2,78,0,2,26,0,1.25,2,2,0,0.00,0.00,Matches,214a520f
-431,Kadir Seven,,DF,Zulte Waregem,23-220,2003,0,,,,,0,,0,0,,2,,,,,,,Matches,c82128f8
-432,Joaquin Seys,be BEL,DF,Club Brugge,21-258,2005,13,1157,89,98.9,12.9,13,89,10,0,,0,2.38,33,12,+21,+1.63,+8.56,Matches,0beabf0a
-433,Shion Shinkawa,jp JPN,MF,Sint-Truiden,19-127,2007,9,228,25,19.5,2.5,3,52,0,6,12,3,0.89,5,5,0,0.00,0.00,Matches,b8026cb8
-434,Danylo Sikan,ua UKR,"FW,MF",Anderlecht,25-239,2001,12,679,57,58.0,7.5,9,68,2,3,21,1,1.92,8,8,0,0.00,-0.73,Matches,03998238
-435,Jessi da Silva,be BEL,FW,Club Brugge,18-240,2008,0,,,,,0,,0,0,,1,,,,,,,Matches,0bb343be
-436,Leonardo da Silva Lopes,pt POR,MF,Gent,28-011,1998,13,796,61,68.0,8.8,8,87,4,5,20,0,2.15,14,7,+7,+0.79,-0.17,Matches,7dfcfd17
-437,Hugo Siquet,be BEL,DF,Club Brugge,24-155,2002,10,175,18,15.0,1.9,1,40,0,9,15,2,2.20,4,5,-1,-0.51,-2.41,Matches,c6cf860f
-438,Abdoulaye Sissako,fr FRA,MF,Sint-Truiden,28-199,1998,13,1141,88,97.5,12.7,13,88,11,0,,0,1.00,26,27,-1,-0.08,-3.18,Matches,3b602b26
-439,Ferre Slegers,be BEL,MF,Beveren,22-333,2004,11,370,34,31.6,4.1,4,65,0,7,16,2,1.00,5,11,-6,-1.46,-1.12,Matches,5ba5a4b0
-440,Matte Smets,be BEL,DF,Genk,22-341,2004,11,989,90,84.5,11.0,11,90,10,0,,1,1.64,20,13,+7,+0.64,+1.13,Matches,d5615a3a
-441,Guilherme Smith,br BRA,MF,Union SG,23-183,2003,13,972,75,83.1,10.8,12,79,5,1,23,0,2.69,27,7,+20,+1.85,-0.88,Matches,3e5981f7
-442,Frederic Soelle Soelle,be BEL,FW,Sint-Truiden,20-352,2005,7,355,51,30.3,3.9,4,69,0,3,26,0,0.86,9,6,+3,+0.76,+1.09,Matches,59a41525
-443,Noah Solheid,be BEL,DF,Charleroi,23-156,2003,5,212,42,18.1,2.4,2,90,2,3,11,8,2.20,6,2,+4,+1.70,+0.85,Matches,361d0621
-444,Thibo Somers,be BEL,"MF,DF",Antwerp,27-270,1999,9,724,80,61.9,8.0,9,80,7,0,,1,1.11,15,16,-1,-0.12,+1.09,Matches,64238658
-445,Yann Sommer,ch SUI,GK,Club Brugge,37-359,1988,13,1170,90,100.0,13.0,13,90,13,0,,0,2.38,33,13,+20,+1.54,,Matches,420c18a1
-446,Momodou Sonko,se SWE,MF,Gent,21-314,2005,13,1066,82,91.1,11.8,13,82,4,0,,0,2.15,17,10,+7,+0.59,-2.87,Matches,fd0a98c8
-447,Ibrahima Sory Bangoura,gn GUI,MF,Genk,22-340,2004,7,472,67,40.3,5.2,6,78,3,1,5,4,1.71,11,9,+2,+0.38,-0.13,Matches,da231120
-448,Bryan Soumaré,fr FRA,MF,La Louvière,27-303,1999,0,,,,,0,,0,0,,4,,,,,,,Matches,85e2d218
-449,Massamba Sow,fr FRA,DF,Charleroi,22-181,2004,6,183,31,15.6,2.0,2,80,1,4,6,3,3.00,4,1,+3,+1.48,+0.56,Matches,0378d78d
-450,Jorne Spileers,be BEL,DF,Club Brugge,21-324,2005,9,584,65,49.9,6.5,6,84,4,3,26,2,2.44,19,10,+9,+1.39,-0.30,Matches,2d65a822
-451,Nikola Storm,be BEL,"FW,MF",Westerlo,32-072,1994,6,133,22,11.4,1.5,0,,0,6,22,1,1.50,5,3,+2,+1.35,+2.13,Matches,6460189b
-452,Rok Štorman,si SVN,MF,Kortrijk,22-098,2004,7,197,28,16.8,2.2,2,53,0,5,18,0,0.14,0,4,-4,-1.83,-0.35,Matches,5a2d3986
-453,Mario Stroeykens,be BEL,MF,Anderlecht,22-073,2004,6,422,70,36.1,4.7,5,78,3,1,32,1,2.17,9,5,+4,+0.85,+0.85,Matches,f4adf2cd
-454,Ian Struyf,be BEL,DF,Mechelen,19-111,2007,2,31,16,2.6,0.3,0,,0,2,16,0,0.50,2,0,+2,+5.81,+6.99,Matches,c54804c6
-455,Noah Sy,be BEL,DF,Standard Liège,19-261,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,6bbcd1a5
-456,Serhiy Sydorchuk,ua UKR,MF,Westerlo,35-223,1991,0,,,,,0,,0,0,,4,,,,,,,Matches,c71e97ba
-457,Ross Sykes,eng ENG,DF,Union SG,27-260,1999,5,274,55,23.4,3.0,3,88,2,2,5,0,3.00,6,1,+5,+1.64,-0.47,Matches,4d0be953
-458,Massire Sylla,sn SEN,DF,Union SG,21-338,2005,11,989,90,84.5,11.0,11,90,10,0,,1,2.82,33,8,+25,+2.28,+1.78,Matches,b4f52a27
-459,Benjamin Tahirovic,ba BIH,MF,Genk,23-283,2003,9,594,66,50.8,6.6,7,77,1,2,29,0,1.33,11,9,+2,+0.30,-0.32,Matches,eb3022c3
-460,Anas Tajaouart,ma MAR,"MF,FW",La Louvière,21-095,2005,11,460,42,39.3,5.1,5,69,1,6,20,1,0.64,8,9,-1,-0.20,+1.20,Matches,3d517fe3
-461,Kōta Takai,jp JPN,DF,Sint-Truiden,22-098,2004,4,245,61,20.9,2.7,3,75,2,1,20,4,0.25,8,7,+1,+0.37,+0.46,Matches,9f59ff55
-462,Juho Talvitie,fi FIN,MF,Lommel,21-266,2005,10,692,69,59.1,7.7,7,83,5,3,37,1,1.30,10,13,-3,-0.39,-0.96,Matches,d2e11276
-463,Franz Tangala,be BEL,"DF,MF",Zulte Waregem,21-240,2005,10,533,53,45.6,5.9,7,70,2,3,15,2,1.20,10,11,-1,-0.17,+0.54,Matches,08e1d182
-464,Anton Tanghe,be BEL,DF,Zulte Waregem,27-317,1999,0,,,,,0,,0,0,,2,,,,,,,Matches,b9a654ee
-465,Shogo Taniguchi,jp JPN,DF,Sint-Truiden,35-149,1991,10,724,72,61.9,8.0,8,84,7,2,25,2,1.20,19,19,0,0.00,0.00,Matches,828a9c47
-466,Henok Teklab,de GER,MF,OH Leuven,28-025,1998,3,80,27,6.8,0.9,2,40,0,1,1,1,1.00,1,2,-1,-1.13,-0.71,Matches,640d17d5
-467,Ilian Temperman,be BEL,MF,Cercle Brugge,19-290,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,f684e7d3
-468,Rafaël Teugels,be BEL,DF,Charleroi,20-187,2006,0,,,,,0,,0,0,,6,,,,,,,Matches,7d52ee1b
-469,Jean Thierry Lazare,ci CIV,MF,Cercle Brugge,28-279,1998,5,175,35,15.0,1.9,2,64,0,3,16,3,0.40,4,3,+1,+0.51,+1.06,Matches,1d2c3e5e
-470,Dominic Thompson,eng ENG,"DF,MF",Beveren,26-138,2000,6,85,14,7.3,0.9,0,,0,6,14,7,1.67,2,1,+1,+1.06,+1.89,Matches,235a62f8
-471,Jesper Tolinsson,se SWE,DF,Lommel,23-286,2003,3,119,40,10.2,1.3,2,59,0,1,2,0,0.33,2,2,0,0.00,0.00,Matches,1a5fa6a3
-472,Rayan Touzghar,fr FRA,MF,Standard Liège,23-045,2003,13,943,73,80.6,10.5,11,80,3,2,33,0,1.62,17,10,+7,+0.67,+1.46,Matches,c3865081
-473,Nicolo Tresoldi,de GER,FW,Club Brugge,22-113,2004,13,1017,78,86.9,11.3,12,83,3,1,17,0,2.38,28,10,+18,+1.59,+0.42,Matches,3860ab13
-474,Alexis Trouillet,fr FRA,MF,Standard Liège,25-353,2000,13,1072,82,91.6,11.9,13,82,3,0,,0,1.62,23,14,+9,+0.76,+4.43,Matches,0a8d6b91
-475,Cheveyo Tsawa,ch SUI,MF,Club Brugge,20-002,2006,7,181,26,15.5,2.0,1,90,1,6,15,6,2.29,6,2,+4,+1.99,+0.53,Matches,7c5b59a7
-476,Josua Tshiolola,,GK,Beveren,21-363,2004,1,55,55,4.7,0.6,0,,0,1,55,12,0.00,0,1,-1,-1.64,-0.99,Matches,84184a91
-477,Emanuel Tsimba,ch SUI,FW,Westerlo,20-172,2006,7,168,24,14.4,1.9,0,,0,7,24,0,0.57,6,7,-1,-0.54,0.00,Matches,888a17c0
-478,Yuto Tsunashima,jp JPN,DF,Antwerp,26-118,2000,11,798,73,68.2,8.9,9,86,8,2,12,2,0.82,16,19,-3,-0.34,+0.63,Matches,4aa41d88
-479,Eran Tuypens,be BEL,DF,Antwerp,21-004,2005,5,307,61,26.2,3.4,4,74,2,1,13,2,1.40,7,9,-2,-0.59,-0.06,Matches,d8318617
-480,Serxho Ujka,al ALB,MF,Zulte Waregem,28-106,1998,12,294,25,25.1,3.3,3,59,0,9,13,1,1.17,3,2,+1,+0.31,+1.03,Matches,c4ed1306
-481,Kyan Vaesen,be BEL,FW,OH Leuven,25-242,2001,12,211,18,18.0,2.3,1,74,0,11,12,0,0.83,3,7,-4,-1.71,-1.52,Matches,f95cbfbc
-482,Anthony Valencia,ec ECU,MF,Antwerp,23-143,2003,3,139,46,11.9,1.5,2,57,0,1,25,0,2.33,4,1,+3,+1.94,+2.82,Matches,674dee62
-483,Kévin Van Den Kerkhof,dz ALG,DF,Charleroi,30-272,1996,13,1123,86,96.0,12.5,13,86,9,0,,0,2.23,28,14,+14,+1.12,+3.04,Matches,f6a3c84d
-484,Thomas Van den Keybus,be BEL,MF,Westerlo,25-230,2001,6,82,14,7.0,0.9,1,45,0,5,7,7,1.67,2,1,+1,+1.10,+1.76,Matches,21453b2e
-485,Hannes Van der Bruggen,be BEL,MF,Cercle Brugge,33-254,1993,7,527,75,45.0,5.9,6,86,3,1,10,2,1.71,10,7,+3,+0.51,+1.63,Matches,411fb06f
-486,Siebe Van Der Heyden,be BEL,DF,Gent,28-195,1998,13,1164,90,99.5,12.9,13,90,12,0,,0,2.15,21,9,+12,+0.93,+15.93,Matches,cf9bdd43
-487,Jason Van Duiven,nl NED,DF,Lommel,21-290,2005,13,1170,90,100.0,13.0,13,90,13,0,,0,1.23,16,16,0,0.00,,Matches,9b23574b
-488,Louie Van Gelder,be BEL,MF,Antwerp,17-315,2009,1,13,13,1.1,0.1,0,,0,1,13,1,1.00,3,0,+3,+20.77,+21.55,Matches,d1bf1d25
-489,Mats Van Helden,be BEL,MF,Mechelen,20-193,2006,0,,,,,0,,0,0,,1,,,,,,,Matches,aca9e4d1
-490,Rein Van Helden,be BEL,DF,Antwerp,24-140,2002,11,800,73,68.4,8.9,8,90,8,3,27,2,1.09,15,19,-4,-0.45,+0.28,Matches,f6e214c4
-491,Tijn Van Ingelgom,be BEL,GK,Mechelen,19-281,2007,0,,,,,0,,0,0,,2,,,,,,,Matches,2c747c44
-492,Jellert Van Landschoot,be BEL,"MF,FW",Kortrijk,29-106,1997,13,409,31,35.0,4.5,3,77,0,10,18,0,0.38,2,12,-10,-2.20,-1.02,Matches,0bd7029a
-493,Cedric Van Meirvenne,be BEL,"MF,FW",Mechelen,21-237,2005,13,581,45,49.7,6.5,6,67,1,7,26,0,0.92,9,15,-6,-0.93,+0.14,Matches,3b794ea1
-494,Hans Vanaken,be BEL,MF,Club Brugge,34-109,1992,12,1072,89,91.6,11.9,12,89,11,0,,0,2.33,30,12,+18,+1.51,-0.33,Matches,392a7aea
-495,Zalán Vancsa,hu HUN,"FW,MF",Lommel,22-045,2004,3,127,42,10.9,1.4,0,,0,3,42,0,1.33,4,1,+3,+2.13,+2.38,Matches,9fd1e981
-496,Emile Vandecraen,be BEL,DF,Lommel,18-214,2008,0,,,,,0,,0,0,,8,,,,,,,Matches,ecedae54
-497,Argus Vanden Driessche,be BEL,GK,Club Brugge,19-233,2007,0,,,,,0,,0,0,,8,,,,,,,Matches,eb1e28af
-498,Gerard Vandeplas,be BEL,FW,Antwerp,20-289,2006,1,25,25,2.1,0.3,0,,0,1,25,0,3.00,1,0,+1,+3.60,+4.23,Matches,143c462c
-499,Keano Vanrafelghem,be BEL,MF,Mechelen,23-131,2003,5,209,42,17.9,2.3,2,85,1,3,13,2,0.20,2,9,-7,-3.01,-2.45,Matches,dc430f29
-500,Robert-Jan Vanwesemael,be BEL,"DF,MF",Sint-Truiden,24-260,2002,12,924,77,79.0,10.3,11,82,6,1,27,0,1.08,20,23,-3,-0.29,-1.39,Matches,753b6dd7
-501,Dante Vanzeir,be BEL,"MF,FW",Cercle Brugge,28-239,1998,10,640,64,54.7,7.1,9,68,0,1,32,1,0.90,8,15,-7,-0.98,-1.32,Matches,d682f554
-502,Andrej Vasovic,ch SUI,FW,Club Brugge,19-058,2007,1,10,10,0.9,0.1,0,,0,1,10,5,3.00,0,0,0,0.00,-1.55,Matches,aa1bd63d
-503,Kewan Vemba,be BEL,MF,Zulte Waregem,21-141,2005,1,1,1,0.1,0.0,0,,0,1,1,7,1.00,0,0,0,0.00,+0.46,Matches,5de3f5bc
-504,Rik Vercauteren,be BEL,GK,Lommel,25-186,2001,0,,,,,0,,0,0,,4,,,,,,,Matches,6589cfe0
-505,Josúe Vergara,pa PAN,FW,Gent,19-139,2007,11,748,68,63.9,8.3,8,83,2,3,28,0,2.00,12,7,+5,+0.60,-0.68,Matches,5fb2035f
-506,Rune Verheyden,be BEL,,Sint-Truiden,19-237,2007,0,,,,,0,,0,0,,2,,,,,,,Matches,eb14e7ba
-507,Wout Verlinden,be BEL,DF,Club Brugge,19-341,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,7d679c7e
-508,Romeo Vermant,be BEL,"MF,FW",Club Brugge,22-321,2004,13,334,26,28.5,3.7,3,75,0,10,11,0,2.38,8,4,+4,+1.08,-0.64,Matches,7db98639
-509,Arthur Vermeeren,be BEL,MF,Antwerp,21-307,2005,8,720,90,61.5,8.0,8,90,8,0,,0,0.50,8,16,-8,-1.00,-1.20,Matches,722494dc
-510,Arno Verschueren,be BEL,MF,Beveren,29-247,1997,8,424,53,36.2,4.7,4,81,3,4,25,0,1.25,7,9,-2,-0.42,+0.42,Matches,0ae2b36f
-511,Birger Verstraete,be BEL,MF,OH Leuven,32-239,1994,7,485,69,41.5,5.4,5,89,4,2,20,2,0.86,5,7,-2,-0.37,+0.15,Matches,28eaa0f3
-512,Hugo Vetlesen,no NOR,MF,Club Brugge,26-285,2000,13,922,71,78.8,10.2,12,75,1,1,18,0,2.38,27,9,+18,+1.76,+1.03,Matches,aa982b0f
-513,Jan Virgili,es ESP,MF,Club Brugge,20-138,2006,10,484,48,41.4,5.4,5,73,0,5,23,0,2.40,17,5,+12,+2.23,+1.18,Matches,fbde78a4
-514,Thibault Vlietinck,be BEL,"DF,MF",OH Leuven,29-114,1997,3,48,16,4.1,0.5,0,,0,3,16,2,2.33,2,1,+1,+1.87,+2.44,Matches,5064d4c1
-515,Matties Volckaert,be BEL,"MF,DF",Gent,24-060,2002,12,801,67,68.5,8.9,8,86,5,4,29,1,2.25,13,8,+5,+0.56,-0.90,Matches,9e100763
-516,Kiany Vroman,be BEL,GK,OH Leuven,22-324,2004,1,90,90,7.7,1.0,1,90,1,0,,5,1.00,1,1,0,0.00,+0.50,Matches,4b1a3b4b
-517,Basile Vroninks,be BEL,MF,Kortrijk,20-021,2006,2,60,30,5.1,0.7,1,45,0,1,15,0,0.00,0,4,-4,-6.00,-4.70,Matches,3dc477d6
-518,Mame Wade,sn SEN,"MF,FW",La Louvière,24-062,2002,12,688,57,58.8,7.6,8,79,3,4,14,1,0.83,6,14,-8,-1.05,-0.30,Matches,ff999f33
-519,Jahnilo Wiegel,sr SUR,GK,Westerlo,21-273,2005,0,,,,,0,,0,0,,1,,,,,,,Matches,6f66decc
-520,Kyrell Wilson,eng ENG,MF,Gent,22-010,2004,4,167,42,14.3,1.9,3,55,0,1,3,2,2.50,3,2,+1,+0.54,-0.36,Matches,aa7cbca1
-521,Marten Winkler,de GER,MF,Anderlecht,24-041,2002,9,521,58,44.5,5.8,5,77,2,4,34,1,1.89,8,6,+2,+0.35,+0.07,Matches,e0d515ef
-522,Dries Wouters,be BEL,DF,Lommel,29-317,1997,8,584,73,49.9,6.5,7,79,5,1,30,0,0.88,7,6,+1,+0.15,+0.31,Matches,568de36f
-523,Shin Yamada,jp JPN,FW,OH Leuven,26-195,2000,7,212,30,18.1,2.4,2,69,0,5,15,5,0.29,1,5,-4,-1.70,-1.51,Matches,8235bf45
-524,Ayumu Yokoyama,jp JPN,MF,Genk,23-282,2003,9,424,47,36.2,4.7,5,64,1,4,27,4,1.33,10,7,+3,+0.64,+0.27,Matches,4ad6aa04
-525,Moncef Zekri,ma MAR,DF,Mechelen,18-082,2008,1,90,90,7.7,1.0,1,90,1,0,,0,0.00,0,2,-2,-2.00,-1.08,Matches,99f34773
-526,Besfort Zeneli,se SWE,"MF,FW",Union SG,24-020,2002,13,985,76,84.2,10.9,12,80,4,1,25,0,2.69,29,8,+21,+1.92,-0.51,Matches,6be253bf
-527,Andi Zeqiri,ch SUI,FW,Standard Liège,27-172,1999,3,116,39,9.9,1.3,1,45,0,2,36,3,0.33,1,2,-1,-0.78,-1.29,Matches,d01231f0
-528,Adem Zorgane,dz ALG,MF,Union SG,26-339,2000,11,713,65,60.9,7.9,8,82,5,3,19,0,2.82,19,2,+17,+2.15,+0.37,Matches,392b5133
-529,Łukasz Łakomy,pl POL,FW,OH Leuven,25-327,2001,9,239,27,20.4,2.7,3,60,0,6,10,4,0.89,2,5,-3,-1.13,-0.84,Matches,543b9811
+1,Thelo Aasgaard,no NOR,MF,Anderlecht,24-244,2002,11,647,59,44.9,7.2,6,87,4,5,25,0,2.36,15,7,+8,+1.11,+1.00,Matches,c88a28b9
+2,Adnane Abid,be BEL,"FW,MF",Standard Liège,23-131,2003,16,1434,90,99.6,15.9,16,90,13,0,,0,1.31,25,26,-1,-0.06,+14.94,Matches,aa861653
+3,Kurt Abrahams,za RSA,"MF,FW",Beveren,30-002,1996,9,361,40,25.1,4.0,6,56,0,3,8,1,1.56,3,6,-3,-0.75,-0.58,Matches,ab130e74
+4,Tayo Adaramola,ie IRL,DF,Cercle Brugge,23-048,2003,4,64,16,4.4,0.7,1,12,0,3,17,0,1.50,0,3,-3,-4.22,-3.96,Matches,c150b220
+5,Emmanuel Addai,gh GHA,"FW,MF",OH Leuven,25-153,2001,8,553,69,38.4,6.1,7,73,1,1,45,2,1.50,5,5,0,0.00,+0.51,Matches,e0764d9d
+6,Noah Adedeji,be BEL,MF,Genk,21-196,2005,13,673,52,46.7,7.5,8,68,1,5,27,2,1.38,13,7,+6,+0.80,+1.04,Matches,9962d6f7
+7,Farouck Adekami,ci CIV,MF,Antwerp,20-147,2006,3,30,10,2.1,0.3,0,,0,3,10,2,1.33,1,0,+1,+3.00,+3.64,Matches,66ff36d9
+8,Shawn Adewoye,be BEL,DF,Lommel,26-186,2000,15,1115,74,77.4,12.4,13,81,9,2,32,0,1.20,15,16,-1,-0.08,-0.63,Matches,be98fc34
+9,Mohammed El Âdfaoui,be BEL,MF,Gent,18-307,2008,1,2,2,0.1,0.0,0,,0,1,2,2,0.00,0,0,0,0.00,-0.81,Matches,ce497519
+10,Bryan Adinany,mg MAD,FW,Kortrijk,26-294,2000,3,44,15,3.1,0.5,0,,0,3,15,0,0.00,0,2,-2,-4.09,-2.61,Matches,26bea588
+11,Jerry Afriyie,gh GHA,FW,Genk,20-022,2006,6,111,19,7.7,1.2,0,,0,6,19,4,1.50,1,4,-3,-2.43,-2.91,Matches,26375487
+12,Lawrence Agyekum,gh GHA,MF,Cercle Brugge,23-039,2003,2,33,17,2.3,0.4,0,,0,2,17,0,0.00,0,0,0,0.00,+0.45,Matches,414d77f9
+13,Jules Ahoka,cd COD,MF,Antwerp,20-238,2006,2,180,90,12.5,2.0,2,90,2,0,,0,3.00,5,1,+4,+2.00,+2.93,Matches,f470e8d1
+14,Marley Aké,fr FRA,"MF,FW",Zulte Waregem,25-361,2001,16,1298,81,90.1,14.4,16,81,7,0,,0,1.19,21,29,-8,-0.55,-2.46,Matches,414e1f69
+15,Babatunde Akinsola,ng NGA,MF,Cercle Brugge,23-297,2003,12,783,65,54.4,8.7,9,76,2,3,32,0,1.42,14,12,+2,+0.23,+1.46,Matches,733aab44
+16,Christian Akpan,ng NGA,"DF,MF",Genk,21-337,2005,1,19,19,1.3,0.2,0,,0,1,19,0,0.00,0,2,-2,-9.47,-9.85,Matches,1377ff7e
+17,Mamadou Aliou Diallo,sn SEN,DF,Gent,19-314,2007,1,90,90,6.3,1.0,1,90,1,0,,10,0.00,2,3,-1,-1.00,-1.93,Matches,f6ed9a13
+18,Tristen Alliet,be BEL,GK,Kortrijk,21-257,2005,3,270,90,18.8,3.0,3,90,3,0,,3,0.67,3,4,-1,-0.33,+1.51,Matches,042c7489
+19,Romeo Amane,ci CIV,MF,Anderlecht,23-315,2003,1,19,19,1.3,0.2,0,,0,1,19,2,3.00,0,0,0,0.00,-0.57,Matches,e134b9f9
+20,Kevin Amaro,uy URU,"DF,MF",Genk,22-304,2004,13,1036,80,71.9,11.5,12,86,8,1,6,1,1.38,15,14,+1,+0.09,-0.58,Matches,25b92652
+21,Lukáš Ambros,cz CZE,"MF,FW",Anderlecht,22-210,2004,14,1038,74,72.1,11.5,13,78,4,1,26,1,2.14,20,8,+12,+1.04,+1.71,Matches,cd682b6b
+22,Thierry Ambrose,gp GLP,"FW,MF",Kortrijk,29-279,1997,14,1108,79,76.9,12.3,14,79,7,0,,0,0.43,5,23,-18,-1.46,+0.44,Matches,2945f4b7
+23,David Amegnaglo,de GER,FW,Westerlo,21-338,2005,7,90,13,6.3,1.0,0,,0,7,13,4,1.14,0,5,-5,-5.00,-4.87,Matches,4d5174a9
+24,Matthew Anderson,sct SCO,"DF,MF",Kortrijk,22-341,2004,11,936,85,65.0,10.4,11,85,8,0,,0,0.27,5,22,-17,-1.63,-0.21,Matches,07b9a2c8
+25,Oliver Antman,fi FIN,"MF,FW",Anderlecht,25-139,2001,13,439,34,30.5,4.9,3,77,0,10,21,1,2.08,4,3,+1,+0.21,-0.51,Matches,c63d7d38
+26,Bill Antonio,zw ZIM,MF,Mechelen,24-120,2002,7,129,18,9.0,1.4,0,,0,7,18,4,0.57,0,4,-4,-2.79,-1.97,Matches,f00ea3e6
+27,Stredair Appuah,fr FRA,MF,Lommel,22-188,2004,16,1185,74,82.3,13.2,16,74,1,0,,0,1.31,15,14,+1,+0.08,+0.08,Matches,42f0113f
+28,Dylan Aquino,ar ARG,MF,Union SG,21-211,2005,7,176,25,12.2,2.0,1,65,0,6,19,4,2.43,8,2,+6,+3.07,+1.15,Matches,dababecf
+29,Ryotaro Araki,jp JPN,MF,Sint-Truiden,24-337,2002,8,386,48,26.8,4.3,6,62,0,2,8,8,1.00,8,11,-3,-0.70,-1.30,Matches,9235708c
+30,Tiago Araújo,pt POR,"MF,DF",Gent,25-280,2001,16,1387,87,96.3,15.4,16,87,12,0,,0,2.00,25,14,+11,+0.71,-2.68,Matches,1b54edb3
+31,Dirk Asare,be BEL,MF,Zulte Waregem,22-181,2004,3,92,31,6.4,1.0,1,74,0,2,9,1,2.33,3,2,+1,+0.98,+1.38,Matches,10556287
+32,Zalán Átrók,hu HUN,"MF,FW",Zulte Waregem,21-026,2005,15,647,43,44.9,7.2,7,69,0,8,21,1,1.20,11,14,-3,-0.42,-0.19,Matches,49a4a67b
+33,Lynnt Audoor,be BEL,MF,Club Brugge,23-080,2003,0,,,,,0,,0,0,,2,,,,,,,Matches,32feb0cf
+34,Ludwig Augustinsson,se SWE,DF,Anderlecht,32-255,1994,15,1242,83,86.3,13.8,15,83,10,0,,0,2.20,19,9,+10,+0.72,+1.18,Matches,9fec8860
+35,Rachid Ayindé,bf BFA,DF,Gent,21-168,2005,6,63,11,4.4,0.7,0,,0,6,11,5,2.17,3,1,+2,+2.86,+2.14,Matches,43a636a6
+36,Adeshina Ayodele,ng NGA,FW,Mechelen,20-193,2006,4,110,28,7.6,1.2,1,28,0,3,27,0,0.50,3,3,0,0.00,+1.08,Matches,60275f8c
+37,Mouhamed El Bachir Ngom,sn SEN,DF,Gent,26-234,2000,7,566,81,39.3,6.3,7,81,6,0,,0,2.71,11,3,+8,+1.27,+0.76,Matches,a3d58caf
+38,Bilal Bafdili,be BEL,MF,Mechelen,22-151,2004,6,186,31,12.9,2.1,1,85,0,5,20,7,0.33,4,5,-1,-0.48,+0.59,Matches,40c9f265
+39,Michel-Ange Balikwisha,cd COD,MF,Gent,25-236,2001,6,361,60,25.1,4.0,4,81,2,2,18,0,2.67,7,2,+5,+1.25,+0.58,Matches,172bab0a
+40,William Balikwisha,cd COD,"FW,MF",OH Leuven,27-234,1999,16,1173,73,81.5,13.0,13,85,7,3,21,0,1.06,12,19,-7,-0.54,-1.21,Matches,4fae547c
+41,Botond Balogh,hu HUN,DF,Westerlo,24-209,2002,6,395,66,27.4,4.4,4,90,4,2,18,6,0.83,6,12,-6,-1.37,-1.28,Matches,348bafd4
+42,Kaïs Barry,be BEL,DF,Anderlecht,20-327,2006,3,270,90,18.8,3.0,3,90,3,0,,6,1.33,4,7,-3,-1.00,-1.92,Matches,636686ac
+43,Norman Bassette,be BEL,FW,Westerlo,22-053,2004,16,1192,75,82.8,13.2,16,75,3,0,,0,1.13,25,27,-2,-0.15,+1.66,Matches,9cd23b05
+44,Samed Baždar,ba BIH,FW,Sint-Truiden,22-335,2004,13,829,64,57.6,9.2,9,78,4,4,32,0,1.15,22,20,+2,+0.22,-0.08,Matches,e59c9d0d
+45,Sam Behaeghe,be BEL,DF,Cercle Brugge,21-293,2005,0,,,,,0,,0,0,,1,,,,,,,Matches,c3ff4bb2
+46,Lars Beirinckx,be BEL,,Lommel,,,2,19,10,1.3,0.2,0,,0,2,10,5,0.50,0,0,0,0.00,-0.06,Matches,e097adc1
+47,Illyès Benachour,be BEL,MF,Sint-Truiden,19-357,2007,1,4,4,0.3,0.0,0,,0,1,4,4,3.00,0,0,0,0.00,-0.25,Matches,efcf53c6
+48,Quentin Benaets,be BEL,FW,La Louvière,23-128,2003,3,9,3,0.6,0.1,0,,0,3,3,6,1.33,0,1,-1,-10.00,-9.25,Matches,81d9466f
+49,László Bénes,sk SVK,MF,Gent,29-114,1997,5,216,43,15.0,2.4,2,72,0,3,24,4,2.40,4,3,+1,+0.42,-0.47,Matches,fe888e39
+50,Mauricio Benítez,ar ARG,MF,Antwerp,22-332,2004,8,399,50,27.7,4.4,5,68,1,3,20,3,0.25,5,9,-4,-0.90,-0.47,Matches,51831761
+51,Tawfik Bentayeb,ma MAR,FW,Anderlecht,24-352,2002,9,417,46,29.0,4.6,5,68,2,4,20,2,2.44,7,3,+4,+0.86,+0.42,Matches,9184e764
+52,Antoine Bernier,be BEL,MF,Charleroi,29-113,1997,6,361,60,25.1,4.0,4,78,1,2,25,0,2.17,9,2,+7,+1.75,+1.58,Matches,cda90ea8
+53,Adriano Bertaccini,be BEL,FW,Anderlecht,26-141,2000,10,383,38,26.6,4.3,3,87,1,7,18,0,2.20,12,4,+8,+1.88,+1.79,Matches,88d70d53
+54,Joshua Bethume,be BEL,MF,Anderlecht,17-202,2009,4,203,51,14.1,2.3,3,64,0,1,12,1,1.50,2,3,-1,-0.44,-1.17,Matches,3d0017cd
+55,Giulian Biancone,fr FRA,DF,Anderlecht,26-276,2000,12,1002,84,69.6,11.1,12,84,9,0,,0,1.92,14,10,+4,+0.36,-0.67,Matches,de40e38c
+56,Aaron Bibout,cm CMR,FW,Genk,22-120,2004,16,454,28,31.5,5.0,2,73,1,14,22,0,1.38,7,11,-4,-0.79,-1.52,Matches,aab489b0
+57,Mateo Biondic,hr CRO,FW,Union SG,23-161,2003,7,511,73,35.5,5.7,6,81,1,1,28,1,2.43,15,3,+12,+2.11,+0.08,Matches,a3fee532
+58,Preben Blondeel,be BEL,DF,Gent,17-359,2009,0,,,,,0,,0,0,,1,,,,,,,Matches,4ff799cb
+59,Bouke Boersma,nl NED,FW,Mechelen,21-192,2005,6,335,56,23.3,3.7,3,82,0,3,30,0,0.83,5,8,-3,-0.81,+0.25,Matches,c57c5da4
+60,Keo Boets,be BEL,GK,Union SG,23-011,2003,0,,,,,0,,0,0,,2,,,,,,,Matches,b0f7f5d7
+61,Naoufal Bohamdi-Kamoni,be BEL,MF,Westerlo,19-134,2007,6,141,24,9.8,1.6,1,82,0,5,12,5,1.67,5,3,+2,+1.28,+1.90,Matches,379cb068
+62,Adama Bojang,gm GAM,FW,Charleroi,22-218,2004,13,227,17,15.8,2.5,1,57,0,12,14,2,1.77,5,0,+5,+1.98,+1.69,Matches,e606b6c0
+63,Viktor Boone,be BEL,DF,Beveren,28-341,1998,9,717,80,49.8,8.0,9,80,6,0,,0,1.33,11,10,+1,+0.13,+0.87,Matches,63554582
+64,Karol Borys,pl POL,MF,Westerlo,20-095,2006,1,11,11,0.8,0.1,0,,0,1,11,0,0.00,0,2,-2,-16.36,-16.05,Matches,4bf85184
+65,Louis Bostyn,be BEL,GK,Zulte Waregem,33-089,1993,7,585,84,40.6,6.5,7,84,6,0,,8,1.57,10,5,+5,+0.77,+1.82,Matches,e66a1ad7
+66,Amine Boukamir,ma MAR,MF,Charleroi,20-070,2006,15,1061,71,73.7,11.8,15,71,2,0,,1,1.80,20,21,-1,-0.08,-2.46,Matches,07caccd9
+67,Mehdi Boukamir,ma MAR,DF,La Louvière,22-340,2004,7,484,69,33.6,5.4,5,90,5,2,17,9,1.14,10,11,-1,-0.19,+0.94,Matches,f949956e
+68,Myron van Brederode,nl NED,"MF,FW",Mechelen,23-179,2003,15,1349,90,93.7,15.0,15,90,14,0,,0,1.00,17,33,-16,-1.07,-1.07,Matches,485fbd1a
+69,Lucca Brughmans,be BEL,GK,Genk,18-198,2008,13,1170,90,81.3,13.0,13,90,13,0,,3,1.46,24,18,+6,+0.46,+1.13,Matches,b2e93cc1
+70,Christian Brüls,be BEL,"MF,FW",Beveren,38-093,1988,16,1128,71,78.3,12.5,14,78,4,2,16,0,1.31,13,17,-4,-0.32,-0.03,Matches,b59d84e9
+71,Hasan Bulut,tr TUR,MF,OH Leuven,19-228,2007,1,6,6,0.4,0.1,0,,0,1,6,0,1.00,0,0,0,0.00,+0.31,Matches,06e36f24
+72,Christian Burgess,eng ENG,DF,Gent,35-086,1991,9,765,85,53.1,8.5,9,85,8,0,,0,2.78,19,4,+15,+1.76,+2.03,Matches,f8766ef9
+73,Maxime Busi,be BEL,DF,Antwerp,27-079,1999,7,408,58,28.3,4.5,4,83,3,3,26,6,1.00,5,10,-5,-1.10,-0.75,Matches,7b082ec2
+74,Royer Caicedo,co COL,DF,Cercle Brugge,20-241,2006,10,801,80,55.6,8.9,9,88,7,1,10,5,1.40,14,18,-4,-0.45,-0.03,Matches,b1077f24
+75,Shandre Campbell,za RSA,"MF,FW",Kortrijk,21-170,2005,14,765,55,53.1,8.5,9,66,1,5,34,1,0.36,5,20,-15,-1.76,-0.43,Matches,79fc3546
+76,Yannick Cappelle,be BEL,DF,Zulte Waregem,23-178,2003,15,1274,85,88.5,14.2,15,85,10,0,,1,1.27,23,24,-1,-0.07,+2.10,Matches,2c51a1b3
+77,Vic Chambaere,be BEL,GK,Union SG,23-356,2003,1,90,90,6.3,1.0,1,90,1,0,,13,3.00,5,1,+4,+4.00,+2.07,Matches,93fcad19
+78,Ismaila Cheick Coulibaly,ml MLI,MF,La Louvière,26-007,2000,15,1229,82,85.3,13.7,14,86,9,1,28,1,0.80,17,27,-10,-0.73,+0.55,Matches,d33e3242
+79,Nohim Chibani,fr FRA,DF,Union SG,23-087,2003,8,431,54,29.9,4.8,5,74,3,3,20,2,2.75,9,4,+5,+1.04,-1.45,Matches,ac5ff3e6
+80,Akpa Chukwu Hemsley,be BEL,FW,Zulte Waregem,22-000,2005,9,60,7,4.2,0.7,0,,0,9,7,7,1.44,3,1,+2,+3.00,+3.46,Matches,1573bc4b
+81,Ibrahima Cissé,sn SEN,FW,Gent,19-099,2007,13,420,32,29.2,4.7,5,61,0,8,15,0,2.00,10,6,+4,+0.86,+0.06,Matches,50ebf141
+82,Isaac Cissé,ci CIV,MF,Charleroi,20-083,2006,15,331,22,23.0,3.7,0,,0,15,22,1,2.00,10,4,+6,+1.63,+1.39,Matches,891cb392
+83,Thomas Claes,be BEL,MF,Zulte Waregem,22-281,2004,16,1347,84,93.5,15.0,15,88,11,1,29,0,1.19,21,27,-6,-0.40,-1.37,Matches,f8ee334c
+84,Antoine Colassin,be BEL,"FW,MF",Charleroi,25-309,2001,12,221,18,15.3,2.5,0,,0,12,18,4,1.67,8,2,+6,+2.44,+2.22,Matches,2dfd8f7b
+85,Louis Colman,be BEL,DF,Cercle Brugge,19-241,2007,0,,,,,0,,0,0,,7,,,,,,,Matches,7311179a
+86,Cameron Congreve,wls WAL,MF,Westerlo,22-342,2004,13,957,74,66.5,10.6,13,74,2,0,,0,1.08,16,21,-5,-0.47,-0.10,Matches,1a58621c
+87,Colin Coosemans,be BEL,GK,Anderlecht,34-151,1992,16,1440,90,100.0,16.0,16,90,16,0,,0,2.06,23,14,+9,+0.56,,Matches,cd7dade5
+88,Kobe Corbanie,be BEL,DF,Mechelen,21-236,2005,8,659,82,45.8,7.3,7,85,5,1,63,5,1.13,10,18,-8,-1.09,-0.17,Matches,9b909569
+89,Alvaro Cortes,es ESP,DF,Antwerp,21-290,2005,11,921,84,64.0,10.2,11,84,9,0,,0,0.82,11,21,-10,-0.98,-1.15,Matches,493e1869
+90,Niek Corthouts,be BEL,DF,Lommel,20-244,2006,8,129,16,9.0,1.4,0,,0,8,16,6,1.00,3,2,+1,+0.70,+0.70,Matches,e6c75b20
+91,Gaëtan Coucke,be BEL,GK,Cercle Brugge,28-029,1998,14,1215,87,84.4,13.5,14,87,13,0,,0,1.07,18,24,-6,-0.44,-0.04,Matches,c56ee8f7
+92,Samba Coulibaly,fr FRA,DF,Club Brugge,18-272,2008,0,,,,,0,,0,0,,6,,,,,,,Matches,3bd07b5a
+93,Marius Courcoul,fr FRA,MF,La Louvière,20-000,2007,14,975,70,67.7,10.8,13,75,5,1,6,0,0.86,12,21,-9,-0.83,-0.06,Matches,28ab7aba
+94,Arthur Cremer,be BEL,GK,Charleroi,26-136,2000,0,,,,,0,,0,0,,1,,,,,,,Matches,0e36665d
+95,Mihajlo Cvetković,rs SRB,FW,Anderlecht,19-356,2007,15,1035,69,71.9,11.5,11,82,5,4,32,1,2.00,18,8,+10,+0.87,+1.09,Matches,a9be55c1
+96,Isaiah Dada-Mascoll,eng ENG,MF,Lommel,20-222,2006,6,197,33,13.7,2.2,2,58,0,4,21,7,1.17,7,3,+4,+1.83,+2.04,Matches,7edf54f7
+97,Matteo Dams,be BEL,DF,Club Brugge,22-298,2004,1,1,1,0.1,0.0,0,,0,1,1,10,3.00,0,1,-1,-90.00,-91.38,Matches,20002a46
+98,Pape Daouda Diongue,sn SEN,MF,Westerlo,20-200,2006,7,107,15,7.4,1.2,0,,0,7,15,4,1.86,6,2,+4,+3.36,+4.11,Matches,d4925a40
+99,Promise David,ca CAN,FW,Union SG,25-182,2001,1,59,59,4.1,0.7,1,59,0,0,,0,3.00,2,1,+1,+1.53,-0.56,Matches,dbe19468
+100,Sam De Grand,nl NED,DF,Lommel,22-088,2004,2,117,59,8.1,1.3,1,90,1,1,27,0,0.00,0,5,-5,-3.85,-4.25,Matches,e9acb98d
+101,Benoit De Jaegere,be BEL,DF,Zulte Waregem,22-264,2004,6,422,70,29.3,4.7,5,79,3,1,25,7,1.67,9,9,0,0.00,+0.44,Matches,3c35def9
+102,Gilles De Meyer,be BEL,DF,Gent,20-106,2006,3,43,14,3.0,0.5,0,,0,3,14,4,2.00,0,0,0,0.00,-0.84,Matches,8a700b32
+103,Kamiel Van De Perre,be BEL,MF,Union SG,22-323,2004,16,1397,87,97.0,15.5,16,87,12,0,,0,2.63,41,10,+31,+2.00,-2.19,Matches,28702d71
+104,Denzel De Roeve,be BEL,MF,Union SG,22-144,2004,13,448,34,31.1,5.0,2,90,2,11,24,1,2.69,17,2,+15,+3.01,+1.38,Matches,f5891ed1
+105,Guillaume De Schryver,be BEL,"FW,MF",Beveren,30-058,1996,4,50,13,3.5,0.6,0,,0,4,13,3,0.75,0,1,-1,-1.80,-1.54,Matches,4acdeee0
+106,Lenn De Smet,be BEL,MF,Kortrijk,22-264,2004,5,105,21,7.3,1.2,1,68,0,4,9,8,0.80,1,2,-1,-0.86,+0.76,Matches,0e7b887d
+107,Liam De Smet,be BEL,MF,Kortrijk,22-264,2004,2,27,14,1.9,0.3,0,,0,2,14,4,0.50,0,0,0,0.00,+1.59,Matches,0a9fd118
+108,Ebbe De Vlaeminck,be BEL,GK,Kortrijk,21-058,2005,0,,,,,0,,0,0,,6,,,,,,,Matches,a15690d5
+109,Tibe De Vlieger,be BEL,MF,Gent,21-057,2005,10,635,64,44.1,7.1,6,87,5,4,29,0,2.50,14,4,+10,+1.42,+1.08,Matches,12d101ed
+110,August De Wannemacker,be BEL,MF,Genk,18-007,2008,3,32,11,2.2,0.4,0,,0,3,11,5,2.00,0,0,0,0.00,-0.26,Matches,31412ea5
+111,Ortwin De Wolf,be BEL,GK,Mechelen,29-253,1997,6,540,90,37.5,6.0,6,90,6,0,,10,1.67,7,9,-2,-0.33,+1.07,Matches,6ce46a59
+112,Max Dean,eng ENG,FW,Gent,22-314,2004,6,169,28,11.7,1.9,1,70,0,5,20,3,1.50,3,0,+3,+1.60,+0.89,Matches,6d0ea6d9
+113,Marco Decherf,fr FRA,MF,Mechelen,20-070,2006,7,350,50,24.3,3.9,5,67,1,2,9,0,1.43,5,6,-1,-0.26,+0.98,Matches,129debcc
+114,Massimo Decoene,be BEL,DF,Mechelen,22-324,2004,7,348,50,24.2,3.9,4,79,3,3,11,6,0.71,3,9,-6,-1.55,-0.73,Matches,933bf933
+115,Tristan Degreef,be BEL,MF,Anderlecht,21-347,2005,5,234,47,16.3,2.6,3,69,0,2,13,4,1.40,1,3,-2,-0.77,-1.59,Matches,d5e2d63a
+116,Brecht Dejaegere,be BEL,MF,Kortrijk,35-217,1991,15,1148,77,79.7,12.8,14,79,3,1,45,0,0.33,7,24,-17,-1.33,+1.13,Matches,4ca4f601
+117,Martin Delavallée,be BEL,GK,Charleroi,22-289,2004,1,90,90,6.3,1.0,1,90,1,0,,15,3.00,1,0,+1,+1.00,+0.47,Matches,6e9c13e6
+118,Mathias Delorge,be BEL,MF,Gent,22-154,2004,16,1063,66,73.8,11.8,14,74,2,2,17,0,2.00,17,10,+7,+0.59,-0.84,Matches,337b736a
+119,Shaquil Delos,fr FRA,"MF,DF",La Louvière,27-199,1999,14,1191,85,82.7,13.2,13,88,11,1,45,0,0.64,15,26,-11,-0.83,-0.11,Matches,96a7222e
+120,Maxim Deman,be BEL,GK,Beveren,25-070,2001,0,,,,,0,,0,0,,3,,,,,,,Matches,8e820ab3
+121,Boubakar Dembaga,fr FRA,DF,Charleroi,20-208,2006,2,13,7,0.9,0.1,0,,0,2,7,5,2.00,0,1,-1,-6.92,-7.55,Matches,5943b5fd
+122,Dani van den Heuvel,nl NED,GK,OH Leuven,23-218,2003,15,1350,90,93.8,15.0,15,90,15,0,,0,1.07,15,20,-5,-0.33,-0.33,Matches,8952e826
+123,Bahmed Deuff,mr MTN,MF,Antwerp,20-294,2006,10,792,79,55.0,8.8,10,79,5,0,,1,0.90,11,15,-4,-0.45,+0.24,Matches,907d12b6
+124,Niels Devalckeneer,be BEL,GK,Antwerp,22-229,2004,0,,,,,0,,0,0,,16,,,,,,,Matches,148a50a5
+125,Sieben Dewaele,be BEL,MF,Beveren,27-333,1999,16,1431,89,99.4,15.9,16,89,15,0,,0,1.31,19,24,-5,-0.31,-0.31,Matches,f3a033bc
+126,Ibrahima Diaby,gn GUI,MF,Cercle Brugge,19-290,2007,4,348,87,24.2,3.9,4,87,3,0,,0,0.50,5,7,-2,-0.52,-0.11,Matches,b5097bf3
+127,Mamadou Diakhon,sn SEN,"MF,FW",Club Brugge,21-101,2005,10,438,44,30.4,4.9,5,69,0,5,18,3,2.70,10,4,+6,+1.23,-0.11,Matches,331c5a98
+128,Ibrahim Diakité,gn GUI,"DF,MF",Cercle Brugge,23-062,2003,13,864,66,60.0,9.6,10,83,7,3,11,1,1.15,11,15,-4,-0.42,+0.05,Matches,d8c19a60
+129,Salim Diakité,ml MLI,DF,Zulte Waregem,26-212,2000,3,182,61,12.6,2.0,2,79,1,1,25,1,1.00,0,5,-5,-2.47,-2.47,Matches,e548cd88
+130,Daan Dierckx,be BEL,DF,Standard Liège,23-311,2003,6,52,9,3.6,0.6,0,,0,6,9,10,2.17,0,4,-4,-6.92,-7.05,Matches,3a35db3d
+131,Xander Dierckx,be BEL,MF,Antwerp,17-308,2009,12,644,54,44.7,7.2,8,72,2,4,16,2,1.17,8,15,-7,-0.98,-0.75,Matches,6cc372f8
+132,Tuur Dierickx,be BEL,MF,Zulte Waregem,19-147,2007,0,,,,,0,,0,0,,3,,,,,,,Matches,8da4f861
+133,Gora Diouf,sn SEN,DF,Mechelen,23-103,2003,6,371,62,25.8,4.1,5,68,3,1,29,4,0.67,5,9,-4,-0.97,+0.04,Matches,1b7844a8
+134,Junior Diouf,sn SEN,FW,Beveren,19-138,2007,0,,,,,0,,0,0,,2,,,,,,,Matches,08f40e32
+135,Oumar Diouf,sn SEN,FW,Sint-Truiden,23-231,2003,7,180,26,12.5,2.0,2,58,0,5,13,4,1.14,1,4,-3,-1.50,-2.00,Matches,1dbffebb
+136,Alouis Diriken,be BEL,DF,Sint-Truiden,22-362,2004,0,,,,,0,,0,0,,7,,,,,,,Matches,051e11ca
+137,Belmin Dizdarević,ba BIH,GK,Standard Liège,25-145,2001,0,,,,,0,,0,0,,1,,,,,,,Matches,c0e2988a
+138,Arnaud Dobbels,be BEL,GK,Zulte Waregem,21-333,2005,0,,,,,0,,0,0,,6,,,,,,,Matches,edf41315
+139,Salieu Drammeh,gm GAM,"MF,FW",Standard Liège,23-279,2003,15,917,61,63.7,10.2,10,79,7,5,26,1,1.33,18,17,+1,+0.10,+0.61,Matches,f195e2b9
+140,Axel Drouhin,fr FRA,DF,Kortrijk,26-288,2000,12,1062,89,73.8,11.8,12,89,11,0,,0,0.50,7,22,-15,-1.27,+1.11,Matches,360c2156
+141,Quentin Durka,be BEL,GK,Standard Liège,19-308,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,f8eaad42
+142,Rafiu Durosinmi,ng NGA,FW,Genk,24-000,2003,16,1145,72,79.5,12.7,15,75,4,1,16,0,1.38,21,14,+7,+0.55,+1.47,Matches,e7173214
+143,Noë Dussenne,be BEL,DF,OH Leuven,34-269,1992,12,961,80,66.7,10.7,11,87,9,1,1,3,1.00,9,14,-5,-0.47,-0.47,Matches,8b9b8e43
+144,Dennis Eckert,ir IRN,FW,Standard Liège,29-357,1997,13,937,72,65.1,10.4,12,76,1,1,30,0,1.62,18,13,+5,+0.48,+1.73,Matches,7f8fb807
+145,Mike Eerdhuijzen,nl NED,DF,Mechelen,26-172,2000,11,772,70,53.6,8.6,9,81,3,2,23,1,1.00,9,22,-13,-1.52,-1.11,Matches,7c0ade01
+146,Dennis Egel,de GER,DF,Union SG,21-314,2005,1,1,1,0.1,0.0,0,,0,1,1,1,1.00,0,0,0,0.00,-2.06,Matches,e7a135ac
+147,Anosike Ementa,dk DEN,FW,Zulte Waregem,24-243,2002,16,1397,87,97.0,15.5,16,87,10,0,,0,1.19,24,29,-5,-0.32,-0.32,Matches,fbe39f7e
+148,Matthieu Epolo,cd COD,GK,Standard Liège,21-351,2005,15,1292,86,89.7,14.4,15,86,14,0,,0,1.33,23,25,-2,-0.14,-0.14,Matches,6ee69cca
+149,Jeppe Erenbjerg,dk DEN,MF,Genk,26-247,2000,14,702,50,48.8,7.8,8,75,1,6,17,2,1.29,11,12,-1,-0.13,-0.74,Matches,896537e7
+150,Timothy Eyoma,eng ENG,DF,Lommel,26-337,2000,16,1375,86,95.5,15.3,15,87,12,1,65,0,1.31,20,18,+2,+0.13,+1.52,Matches,449949f4
+151,Wagane Faye,sn SEN,DF,La Louvière,33-042,1993,10,856,86,59.4,9.5,10,86,7,0,,6,0.70,11,19,-8,-0.84,-0.07,Matches,7ec3c92c
+152,Fabio Ferraro,be BEL,DF,Westerlo,24-120,2002,8,500,63,34.7,5.6,6,76,3,2,22,2,0.63,5,15,-10,-1.80,-2.09,Matches,9818e273
+153,Elias Filet,fr FRA,FW,La Louvière,24-301,2002,16,649,41,45.1,7.2,7,67,1,9,20,0,0.75,11,19,-8,-1.11,-0.54,Matches,aff8b392
+154,Raul Florucz,at AUT,"FW,MF",Union SG,25-205,2001,16,691,43,48.0,7.7,8,70,1,8,17,0,2.63,22,6,+16,+2.08,+0.04,Matches,cdb0e589
+155,Lasse Flø,dk DEN,"DF,MF",Westerlo,21-078,2005,14,987,71,68.5,11.0,10,89,9,4,25,2,1.00,22,27,-5,-0.46,-0.06,Matches,aabf2f1f
+156,Ibrahim Fofana,ci CIV,MF,Westerlo,23-091,2003,15,1214,81,84.3,13.5,14,85,11,1,29,1,1.20,28,30,-2,-0.15,+1.84,Matches,60758f27
+157,Modibo Fofana,ci CIV,"MF,FW",Antwerp,19-059,2007,16,811,51,56.3,9.0,9,71,2,7,24,0,1.00,12,21,-9,-1.00,-1.00,Matches,37112f45
+158,Alessandro Fontanarosa,it ITA,DF,OH Leuven,23-328,2003,1,1,1,0.1,0.0,0,,0,1,1,7,1.00,0,1,-1,-90.00,-89.75,Matches,8961065a
+159,Carlos Forbs,pt POR,"MF,FW",Club Brugge,22-288,2004,15,1258,84,87.4,14.0,15,84,9,0,,0,2.20,36,15,+21,+1.50,+1.50,Matches,8a310070
+160,Marlon Fossey,us USA,"DF,MF",Standard Liège,28-114,1998,10,785,79,54.5,8.7,9,84,5,1,29,0,1.20,14,13,+1,+0.11,+0.53,Matches,c7b9e548
+161,Ryan Fosso,cm CMR,MF,Standard Liège,24-198,2002,13,656,50,45.6,7.3,7,81,4,6,15,2,1.46,12,13,-1,-0.14,-0.02,Matches,85adeca6
+162,Daam Foulon,be BEL,"DF,MF",Antwerp,27-284,1999,7,499,71,34.7,5.5,6,76,3,1,45,1,0.86,6,11,-5,-0.90,-0.52,Matches,658d44be
+163,Michael Frey,ch SUI,FW,Antwerp,32-166,1994,15,813,54,56.5,9.0,8,82,5,7,22,0,1.07,13,17,-4,-0.44,+0.27,Matches,33182cb8
+164,Leo Fuhr Hjelde,no NOR,DF,Mechelen,23-128,2003,1,37,37,2.6,0.4,1,37,0,0,,0,1.00,0,2,-2,-4.86,-3.97,Matches,d102b8a2
+165,Mohammed Fuseini,gh GHA,FW,Union SG,24-230,2002,2,121,61,8.4,1.3,1,90,1,1,31,0,2.00,3,0,+3,+2.23,+0.18,Matches,f360f047
+166,Brent Gabriël,be BEL,GK,Zulte Waregem,27-339,1999,10,855,86,59.4,9.5,9,90,9,1,45,1,0.80,14,24,-10,-1.05,-1.82,Matches,4413097c
+167,Wouter George,be BEL,MF,OH Leuven,24-304,2002,16,1353,85,94.0,15.0,16,85,8,0,,0,1.06,13,19,-6,-0.40,-1.43,Matches,605fe3e6
+168,Sebbe Gheerardyns,be BEL,DF,Cercle Brugge,21-355,2005,0,,,,,0,,0,0,,9,,,,,,,Matches,8e80d2a7
+169,Óscar Gil,es ESP,MF,OH Leuven,29-250,1997,13,1079,83,74.9,12.0,13,83,8,0,,0,1.00,9,14,-5,-0.42,-0.42,Matches,6652cf96
+170,Nolan Gillot,fr FRA,"MF,DF",La Louvière,24-062,2002,12,783,65,54.4,8.7,9,79,4,3,24,0,0.67,11,19,-8,-0.92,-0.23,Matches,05ab7931
+171,Bruno Godeau,be BEL,DF,Beveren,34-236,1992,11,894,81,62.1,9.9,11,81,5,0,,4,0.91,11,19,-8,-0.81,-1.30,Matches,e0551ca0
+172,Jeff Godelaine,be BEL,FW,Antwerp,19-250,2007,1,11,11,0.8,0.1,0,,0,1,11,0,0.00,0,1,-1,-8.18,-7.68,Matches,af1d1f89
+173,Laurens Goemare,be BEL,MF,Standard Liège,20-269,2006,1,16,16,1.1,0.2,0,,0,1,16,7,0.00,0,1,-1,-5.63,-5.56,Matches,da3ff57b
+174,Lovro Golič,si SVN,DF,Mechelen,20-302,2006,0,,,,,0,,0,0,,1,,,,,,,Matches,d80b24a7
+175,Yoni Gomis,fr FRA,DF,Beveren,21-100,2005,12,793,66,55.1,8.8,7,89,6,5,34,3,1.33,12,16,-4,-0.45,-0.31,Matches,34d07afa
+176,Tristan Gooijer,nl NED,DF,Lommel,22-121,2004,11,494,45,34.3,5.5,4,68,1,7,32,1,1.45,5,11,-6,-1.09,-1.76,Matches,13b736e9
+177,Hyllarion Goore,ci CIV,MF,Gent,21-130,2005,11,623,57,43.3,6.9,7,77,2,4,21,0,1.82,10,6,+4,+0.58,-0.41,Matches,70627247
+178,Đorđe Gordić,rs SRB,FW,Lommel,22-057,2004,6,102,17,7.1,1.1,0,,0,6,17,8,1.50,2,0,+2,+1.76,+1.83,Matches,bbc82bcf
+179,Siad Gourville,dz ALG,DF,La Louvière,26-221,2000,6,251,42,17.4,2.8,3,72,2,3,11,7,1.33,6,6,0,0.00,+0.98,Matches,1fe81cc7
+180,Zsombor Gruber,hu HUN,FW,La Louvière,22-116,2004,15,857,57,59.5,9.5,9,71,1,6,37,0,0.80,10,17,-7,-0.74,+0.19,Matches,16adc81f
+181,Samuel Gueulette,rw RWA,MF,La Louvière,26-227,2000,1,1,1,0.1,0.0,0,,0,1,1,0,0.00,0,1,-1,-90.00,-89.25,Matches,dbcb288a
+182,Parfait Guiagon,ci CIV,MF,Charleroi,25-313,2001,1,73,73,5.1,0.8,1,73,0,0,,0,3.00,2,1,+1,+1.23,+0.71,Matches,5d8c77cf
+183,Patrik Gunnarsson,is ISL,GK,Kortrijk,26-047,2000,2,180,90,12.5,2.0,2,90,2,0,,7,0.00,0,6,-6,-3.00,-1.64,Matches,4d39152d
+184,Anouar Ait El Hadj,be BEL,"FW,MF",Union SG,24-256,2002,1,24,24,1.7,0.3,0,,0,1,24,5,1.00,0,0,0,0.00,-2.10,Matches,eb7f2e19
+185,El Hadji Seck,sn SEN,FW,Gent,19-352,2007,11,181,16,12.6,2.0,0,,0,11,16,5,1.55,7,3,+4,+1.99,+1.35,Matches,30bf6262
+186,Geoffry Hairemans,be BEL,"FW,MF",Antwerp,35-072,1991,2,28,14,1.9,0.3,0,,0,2,14,2,1.50,1,2,-1,-3.21,-2.70,Matches,64aaee47
+187,Youssef Hamdaoui,be BEL,FW,Antwerp,18-287,2008,3,79,26,5.5,0.9,0,,0,3,26,2,0.33,1,1,0,0.00,+0.60,Matches,b1f46941
+188,Fredrik Hammer,se SWE,MF,Mechelen,25-309,2001,15,1298,87,90.1,14.4,15,87,12,0,,0,1.07,16,28,-12,-0.83,+1.70,Matches,78eac916
+189,Youssef Hamoutahar,be BEL,FW,Union SG,20-217,2006,0,,,,,0,,0,0,,1,,,,,,,Matches,86605d73
+190,Mohamed El Hankouri,ma MAR,"DF,FW",Standard Liège,29-184,1997,0,,,,,0,,0,0,,1,,,,,,,Matches,d3a7f047
+191,Kenan Haroun,be BEL,MF,Genk,20-180,2006,1,16,16,1.1,0.2,0,,0,1,16,1,3.00,1,0,+1,+5.63,+5.44,Matches,d61bb6e7
+192,Dogucan Haspolat,tr TUR,MF,Westerlo,26-324,2000,5,409,82,28.4,4.5,5,82,2,0,,0,0.80,4,6,-2,-0.44,0.00,Matches,f0f64209
+193,Taiga Hata,jp JPN,DF,Sint-Truiden,24-346,2002,16,963,60,66.9,10.7,10,86,8,6,18,0,1.13,23,21,+2,+0.19,-0.19,Matches,3893611d
+194,Ibe Hautekiet,be BEL,DF,Standard Liège,24-263,2002,15,1349,90,93.7,15.0,15,90,14,0,,0,1.40,23,23,0,0.00,+1.98,Matches,2ca07ad3
+195,Nikki Havenaar,jp JPN,DF,Union SG,31-319,1995,9,533,59,37.0,5.9,6,83,5,3,13,5,2.56,12,4,+8,+1.35,-1.13,Matches,ebcd0318
+196,Tobias Hedl,at AUT,"MF,FW",Zulte Waregem,23-351,2003,16,1087,68,75.5,12.1,13,78,3,3,22,0,1.19,18,23,-5,-0.41,-0.41,Matches,d7b39331
+197,Justin Heekeren,de GER,GK,Anderlecht,26-035,2000,0,,,,,0,,0,0,,16,,,,,,,Matches,309ff595
+198,Matteo Heremans,be BEL,MF,OH Leuven,20-358,2006,0,,,,,0,,0,0,,3,,,,,,,Matches,2be0d032
+199,Charles Herrmann,de GER,MF,Cercle Brugge,20-345,2006,6,215,36,14.9,2.4,2,62,0,4,23,0,1.67,4,1,+3,+1.26,+1.99,Matches,9ba728b8
+200,Daan Heymans,be BEL,"MF,FW",Genk,27-200,1999,15,859,57,59.7,9.5,9,84,4,6,18,0,1.47,17,11,+6,+0.63,+0.94,Matches,6d70c771
+201,Bryan Heynen,be BEL,MF,Genk,29-329,1997,16,1418,89,98.5,15.8,16,89,14,0,,0,1.38,27,22,+5,+0.32,+4.41,Matches,360e3062
+202,Niko Horvat,hr CRO,MF,Zulte Waregem,18-170,2008,1,9,9,0.6,0.1,0,,0,1,9,4,0.00,1,0,+1,+10.00,+10.38,Matches,5f1d0f8d
+203,Ilan Hurtevent,be BEL,MF,Union SG,21-221,2005,5,77,15,5.3,0.9,0,,0,5,15,4,3.00,6,0,+6,+7.01,+5.23,Matches,c08dd420
+204,Aaron Ibrahim,be BEL,DF,Antwerp,18-152,2008,4,265,66,18.4,2.9,3,68,0,1,62,0,1.00,3,4,-1,-0.34,+0.27,Matches,13897351
+205,Chukwubuikem Ikwuemesi,ng NGA,FW,OH Leuven,25-149,2001,7,357,51,24.8,4.0,4,78,1,3,16,6,0.14,2,7,-5,-1.26,-1.26,Matches,c6db4f29
+206,Marco Ilaimaharitra,mg MAD,MF,Standard Liège,31-159,1995,6,135,23,9.4,1.5,1,89,0,5,9,5,1.67,2,6,-4,-2.67,-2.80,Matches,2ef25344
+207,Marko Ilić,rs SRB,GK,Kortrijk,28-332,1998,11,990,90,68.8,11.0,11,90,11,0,,0,0.36,5,23,-18,-1.64,-0.24,Matches,2010815f
+208,Mustapha Isah,ng NGA,FW,La Louvière,22-162,2004,16,1333,83,92.6,14.8,16,83,7,0,,0,0.75,18,28,-10,-0.68,+1.85,Matches,bc55e9d8
+209,Nelson Ishiwatari,jp JPN,MF,Sint-Truiden,21-236,2005,14,903,65,62.7,10.0,10,81,6,4,24,1,1.21,26,18,+8,+0.80,+1.47,Matches,ab2bc47e
+210,Joël Ito,be BEL,MF,La Louvière,28-280,1998,5,186,37,12.9,2.1,2,60,0,3,22,2,0.60,2,5,-3,-1.45,-0.73,Matches,638cfe49
+211,Junya Itō,jp JPN,MF,Genk,33-298,1993,16,1220,76,84.7,13.6,15,81,7,1,8,0,1.38,27,21,+6,+0.44,+1.26,Matches,dbd3a428
+212,Nikola Ivezić,me MNE,GK,Lommel,23-275,2003,0,,,,,0,,0,0,,15,,,,,,,Matches,f898aaa5
+213,Nordin Jackers,be BEL,GK,Club Brugge,29-118,1997,0,,,,,0,,0,0,,6,,,,,,,Matches,a98a9189
+214,Laurent Jans,lu LUX,DF,Beveren,34-149,1992,15,1270,85,88.2,14.1,15,85,12,0,,0,1.40,17,19,-2,-0.14,+1.45,Matches,0fbb73c2
+215,Christophe Janssens,be BEL,DF,Beveren,28-298,1998,15,1311,87,91.0,14.6,15,87,13,0,,0,1.20,16,24,-8,-0.55,-2.64,Matches,63396eff
+216,Wolke Janssens,be BEL,DF,Sint-Truiden,31-355,1995,4,207,52,14.4,2.3,2,79,1,2,25,12,1.00,3,6,-3,-1.30,-1.82,Matches,6fe7f397
+217,Sylvester Jasper,bg BUL,"FW,MF",Standard Liège,25-110,2001,5,46,9,3.2,0.5,0,,0,5,9,8,0.80,2,4,-2,-3.91,-3.91,Matches,a9f04944
+218,Owen Jochmans,be BEL,GK,OH Leuven,23-338,2003,0,,,,,0,,0,0,,5,,,,,,,Matches,ef32c87b
+219,Andreas Jungdal,dk DEN,GK,Westerlo,24-313,2002,16,1440,90,100.0,16.0,16,90,16,0,,0,1.13,30,37,-7,-0.44,,Matches,66c6680a
+220,Heriberto Jurado,mx MEX,MF,Cercle Brugge,21-363,2005,0,,,,,0,,0,0,,2,,,,,,,Matches,7d014cb0
+221,Moïse Kaboré,bf BFA,"FW,MF",Beveren,20-012,2006,15,895,60,62.2,9.9,11,72,0,4,27,0,1.40,15,14,+1,+0.10,+1.09,Matches,17515a97
+222,Abdelkahar Kadri,dz ALG,MF,Gent,26-191,2000,11,562,51,39.0,6.2,8,62,0,3,23,5,1.55,9,6,+3,+0.48,-0.54,Matches,248e61fc
+223,Emmanuel Kakou,ci CIV,DF,Cercle Brugge,21-185,2005,11,761,69,52.8,8.5,9,83,6,2,6,4,1.18,10,18,-8,-0.95,-1.08,Matches,bb558d94
+224,Noah Kalonji,be BEL,MF,Anderlecht,17-254,2009,2,9,5,0.6,0.1,0,,0,2,5,2,3.00,0,0,0,0.00,-0.57,Matches,a1d34274
+225,Marco Kana,be BEL,MF,Anderlecht,24-146,2002,12,610,51,42.4,6.8,7,81,2,5,9,4,1.92,6,5,+1,+0.15,-0.72,Matches,adfdc73c
+226,Ibrahim Karamoko,fr FRA,DF,Standard Liège,25-162,2001,15,1301,87,90.3,14.5,15,87,12,0,,0,1.40,24,22,+2,+0.14,+2.73,Matches,550985aa
+227,Abdoul Karim Traoré,gn GUI,"FW,MF",OH Leuven,19-354,2007,9,349,39,24.2,3.9,4,56,0,5,25,0,0.89,4,5,-1,-0.26,+0.07,Matches,cad753bd
+228,Giorgi Kavlashvili,ge GEO,GK,Union SG,19-342,2007,0,,,,,0,,0,0,,2,,,,,,,Matches,00947140
+229,Joris Kayembe,cd COD,DF,Genk,32-146,1994,14,1163,83,80.8,12.9,14,83,6,0,,2,1.36,24,17,+7,+0.54,+1.52,Matches,4657faba
+230,Bryang Kayo,us USA,MF,OH Leuven,24-158,2002,3,38,13,2.6,0.4,0,,0,3,13,7,0.33,0,0,0,0.00,+0.32,Matches,84cc3a76
+231,Check Keita,ml MLI,DF,Charleroi,23-274,2003,14,1258,90,87.4,14.0,14,90,13,0,,0,1.71,26,22,+4,+0.29,-2.19,Matches,c9f2f83a
+232,Sekou Keita,be BEL,FW,Union SG,20-244,2006,1,20,20,1.4,0.2,0,,0,1,20,1,3.00,0,0,0,0.00,-2.09,Matches,d6d5e7ef
+233,Zoumana Keita,de GER,DF,Anderlecht,21-046,2005,0,,,,,0,,0,0,,4,,,,,,,Matches,e7187ad9
+234,Stephane Keller,cm CMR,DF,Beveren,25-134,2001,7,568,81,39.4,6.3,6,90,6,1,28,2,1.57,6,4,+2,+0.32,+1.04,Matches,89d1e9fa
+235,Mory Kera,be BEL,MF,Charleroi,18-189,2008,4,165,41,11.5,1.8,2,68,0,2,15,11,2.00,3,1,+2,+1.09,+0.60,Matches,b66900ae
+236,Yassine Khalifi,ma MAR,MF,Charleroi,21-145,2005,15,1251,83,86.9,13.9,15,83,8,0,,0,1.93,30,22,+8,+0.58,+0.10,Matches,092ff45c
+237,Jakob Kiilerich,dk DEN,DF,Zulte Waregem,26-236,2000,16,1440,90,100.0,16.0,16,90,16,0,,0,1.19,24,29,-5,-0.31,,Matches,6962bd71
+238,Seiji Kimura,jp JPN,DF,Westerlo,25-130,2001,14,1252,89,86.9,13.9,14,89,13,0,,2,1.00,26,33,-7,-0.50,-0.50,Matches,1a2063c6
+239,Maksim Kireev,by BLR,FW,Mechelen,22-176,2004,3,52,17,3.6,0.6,0,,0,3,17,8,0.00,0,3,-3,-5.19,-4.35,Matches,0b3a5f59
+240,Hervé Koffi,bf BFA,GK,Union SG,30-077,1996,15,1350,90,93.8,15.0,15,90,15,0,,1,2.60,38,9,+29,+1.93,-2.07,Matches,faf873a7
+241,Rudy Kohon,fr FRA,"DF,MF",Kortrijk,22-223,2004,8,624,78,43.3,6.9,7,87,4,1,15,6,0.13,2,18,-16,-2.31,-1.32,Matches,9cd28348
+242,Leo Kokubo,jp JPN,GK,Sint-Truiden,25-343,2001,16,1440,90,100.0,16.0,16,90,16,0,,0,1.13,36,32,+4,+0.25,,Matches,ac83bce2
+243,Don-Angelo Konadu,nl NED,FW,Lommel,20-243,2006,14,1181,84,82.0,13.1,14,84,7,0,,0,1.43,19,16,+3,+0.23,+0.92,Matches,205bd649
+244,Cheick Konaté,ml MLI,DF,Beveren,22-274,2004,1,88,88,6.1,1.0,1,88,0,0,,4,0.00,1,3,-2,-2.05,-1.85,Matches,6ce2cdf0
+245,Valy Konaté,ci CIV,"MF,DF",Cercle Brugge,20-048,2006,10,853,85,59.2,9.5,10,85,5,0,,0,0.60,10,19,-9,-0.95,-1.26,Matches,c49b70ed
+246,Geoffrey Kondo,fr FRA,DF,Cercle Brugge,24-244,2002,15,1271,85,88.3,14.1,14,90,14,1,11,0,1.27,20,21,-1,-0.07,+3.12,Matches,e3a5316a
+247,Elhadji Koné,ml MLI,FW,Cercle Brugge,20-363,2006,0,,,,,0,,0,0,,2,,,,,,,Matches,2bea64e5
+248,Mohamed Koné,ci CIV,GK,Charleroi,24-300,2002,15,1349,90,93.7,15.0,15,90,14,0,,0,1.80,31,23,+8,+0.53,-0.46,Matches,24f1fe8c
+249,Josué Kongolo,be BEL,DF,Genk,20-263,2006,16,1440,90,100.0,16.0,16,90,16,0,,0,1.38,27,23,+4,+0.25,,Matches,2230f979
+250,Tian Koren,si SVN,MF,Club Brugge,17-154,2009,5,33,7,2.3,0.4,0,,0,5,7,4,2.60,1,0,+1,+2.73,+1.45,Matches,be095bb9
+251,Krys Kouassi,fr FRA,FW,Cercle Brugge,19-299,2007,10,240,24,16.7,2.7,1,80,0,9,18,3,0.60,6,8,-2,-0.75,-0.38,Matches,0f5e3c6b
+252,Therence Koudou,fr FRA,"MF,DF",Mechelen,22-019,2004,15,1329,89,92.3,14.8,15,89,13,0,,1,1.07,16,32,-16,-1.08,-1.08,Matches,059a83b8
+253,Ilias Koutsoupias,gr GRE,MF,Anderlecht,25-236,2001,8,425,53,29.5,4.7,5,76,2,3,15,4,2.25,8,2,+6,+1.27,+1.00,Matches,d19203f5
+254,Mátyás Kovács,hu HUN,MF,La Louvière,23-178,2003,9,279,31,19.4,3.1,3,49,0,6,22,2,0.44,2,8,-6,-1.94,-1.39,Matches,c87076b1
+255,Goduine Koyalipou,cf CTA,FW,Kortrijk,26-320,2000,16,1082,68,75.1,12.0,13,78,4,3,25,0,0.38,6,23,-17,-1.41,+0.60,Matches,2659a508
+256,Ondřej Kričfaluši,cz CZE,DF,Union SG,22-298,2004,10,731,73,50.8,8.1,8,90,7,2,6,1,2.80,24,4,+20,+2.46,+0.81,Matches,b68bcbda
+257,Léandre Kuavita,be BEL,MF,Beveren,22-215,2004,1,7,7,0.5,0.1,0,,0,1,7,7,3.00,0,0,0,0.00,+0.31,Matches,48a12f4d
+258,Reda Laalaoui,ma MAR,MF,Westerlo,21-235,2005,8,272,34,18.9,3.0,2,76,1,6,20,2,1.00,5,10,-5,-1.65,-1.50,Matches,d63b5ff1
+259,Boris lambert,be BEL,MF,Kortrijk,26-266,2000,11,574,52,39.9,6.4,7,74,2,4,13,2,0.36,2,15,-13,-2.04,-0.79,Matches,d81c072d
+260,Djibril Lamego,fr FRA,DF,La Louvière,23-310,2003,13,994,76,69.0,11.0,11,87,9,2,19,2,0.69,15,24,-9,-0.81,-0.01,Matches,63ce2500
+261,Guust Lamerand,be BEL,MF,Kortrijk,18-276,2008,0,,,,,0,,0,0,,2,,,,,,,Matches,51255903
+262,Bas Langenbick,be BEL,GK,Cercle Brugge,23-322,2003,0,,,,,0,,0,0,,7,,,,,,,Matches,e5562cfd
+263,Amando Lapage,be BEL,DF,Westerlo,22-054,2004,12,973,81,67.6,10.8,11,88,10,1,6,1,1.17,23,23,0,0.00,+1.35,Matches,431274e6
+264,Bill Lathouwers,be BEL,GK,Westerlo,27-105,1999,0,,,,,0,,0,0,,15,,,,,,,Matches,d8cb3228
+265,Dimitri Lavalée,be BEL,DF,Standard Liège,29-353,1997,5,281,56,19.5,3.1,3,90,3,2,6,1,0.60,3,9,-6,-1.92,-2.23,Matches,50e73475
+266,Tobias Lawal,at AUT,GK,Genk,26-208,2000,0,,,,,0,,0,0,,4,,,,,,,Matches,05160902
+267,Henry Lawrence,eng ENG,DF,Standard Liège,25-102,2001,11,707,64,49.1,7.9,8,82,4,3,17,5,1.45,12,13,-1,-0.13,0.00,Matches,4f1e22a0
+268,Jamie Lawrence,de GER,DF,OH Leuven,24-052,2002,12,1011,84,70.2,11.2,11,89,10,1,31,2,1.17,11,12,-1,-0.09,+0.75,Matches,ab892a73
+269,Luke Le Roux,za RSA,MF,Cercle Brugge,26-297,2000,9,772,86,53.6,8.6,9,86,7,0,,0,1.78,14,14,0,0.00,+0.94,Matches,e30117aa
+270,Lee Han-beom,kr KOR,DF,Club Brugge,24-198,2002,10,818,82,56.8,9.1,9,90,9,1,8,6,2.10,19,7,+12,+1.32,+0.02,Matches,071f2dd3
+271,Mohamed Lei Fofana,ci CIV,"DF,MF",Kortrijk,21-003,2005,9,649,72,45.1,7.2,7,88,5,2,18,4,0.33,6,11,-5,-0.69,+1.58,Matches,deda410d
+272,Félix Lemaréchal,fr FRA,MF,Club Brugge,23-147,2003,16,582,36,40.4,6.5,6,69,0,10,17,0,2.25,12,12,0,0.00,-2.20,Matches,8ca9415f
+273,Laurent Lemoine,be BEL,DF,Zulte Waregem,28-252,1998,14,1143,82,79.4,12.7,12,90,12,2,32,0,1.14,18,22,-4,-0.31,-0.01,Matches,70f1801b
+274,Matt Lendfers,be BEL,GK,Sint-Truiden,20-297,2006,0,,,,,0,,0,0,,16,,,,,,,Matches,0ceb5066
+275,Fedde Leysen,be BEL,DF,Union SG,23-176,2003,2,180,90,12.5,2.0,2,90,2,0,,0,2.00,5,1,+4,+2.00,-0.07,Matches,19b3caf7
+276,Tobe Leysen,be BEL,GK,Genk,24-298,2002,3,270,90,18.8,3.0,3,90,3,0,,9,1.00,3,5,-2,-0.67,-1.13,Matches,098525c6
+277,Tobe Leysen,be BEL,GK,OH Leuven,24-298,2002,0,,,,,0,,0,0,,3,,,,,,,Matches,098525c6
+278,Yann Liénard,fr FRA,GK,Cercle Brugge,23-291,2003,3,225,75,15.6,2.5,2,90,2,1,45,9,1.33,4,5,-1,-0.40,+0.04,Matches,5216036b
+279,Yago Lincoln,br BRA,DF,Cercle Brugge,23-336,2003,5,323,65,22.4,3.6,3,90,3,2,27,1,2.00,6,4,+2,+0.56,+1.28,Matches,54f1d0a6
+280,Enric Llansana,nl NED,MF,Anderlecht,25-264,2001,10,518,52,36.0,5.8,6,74,2,4,18,3,1.50,2,7,-5,-0.87,-2.24,Matches,6f095aa4
+281,Enrique Lofolomo,de GER,MF,Zulte Waregem,26-262,2000,15,1319,88,91.6,14.7,15,88,12,0,,0,1.20,21,25,-4,-0.27,+0.47,Matches,e20c42d6
+282,Malcolm Lohunanu-Mbasi,be BEL,FW,Mechelen,18-235,2008,15,886,59,61.5,9.8,11,74,2,4,17,1,1.07,11,18,-7,-0.71,+0.75,Matches,03d8d834
+283,Chris Lokesa,be BEL,"MF,FW",Beveren,22-055,2004,16,1116,70,77.5,12.4,13,80,5,3,27,0,1.31,15,17,-2,-0.16,+0.67,Matches,f80083c8
+284,Thierry Lutonda,be BEL,"DF,MF",La Louvière,26-066,2000,14,771,55,53.5,8.6,8,73,3,6,31,2,0.57,12,18,-6,-0.70,+0.24,Matches,22367f92
+285,Ali Maamar,ma MAR,DF,Anderlecht,21-284,2005,16,1369,86,95.1,15.2,15,88,11,1,45,0,2.06,22,13,+9,+0.59,+0.59,Matches,a5f5698d
+286,Kevin Mac Allister,ar ARG,DF,Union SG,29-055,1997,6,517,86,35.9,5.7,6,86,5,0,,0,2.67,17,3,+14,+2.44,+0.58,Matches,0cb35466
+287,Gary Magnée,be BEL,"MF,DF",Cercle Brugge,27-081,1999,16,1312,82,91.1,14.6,14,88,12,2,42,0,1.19,20,25,-5,-0.34,+1.06,Matches,8396933c
+288,Noah Makembo,be BEL,FW,La Louvière,19-293,2007,0,,,,,0,,0,0,,3,,,,,,,Matches,7a4afb17
+289,Jordi Makiese,be BEL,MF,Standard Liège,17-232,2009,1,3,3,0.2,0.0,0,,0,1,3,2,3.00,0,0,0,0.00,+0.13,Matches,a8eb26ab
+290,Abdoulie Manneh,gm GAM,MF,Cercle Brugge,22-094,2004,5,253,51,17.6,2.8,3,66,0,2,28,0,1.40,6,2,+4,+1.42,+2.26,Matches,0d8ca6b3
+291,Jearl Margaritha,cw CUW,"MF,FW",Beveren,26-266,2000,14,984,70,68.3,10.9,11,81,2,3,32,1,1.29,14,12,+2,+0.18,+1.56,Matches,be915a68
+292,Luc Marijnissen,nl NED,DF,Mechelen,23-357,2003,13,851,65,59.1,9.5,9,87,7,4,18,1,1.23,9,15,-6,-0.63,+0.89,Matches,f1a2ebc1
+293,José Marsà,es ESP,DF,Mechelen,24-303,2002,15,1230,82,85.4,13.7,14,85,10,1,45,0,1.07,16,25,-9,-0.66,+2.34,Matches,b4ecc6b6
+294,Viggo Martens,be BEL,"MF,FW",Cercle Brugge,19-362,2007,13,817,63,56.7,9.1,8,79,2,5,37,1,1.15,8,17,-9,-0.99,-1.28,Matches,88795d07
+295,Ken Masui,jp JPN,"MF,FW",Kortrijk,25-272,2001,12,764,64,53.1,8.5,9,74,2,3,31,3,0.42,5,15,-10,-1.18,+0.82,Matches,de5b8acf
+296,Kaito Matsuzawa,jp JPN,MF,Sint-Truiden,25-330,2001,15,636,42,44.2,7.1,6,71,1,9,24,1,1.13,15,15,0,0.00,-0.45,Matches,65d74eaf
+297,Noah Mawete,be BEL,"DF,MF",Beveren,21-076,2005,0,,,,,0,,0,0,,1,,,,,,,Matches,ec92e917
+298,Lucas Mbamba,be BEL,DF,Westerlo,20-142,2006,11,623,57,43.3,6.9,7,78,4,4,20,3,0.73,11,15,-4,-0.58,-0.25,Matches,c9ff8f4c
+299,Jeremy Mbambi,be BEL,DF,Sint-Truiden,18-242,2008,0,,,,,0,,0,0,,3,,,,,,,Matches,1bc22065
+300,Malick Mbaye,sn SEN,"FW,MF",Zulte Waregem,22-270,2004,10,399,40,27.7,4.4,4,66,0,6,23,0,1.10,6,7,-1,-0.23,+0.12,Matches,6d2b0ada
+301,Loïc Mbe Soh,fr FRA,DF,Sint-Truiden,25-202,2001,2,180,90,12.5,2.0,2,90,2,0,,0,1.00,4,4,0,0.00,-0.29,Matches,8f534f8e
+302,Freddy Mbemba,fr FRA,MF,Charleroi,24-016,2002,16,1030,64,71.5,11.4,12,77,2,4,26,0,1.88,25,20,+5,+0.44,-0.44,Matches,fbf4efc9
+303,Youssoupha Mbodji,sn SEN,DF,Zulte Waregem,22-357,2004,10,510,51,35.4,5.7,5,86,4,5,16,3,0.90,9,12,-3,-0.53,-0.34,Matches,3434f4f6
+304,Nathanaël Mbuku,cd COD,MF,Sint-Truiden,24-291,2002,12,664,55,46.1,7.4,8,68,1,4,30,0,1.08,15,15,0,0.00,-0.46,Matches,46750e9c
+305,Brandon Mechele,be BEL,DF,Club Brugge,33-338,1993,16,1440,90,100.0,16.0,16,90,16,0,,0,2.25,39,18,+21,+1.31,,Matches,0a6dbbf7
+306,Yaimar Medina,ec ECU,"DF,MF",Genk,22-057,2004,8,127,16,8.8,1.4,0,,0,8,16,4,0.88,0,5,-5,-3.54,-4.16,Matches,1fe8ecf7
+307,Nayel Mehssatou,cl CHI,"DF,MF",Kortrijk,24-265,2002,8,369,46,25.6,4.1,3,82,1,5,24,3,0.38,2,9,-7,-1.71,-0.19,Matches,3cc3732e
+308,Bjorn Meijer,nl NED,DF,Club Brugge,23-289,2003,1,8,8,0.6,0.1,0,,0,1,8,0,3.00,0,0,0,0.00,-1.32,Matches,95f5aae8
+309,Carlos Mejia,ec ECU,"MF,FW",Antwerp,19-161,2007,13,652,50,45.3,7.2,7,64,0,6,34,0,1.23,16,13,+3,+0.41,+1.78,Matches,d8a150c3
+310,Ryan Merlen,fr FRA,MF,Sint-Truiden,24-235,2002,15,875,58,60.8,9.7,9,82,4,6,24,1,1.13,22,18,+4,+0.41,+0.41,Matches,ef731212
+311,Lennart Mertens,be BEL,FW,Beveren,34-140,1992,12,452,38,31.4,5.0,5,77,2,7,9,4,1.17,4,11,-7,-1.39,-1.58,Matches,465d2a8e
+312,Lucas Michal,fr FRA,MF,Cercle Brugge,21-194,2005,10,214,21,14.9,2.4,1,60,0,9,17,1,1.20,4,2,+2,+0.84,+1.50,Matches,0c7b1c91
+313,Simion Michez,be BEL,MF,Mechelen,24-326,2002,12,943,79,65.5,10.5,11,84,7,1,18,1,1.25,13,20,-7,-0.67,+0.96,Matches,f6a06050
+314,Nacho Miras,es ESP,GK,Mechelen,29-166,1997,10,900,90,62.5,10.0,10,90,10,0,,4,0.60,11,25,-14,-1.40,-1.07,Matches,b0ba77a5
+315,Robin Mirisola,be BEL,FW,Genk,20-024,2006,1,4,4,0.3,0.0,0,,0,1,4,3,0.00,0,0,0,0.00,-0.25,Matches,dee3f1e1
+316,Robin Mirisola,be BEL,FW,OH Leuven,20-024,2006,11,853,78,59.2,9.5,10,83,5,1,19,0,1.45,14,9,+5,+0.53,+2.06,Matches,dee3f1e1
+317,Nikola Mituljikić,rs SRB,MF,Zulte Waregem,23-346,2003,4,91,23,6.3,1.0,0,,0,4,23,6,1.75,2,2,0,0.00,+0.33,Matches,28e61ffe
+318,Relebohile Mofokeng,za RSA,"FW,MF",Union SG,22-070,2004,15,874,58,60.7,9.7,11,71,1,4,24,1,2.60,23,7,+16,+1.65,-1.06,Matches,25c3fb97
+319,Tobias Mohr,de GER,"DF,MF",Standard Liège,31-130,1995,12,273,23,19.0,3.0,3,72,0,9,6,4,1.33,5,11,-6,-1.98,-2.29,Matches,9ec9c8b6
+320,Lukas Mondele,be BEL,MF,Cercle Brugge,22-278,2004,16,815,51,56.6,9.1,8,79,2,8,23,0,1.19,8,22,-14,-1.55,-2.55,Matches,2e6bd80e
+321,Gustav Mortensen,dk DEN,DF,Standard Liège,22-288,2004,13,1086,84,75.4,12.1,12,87,7,1,45,0,1.62,19,13,+6,+0.50,+2.53,Matches,9b73c630
+322,Arbnor Muja,al ALB,MF,Sint-Truiden,28-033,1998,10,330,33,22.9,3.7,2,73,0,8,23,0,1.30,10,6,+4,+1.09,+1.09,Matches,7767cb03
+323,Ahmed Mulumba,be BEL,FW,Charleroi,19-237,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,15fdc1aa
+324,Reno Münz,de GER,DF,Westerlo,21-091,2005,3,264,88,18.3,2.9,3,88,2,0,,3,1.33,5,5,0,0.00,+0.54,Matches,2a231b6b
+325,Harrison Murray-Campbell,eng ENG,"DF,MF",Kortrijk,20-150,2006,14,1071,77,74.4,11.9,12,87,9,2,11,2,0.43,6,23,-17,-1.43,+0.52,Matches,1c70b3dd
+326,Sebastian Murru,be BEL,MF,OH Leuven,19-291,2007,0,,,,,0,,0,0,,5,,,,,,,Matches,462dd30e
+327,Visar Musliu,mk MKD,DF,Sint-Truiden,32-049,1994,13,1149,88,79.8,12.8,13,88,11,0,,2,1.15,24,24,0,0.00,-1.24,Matches,9d1f0c99
+328,Moussa N'Diaye,sn SEN,DF,Anderlecht,24-197,2002,3,74,25,5.1,0.8,0,,0,3,25,0,1.00,2,1,+1,+1.22,+0.69,Matches,b28edf04
+329,Ilyes Najim,fr FRA,FW,Beveren,24-113,2002,1,17,17,1.2,0.2,0,,0,1,17,0,0.00,0,0,0,0.00,+0.32,Matches,46ae6590
+330,Luis Narh,gh GHA,FW,Antwerp,19-007,2007,11,356,32,24.7,4.0,4,63,0,7,15,1,0.73,5,7,-2,-0.51,+0.08,Matches,a8b66bdb
+331,Gakū Nawata,jp JPN,FW,Charleroi,20-156,2006,9,167,19,11.6,1.9,0,,0,9,19,3,1.67,3,3,0,0.00,-0.64,Matches,aab9b7b4
+332,Joel Ndala,eng ENG,MF,Cercle Brugge,20-215,2006,1,25,25,1.7,0.3,0,,0,1,25,0,1.00,1,0,+1,+3.60,+4.11,Matches,e0767642
+333,Michée Ndembi,be BEL,DF,Westerlo,19-181,2007,1,90,90,6.3,1.0,1,90,1,0,,2,0.00,1,5,-4,-4.00,-3.80,Matches,20bad933
+334,James Ndjeungoue,cm CMR,DF,Kortrijk,23-272,2003,13,927,71,64.4,10.3,11,82,8,2,10,2,0.46,6,15,-9,-0.87,+1.93,Matches,271be4a9
+335,Steve Ngoura,fr FRA,FW,Cercle Brugge,21-313,2005,16,1218,76,84.6,13.5,15,79,4,1,33,0,1.19,17,24,-7,-0.52,-0.52,Matches,731f1f5a
+336,Bernard Nguene,cm CMR,"FW,MF",Standard Liège,20-150,2006,12,645,54,44.8,7.2,8,70,0,4,22,2,1.00,9,9,0,0.00,+0.23,Matches,95915bb5
+337,Ousseynou Niang,sn SEN,MF,Union SG,25-081,2001,2,87,44,6.0,1.0,1,67,0,1,20,0,2.00,3,1,+2,+2.07,+0.01,Matches,29eeb7fa
+338,Ousseynou Niang,sn SEN,"MF,FW",Zulte Waregem,25-081,2001,9,557,62,38.7,6.2,6,76,3,3,34,2,0.89,9,11,-2,-0.32,-0.02,Matches,29eeb7fa
+339,Casper Nielsen,dk DEN,MF,Standard Liège,32-247,1994,11,864,79,60.0,9.6,10,83,7,1,30,1,1.00,13,15,-2,-0.21,-0.21,Matches,f6a90edd
+340,Severin Nioule,ci CIV,FW,Charleroi,21-304,2005,0,,,,,0,,0,0,,1,,,,,,,Matches,66a6b154
+341,Timothée Nkada,fr FRA,FW,Standard Liège,27-165,1999,1,21,21,1.5,0.2,0,,0,1,21,1,1.00,0,2,-2,-8.57,-8.57,Matches,80d1adb3
+342,Patrick Nkoa,cm CMR,DF,La Louvière,27-174,1999,8,667,83,46.3,7.4,7,88,6,1,53,4,0.50,8,15,-7,-0.94,-0.25,Matches,70b98101
+343,Taishi Nozawa,jp JPN,GK,Antwerp,24-007,2002,16,1440,90,100.0,16.0,16,90,16,0,,0,1.00,23,32,-9,-0.56,,Matches,f7d2b7fe
+344,Bruny Nsimba,be BEL,FW,Standard Liège,26-271,2000,14,230,16,16.0,2.6,0,,0,14,16,2,1.21,3,9,-6,-2.35,-2.65,Matches,1a72c7ba
+345,Nachon Nsingi,be BEL,FW,La Louvière,25-252,2001,0,,,,,0,,0,0,,1,,,,,,,Matches,a373ffb1
+346,Erick Nunes,br BRA,"MF,DF",Cercle Brugge,22-306,2004,13,347,27,24.1,3.9,4,52,0,9,15,1,1.15,7,9,-2,-0.52,-0.11,Matches,5fdab099
+347,Roggerio Nyakossi,ch SUI,DF,OH Leuven,22-353,2004,14,1230,88,85.4,13.7,14,88,9,0,,2,1.21,14,17,-3,-0.22,+0.64,Matches,2e64644b
+348,Sverre Nypan,no NOR,MF,Lommel,20-013,2006,11,765,70,53.1,8.5,10,73,6,1,33,0,1.27,11,12,-1,-0.12,-0.38,Matches,3dde85f2
+349,Mardochee Nzita,be BEL,DF,Charleroi,26-311,2000,13,941,72,65.3,10.5,11,84,7,2,11,0,2.00,17,11,+6,+0.57,+0.03,Matches,a037aeb5
+350,Elijah Odede,ng NGA,FW,Lommel,19-354,2007,0,,,,,0,,0,0,,7,,,,,,,Matches,bbf47c80
+351,Sixtus Ogbuehi,ng NGA,FW,Kortrijk,23-292,2003,9,276,31,19.2,3.1,2,82,1,7,16,3,0.44,1,4,-3,-0.98,+0.72,Matches,3d034807
+352,Takuya Ogiwara,jp JPN,MF,OH Leuven,27-039,1999,11,383,35,26.6,4.3,4,73,0,7,13,2,1.09,5,5,0,0.00,+0.43,Matches,b9feac8a
+353,Noa Ojea Cobiella,be BEL,MF,Anderlecht,17-144,2009,5,117,23,8.1,1.3,1,64,0,4,13,2,2.00,1,1,0,0.00,-0.61,Matches,06688c1a
+354,Yllan Okou,fr FRA,DF,La Louvière,24-009,2002,12,1060,88,73.6,11.8,12,88,10,0,,2,0.67,13,25,-12,-1.02,-0.78,Matches,fa753b79
+355,Darius Olaru,ro ROU,MF,Union SG,28-304,1998,7,220,31,15.3,2.4,2,66,0,5,18,9,2.71,4,1,+3,+1.23,-0.99,Matches,9a129e64
+356,Victor Olatunji,ng NGA,FW,Beveren,27-118,1999,7,291,42,20.2,3.2,2,90,2,5,22,1,1.14,4,6,-2,-0.62,-0.38,Matches,743ffce1
+357,Aimé Omgba,nl NED,MF,Gent,24-071,2002,11,337,31,23.4,3.7,3,79,2,8,12,2,1.73,11,7,+4,+1.07,+0.33,Matches,0a3fa0cd
+358,Andrew Omobamidele,ie IRL,DF,Anderlecht,24-192,2002,5,258,52,17.9,2.9,2,90,2,3,26,3,3.00,5,1,+4,+1.40,+1.01,Matches,c393a6c4
+359,Jayden Onia Seke,be BEL,"MF,FW",Anderlecht,17-238,2009,7,372,53,25.8,4.1,4,66,0,3,36,6,2.00,8,6,+2,+0.48,-0.11,Matches,93c5a3b9
+360,Davis Opoku,be BEL,MF,OH Leuven,19-064,2007,16,1170,73,81.3,13.0,12,85,6,4,38,0,1.06,14,16,-2,-0.15,+0.85,Matches,7d23db7d
+361,Amine Ouahabi,ma MAR,MF,Mechelen,18-181,2008,0,,,,,0,,0,0,,6,,,,,,,Matches,922c9cf0
+362,Zakaria El Ouahdi,ma MAR,DF,Genk,25-001,2001,4,335,84,23.3,3.7,4,84,2,0,,0,1.75,12,6,+6,+1.61,+1.77,Matches,a3d79d3c
+363,Kader Ouattara,bf BFA,MF,Cercle Brugge,21-220,2005,7,170,24,11.8,1.9,2,63,0,5,9,2,1.57,4,6,-2,-1.06,-0.70,Matches,abe0019a
+364,Cheick Oumar Conde,gn GUI,MF,Beveren,26-159,2000,13,694,53,48.2,7.7,7,74,3,6,30,2,1.23,9,14,-5,-0.65,-0.65,Matches,2f88752d
+365,Dago Ourega,fr FRA,"DF,MF",Westerlo,22-087,2004,9,743,83,51.6,8.3,9,83,6,0,,0,1.56,23,16,+7,+0.85,+2.66,Matches,8e2df240
+366,Aiham Ousou,sy SYR,DF,Charleroi,26-357,2000,14,1260,90,87.5,14.0,14,90,14,0,,0,1.86,29,22,+7,+0.50,-0.50,Matches,2973a975
+367,Henry Oware,gh GHA,DF,Lommel,22-275,2004,3,128,43,8.9,1.4,2,59,0,1,11,2,0.67,2,1,+1,+0.70,+0.70,Matches,70497a05
+368,Halil Özdemir,tr TUR,MF,Mechelen,21-136,2005,3,42,14,2.9,0.5,0,,0,3,14,5,1.33,1,1,0,0.00,+1.03,Matches,3034f6ad
+369,Adrián Palacios,ve VEN,DF,Genk,22-208,2004,1,14,14,1.0,0.2,0,,0,1,14,0,1.00,0,1,-1,-6.43,-6.74,Matches,9a521513
+370,Tristan Panduro,dk DEN,MF,Zulte Waregem,18-356,2008,1,7,7,0.5,0.1,0,,0,1,7,6,1.00,0,0,0,0.00,+0.31,Matches,31b0e88a
+371,Maksim Paskotši,ee EST,DF,Gent,23-347,2003,12,920,77,63.9,10.2,9,90,8,3,37,4,1.83,18,12,+6,+0.59,-0.62,Matches,8bde9ba6
+372,Afonso Patrão,pt POR,FW,Westerlo,19-332,2007,0,,,,,0,,0,0,,3,,,,,,,Matches,df6d42ee
+373,Louis Patris,be BEL,"MF,DF",Union SG,25-208,2001,16,1335,83,92.7,14.8,16,83,9,0,,0,2.63,39,10,+29,+1.96,-1.47,Matches,9befa3cf
+374,Wilguens Paugain,ht HAI,DF,Zulte Waregem,25-130,2001,4,214,54,14.9,2.4,2,80,0,2,28,2,1.25,3,3,0,0.00,+0.37,Matches,4385ee98
+375,Ivan Pavlic,be BEL,MF,Union SG,25-052,2001,1,2,2,0.1,0.0,0,,0,1,2,12,3.00,1,0,+1,+45.00,+43.00,Matches,810ac0e3
+376,Marcos Peano,ar ARG,GK,La Louvière,28-078,1998,16,1431,89,99.4,15.9,16,89,15,0,,0,0.75,20,32,-12,-0.75,+9.25,Matches,e40f365c
+377,Kjell Peersman,be BEL,GK,Gent,22-225,2004,0,,,,,0,,0,0,,16,,,,,,,Matches,9843fb13
+378,Joey Pelupessy,id IDN,MF,Lommel,33-231,1993,15,1261,84,87.6,14.0,15,84,11,0,,0,1.20,16,19,-3,-0.21,-2.23,Matches,f9575abf
+379,Léo Pétrot,fr FRA,DF,Anderlecht,29-261,1997,16,1395,87,96.9,15.5,16,87,15,0,,0,2.06,23,11,+12,+0.77,+6.77,Matches,00638016
+380,Patrick Pflücke,de GER,MF,Charleroi,30-032,1996,16,1123,70,78.0,12.5,16,70,1,0,,0,1.88,24,19,+5,+0.40,-0.73,Matches,1baf075c
+381,Anthony Philips,be BEL,MF,Kortrijk,17-269,2009,10,549,55,38.1,6.1,6,75,2,4,26,2,0.20,4,16,-12,-1.97,-0.65,Matches,81883c5e
+382,Matthias Pieklak,be BEL,GK,Lommel,20-109,2006,16,1440,90,100.0,16.0,16,90,16,0,,0,1.31,21,20,+1,+0.06,,Matches,10f2ea83
+383,Lucas Pirard,be BEL,GK,Standard Liège,31-297,1995,2,145,73,10.1,1.6,1,90,1,1,55,14,0.50,2,2,0,0.00,+0.14,Matches,85f61a89
+384,Naël Piron,be BEL,DF,Charleroi,18-095,2008,0,,,,,0,,0,0,,1,,,,,,,Matches,53fcda1e
+385,Ewoud Pletinckx,be BEL,DF,OH Leuven,26-083,2000,15,1074,72,74.6,11.9,12,87,11,3,8,0,1.07,13,19,-6,-0.50,-0.75,Matches,cdf68d61
+386,Suf Podgoreanu,il ISR,MF,Kortrijk,24-346,2002,7,242,35,16.8,2.7,2,60,0,5,24,3,0.57,1,6,-5,-1.86,-0.36,Matches,d697a2d0
+387,Snayder Porozo,ec ECU,"FW,MF",Antwerp,19-234,2007,14,657,47,45.6,7.3,7,64,0,7,29,1,0.71,15,19,-4,-0.55,+0.03,Matches,1fb22224
+388,Freddie Potts,eng ENG,MF,Club Brugge,23-111,2003,15,1277,85,88.7,14.2,14,89,11,1,32,0,2.33,37,15,+22,+1.55,+2.10,Matches,86bf27f0
+389,Dennis Praet,be BEL,MF,Mechelen,32-232,1994,16,1109,69,77.0,12.3,12,82,5,4,32,0,1.00,10,26,-16,-1.30,-1.30,Matches,86695068
+390,Joedrick Pupe,be BEL,DF,Sint-Truiden,29-211,1997,14,975,70,67.7,10.8,11,84,6,3,18,2,1.07,24,21,+3,+0.28,+0.08,Matches,5b57b3c7
+391,Théo Radelet,be BEL,GK,La Louvière,19-047,2007,1,7,7,0.5,0.1,0,,0,1,7,15,0.00,0,1,-1,-12.86,-12.10,Matches,e0637b60
+392,Benito Raman,be BEL,FW,Mechelen,32-055,1994,11,492,45,34.2,5.5,6,60,0,5,27,1,1.00,8,10,-2,-0.37,+0.96,Matches,867501bf
+393,Christiaan Ravych,be BEL,DF,Genk,24-155,2002,5,347,69,24.1,3.9,4,87,2,1,1,7,1.40,6,5,+1,+0.26,+0.01,Matches,dd8c04a9
+394,Christiaan Ravych,be BEL,DF,Cercle Brugge,24-155,2002,3,270,90,18.8,3.0,3,90,3,0,,0,0.67,5,6,-1,-0.33,+0.13,Matches,dd8c04a9
+395,Oleg Reabciuk,md MDA,DF,Anderlecht,28-350,1998,1,90,90,6.3,1.0,1,90,1,0,,4,0.00,0,4,-4,-4.00,-4.87,Matches,6c249ea7
+396,Semm Renders,be BEL,DF,Antwerp,19-015,2007,11,845,77,58.7,9.4,11,77,5,0,,3,1.09,13,16,-3,-0.32,+0.59,Matches,42dacb37
+397,Alexander Reumers,be BEL,FW,Lommel,19-249,2007,4,60,15,4.2,0.7,0,,0,4,15,10,2.25,1,0,+1,+1.50,+1.50,Matches,26f1283a
+398,Tom Reyners,be BEL,MF,Lommel,26-256,2000,15,937,62,65.1,10.4,10,83,5,5,22,1,1.33,12,11,+1,+0.10,+0.10,Matches,c4cafe32
+399,Dante Rigo,be BEL,MF,Beveren,28-021,1998,1,4,4,0.3,0.0,0,,0,1,4,3,3.00,0,0,0,0.00,+0.31,Matches,223158da
+400,Jannik Robatsch,at AUT,DF,Beveren,22-004,2004,6,75,13,5.2,0.8,0,,0,6,13,7,1.17,0,0,0,0.00,+0.33,Matches,65592e65
+401,Milan Robberechts,be BEL,MF,Club Brugge,22-303,2004,3,30,10,2.1,0.3,0,,0,3,10,5,2.00,1,1,0,0.00,-1.34,Matches,81e4f7ff
+402,Lukas Rocha Torres,be BEL,FW,Cercle Brugge,21-304,2005,0,,,,,0,,0,0,,1,,,,,,,Matches,f6a1938a
+403,Jamie Roche,se SWE,"MF,DF",Kortrijk,25-271,2001,9,734,82,51.0,8.2,8,90,8,1,14,0,0.56,5,15,-10,-1.23,+0.69,Matches,dbdbddb0
+404,Kevin Rodríguez,ec ECU,FW,Union SG,26-303,2000,10,498,50,34.6,5.5,6,67,0,4,25,0,2.80,15,3,+12,+2.17,+0.16,Matches,189fb038
+405,Davy Roef,be BEL,GK,Gent,32-329,1994,16,1440,90,100.0,16.0,16,90,16,0,,0,2.00,28,15,+13,+0.81,,Matches,6fe2aba3
+406,Milan Roganović,me MNE,DF,Genk,21-065,2005,4,37,9,2.6,0.4,0,,0,4,9,6,0.80,0,2,-2,-4.86,-5.25,Matches,77489aa3
+407,Nicolas Rommens,be BEL,"DF,MF",Lommel,32-015,1994,7,303,43,21.0,3.4,3,67,1,4,25,2,1.71,7,1,+6,+1.78,+2.18,Matches,f1afb849
+408,Jakob Romsaas,no NOR,MF,Charleroi,22-230,2004,16,1263,79,87.7,14.0,15,83,9,1,17,0,1.88,25,19,+6,+0.43,-1.10,Matches,eeb03fcd
+409,Léandro Rousseau,be BEL,FW,La Louvière,23-178,2003,13,512,39,35.6,5.7,5,73,1,8,19,2,0.69,8,10,-2,-0.35,+0.72,Matches,c2159c0b
+410,Triston Rowe,eng ENG,DF,Charleroi,20-228,2006,12,614,51,42.6,6.8,5,90,5,7,23,0,1.50,16,13,+3,+0.44,-0.21,Matches,3fcc22d5
+411,Gilles Ruyssen,be BEL,DF,Kortrijk,32-197,1994,8,567,71,39.4,6.3,6,90,6,2,14,8,0.13,2,16,-14,-2.22,-1.09,Matches,87cc352c
+412,Kyriani Sabbe,be BEL,DF,Club Brugge,21-340,2005,15,1194,80,82.9,13.3,15,80,6,0,,0,2.20,33,13,+20,+1.51,+1.14,Matches,585d0192
+413,Shunsuke Saito,jp JPN,MF,Westerlo,21-250,2005,16,1201,75,83.4,13.3,15,78,3,1,27,0,1.13,23,30,-7,-0.52,-0.52,Matches,feee999b
+414,Isa Sakamoto,jp JPN,MF,Westerlo,23-128,2003,16,1143,71,79.4,12.7,15,75,2,1,18,0,1.13,20,26,-6,-0.47,-0.17,Matches,1019bdce
+415,Ibrahim Salah,ma MAR,"MF,FW",Antwerp,25-124,2001,15,875,58,60.8,9.7,10,71,2,5,32,1,1.07,15,17,-2,-0.21,+0.91,Matches,cad3fd4d
+416,Mo Salah,be BEL,MF,Lommel,22-219,2004,2,29,15,2.0,0.3,0,,0,2,15,2,1.50,0,0,0,0.00,-0.06,Matches,c1ff8108
+417,Nathan Saliba,ca CAN,MF,Anderlecht,22-328,2004,2,143,72,9.9,1.6,2,72,0,0,,0,1.50,0,2,-2,-1.26,-2.02,Matches,44cfc681
+418,Dikeni-Rafid Salifou,tg TOG,"MF,FW",Mechelen,23-207,2003,7,423,60,29.4,4.7,5,78,3,2,17,0,0.71,4,11,-7,-1.49,-0.69,Matches,e1830c52
+419,Mouhamadou Sall,sn SEN,DF,Zulte Waregem,19-072,2007,0,,,,,0,,0,0,,2,,,,,,,Matches,c0e199bc
+420,Matisse Samoise,be BEL,"MF,DF",Gent,25-041,2001,4,302,76,21.0,3.4,4,76,1,0,,1,1.00,7,6,+1,+0.30,-0.65,Matches,3dad12fc
+421,Cisse Sandra,be BEL,MF,Westerlo,23-016,2003,15,1214,81,84.3,13.5,13,89,11,2,30,0,1.20,26,35,-9,-0.67,-1.46,Matches,2f33776f
+422,Killian Sardella,be BEL,DF,Anderlecht,24-244,2002,3,21,7,1.5,0.2,0,,0,3,7,1,3.00,1,0,+1,+4.29,+3.78,Matches,fd004d1e
+423,Emmanuel Sarfo,be BEL,DF,Genk,19-173,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,9a6a857a
+424,Nikolas Sattlberger,at AUT,DF,Genk,22-348,2004,4,113,28,7.8,1.3,1,90,1,3,8,6,1.25,1,3,-2,-1.59,-2.00,Matches,6d4b43a6
+425,Aurélien Scheidler,fr FRA,FW,Charleroi,28-211,1998,15,1217,81,84.5,13.5,15,81,6,0,,0,1.80,26,21,+5,+0.37,-1.24,Matches,bc9479b9
+426,Luca Schelfhout,be BEL,DF,Antwerp,19-104,2007,7,356,51,24.7,4.0,4,67,0,3,30,6,1.43,4,6,-2,-0.51,+0.08,Matches,645680e3
+427,Johannes Schenk,de GER,GK,Beveren,23-353,2003,16,1381,86,95.9,15.3,16,86,15,0,,0,1.31,19,23,-4,-0.26,+1.26,Matches,5b74bf2b
+428,Lucas Schoofs,be BEL,MF,Lommel,29-363,1997,16,1410,88,97.9,15.7,16,88,15,0,,0,1.31,20,20,0,0.00,-3.00,Matches,2a4828b3
+429,Rob Schoofs,be BEL,MF,Union SG,32-284,1994,10,371,37,25.8,4.1,3,83,2,7,17,3,2.80,17,2,+15,+3.64,+2.12,Matches,28871569
+430,Siebe Schrijvers,be BEL,MF,OH Leuven,30-167,1996,14,1228,88,85.3,13.6,14,88,11,0,,0,1.14,16,19,-3,-0.22,+0.63,Matches,746fec7d
+431,Christopher Scott,de GER,MF,Antwerp,24-208,2002,11,549,50,38.1,6.1,4,75,0,7,36,3,0.82,5,16,-11,-1.80,-2.01,Matches,2723ce5d
+432,Ilias Sebaoui,be BEL,MF,Sint-Truiden,25-089,2001,16,1387,87,96.3,15.4,16,87,10,0,,0,1.13,35,31,+4,+0.26,+0.26,Matches,66b52562
+433,Ralf Seuntjens,nl NED,FW,Lommel,37-259,1989,7,243,35,16.9,2.7,2,78,0,5,17,0,1.43,3,4,-1,-0.37,-0.52,Matches,214a520f
+434,Kadir Seven,tr TUR,DF,Zulte Waregem,23-241,2003,0,,,,,0,,0,0,,2,,,,,,,Matches,c82128f8
+435,Joaquin Seys,be BEL,DF,Club Brugge,21-279,2005,16,1427,89,99.1,15.9,16,89,13,0,,0,2.25,39,17,+22,+1.39,+8.31,Matches,0beabf0a
+436,Shion Shinkawa,jp JPN,MF,Sint-Truiden,19-148,2007,12,436,36,30.3,4.8,6,61,1,6,12,3,1.08,12,9,+3,+0.62,+0.53,Matches,b8026cb8
+437,Danylo Sikan,ua UKR,"FW,MF",Anderlecht,25-260,2001,14,682,49,47.4,7.6,9,68,2,5,13,2,1.93,8,8,0,0.00,-1.07,Matches,03998238
+438,Jessi da Silva,be BEL,FW,Club Brugge,18-261,2008,0,,,,,0,,0,0,,1,,,,,,,Matches,0bb343be
+439,Leonardo da Silva Lopes,pt POR,MF,Gent,28-032,1998,16,1053,66,73.1,11.7,11,86,6,5,20,0,2.00,19,12,+7,+0.60,-0.80,Matches,7dfcfd17
+440,Hugo Siquet,be BEL,DF,Club Brugge,24-176,2002,10,175,18,12.2,1.9,1,40,0,9,15,5,2.20,4,5,-1,-0.51,-2.08,Matches,c6cf860f
+441,Abdoulaye Sissako,fr FRA,MF,Sint-Truiden,28-220,1998,16,1411,88,98.0,15.7,16,88,14,0,,0,1.13,35,32,+3,+0.19,-2.91,Matches,3b602b26
+442,Ferre Slegers,be BEL,MF,Beveren,22-354,2004,13,385,30,26.7,4.3,4,65,0,9,14,3,1.15,5,11,-6,-1.40,-1.49,Matches,5ba5a4b0
+443,Matte Smets,be BEL,DF,Genk,22-362,2004,14,1259,90,87.4,14.0,14,90,13,0,,1,1.50,23,18,+5,+0.36,+0.85,Matches,d5615a3a
+444,Guilherme Smith,br BRA,MF,Union SG,23-204,2003,16,1200,75,83.3,13.3,15,78,6,1,23,0,2.63,33,8,+25,+1.87,-1.13,Matches,3e5981f7
+445,Frederic Soelle Soelle,be BEL,FW,Sint-Truiden,21-008,2005,7,355,51,24.7,3.9,4,69,0,3,26,0,0.86,9,6,+3,+0.76,+0.68,Matches,59a41525
+446,Noah Solheid,be BEL,DF,Charleroi,23-177,2003,5,212,42,14.7,2.4,2,90,2,3,11,11,2.20,6,2,+4,+1.70,+1.33,Matches,361d0621
+447,Thibo Somers,be BEL,"MF,DF",Antwerp,27-291,1999,10,793,79,55.1,8.8,10,79,7,0,,2,1.00,15,18,-3,-0.34,+0.49,Matches,64238658
+448,Yann Sommer,ch SUI,GK,Club Brugge,38-015,1988,16,1440,90,100.0,16.0,16,90,16,0,,0,2.25,39,18,+21,+1.31,,Matches,420c18a1
+449,Momodou Sonko,se SWE,MF,Gent,21-335,2005,16,1331,83,92.4,14.8,16,83,6,0,,0,2.00,24,15,+9,+0.61,-2.69,Matches,fd0a98c8
+450,Ibrahima Sory Bangoura,gn GUI,MF,Genk,22-361,2004,8,486,61,33.8,5.4,6,78,3,2,10,6,1.88,11,10,+1,+0.19,-0.10,Matches,da231120
+451,Bryan Soumaré,fr FRA,MF,La Louvière,27-324,1999,1,21,21,1.5,0.2,0,,0,1,21,4,0.00,0,0,0,0.00,+0.82,Matches,85e2d218
+452,Massamba Sow,fr FRA,DF,Charleroi,22-202,2004,6,183,31,12.7,2.0,2,80,1,4,6,5,3.00,4,1,+3,+1.48,+1.05,Matches,0378d78d
+453,Jorne Spileers,be BEL,"DF,MF",Club Brugge,21-345,2005,11,732,67,50.8,8.1,8,82,5,3,26,3,2.36,22,13,+9,+1.11,-0.42,Matches,2d65a822
+454,Nikola Storm,be BEL,"FW,MF",Westerlo,32-093,1994,8,196,25,13.6,2.2,0,,0,8,25,1,1.50,6,5,+1,+0.46,+1.04,Matches,6460189b
+455,Rok Štorman,si SVN,MF,Kortrijk,22-119,2004,7,197,28,13.7,2.2,2,53,0,5,18,0,0.14,0,4,-4,-1.83,-0.31,Matches,5a2d3986
+456,Mario Stroeykens,be BEL,MF,Anderlecht,22-094,2004,9,690,77,47.9,7.7,8,82,5,1,32,1,2.22,16,7,+9,+1.17,+1.17,Matches,f4adf2cd
+457,Ian Struyf,be BEL,DF,Mechelen,19-132,2007,3,32,11,2.2,0.4,0,,0,3,11,1,0.67,2,0,+2,+5.63,+6.78,Matches,c54804c6
+458,Noah Sy,be BEL,DF,Standard Liège,19-282,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,6bbcd1a5
+459,Serhiy Sydorchuk,ua UKR,MF,Westerlo,35-244,1991,0,,,,,0,,0,0,,4,,,,,,,Matches,c71e97ba
+460,Ross Sykes,eng ENG,DF,Union SG,27-281,1999,8,544,68,37.8,6.0,6,89,5,2,5,0,2.75,15,3,+12,+1.99,-0.12,Matches,4d0be953
+461,Massire Sylla,sn SEN,DF,Union SG,21-359,2005,13,1169,90,81.2,13.0,13,90,12,0,,1,2.69,38,10,+28,+2.16,+0.50,Matches,b4f52a27
+462,Benjamin Tahirovic,ba BIH,MF,Genk,23-304,2003,12,839,70,58.3,9.3,10,78,1,2,29,0,1.25,14,12,+2,+0.21,-0.08,Matches,eb3022c3
+463,Anas Tajaouart,ma MAR,"MF,FW",La Louvière,21-116,2005,14,540,39,37.5,6.0,5,69,1,9,22,1,0.64,11,12,-1,-0.17,+1.03,Matches,3d517fe3
+464,Kōta Takai,jp JPN,DF,Sint-Truiden,22-119,2004,7,361,52,25.1,4.0,4,79,3,3,15,4,0.86,14,8,+6,+1.50,+1.66,Matches,9f59ff55
+465,Juho Talvitie,fi FIN,MF,Lommel,21-287,2005,12,842,70,58.5,9.4,9,81,6,3,37,1,1.25,13,15,-2,-0.21,-0.67,Matches,d2e11276
+466,Franz Tangala,be BEL,"DF,MF",Zulte Waregem,21-261,2005,10,533,53,37.0,5.9,7,70,2,3,15,5,1.20,10,11,-1,-0.17,+0.23,Matches,08e1d182
+467,Anton Tanghe,be BEL,DF,Zulte Waregem,27-338,1999,0,,,,,0,,0,0,,2,,,,,,,Matches,b9a654ee
+468,Shogo Taniguchi,jp JPN,DF,Sint-Truiden,35-170,1991,13,968,74,67.2,10.8,11,84,8,2,25,2,1.31,27,24,+3,+0.28,+0.09,Matches,828a9c47
+469,Henok Teklab,de GER,MF,OH Leuven,28-046,1998,3,80,27,5.6,0.9,2,40,0,1,1,1,1.00,1,2,-1,-1.13,-0.86,Matches,640d17d5
+470,Ilian Temperman,be BEL,MF,Cercle Brugge,19-311,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,f684e7d3
+471,Rafaël Teugels,be BEL,DF,Charleroi,20-208,2006,0,,,,,0,,0,0,,7,,,,,,,Matches,7d52ee1b
+472,Jean Thierry Lazare,ci CIV,MF,Cercle Brugge,28-300,1998,5,175,35,12.2,1.9,2,64,0,3,16,3,0.40,4,3,+1,+0.51,+1.08,Matches,1d2c3e5e
+473,Dominic Thompson,eng ENG,"DF,MF",Beveren,26-159,2000,6,85,14,5.9,0.9,0,,0,6,14,9,1.67,2,1,+1,+1.06,+1.46,Matches,235a62f8
+474,Jesper Tolinsson,se SWE,DF,Lommel,23-307,2003,4,132,33,9.2,1.5,2,59,0,2,8,0,1.00,2,2,0,0.00,-0.07,Matches,1a5fa6a3
+475,Rayan Touzghar,fr FRA,MF,Standard Liège,23-066,2003,16,1118,70,77.6,12.4,13,79,4,3,30,0,1.31,19,17,+2,+0.16,+1.28,Matches,c3865081
+476,Nicolo Tresoldi,de GER,FW,Club Brugge,22-134,2004,16,1275,80,88.5,14.2,15,84,4,1,17,0,2.25,34,15,+19,+1.34,+0.25,Matches,3860ab13
+477,Alexis Trouillet,fr FRA,MF,Standard Liège,26-009,2000,15,1252,83,86.9,13.9,15,83,5,0,,0,1.40,25,20,+5,+0.36,+3.71,Matches,0a8d6b91
+478,Cheveyo Tsawa,ch SUI,MF,Club Brugge,20-023,2006,10,403,40,28.0,4.5,4,78,2,6,15,6,2.10,11,6,+5,+1.12,-0.27,Matches,7c5b59a7
+479,Josua Tshiolola,cd COD,GK,Beveren,22-019,2004,1,55,55,3.8,0.6,0,,0,1,55,12,0.00,0,1,-1,-1.64,-1.38,Matches,84184a91
+480,Emanuel Tsimba,ch SUI,FW,Westerlo,20-193,2006,9,216,24,15.0,2.4,0,,0,9,24,1,0.78,6,9,-3,-1.25,-0.96,Matches,888a17c0
+481,Yuto Tsunashima,jp JPN,DF,Antwerp,26-139,2000,14,1068,76,74.2,11.9,12,87,11,2,12,2,0.93,19,24,-5,-0.42,+0.55,Matches,4aa41d88
+482,Eran Tuypens,be BEL,DF,Antwerp,21-025,2005,6,328,55,22.8,3.6,4,74,2,2,17,2,1.17,7,10,-3,-0.82,-0.34,Matches,d8318617
+483,Serxho Ujka,al ALB,MF,Zulte Waregem,28-127,1998,15,337,22,23.4,3.7,3,59,0,12,13,1,1.20,4,4,0,0.00,+0.41,Matches,c4ed1306
+484,Kyan Vaesen,be BEL,FW,OH Leuven,25-263,2001,15,275,18,19.1,3.1,1,74,0,14,14,0,0.93,5,7,-2,-0.65,-0.42,Matches,f95cbfbc
+485,Anthony Valencia,ec ECU,MF,Antwerp,23-164,2003,3,139,46,9.7,1.5,2,57,0,1,25,0,2.33,4,1,+3,+1.94,+2.77,Matches,674dee62
+486,Kévin Van Den Kerkhof,dz ALG,DF,Charleroi,30-293,1996,16,1393,87,96.7,15.5,16,87,12,0,,0,1.88,32,22,+10,+0.65,+2.56,Matches,f6a3c84d
+487,Thomas Van den Keybus,be BEL,MF,Westerlo,25-251,2001,7,103,15,7.2,1.1,1,45,0,6,10,8,1.43,2,1,+1,+0.87,+1.41,Matches,21453b2e
+488,Hannes Van der Bruggen,be BEL,MF,Cercle Brugge,33-275,1993,10,665,67,46.2,7.4,8,78,3,2,20,2,1.60,12,11,+1,+0.14,+1.06,Matches,411fb06f
+489,Siebe Van Der Heyden,be BEL,DF,Gent,28-216,1998,15,1335,89,92.7,14.8,15,89,13,0,,0,2.13,26,11,+15,+1.01,+2.73,Matches,cf9bdd43
+490,Jason Van Duiven,nl NED,DF,Lommel,21-311,2005,16,1395,87,96.9,15.5,16,87,15,0,,0,1.31,21,19,+2,+0.13,+2.13,Matches,9b23574b
+491,Louie Van Gelder,be BEL,MF,Antwerp,17-336,2009,1,13,13,0.9,0.1,0,,0,1,13,2,1.00,3,0,+3,+20.77,+21.53,Matches,d1bf1d25
+492,Mats Van Helden,be BEL,MF,Mechelen,20-214,2006,0,,,,,0,,0,0,,3,,,,,,,Matches,aca9e4d1
+493,Rein Van Helden,be BEL,DF,Antwerp,24-161,2002,12,845,70,58.7,9.4,9,85,8,3,27,4,1.08,15,20,-5,-0.53,+0.07,Matches,f6e214c4
+494,Tijn Van Ingelgom,be BEL,GK,Mechelen,19-302,2007,0,,,,,0,,0,0,,2,,,,,,,Matches,2c747c44
+495,Jellert Van Landschoot,be BEL,"MF,FW",Kortrijk,29-127,1997,14,414,30,28.8,4.6,3,77,0,11,17,2,0.36,2,12,-10,-2.17,-0.86,Matches,0bd7029a
+496,Cedric Van Meirvenne,be BEL,"MF,FW",Mechelen,21-258,2005,16,767,48,53.3,8.5,8,71,2,8,25,0,1.00,11,21,-10,-1.17,-0.37,Matches,3b794ea1
+497,Hans Vanaken,be BEL,MF,Club Brugge,34-130,1992,15,1342,89,93.2,14.9,15,89,14,0,,0,2.20,36,17,+19,+1.27,-0.56,Matches,392a7aea
+498,Zalán Vancsa,hu HUN,"FW,MF",Lommel,22-066,2004,3,127,42,8.8,1.4,0,,0,3,42,0,1.33,4,1,+3,+2.13,+2.26,Matches,9fd1e981
+499,Emile Vandecraen,be BEL,DF,Lommel,18-235,2008,0,,,,,0,,0,0,,8,,,,,,,Matches,ecedae54
+500,Matice Vandegaer,be BEL,FW,Sint-Truiden,18-252,2008,0,,,,,0,,0,0,,1,,,,,,,Matches,8b6a7cfb
+501,Argus Vanden Driessche,be BEL,GK,Club Brugge,19-254,2007,0,,,,,0,,0,0,,10,,,,,,,Matches,eb1e28af
+502,Gerard Vandeplas,be BEL,FW,Antwerp,20-310,2006,1,25,25,1.7,0.3,0,,0,1,25,0,3.00,1,0,+1,+3.60,+4.24,Matches,143c462c
+503,Keano Vanrafelghem,be BEL,MF,Mechelen,23-152,2003,5,209,42,14.5,2.3,2,85,1,3,13,4,0.20,2,9,-7,-3.01,-2.36,Matches,dc430f29
+504,Robert-Jan Vanwesemael,be BEL,"DF,MF",Sint-Truiden,24-281,2002,15,1133,76,78.7,12.6,13,83,8,2,28,0,1.20,28,26,+2,+0.16,-0.43,Matches,753b6dd7
+505,Dante Vanzeir,be BEL,"MF,FW",Cercle Brugge,28-260,1998,12,760,63,52.8,8.4,11,66,0,1,32,1,0.83,10,20,-10,-1.18,-1.58,Matches,d682f554
+506,Andrej Vasovic,ch SUI,FW,Club Brugge,19-079,2007,1,10,10,0.7,0.1,0,,0,1,10,5,3.00,0,0,0,0.00,-1.32,Matches,aa1bd63d
+507,Kewan Vemba,be BEL,MF,Zulte Waregem,21-162,2005,1,1,1,0.1,0.0,0,,0,1,1,7,1.00,0,0,0,0.00,+0.31,Matches,5de3f5bc
+508,Rik Vercauteren,be BEL,GK,Lommel,25-207,2001,0,,,,,0,,0,0,,7,,,,,,,Matches,6589cfe0
+509,Josúe Vergara,pa PAN,FW,Gent,19-160,2007,14,925,66,64.2,10.3,10,80,2,4,33,0,1.86,17,9,+8,+0.78,-0.10,Matches,5fb2035f
+510,Rune Verheyden,be BEL,DF,Sint-Truiden,19-258,2007,0,,,,,0,,0,0,,3,,,,,,,Matches,eb14e7ba
+511,Wout Verlinden,be BEL,DF,Club Brugge,19-362,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,7d679c7e
+512,Romeo Vermant,be BEL,"MF,FW",Club Brugge,22-342,2004,15,346,23,24.0,3.8,3,75,0,12,10,1,2.33,8,4,+4,+1.04,-0.36,Matches,7db98639
+513,Arthur Vermeeren,be BEL,MF,Antwerp,21-328,2005,10,900,90,62.5,10.0,10,90,10,0,,0,0.80,11,18,-7,-0.70,-0.37,Matches,722494dc
+514,Arno Verschueren,be BEL,MF,Beveren,29-268,1997,11,694,63,48.2,7.7,7,85,6,4,25,0,1.55,12,10,+2,+0.26,+1.10,Matches,0ae2b36f
+515,Birger Verstraete,be BEL,MF,OH Leuven,32-260,1994,10,570,57,39.6,6.3,6,86,4,4,14,2,1.00,6,7,-1,-0.16,+0.26,Matches,28eaa0f3
+516,Hugo Vetlesen,no NOR,MF,Club Brugge,26-306,2000,15,970,65,67.4,10.8,12,75,1,3,22,1,2.20,28,10,+18,+1.67,+1.10,Matches,aa982b0f
+517,Jan Virgili,es ESP,"MF,FW",Club Brugge,20-159,2006,13,620,48,43.1,6.9,6,74,0,7,26,0,2.23,20,6,+14,+2.03,+1.26,Matches,fbde78a4
+518,Thibault Vlietinck,be BEL,"DF,MF",OH Leuven,29-135,1997,4,57,14,4.0,0.6,0,,0,4,14,4,2.50,3,1,+2,+3.16,+3.61,Matches,5064d4c1
+519,Matties Volckaert,be BEL,"DF,MF",Gent,24-081,2002,15,883,59,61.3,9.8,9,81,5,6,26,1,2.07,14,11,+3,+0.31,-1.31,Matches,9e100763
+520,Kiany Vroman,be BEL,GK,OH Leuven,22-345,2004,1,90,90,6.3,1.0,1,90,1,0,,8,1.00,1,1,0,0.00,+0.33,Matches,4b1a3b4b
+521,Basile Vroninks,be BEL,MF,Kortrijk,20-042,2006,2,60,30,4.2,0.7,1,45,0,1,15,0,0.00,0,4,-4,-6.00,-4.63,Matches,3dc477d6
+522,Mame Wade,sn SEN,"MF,FW",La Louvière,24-083,2002,14,712,51,49.4,7.9,8,79,3,6,13,2,0.86,8,15,-7,-0.88,-0.14,Matches,ff999f33
+523,Jahnilo Wiegel,sr SUR,GK,Westerlo,21-294,2005,0,,,,,0,,0,0,,1,,,,,,,Matches,6f66decc
+524,Kyrell Wilson,eng ENG,MF,Gent,22-031,2004,4,167,42,11.6,1.9,3,55,0,1,3,2,2.50,3,2,+1,+0.54,-0.31,Matches,aa7cbca1
+525,Marten Winkler,de GER,MF,Anderlecht,24-062,2002,12,698,58,48.5,7.8,7,78,3,5,30,1,2.00,12,7,+5,+0.64,+0.16,Matches,e0d515ef
+526,Dries Wouters,be BEL,DF,Lommel,29-338,1997,11,854,78,59.3,9.5,10,82,8,1,30,0,1.09,12,10,+2,+0.21,+0.36,Matches,568de36f
+527,Shin Yamada,jp JPN,FW,OH Leuven,26-216,2000,9,299,33,20.8,3.3,3,64,0,6,18,6,0.33,1,5,-4,-1.20,-1.13,Matches,8235bf45
+528,Yang Min-hyeok,kr KOR,MF,Westerlo,20-260,2006,6,102,17,7.1,1.1,0,,0,6,17,1,0.67,5,5,0,0.00,+0.47,Matches,fe3db176
+529,Ayumu Yokoyama,jp JPN,MF,Genk,23-303,2003,12,549,46,38.1,6.1,6,65,1,6,26,4,1.25,12,10,+2,+0.33,+0.13,Matches,4ad6aa04
+530,Prince Zagadou Tizié,ci CIV,FW,Cercle Brugge,18-180,2008,0,,,,,0,,0,0,,1,,,,,,,Matches,7ef2262d
+531,Moncef Zekri,ma MAR,DF,Mechelen,18-103,2008,1,90,90,6.3,1.0,1,90,1,0,,0,0.00,0,2,-2,-2.00,-1.07,Matches,99f34773
+532,Besfort Zeneli,se SWE,"MF,FW",Union SG,24-041,2002,16,1236,77,85.8,13.7,15,81,5,1,25,0,2.63,35,10,+25,+1.82,-1.71,Matches,6be253bf
+533,Andi Zeqiri,ch SUI,FW,Standard Liège,27-193,1999,5,235,47,16.3,2.6,3,55,0,2,36,3,0.20,3,6,-3,-1.15,-1.22,Matches,d01231f0
+534,Adem Zorgane,dz ALG,MF,Union SG,26-360,2000,14,908,65,63.1,10.1,10,84,7,4,18,0,2.71,25,4,+21,+2.08,+0.05,Matches,392b5133
+535,Łukasz Łakomy,pl POL,FW,OH Leuven,25-348,2001,9,239,27,16.6,2.7,3,60,0,6,10,7,0.89,2,5,-3,-1.13,-0.98,Matches,543b9811

@@ -354,7 +354,7 @@ Fırsat modeli "bugün performansına göre ucuz mu?" diye sorar. Geriye dönük
 * **Sınav:** 2019-2025 arasında her yıl yalnızca önceki yıllarla eğitildi (salgın indirimi nedeniyle Ocak 2020 hariç). En umutlu %10'un **%65'i** en az %25 değerlendi; genel oran %27, yalnızca en gençler seçilseydi %55. Olasılıklar gerçeğe yakındır: ortalama %65 dediklerinin %62'si arttı.
 * **Son sınav (Ocak → Aralık 2026):** en umutlu %10'un %80'i arttı, genel oran %34 (güncel değeri bulunan 2.256 oyuncu; ligden ayrılanlar sayılmadığı için biraz iyimser).
 * **Başka ligler:** Model lig adını bilerek kullanmaz. Bir lig eğitimden tamamen çıkarılıp yalnızca o ligde sınandığında sıralama başarısı en fazla 0,01 değişti (13 lig). Geçmiş sezonlar ve değer geçmişi de denendi, görülmemiş liglerde katkı vermediği için çıkarıldı.
-* **Sınırlar:** €30 milyonun üstünde iyimserdir (ortalama %30 dedi, %17 oldu). Yetenek raporu, sakatlık ve sözleşme görmez; OptiScout skorunun geçmiş yılları olmadığı için skor girdi değildir. Güncel piyasa değeri çekilmemiş ligler (MLS, Yunanistan, İsviçre) listelenmez.
+* **Sınırlar:** €30 milyonun üstünde iyimserdir (ortalama %30 dedi, %17 oldu). Yetenek raporu, sakatlık ve sözleşme görmez; OptiScout skorunun geçmiş yılları olmadığı için skor girdi değildir. Güncel piyasa değeri bulunamayan oyuncular listelenmez (22 ligin hepsinin değeri Aralık 2026 tarihlidir).
 * **Yenileme:** `python scripts/build_growth_data.py` (yılda bir; sonuçlar `data/growth_report.json`).
 
 ## 🎯 Rol Bazlı Skorlama

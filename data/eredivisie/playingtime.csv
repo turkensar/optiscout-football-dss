@@ -1,565 +1,579 @@
 ,,,,,,,Playing Time,Playing Time,Playing Time,Playing Time,Playing Time,Starts,Starts,Starts,Subs,Subs,Subs,Team Success,Team Success,Team Success,Team Success,Team Success,Team Success,,-additional
 Rk,Player,Nation,Pos,Squad,Age,Born,MP,Min,Mn/MP,Min%,90s,Starts,Mn/Start,Compl,Subs,Mn/Sub,unSub,PPM,onG,onGA,+/-,+/-90,On-Off,Matches,-9999
-1,Shiloh 't Zand,sr SUR,MF,Fortuna Sittard,23-211,2003,14,1115,80,82.6,12.4,13,84,6,1,19,0,1.64,18,16,+2,+0.16,+0.93,Matches,1569ec50
-2,Uriel van Aalst,nl NED,MF,Willem II,,,13,1109,85,82.1,12.3,13,85,9,0,,0,0.23,12,40,-28,-2.27,-1.90,Matches,ba469ddc
-3,Jonas Abbew,dk DEN,DF,ADO Den Haag,24-235,2002,10,600,60,47.6,6.7,6,74,2,4,40,1,0.80,10,13,-3,-0.45,+0.91,Matches,c93f728c
-4,Mohamed Abdalla,nl NED,MF,Ajax,17-053,2009,0,,,,,0,,0,0,,7,,,,,,,Matches,5fc208fe
-5,Aske Adelgaard,dk DEN,DF,Twente,23-031,2003,12,983,82,72.8,10.9,12,82,5,0,,3,1.92,26,11,+15,+1.37,+0.39,Matches,3397a49f
-6,Simon Adingra,ci CIV,"FW,MF",Ajax,24-344,2002,1,31,31,2.3,0.3,0,,0,1,31,1,1.00,0,0,0,0.00,-1.64,Matches,4dcec659
-7,Prince Adu-Addae Aning,nl NED,DF,Telstar,22-232,2004,7,118,17,8.7,1.3,0,,0,7,17,8,0.86,2,3,-1,-0.76,-0.11,Matches,6d0b05f5
-8,Olivier Aertssen,nl NED,DF,Zwolle,22-126,2004,15,1221,81,90.4,13.6,14,86,10,1,18,0,1.13,14,25,-11,-0.81,-2.21,Matches,69bff230
-9,Oualid Agougil,nl NED,MF,Utrecht,21-126,2005,7,364,52,27.0,4.0,5,64,0,2,23,1,1.43,7,7,0,0.00,+1.55,Matches,e87f6b66
-10,Isaiah Ahmed,cw CUW,MF,Telstar,20-348,2005,7,403,58,29.9,4.5,4,87,2,3,18,8,1.29,9,9,0,0.00,+0.95,Matches,f0f32aff
-11,Ángel Alarcón,es ESP,"MF,FW",Utrecht,22-210,2004,12,773,64,57.3,8.6,10,70,2,2,39,1,1.00,16,22,-6,-0.70,+1.02,Matches,455c26a4
-12,Gerald Alders,nl NED,"MF,DF",Telstar,21-218,2005,11,797,72,59.0,8.9,10,76,3,1,34,0,0.64,9,14,-5,-0.56,+0.25,Matches,04d6cc51
-13,Jamal Amofa,nl NED,"DF,MF",Cambuur,28-016,1998,8,465,58,34.4,5.2,5,83,3,3,17,0,1.00,6,17,-11,-2.13,-3.04,Matches,ec3e9827
-14,Nordin Amrabat,ma MAR,MF,Utrecht,39-255,1987,6,243,41,18.0,2.7,2,73,0,4,25,5,1.17,8,8,0,0.00,+1.38,Matches,7c2a398c
-15,Sofyan Amrabat,ma MAR,MF,Ajax,30-112,1996,11,692,63,51.3,7.7,6,90,6,5,30,1,2.00,22,9,+13,+1.69,+0.19,Matches,5a2cb25d
-16,Valdemar Andreasen,dk DEN,MF,AZ Alkmaar,21-320,2005,9,384,43,28.4,4.3,5,58,0,4,23,2,1.67,6,6,0,0.00,-1.02,Matches,4f9f721c
-17,Ethan Apkakou,fr FRA,MF,Cambuur,20-057,2006,6,165,28,12.2,1.8,1,45,0,5,24,9,1.17,4,4,0,0.00,+0.15,Matches,7e0f99f5
-18,Tolu Arokodare,ng NGA,FW,Ajax,26-018,2000,14,830,59,61.5,9.2,10,76,3,4,17,1,2.07,26,8,+18,+1.95,+0.91,Matches,a42760bc
-19,Wout Asselman,be BEL,MF,Cambuur,21-325,2005,3,31,10,2.3,0.3,0,,0,3,10,0,1.33,1,2,-1,-2.90,-2.83,Matches,b3296aac
-20,Julian Baas,nl NED,MF,Sparta R.,24-239,2002,9,728,81,53.9,8.1,9,81,3,0,,4,0.67,11,20,-9,-1.11,-0.24,Matches,7156acb5
-21,Youri Baas,nl NED,DF,Ajax,23-269,2003,14,1163,83,86.1,12.9,13,88,10,1,25,1,2.07,32,13,+19,+1.47,-0.94,Matches,ca002b1a
-22,Isaac Babadi,nl NED,MF,Sparta R.,21-249,2005,10,622,62,46.1,6.9,7,79,3,3,23,1,0.90,12,21,-9,-1.30,-0.56,Matches,52f7e3a7
-23,Thibo Baeten,be BEL,"DF,MF",Go Ahead Eagles,24-190,2002,15,560,37,41.5,6.2,4,76,0,11,23,0,1.33,10,14,-4,-0.64,-0.30,Matches,f976899a
-24,Alhaji Bah,nl NED,MF,Fortuna Sittard,,,0,,,,,0,,0,0,,1,,,,,,,Matches,9bdeb317
-25,Esmir Bajraktarevic,ba BIH,"MF,FW",PSV,21-276,2005,11,506,46,37.5,5.6,5,76,1,6,21,4,2.55,21,8,+13,+2.31,+0.18,Matches,dff24174
-26,Len Bakker,nl NED,GK,Zwolle,20-180,2006,0,,,,,0,,0,0,,2,,,,,,,Matches,a0da6f9f
-27,Mitchel Bakker,nl NED,"MF,DF",NEC Nijmegen,26-174,2000,7,441,63,32.7,4.9,4,90,4,3,27,0,1.29,10,7,+3,+0.61,+1.11,Matches,a8567629
-28,Jesse Bal,nl NED,FW,ADO Den Haag,20-071,2006,13,420,32,33.3,4.7,3,59,0,10,24,1,0.62,7,10,-3,-0.64,+0.43,Matches,f60ea55c
-29,Ismael Baouf,ma MAR,DF,Cambuur,20-085,2006,15,1301,87,96.4,14.5,15,87,14,0,,0,1.27,29,31,-2,-0.14,-0.14,Matches,ddb3e73f
-30,Donát Bárány,hu HUN,FW,ADO Den Haag,26-098,2000,5,86,17,6.8,1.0,0,,0,5,17,2,0.40,1,1,0,0.00,+1.00,Matches,8fc82ac0
-31,Vasilios Barkas,gr GRE,GK,Utrecht,32-195,1994,11,990,90,73.3,11.0,11,90,11,0,,1,1.00,21,36,-15,-1.36,-0.86,Matches,c2e41cfb
-32,Essiën Bassey,nl NED,DF,PSV,20-040,2006,0,,,,,0,,0,0,,1,,,,,,,Matches,ad68a9f6
-33,Jordy Bawuah,be BEL,MF,Twente,20-024,2006,5,93,19,6.9,1.0,0,,0,5,19,7,2.40,5,1,+4,+3.87,+2.80,Matches,66bc8dc6
-34,Filip Bednarek,pl POL,GK,Sparta R.,34-076,1992,8,643,80,47.6,7.1,7,90,7,1,13,7,0.63,10,18,-8,-1.12,-0.23,Matches,93b95f72
-35,Mitchell van Bergen,nl NED,MF,Sparta R.,27-106,1999,13,781,60,57.9,8.7,8,83,3,5,23,0,0.92,14,22,-8,-0.92,+0.19,Matches,0b2c9aec
-36,Thom van Bergen,nl NED,MF,Groningen,22-339,2004,15,1328,89,98.4,14.8,15,89,13,0,,0,1.13,31,32,-1,-0.07,-0.07,Matches,8455a7fa
-37,Mannou Berger,sr SUR,GK,Feyenoord,22-057,2004,0,,,,,0,,0,0,,1,,,,,,,Matches,be216bdd
-38,Steven Berghuis,nl NED,"FW,MF",Ajax,34-357,1991,10,562,56,41.6,6.2,8,66,0,2,19,0,2.30,14,6,+8,+1.28,-0.55,Matches,713c144a
-39,Jerolldino Bergraaf,nl NED,FW,AZ Alkmaar,20-159,2006,1,2,2,0.1,0.0,0,,0,1,2,4,1.00,0,0,0,0.00,-0.73,Matches,641bf367
-40,Jorn Berkhout,nl NED,MF,Cambuur,24-268,2002,3,109,36,8.1,1.2,1,76,0,2,17,11,1.33,1,4,-3,-2.48,-2.55,Matches,3a27b25b
-41,Gijs Besselink,nl NED,MF,Twente,22-178,2004,0,,,,,0,,0,0,,2,,,,,,,Matches,689b9ef0
-42,Celton Biai,pt POR,GK,Excelsior,26-120,2000,0,,,,,0,,0,0,,12,,,,,,,Matches,545599ea
-43,Nicolas Binder,at AUT,FW,Cambuur,24-332,2002,13,818,63,60.6,9.1,9,76,1,4,34,1,1.38,24,15,+9,+0.99,+2.85,Matches,4743a43f
-44,Clement Bischoff,dk DEN,MF,NEC Nijmegen,20-360,2005,13,852,66,63.1,9.5,10,81,5,3,16,1,1.15,16,15,+1,+0.11,+0.65,Matches,a1c72f3d
-45,Yves Bissouma,ml MLI,MF,Ajax,30-103,1996,7,298,43,22.1,3.3,3,72,1,4,21,1,2.43,5,2,+3,+0.91,-0.89,Matches,6c203af0
-46,Darling Bladi,fr FRA,FW,Heerenveen,22-183,2004,1,8,8,0.6,0.1,0,,0,1,8,14,3.00,0,0,0,0.00,-0.80,Matches,4a153f17
-47,Adrian Blake,eng ENG,MF,Utrecht,21-149,2005,14,423,30,31.3,4.7,2,53,0,12,26,1,0.86,10,15,-5,-1.06,+0.10,Matches,d9a21f02
-48,Daley Blind,nl NED,"DF,MF",Ajax,36-277,1990,3,32,11,2.4,0.4,0,,0,3,11,3,2.33,0,1,-1,-2.81,-4.52,Matches,691bef82
-49,Thijmen Blokzijl,nl NED,DF,Groningen,21-289,2005,15,1350,90,100.0,15.0,15,90,15,0,,0,1.13,32,33,-1,-0.07,,Matches,c75ad7ab
-50,Ofosu Boakye,nl NED,FW,Go Ahead Eagles,,,0,,,,,0,,0,0,,5,,,,,,,Matches,d6164689
-51,Pelle Boevink,nl NED,GK,Groningen,28-339,1998,0,,,,,0,,0,0,,11,,,,,,,Matches,a775d6e8
-52,Ruben van Bommel,nl NED,"MF,FW",PSV,22-130,2004,14,963,69,71.3,10.7,13,72,1,1,31,0,2.50,35,8,+27,+2.52,+1.13,Matches,c9314f57
-53,Kasper Boogaard,nl NED,"MF,DF",Willem II,20-316,2006,10,674,67,49.9,7.5,7,84,2,3,28,2,0.70,8,17,-9,-1.20,+1.46,Matches,f3075d99
-54,Gonçalo Borges,pt POR,MF,Feyenoord,25-257,2001,2,54,27,4.0,0.6,0,,0,2,27,7,0.50,1,1,0,0.00,-1.18,Matches,4d1c4a5d
-55,Kasey Bos,au AUS,DF,Excelsior,22-217,2004,10,595,60,47.2,6.6,6,82,3,4,26,1,1.10,6,16,-10,-1.51,-1.38,Matches,b4b7fa54
-56,Torben Bos,nl NED,DF,Zwolle,20-088,2006,0,,,,,0,,0,0,,2,,,,,,,Matches,f8f508c3
-57,Liam Bossin,ie IRL,GK,Feyenoord,30-149,1996,0,,,,,0,,0,0,,15,,,,,,,Matches,46eeccae
-58,Devid Bouah,it ITA,DF,Cambuur,25-120,2001,12,828,69,61.3,9.2,10,80,3,2,17,0,1.33,19,15,+4,+0.43,+1.47,Matches,8c257a54
-59,Amir Bouhamdi,nl NED,FW,PSV,18-177,2008,6,201,34,14.9,2.2,1,59,0,5,28,5,2.17,7,3,+4,+1.79,-0.48,Matches,314927c2
-60,Sami Bouhoudane,nl NED,FW,Cambuur,18-332,2008,14,513,37,38.0,5.7,4,63,1,10,26,1,1.14,9,16,-7,-1.23,-1.77,Matches,7f4486d2
-61,Rayane Bounida,be BEL,FW,Ajax,20-283,2006,5,166,33,12.3,1.8,1,69,0,4,24,4,2.20,5,3,+2,+1.08,-0.59,Matches,40323b50
-62,Aaron Bouwman,nl NED,DF,Ajax,19-105,2007,11,911,83,67.5,10.1,10,89,9,1,18,1,2.00,25,9,+16,+1.58,-0.06,Matches,78669b04
-63,Anass Bouziane,nl NED,MF,Heerenveen,,,1,6,6,0.4,0.1,0,,0,1,6,4,3.00,0,0,0,0.00,-0.80,Matches,4a59ed63
-64,Wassim Bouziane,nl NED,MF,AZ Alkmaar,19-354,2006,1,11,11,0.8,0.1,0,,0,1,11,5,3.00,1,0,+1,+8.18,+7.51,Matches,75218497
-65,Mattijs Branderhorst,nl NED,GK,Fortuna Sittard,32-345,1993,12,1080,90,80.0,12.0,12,90,12,0,,0,1.67,20,20,0,0.00,0.00,Matches,b74a2c78
-66,Nikolas Brandis,sk SVK,DF,Groningen,21-219,2005,3,49,16,3.6,0.5,0,,0,3,16,6,1.33,0,1,-1,-1.84,-1.84,Matches,6eded91c
-67,Julian Brandt,de GER,MF,Ajax,30-223,1996,14,890,64,65.9,9.9,11,74,3,3,26,0,2.21,25,11,+14,+1.42,-0.54,Matches,a167537f
-68,Gabriel Brás,pt POR,DF,NEC Nijmegen,22-261,2004,7,453,65,33.6,5.0,5,84,2,2,16,7,0.86,6,10,-4,-0.79,-1.00,Matches,8a7d7e39
-69,Oliver Braude,no NOR,DF,Heerenveen,22-293,2004,14,1214,87,89.9,13.5,14,87,11,0,,0,1.93,30,19,+11,+0.82,+0.15,Matches,409ccdb7
-70,Philip Brittijn,nl NED,"MF,DF",Fortuna Sittard,22-246,2004,14,1194,85,88.4,13.3,14,85,11,0,,0,1.64,19,20,-1,-0.08,-0.65,Matches,1275f22a
-71,Marius Broholm,no NOR,"MF,FW",Utrecht,21-350,2004,9,407,45,30.1,4.5,4,67,0,5,28,0,1.11,9,13,-4,-0.88,+0.36,Matches,b5d543e4
-72,Michael Brouwer,nl NED,GK,Sparta R.,33-324,1993,8,707,88,52.4,7.9,8,88,7,0,,0,1.00,14,21,-7,-0.89,+0.23,Matches,4f521fcf
-73,Michael Brouwer,nl NED,GK,Utrecht,33-324,1993,1,90,90,6.7,1.0,1,90,1,0,,3,0.00,1,2,-1,-1.00,+0.14,Matches,4f521fcf
-74,Patrick Brouwer,nl NED,"MF,FW",Telstar,25-267,2001,14,1216,87,90.1,13.5,14,87,12,0,,0,0.57,16,28,-12,-0.89,-2.23,Matches,838bfd05
-75,Luuk Brouwers,nl NED,MF,Heerenveen,28-222,1998,2,33,17,2.4,0.4,0,,0,2,17,2,0.50,1,1,0,0.00,-0.82,Matches,82306565
-76,Finn de Bruin,nl NED,MF,ADO Den Haag,22-250,2004,4,176,44,14.0,2.0,2,51,0,2,38,9,0.00,2,3,-1,-0.51,+0.48,Matches,16a2b69f
-77,Max Bruns,nl NED,DF,Twente,24-035,2002,6,456,76,33.8,5.1,5,90,5,1,6,0,2.17,8,6,+2,+0.39,-1.32,Matches,ff9eae4d
-78,Jan Bürger,de GER,DF,Zwolle,19-276,2007,8,200,25,14.8,2.2,1,80,0,7,17,3,1.50,5,3,+2,+0.90,+1.76,Matches,58d16724
-79,Kevin Burgsteden,nl NED,DF,Fortuna Sittard,,,1,2,2,0.1,0.0,0,,0,1,2,7,0.00,0,1,-1,-45.00,-45.07,Matches,08381c54
-80,Gani Büyükhan,nl NED,MF,Fortuna Sittard,17-065,2009,1,4,4,0.3,0.0,0,,0,1,4,12,1.00,1,0,+1,+22.50,+22.57,Matches,34d7c123
-81,Guilliano Cairo,nl NED,,Excelsior,,,2,15,8,1.2,0.2,0,,0,2,8,12,1.50,1,1,0,0.00,+0.80,Matches,2480cf31
-82,Maher Carrizo,ar ARG,MF,Ajax,20-295,2006,0,,,,,0,,0,0,,2,,,,,,,Matches,9ce60d15
-83,Gabi Caschili,nl NED,DF,Telstar,23-150,2003,8,356,45,26.4,4.0,5,62,0,3,15,3,0.88,8,14,-6,-1.52,-1.15,Matches,c4c63c88
-84,Yoann Cathline,fr FRA,"FW,MF",Utrecht,24-142,2002,15,1078,72,79.9,12.0,13,77,4,2,37,0,1.00,19,34,-15,-1.25,-0.59,Matches,4db5915d
-85,Jason Ceka,de GER,"MF,FW",Cambuur,27-031,1999,9,638,71,47.3,7.1,7,81,2,2,34,2,1.67,19,13,+6,+0.85,+1.86,Matches,92b719a1
-86,Mateo Chávez,mx MEX,DF,AZ Alkmaar,22-213,2004,15,1136,76,84.1,12.6,14,80,6,1,13,0,1.80,24,16,+8,+0.63,-0.63,Matches,f82246a1
-87,Tjaronn Chery,sr SUR,"MF,FW",NEC Nijmegen,38-190,1988,12,1020,85,75.6,11.3,12,85,8,0,,3,1.00,15,22,-7,-0.62,-1.98,Matches,71031a25
-88,Jasper Cillessen,nl NED,GK,Go Ahead Eagles,37-233,1989,5,450,90,33.3,5.0,5,90,5,0,,1,1.20,4,11,-7,-1.40,-1.40,Matches,04ac8285
-89,Alessandro Ciranni,be BEL,MF,Willem II,30-166,1996,7,251,36,18.6,2.8,2,79,1,5,19,8,0.29,3,13,-10,-3.59,-2.03,Matches,38d40896
-90,Ibrahim Cissoko,nl NED,MF,Zwolle,23-260,2003,13,562,43,41.6,6.2,8,57,0,5,22,2,1.15,6,9,-3,-0.48,+0.20,Matches,abddf25d
-91,Jordy Clasie,nl NED,MF,AZ Alkmaar,35-167,1991,11,535,49,39.6,5.9,5,72,1,6,30,2,1.64,13,11,+2,+0.34,-0.66,Matches,31c01b85
-92,Pelle Clement,nl NED,MF,Groningen,30-206,1996,15,1284,86,95.1,14.3,15,86,11,0,,0,1.13,32,32,0,0.00,+1.36,Matches,f7226e46
-93,Shuryjano Cornecion,nl NED,MF,PSV,18-168,2008,4,59,15,4.4,0.7,0,,0,4,15,1,1.75,1,1,0,0.00,-2.30,Matches,174f1d6c
-94,Morgan Costarelli,fr FRA,DF,Cambuur,21-227,2005,15,1106,74,81.9,12.3,13,78,8,2,45,0,1.27,28,19,+9,+0.73,+4.79,Matches,0f183610
-95,Nolhan Courtens,be BEL,MF,Heerenveen,19-356,2006,13,968,74,71.7,10.8,12,78,3,1,36,2,2.23,19,14,+5,+0.46,-1.18,Matches,d93d5b2f
-96,Gonzalo Crettaz,ar ARG,GK,NEC Nijmegen,26-286,2000,13,1125,87,83.3,12.5,13,87,12,0,,1,1.15,21,21,0,0.00,+0.80,Matches,3adfa4a6
-97,Vito van Crooij,nl NED,MF,Willem II,30-316,1996,9,579,64,42.9,6.4,8,70,1,1,20,0,0.56,7,15,-8,-1.24,+1.21,Matches,4b8b9e6c
-98,Vito van Crooij,nl NED,"FW,MF",NEC Nijmegen,30-316,1996,0,,,,,0,,0,0,,1,,,,,,,Matches,4b8b9e6c
-99,Robin van Cruijsen,nl NED,"MF,FW",Sparta R.,,,12,512,43,37.9,5.7,5,65,0,7,26,2,0.92,10,15,-5,-0.88,+0.20,Matches,15c6be20
-100,Márk Csinger,hu HUN,DF,Groningen,23-194,2003,13,886,68,65.6,9.8,10,81,4,3,25,0,1.00,19,24,-5,-0.51,-1.28,Matches,6a4efe2a
-101,Armin Culum,se SWE,FW,Willem II,23-036,2003,2,73,37,5.4,0.8,0,,0,2,37,3,1.50,1,3,-2,-2.47,-0.56,Matches,bc901df4
-102,Ro-Zangelo Daal,nl NED,"MF,FW",AZ Alkmaar,22-304,2004,15,1228,82,91.0,13.6,15,82,6,0,,0,1.80,27,18,+9,+0.66,-0.82,Matches,3e4b25f3
-103,Jasper Dahlhaus,nl NED,"DF,MF",Fortuna Sittard,25-014,2001,13,991,76,73.4,11.0,11,86,5,2,25,0,1.69,17,16,+1,+0.09,+0.34,Matches,e228eac9
-104,Jari De Busser,be BEL,GK,AZ Alkmaar,27-051,1999,15,1350,90,100.0,15.0,15,90,15,0,,0,1.80,31,20,+11,+0.73,,Matches,aaa13f87
-105,Sam De Grand,nl NED,DF,AZ Alkmaar,22-067,2004,0,,,,,0,,0,0,,1,,,,,,,Matches,e9acb98d
-106,Mats Deijl,nl NED,DF,Feyenoord,29-149,1997,2,27,14,2.0,0.3,0,,0,2,14,13,3.00,1,0,+1,+3.33,+2.24,Matches,709e48d4
-107,Maxim Dekker,nl NED,DF,Willem II,22-234,2004,12,979,82,72.5,10.9,11,85,7,1,45,0,0.50,9,27,-18,-1.65,+1.01,Matches,17d0d996
-108,Maxime Delanghe,be BEL,GK,Willem II,25-202,2001,10,900,90,66.7,10.0,10,90,10,0,,1,0.30,8,27,-19,-1.90,+0.10,Matches,e7403902
-109,Theodoros Delianidis,gr GRE,FW,Feyenoord,20-275,2006,1,5,5,0.4,0.1,0,,0,1,5,4,0.00,0,1,-1,-18.00,-19.20,Matches,05b00034
-110,Emirhan Demircan,tr TUR,MF,Telstar,21-325,2005,10,384,38,28.4,4.3,3,71,0,7,24,4,0.80,6,9,-3,-0.70,-0.05,Matches,ed208ee2
-111,Thomas van den Belt,nl NED,MF,Twente,25-176,2001,12,328,27,24.3,3.6,2,79,1,10,17,0,2.00,13,3,+10,+2.74,+1.95,Matches,a686ef30
-112,Joël van den Berg,nl NED,MF,PSV,19-303,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,a312cb06
-113,Damian van der Haar,nl NED,DF,Zwolle,22-329,2004,13,891,69,66.0,9.9,9,86,6,4,30,2,1.31,14,15,-1,-0.10,+1.47,Matches,fb0346ad
-114,Wouter van der Steen,nl NED,GK,Willem II,36-191,1990,1,23,23,1.7,0.3,0,,0,1,23,12,0.00,0,1,-1,-3.91,-2.01,Matches,53d40dd7
-115,Gilles van der Wal,nl NED,MF,Zwolle,18-170,2008,8,371,46,27.5,4.1,4,77,1,4,16,6,1.25,6,4,+2,+0.49,+1.50,Matches,812ddb23
-116,David van der Werff,nl NED,MF,Groningen,22-102,2004,13,987,76,73.1,11.0,13,76,3,0,,0,1.31,23,23,0,0.00,+0.25,Matches,6944029c
-117,Anthony Descotte,be BEL,FW,Fortuna Sittard,23-130,2003,14,971,69,71.9,10.8,11,81,6,3,26,0,1.50,17,15,+2,+0.19,+0.66,Matches,0e67374f
-118,Sergiño Dest,us USA,DF,PSV,26-038,2000,14,1177,84,87.2,13.1,14,84,10,0,,0,2.43,42,13,+29,+2.22,+0.14,Matches,5976f83e
-119,Gaoussou Diarra,ml MLI,"FW,MF",Feyenoord,24-020,2002,10,428,43,31.7,4.8,6,63,0,4,13,5,2.10,13,7,+6,+1.26,+0.19,Matches,b308158c
-120,Matisse Didden,be BEL,DF,Utrecht,25-064,2001,13,1103,85,81.7,12.3,12,88,11,1,45,0,1.15,25,35,-10,-0.82,+1.73,Matches,cbca9383
-121,Thomas Didillon,fr FRA,GK,Willem II,31-013,1995,2,157,79,11.6,1.7,2,79,1,0,,0,0.00,2,9,-7,-4.01,-2.35,Matches,a3d524cb
-122,Elijah Dijkstra,nl NED,DF,AZ Alkmaar,20-128,2006,15,1206,80,89.3,13.4,15,80,4,0,,0,1.80,23,16,+7,+0.52,-1.98,Matches,8123650b
-123,Jismerai Dillema,nl NED,MF,Groningen,19-300,2007,1,8,8,0.6,0.1,0,,0,1,8,12,0.00,0,1,-1,-11.25,-11.25,Matches,3b79cfa0
-124,Julius Dirksen,nl NED,DF,Go Ahead Eagles,23-312,2003,12,992,83,73.5,11.0,12,83,6,0,,1,1.50,18,24,-6,-0.54,-0.29,Matches,6802abb5
-125,Kasper Dolberg,dk DEN,FW,Ajax,29-066,1997,6,328,55,24.3,3.6,4,70,1,2,24,1,1.83,10,5,+5,+1.37,-0.30,Matches,cc83b74d
-126,Mario Dominguez,es ESP,FW,Excelsior,22-304,2004,9,346,38,27.5,3.8,3,64,0,6,26,3,0.78,4,11,-7,-1.82,-1.43,Matches,d709cd5c
-127,Joel Drommel,nl NED,GK,Twente,30-025,1996,9,810,90,60.0,9.0,9,90,9,0,,6,1.89,24,10,+14,+1.56,+0.72,Matches,510c6a3f
-128,Billy van Duijl,nl NED,DF,AZ Alkmaar,21-068,2005,0,,,,,0,,0,0,,3,,,,,,,Matches,8e75af55
-129,Billy van Duijl,nl NED,DF,Cambuur,21-068,2005,12,1054,88,78.1,11.7,12,88,11,0,,0,1.58,27,20,+7,+0.60,+3.33,Matches,8e75af55
-130,Sem van Duijn,nl NED,MF,Utrecht,22-268,2004,11,258,23,19.1,2.9,1,79,0,10,18,1,1.00,6,11,-5,-1.74,-0.76,Matches,840b6ead
-131,Sem van Duijn,nl NED,FW,AZ Alkmaar,22-268,2004,0,,,,,0,,0,0,,1,,,,,,,Matches,840b6ead
-132,Yannick Eduardo,cz CZE,FW,ADO Den Haag,20-322,2006,13,954,73,75.7,10.6,13,73,5,0,,0,0.46,14,26,-12,-1.13,-0.84,Matches,345047a0
-133,Oliver Edvardsen,no NOR,FW,Ajax,27-267,1999,6,155,26,11.5,1.7,1,56,0,5,20,6,2.00,3,2,+1,+0.58,-1.15,Matches,b54b05e2
-134,Victor Edvardsen,se SWE,"MF,FW",Go Ahead Eagles,30-331,1996,15,1218,81,90.2,13.5,14,85,9,1,31,0,1.33,25,29,-4,-0.30,+1.75,Matches,817f3a14
-135,Sem Eekhout,nl NED,FW,ADO Den Haag,20-048,2006,0,,,,,0,,0,0,,7,,,,,,,Matches,f2959c1e
-136,Mike Eerdhuijzen,nl NED,DF,Utrecht,26-151,2000,2,135,68,10.0,1.5,2,68,1,0,,0,0.00,1,3,-2,-1.33,-0.22,Matches,7c0ade01
-137,Mats Egbring,nl NED,DF,Heerenveen,20-085,2006,3,93,31,6.9,1.0,1,67,0,2,13,6,2.00,3,0,+3,+2.90,+2.26,Matches,a1cce7ea
-138,Nils Eggens,nl NED,FW,Groningen,21-247,2005,10,88,9,6.5,1.0,0,,0,10,9,3,1.10,4,3,+1,+1.02,+1.17,Matches,a631cdc2
-139,Rafik el Arguioui,nl NED,MF,Cambuur,21-133,2005,15,1289,86,95.5,14.3,15,86,10,0,,0,1.27,30,31,-1,-0.07,+1.41,Matches,74aa1e15
-140,Travis Enrique Hernes,no NOR,MF,Groningen,21-037,2005,6,56,9,4.1,0.6,0,,0,6,9,1,1.33,1,0,+1,+1.61,+1.75,Matches,f943652c
-141,Freek Entius,nl NED,GK,NEC Nijmegen,20-199,2006,0,,,,,0,,0,0,,9,,,,,,,Matches,a92b8761
-142,Mees Eppink,nl NED,GK,Utrecht,20-282,2006,0,,,,,0,,0,0,,5,,,,,,,Matches,9a1c8487
-143,Daan Erdman,nl NED,GK,Groningen,17-140,2009,0,,,,,0,,0,0,,1,,,,,,,Matches,21602a23
-144,Tjark Ernst,de GER,GK,Feyenoord,23-271,2003,13,1170,90,86.7,13.0,13,90,13,0,,2,1.92,38,20,+18,+1.38,+1.88,Matches,3f6c3ae0
-145,Julian van Esdonk,nl NED,MF,Willem II,20-228,2006,1,1,1,0.1,0.0,0,,0,1,1,2,0.00,0,0,0,0.00,+1.93,Matches,1ade2515
-146,Amine Et-Taibi,be BEL,DF,Willem II,23-309,2003,5,90,18,6.7,1.0,0,,0,5,18,9,0.40,1,6,-5,-5.00,-3.29,Matches,6b0c11ce
-147,Marko Farji,iq IRQ,MF,Heerenveen,22-270,2004,7,82,12,6.1,0.9,0,,0,7,12,4,2.29,5,1,+4,+4.39,+3.82,Matches,e046cff6
-148,Noah Fernandez,be BEL,MF,PSV,18-336,2008,9,435,48,32.2,4.8,5,66,1,4,26,5,2.78,20,6,+14,+2.90,+1.03,Matches,0fb2bede
-149,Nacho Ferri,es ESP,FW,Feyenoord,22-067,2004,14,868,62,64.3,9.6,11,74,2,3,18,1,1.79,25,15,+10,+1.04,-0.27,Matches,58468842
-150,Nick Fichtinger,nl NED,MF,Zwolle,22-249,2004,7,424,61,31.4,4.7,5,81,4,2,10,8,0.86,4,8,-4,-0.85,-0.36,Matches,7a09122b
-151,Yaqub Finey,se SWE,MF,Excelsior,23-078,2003,2,23,12,1.8,0.3,0,,0,2,12,8,0.00,0,0,0,0.00,+0.80,Matches,aa8bfa00
-152,Ryan Flamingo,nl NED,DF,PSV,23-345,2002,10,539,54,39.9,6.0,5,90,5,5,18,5,2.20,20,9,+11,+1.84,-0.60,Matches,1787acb3
-153,Erik Flataker,no NOR,FW,Go Ahead Eagles,21-350,2004,11,414,38,30.7,4.6,4,66,0,7,21,4,1.36,10,9,+1,+0.22,+0.99,Matches,65272949
-154,Sherel Floranus,cw CUW,DF,Zwolle,28-110,1998,7,439,63,32.5,4.9,6,70,2,1,20,2,0.71,2,11,-9,-1.85,-1.85,Matches,5ad49fbb
-155,Deveron Fonville,cw CUW,DF,NEC Nijmegen,23-209,2003,10,741,74,54.9,8.2,10,74,4,0,,1,1.50,15,15,0,0.00,+0.30,Matches,21932982
-156,Anton Gaaei,dk DEN,DF,Ajax,24-022,2002,5,389,78,28.8,4.3,4,90,4,1,29,5,2.00,12,6,+6,+1.39,-0.30,Matches,6f7d7bc2
-157,Kevin Gadellaa,nl NED,GK,Utrecht,23-247,2003,0,,,,,0,,0,0,,13,,,,,,,Matches,1f721e35
-158,Tomas Galvez,fi FIN,DF,Go Ahead Eagles,21-317,2005,8,223,28,16.5,2.5,1,90,1,7,19,2,1.25,2,5,-3,-1.21,-0.89,Matches,a1238b70
-159,Jadiel Pereira da Gama,nl NED,MF,Zwolle,16-361,2009,0,,,,,0,,0,0,,14,,,,,,,Matches,9ab582c1
-160,David Garden,sr SUR,FW,Excelsior,22-250,2004,12,698,58,55.4,7.8,9,68,0,3,28,2,1.17,12,14,-2,-0.26,+1.18,Matches,f50da1e4
-161,Yarek Gasiorowski,es ESP,DF,PSV,21-333,2005,5,216,43,16.0,2.4,2,90,2,3,12,10,3.00,16,0,+16,+6.67,+5.32,Matches,20a65cdf
-162,Stijn van Gassel,nl NED,GK,Excelsior,30-054,1996,14,1260,90,100.0,14.0,14,90,14,0,,0,1.21,20,31,-11,-0.79,,Matches,af72ff2d
-163,Moussa Gbemou,be BEL,MF,Fortuna Sittard,19-093,2007,5,71,14,5.3,0.8,1,60,0,4,3,9,1.60,2,1,+1,+1.27,+1.34,Matches,dfd7108d
-164,Lutsharel Geertruida,nl NED,DF,PSV,26-146,2000,11,883,80,65.4,9.8,10,88,8,1,6,2,2.27,31,12,+19,+1.94,-0.76,Matches,242e1043
-165,Dennis Geiger,de GER,MF,NEC Nijmegen,28-184,1998,8,304,38,22.5,3.4,3,70,1,5,19,1,0.75,4,5,-1,-0.30,-0.21,Matches,37f606f0
-166,Joep Geneste,nl NED,GK,NEC Nijmegen,19-057,2007,0,,,,,0,,0,0,,6,,,,,,,Matches,fe1944b5
-167,Yannick Gerritsen,nl NED,GK,Twente,20-300,2006,0,,,,,0,,0,0,,8,,,,,,,Matches,38f99dd9
-168,Djomar Giersthove,nl NED,DF,Sparta R.,21-281,2005,2,30,15,2.2,0.3,0,,0,2,15,1,0.50,0,1,-1,-3.00,-2.05,Matches,ecf0da2e
-169,Oscar Gloukh,il ISR,"FW,MF",Ajax,22-254,2004,15,975,65,72.2,10.8,12,73,3,3,33,0,2.13,30,10,+20,+1.85,+0.89,Matches,ab57e591
-170,Mika Godts,be BEL,"FW,MF",Ajax,21-187,2005,1,30,30,2.2,0.3,0,,0,1,30,0,3.00,2,0,+2,+6.00,+4.50,Matches,da84230f
-171,Wouter Goes,nl NED,DF,AZ Alkmaar,22-184,2004,14,1105,79,81.9,12.3,14,79,9,0,,0,1.93,25,17,+8,+0.65,-0.45,Matches,a65fd9ac
-172,Wessel Goot,nl NED,MF,Cambuur,18-226,2008,2,19,10,1.4,0.2,0,,0,2,10,1,0.00,0,1,-1,-4.74,-4.67,Matches,79621a12
-173,Tom de Graaff,nl NED,GK,Zwolle,22-001,2004,0,,,,,0,,0,0,,13,,,,,,,Matches,e24bb377
-174,Simon Graves Jensen,dk DEN,DF,Zwolle,27-203,1999,13,1170,90,86.7,13.0,13,90,13,0,,0,1.15,16,25,-9,-0.69,-0.69,Matches,b1027206
-175,Nesto Groen,nl NED,FW,Excelsior,22-142,2004,8,198,25,15.7,2.2,2,30,0,6,23,4,1.63,4,1,+3,+1.36,+2.55,Matches,d1e43b15
-176,Nigel Groenewald,nl NED,FW,Twente,19-313,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,8ac9aa01
-177,Nick de Groot,nl NED,DF,Fortuna Sittard,25-113,2001,11,223,20,16.5,2.5,2,65,0,9,10,4,1.73,3,6,-3,-1.21,-1.45,Matches,cb629593
-178,Eser Gürbüz,nl NED,MF,Willem II,19-280,2007,11,504,46,37.3,5.6,7,64,0,4,13,4,0.55,4,13,-9,-1.61,+0.52,Matches,2e5f2707
-179,Rodrigo Guth,br BRA,DF,Fortuna Sittard,26-031,2000,12,935,78,69.3,10.4,11,84,9,1,16,0,1.58,14,14,0,0.00,0.00,Matches,cb1916e0
-180,Anis Hadj Moussa,dz ALG,"FW,MF",Feyenoord,24-303,2002,13,1154,89,85.5,12.8,13,89,11,0,,0,1.77,34,18,+16,+1.25,+0.79,Matches,7bc7eef2
-181,Devin Haen,nl NED,FW,Willem II,22-176,2004,15,1320,88,97.8,14.7,15,88,13,0,,0,0.47,14,42,-28,-1.91,+1.09,Matches,1cf90fdd
-182,Jahelille Hall,nl NED,MF,Groningen,19-016,2007,0,,,,,0,,0,0,,9,,,,,,,Matches,102230bd
-183,Ilyes Hamache,fr FRA,"MF,FW",Cambuur,23-303,2003,15,1186,79,87.9,13.2,14,84,9,1,6,0,1.27,28,26,+2,+0.15,+2.35,Matches,c6a32d8a
-184,Noa El Hamdaoui,nl NED,MF,Excelsior,,,0,,,,,0,,0,0,,1,,,,,,,Matches,e0494677
-185,Mikkel Hansen,dk DEN,FW,PSV,17-320,2009,2,66,33,4.9,0.7,0,,0,2,33,4,0.50,0,2,-2,-2.73,-5.18,Matches,42c61698
-186,Isak Hansen-Aarøen,no NOR,MF,NEC Nijmegen,22-111,2004,3,156,52,11.6,1.7,2,76,1,1,4,12,1.33,2,3,-1,-0.58,-0.50,Matches,4f96ed39
-187,Jeff Hardeveld,nl NED,"MF,DF",Telstar,31-287,1995,12,668,56,49.5,7.4,8,75,3,4,18,3,0.75,4,11,-7,-0.94,-0.55,Matches,cc98db28
-188,Lennard Hartjes,nl NED,MF,Excelsior,23-248,2003,14,1237,88,98.2,13.7,14,88,12,0,,0,1.21,20,30,-10,-0.73,+3.19,Matches,6f8a0bc9
-189,Jasper Hartog,nl NED,MF,AZ Alkmaar,20-263,2006,0,,,,,0,,0,0,,2,,,,,,,Matches,67ca0ed5
-190,Hans Hateboer,nl NED,DF,Groningen,32-336,1994,8,635,79,47.0,7.1,7,87,5,1,25,0,1.13,16,16,0,0.00,+0.13,Matches,3b333ac3
-191,Cedric Hatenboer,nl NED,MF,Sparta R.,21-267,2005,11,905,82,67.0,10.1,11,82,6,0,,0,0.82,17,30,-13,-1.29,-0.89,Matches,dde3368b
-192,Kjetil Haug,no NOR,GK,Go Ahead Eagles,28-182,1998,10,900,90,66.7,10.0,10,90,10,0,,5,1.40,23,23,0,0.00,+1.40,Matches,d3ae48eb
-193,Jalen Hawkins,de GER,"MF,FW",ADO Den Haag,25-321,2001,11,562,51,44.6,6.2,7,60,0,4,35,1,0.82,10,12,-2,-0.32,+1.10,Matches,8320981e
-194,Jesse Heerkens,nl NED,GK,Ajax,20-217,2006,0,,,,,0,,0,0,,8,,,,,,,Matches,7d4439e6
-195,Wiebe Heide,nl NED,MF,Cambuur,,,0,,,,,0,,0,0,,3,,,,,,,Matches,9ffa0170
-196,Stan Henderikx,nl NED,DF,Excelsior,23-156,2003,0,,,,,0,,0,0,,3,,,,,,,Matches,91f86c54
-197,Caio Henrique,br BRA,DF,Ajax,29-133,1997,7,487,70,36.1,5.4,6,77,4,1,24,1,2.00,17,7,+10,+1.85,+0.39,Matches,30af8b93
-198,Iwan Henstra,nl NED,"MF,FW",Cambuur,,,13,466,36,34.5,5.2,4,83,1,9,15,2,1.15,8,19,-11,-2.12,-3.04,Matches,7477e56f
-199,Lucas Vennegoor of Hesselink,nl NED,FW,Twente,20-272,2006,11,171,16,12.7,1.9,0,,0,11,16,4,1.64,8,0,+8,+4.21,+3.37,Matches,7993ca0a
-200,Soufiane Hetli,nl NED,MF,Telstar,25-195,2001,2,152,76,11.3,1.7,2,76,1,0,,0,1.50,3,3,0,0.00,+0.75,Matches,ce668808
-201,Mees Hilgers,id IDN,DF,Heerenveen,25-212,2001,4,181,45,13.4,2.0,2,77,0,2,14,4,3.00,4,2,+2,+0.99,+0.22,Matches,4eb00fda
-202,Wesley Hoedt,nl NED,DF,AZ Alkmaar,32-280,1994,6,454,76,33.6,5.0,5,82,3,1,45,4,1.17,10,7,+3,+0.59,-0.21,Matches,875898c7
-203,Milan Hokke,nl NED,DF,ADO Den Haag,23-061,2003,13,999,77,79.3,11.1,12,80,7,1,35,0,0.46,15,27,-12,-1.08,-0.74,Matches,23323e53
-204,Tijmen Holla,nl NED,GK,Excelsior,,,0,,,,,0,,0,0,,2,,,,,,,Matches,cdead6d3
-205,Justin Hoogma,nl NED,DF,Willem II,28-183,1998,3,225,75,16.7,2.5,3,75,2,0,,0,0.33,2,8,-6,-2.40,-0.56,Matches,816192f0
-206,Sydney van Hooijdonk,nl NED,FW,Zwolle,26-308,2000,11,741,67,54.9,8.2,7,88,6,4,31,0,1.27,11,11,0,0.00,+1.33,Matches,5b418e15
-207,Nikolai Hopland,no NOR,DF,Heerenveen,22-140,2004,1,8,8,0.6,0.1,0,,0,1,8,3,3.00,0,0,0,0.00,-0.80,Matches,72a1ac35
-208,Siebe Horemans,be BEL,DF,Utrecht,28-192,1998,14,1030,74,76.3,11.4,13,78,7,1,11,1,1.07,18,34,-16,-1.40,-1.12,Matches,025190a5
-209,Jizz Hornkamp,nl NED,FW,AZ Alkmaar,28-279,1998,3,78,26,5.8,0.9,0,,0,3,26,2,2.33,2,1,+1,+1.15,+0.45,Matches,862a72ea
-210,Justin Hubner,id IDN,DF,Fortuna Sittard,23-088,2003,15,1350,90,100.0,15.0,15,90,15,0,,0,1.60,22,22,0,0.00,,Matches,f233ed69
-211,Thomas Hulleman,nl NED,GK,Go Ahead Eagles,16-351,2009,0,,,,,0,,0,0,,5,,,,,,,Matches,a96519d9
-212,Rion Ichihara,jp JPN,DF,AZ Alkmaar,21-157,2005,1,11,11,0.8,0.1,0,,0,1,11,12,3.00,1,0,+1,+8.18,+7.51,Matches,3c9fe53d
-213,Joël Ideho,nl NED,MF,Sparta R.,23-147,2003,8,199,25,14.7,2.2,1,61,0,7,20,7,0.25,3,6,-3,-1.36,-0.42,Matches,f8f470ba
-214,Younes Taha El Idrissi,ma MAR,MF,Twente,24-014,2002,14,1027,73,76.1,11.4,12,80,4,2,32,1,1.93,27,13,+14,+1.23,-0.17,Matches,2b10cb1d
-215,Divano Iglesias,nl NED,MF,Willem II,,,1,2,2,0.1,0.0,0,,0,1,2,2,0.00,0,0,0,0.00,+1.94,Matches,bb6964ea
-216,Mohammed Ihattaren,nl NED,"MF,FW",Fortuna Sittard,24-302,2002,14,1026,73,76.0,11.4,12,83,6,2,17,1,1.64,18,13,+5,+0.44,+1.83,Matches,86878265
-217,Stefán Ingi Sigurðarson,is ISL,FW,Go Ahead Eagles,25-318,2001,14,763,55,56.5,8.5,8,78,3,6,23,1,1.21,12,19,-7,-0.83,-0.83,Matches,c9933d81
-218,Zidane Iqbal,iq IRQ,MF,Utrecht,23-228,2003,2,59,30,4.4,0.7,0,,0,2,30,2,0.00,1,4,-3,-4.58,-3.60,Matches,6fa3c28e
-219,Ko Itakura,jp JPN,"DF,MF",Ajax,29-318,1997,0,,,,,0,,0,0,,1,,,,,,,Matches,97d545ae
-220,Alireza Jahanbakhsh,ir IRN,"FW,MF",Excelsior,33-122,1993,10,159,16,12.6,1.8,0,,0,10,16,2,1.10,1,5,-4,-2.26,-1.69,Matches,08452314
-221,Dean James,id IDN,DF,Go Ahead Eagles,26-225,2000,11,802,73,59.4,8.9,11,73,3,0,,1,1.27,18,20,-2,-0.22,+0.60,Matches,7005fd4c
-222,Dies Janse,nl NED,DF,Ajax,20-328,2006,7,487,70,36.1,5.4,5,90,5,2,19,7,2.43,18,5,+13,+2.40,+1.26,Matches,65295b0d
-223,Rijk Janse,nl NED,GK,Groningen,24-239,2002,0,,,,,0,,0,0,,3,,,,,,,Matches,97d958b5
-224,Thijs Jansen,nl NED,GK,Cambuur,25-012,2001,15,1350,90,100.0,15.0,15,90,15,0,,0,1.27,31,33,-2,-0.13,,Matches,faa1223d
-225,Simon Janssen,nl NED,"DF,MF",Excelsior,26-077,2000,12,673,56,53.4,7.5,8,75,2,4,19,1,0.92,14,15,-1,-0.13,+1.40,Matches,437f1089
-226,Isak Jensen,dk DEN,"FW,MF",AZ Alkmaar,22-353,2003,0,,,,,0,,0,0,,1,,,,,,,Matches,471c3240
-227,Lucas Jetten,nl NED,"DF,MF",Cambuur,19-187,2007,6,350,58,25.9,3.9,4,76,2,2,23,9,0.67,3,16,-13,-3.34,-4.33,Matches,49076af9
-228,Mylian Jimenez,nl NED,MF,ADO Den Haag,23-332,2003,5,263,53,20.9,2.9,4,57,0,1,34,7,0.80,4,9,-5,-1.71,-0.99,Matches,84605a40
-229,Tika de Jonge,nl NED,MF,Groningen,23-275,2003,15,1307,87,96.8,14.5,15,87,9,0,,0,1.13,31,32,-1,-0.07,-0.07,Matches,a5e58360
-230,Tino Jukić,hr CRO,"DF,MF",Go Ahead Eagles,25-062,2001,3,28,9,2.1,0.3,0,,0,3,9,9,2.33,1,1,0,0.00,+0.48,Matches,6e9dfcc5
-231,Mauro Júnior,br BRA,"DF,MF",PSV,27-219,1999,13,1024,79,75.9,11.4,13,79,7,0,,0,2.23,38,14,+24,+2.11,-0.38,Matches,a29e5244
-232,Ismail Ka,nl NED,GK,AZ Alkmaar,20-277,2006,0,,,,,0,,0,0,,2,,,,,,,Matches,2b45f42d
-233,Almugera Kabar,de GER,DF,NEC Nijmegen,20-188,2006,4,222,56,16.4,2.5,2,81,1,2,31,10,1.50,2,7,-5,-2.03,-2.27,Matches,02a10dc0
-234,Matthijs Kalisvaart,nl NED,GK,Cambuur,,,0,,,,,0,,0,0,,13,,,,,,,Matches,38fb90c9
-235,Ahmetcan Kaplan,tr TUR,DF,NEC Nijmegen,23-329,2003,8,614,77,45.5,6.8,7,85,6,1,19,0,1.13,9,12,-3,-0.44,-0.56,Matches,c46366f5
-236,Neraysho Kasanwirjo,nl NED,DF,Feyenoord,24-296,2002,0,,,,,0,,0,0,,1,,,,,,,Matches,6d25f2fb
-237,Denso Kasius,nl NED,DF,AZ Alkmaar,24-066,2002,6,92,15,6.8,1.0,0,,0,6,15,2,0.67,3,3,0,0.00,-0.79,Matches,7ae36711
-238,Florian Kastenmeier,de GER,GK,Feyenoord,29-166,1997,2,180,90,13.3,2.0,2,90,2,0,,9,0.50,1,2,-1,-0.50,-1.88,Matches,dc2e4736
-239,Thilo Kehrer,de GER,DF,Ajax,30-081,1996,6,443,74,32.8,4.9,5,87,4,1,7,5,1.83,14,7,+7,+1.42,-0.26,Matches,51dbeea9
-240,Kevin Kers,nl NED,MF,NEC Nijmegen,20-341,2006,10,545,55,40.4,6.1,7,70,0,3,18,5,1.10,8,15,-7,-1.16,-1.71,Matches,81e5c8b7
-241,Sam Kersten,nl NED,DF,Heerenveen,28-315,1998,15,1277,85,94.6,14.2,15,85,11,0,,0,2.00,28,19,+9,+0.63,-3.06,Matches,16ca1157
-242,Mathias Kjølø,no NOR,MF,Twente,25-167,2001,1,23,23,1.7,0.3,0,,0,1,23,1,0.00,0,0,0,0.00,-1.29,Matches,4066ff66
-243,Davy Klaassen,nl NED,MF,Ajax,33-293,1993,15,900,60,66.7,10.0,12,68,1,3,30,0,2.13,31,7,+24,+2.40,+2.40,Matches,15fd5593
-244,Bernt Klaverboer,nl NED,GK,Heerenveen,21-076,2005,15,1350,90,100.0,15.0,15,90,15,0,,0,2.00,31,19,+12,+0.80,,Matches,98eb5284
-245,Per Kloosterboer,nl NED,DF,Utrecht,21-278,2005,8,432,54,32.0,4.8,4,75,2,4,33,6,0.88,11,18,-7,-1.46,-0.48,Matches,f1a3721a
-246,Ronald Koeman Jr.,nl NED,GK,Telstar,31-202,1995,15,1350,90,100.0,15.0,15,90,15,0,,0,0.73,20,30,-10,-0.67,,Matches,2536dab8
-247,Wiebe Kooistra,nl NED,DF,Cambuur,20-141,2006,6,201,34,14.9,2.2,1,90,1,5,22,8,1.33,4,8,-4,-1.79,-1.95,Matches,09922e6b
-248,Luuk Koopmans,nl NED,GK,Fortuna Sittard,33-023,1993,3,270,90,20.0,3.0,3,90,3,0,,12,1.33,2,2,0,0.00,0.00,Matches,71be74bb
-249,Peer Koopmeiners,nl NED,MF,AZ Alkmaar,26-221,2000,15,1344,90,99.6,14.9,15,90,14,0,,0,1.80,31,20,+11,+0.74,+0.74,Matches,83454d60
-250,Andrej Kostić,me MNE,FW,Sparta R.,19-329,2007,9,192,21,14.2,2.1,0,,0,9,21,3,0.56,2,5,-3,-1.41,-0.47,Matches,71a09e0f
-251,Filip Kostić,rs SRB,DF,PSV,34-040,1992,9,567,63,42.0,6.3,6,85,4,3,20,4,2.44,16,6,+10,+1.59,-1.06,Matches,b1cd37e6
-252,Koen Kostons,nl NED,FW,Zwolle,27-084,1999,10,672,67,49.8,7.5,8,82,4,2,10,5,0.80,7,20,-13,-1.74,-2.27,Matches,c5fc9820
-253,Tygo Kotte,hu HUN,GK,Willem II,19-259,2007,0,,,,,0,,0,0,,4,,,,,,,Matches,0851a9d1
-254,Bendegúz Kovács,hu HUN,FW,AZ Alkmaar,19-255,2007,8,97,12,7.2,1.1,0,,0,8,12,7,0.75,5,2,+3,+2.78,+2.21,Matches,55722ccf
-255,Matej Kovar,cz CZE,GK,PSV,26-208,2000,15,1350,90,100.0,15.0,15,90,15,0,,0,2.33,50,17,+33,+2.20,,Matches,bc67a0e1
-256,Thijs Kraaijeveld,nl NED,DF,Feyenoord,19-222,2007,11,479,44,35.5,5.3,5,79,2,6,14,4,1.45,9,10,-1,-0.19,-2.05,Matches,eaa9d491
-257,Quinten Kraaivanger,nl NED,MF,Excelsior,19-337,2007,0,,,,,0,,0,0,,3,,,,,,,Matches,f454cc01
-258,Caleb Kramer,ke KEN,GK,ADO Den Haag,20-132,2006,0,,,,,0,,0,0,,5,,,,,,,Matches,d1a75805
-259,Joris Kramer,nl NED,DF,Go Ahead Eagles,30-131,1996,15,1350,90,100.0,15.0,15,90,15,0,,0,1.33,27,34,-7,-0.47,,Matches,04e82fa0
-260,Sten Kremers,nl NED,GK,Heerenveen,22-298,2004,0,,,,,0,,0,0,,1,,,,,,,Matches,f1a07115
-261,Pascal Kuiper,nl NED,GK,Sparta R.,22-269,2004,0,,,,,0,,0,0,,13,,,,,,,Matches,f55c6f15
-262,Bas Kuipers,nl NED,"DF,MF",Sparta R.,32-116,1994,15,1326,88,98.2,14.7,15,88,14,0,,0,0.87,24,37,-13,-0.88,+6.62,Matches,149b617e
-263,Krzysztof Kurowski,pl POL,MF,Twente,20-104,2006,1,14,14,1.0,0.2,0,,0,1,14,11,3.00,1,1,0,0.00,-1.28,Matches,ea678ad0
-264,Harry Kuster,nl NED,MF,Telstar,21-091,2005,7,88,13,6.5,1.0,0,,0,7,13,8,0.43,2,0,+2,+2.05,+2.90,Matches,a38d6937
-265,Fabian Kvam,no NOR,MF,Cambuur,21-054,2005,9,347,39,25.7,3.9,4,64,0,5,18,6,1.00,8,6,+2,+0.52,+0.88,Matches,43b15c29
-266,Dave Kwakman,nl NED,MF,AZ Alkmaar,22-126,2004,14,1110,79,82.2,12.3,13,83,9,1,27,1,1.93,25,15,+10,+0.81,+0.44,Matches,2cc959a8
-267,Elvis Laan,se SWE,DF,Groningen,18-285,2008,4,174,44,12.9,1.9,1,58,0,3,39,6,1.75,4,2,+2,+1.03,+1.26,Matches,5109ff73
-268,Sam Lammers,nl NED,FW,Twente,29-225,1997,2,23,12,1.7,0.3,0,,0,2,12,0,1.50,0,0,0,0.00,-1.29,Matches,c283ddef
-269,Sam Lammers,nl NED,FW,PSV,29-225,1997,1,11,11,0.8,0.1,0,,0,1,11,3,3.00,2,0,+2,+16.36,+14.28,Matches,c283ddef
-270,Tygo Land,nl NED,MF,Groningen,20-334,2006,15,716,48,53.0,8.0,7,82,3,8,18,0,1.13,16,16,0,0.00,+0.14,Matches,bd448460
-271,Terence Lantveld,nl NED,DF,Go Ahead Eagles,19-357,2006,0,,,,,0,,0,0,,1,,,,,,,Matches,722f7b60
-272,Noé Lebreton,fr FRA,MF,NEC Nijmegen,22-292,2004,15,1131,75,83.8,12.6,13,83,8,2,27,0,1.13,18,25,-7,-0.56,-2.61,Matches,84d63b2a
-273,Karst de Leeuw,nl NED,GK,Willem II,22-236,2004,3,270,90,20.0,3.0,3,90,3,0,,12,1.33,4,6,-2,-0.67,+1.58,Matches,96ce4680
-274,Stav Lemkin,il ISR,DF,Twente,23-253,2003,3,108,36,8.0,1.2,1,67,0,2,21,0,2.00,2,2,0,0.00,-1.38,Matches,0f422610
-275,Mats Lemmens,be BEL,DF,Willem II,24-276,2002,14,591,42,43.8,6.6,5,81,4,9,21,1,0.50,9,18,-9,-1.37,+1.00,Matches,68b2281a
-276,Marcos Leonardo,br BRA,FW,Ajax,23-223,2003,10,283,28,21.0,3.1,1,73,0,9,23,4,1.90,7,4,+3,+0.95,-0.82,Matches,3f47ebce
-277,Marcus Linday,se SWE,MF,Heerenveen,23-192,2003,12,1053,88,78.0,11.7,12,88,9,0,,0,2.33,24,14,+10,+0.85,+0.25,Matches,521c90b8
-278,Duncan Lindhout,nl NED,GK,Sparta R.,18-009,2008,0,,,,,0,,0,0,,3,,,,,,,Matches,64c44025
-279,Bryan Linssen,nl NED,FW,NEC Nijmegen,36-064,1990,13,995,77,73.7,11.1,11,85,7,2,30,0,1.00,17,19,-2,-0.18,-0.18,Matches,5700824a
-280,Evert Linthorst,nl NED,MF,Go Ahead Eagles,26-283,2000,12,923,77,68.4,10.3,11,76,6,1,84,2,1.42,22,24,-2,-0.20,+0.86,Matches,baa31f3d
-281,Dani van Loenen,nl NED,FW,ADO Den Haag,19-302,2007,0,,,,,0,,0,0,,4,,,,,,,Matches,a83b455d
-282,Javi López,es ESP,DF,Feyenoord,24-261,2002,11,643,58,47.6,7.1,6,79,3,5,34,2,1.45,13,14,-1,-0.14,-2.43,Matches,e9ada8cf
-283,Jordan Lotomba,ch SUI,"DF,MF",Feyenoord,28-073,1998,2,36,18,2.7,0.4,0,,0,2,18,2,2.00,1,1,0,0.00,-1.16,Matches,fc4cf6a7
-284,Luca Maal,nl NED,FW,Willem II,,,0,,,,,0,,0,0,,2,,,,,,,Matches,f3333dec
-285,Lanroy Machine,fr FRA,MF,Heerenveen,21-059,2005,5,106,21,7.9,1.2,1,45,0,4,15,10,1.40,1,0,+1,+0.85,+0.05,Matches,e7cf1d4c
-286,Mathieu Maertens,be BEL,"MF,FW",Cambuur,31-259,1995,11,674,61,49.9,7.5,10,65,0,1,23,1,1.73,19,7,+12,+1.60,+3.47,Matches,bb8c40dd
-287,Younes Jaber el Maftahi,nl NED,MF,Sparta R.,19-061,2007,0,,,,,0,,0,0,,3,,,,,,,Matches,4aaf009e
-288,Amine Mahdar,nl NED,FW,Telstar,20-093,2006,0,,,,,0,,0,0,,2,,,,,,,Matches,1b0233cc
-289,Seiya Maikuma,jp JPN,"DF,MF",AZ Alkmaar,29-056,1997,6,58,10,4.3,0.6,0,,0,6,10,9,3.00,5,1,+4,+6.21,+5.72,Matches,7d97cf0e
-290,Dennis Man,ro ROU,MF,PSV,28-107,1998,6,114,19,8.4,1.3,1,45,0,5,14,7,1.83,3,1,+2,+1.58,-0.68,Matches,2079b3cc
-291,Richonell Margaret,sr SUR,"FW,MF",Go Ahead Eagles,26-095,2000,4,67,17,5.0,0.7,0,,0,4,17,8,1.00,1,3,-2,-2.69,-2.34,Matches,7044f85d
-292,Mika Mármol,es ESP,DF,Feyenoord,25-163,2001,15,1311,87,97.1,14.6,15,87,13,0,,0,1.73,38,22,+16,+1.10,-1.21,Matches,e7630876
-293,Iván Márquez,es ESP,DF,Fortuna Sittard,32-185,1994,6,269,45,19.9,3.0,2,78,1,4,29,0,1.50,4,5,-1,-0.33,-0.42,Matches,691d6a54
-294,Nick Marsman,nl NED,GK,Go Ahead Eagles,36-071,1990,0,,,,,0,,0,0,,4,,,,,,,Matches,f352799f
-295,Nolan Martens,be BEL,DF,Excelsior,22-157,2004,2,119,60,9.4,1.3,1,74,0,1,45,0,1.50,5,1,+4,+3.03,+4.21,Matches,c3bbad62
-296,Lushendry Martes,nl NED,"DF,MF",Sparta R.,18-219,2008,14,1157,83,85.7,12.9,13,89,12,1,6,1,0.93,22,33,-11,-0.86,+1.01,Matches,cb3fc225
-297,Ar'jany Martha,cw CUW,"MF,FW",Telstar,23-098,2003,10,637,64,47.2,7.1,7,83,4,3,20,2,0.60,12,16,-4,-0.57,+0.19,Matches,364f602a
-298,Bruno Martins Indi,nl NED,DF,Sparta R.,34-306,1992,13,1016,78,75.3,11.3,13,78,4,0,,1,0.69,16,32,-16,-1.42,-1.69,Matches,7bc34048
-299,Jens Mathijsen,nl NED,DF,Willem II,,,0,,,,,0,,0,0,,10,,,,,,,Matches,5cf3719b
-300,Dylan Mbayo,be BEL,MF,Zwolle,25-061,2001,15,1070,71,79.3,11.9,15,71,3,0,,0,1.13,15,19,-4,-0.34,+1.27,Matches,18d5f9e8
-301,Jakov Medić,hr CRO,"DF,MF",Utrecht,28-095,1998,4,54,14,4.0,0.6,0,,0,4,14,7,1.00,3,0,+3,+5.00,+6.39,Matches,5f5ebdae
-302,Mexx Meerdink,nl NED,FW,AZ Alkmaar,23-140,2003,15,1254,84,92.9,13.9,15,84,10,0,,0,1.80,26,19,+7,+0.50,-3.25,Matches,4d5f6b4a
-303,Ringo Meerveld,nl NED,"MF,FW",Heerenveen,25-355,2000,15,843,56,62.4,9.4,10,72,2,5,24,0,2.00,18,15,+3,+0.32,-1.28,Matches,c148865c
-304,Jasper Meijster,nl NED,GK,Cambuur,21-342,2005,0,,,,,0,,0,0,,6,,,,,,,Matches,8b66dcdc
-305,Jip Meilink,nl NED,DF,Twente,19-049,2007,0,,,,,0,,0,0,,6,,,,,,,Matches,c8a9d116
-306,Rick Meissen,nl NED,"DF,MF",Excelsior,24-290,2002,14,1198,86,95.1,13.3,14,86,13,0,,0,1.21,19,31,-12,-0.90,-2.35,Matches,86a3a76d
-307,Rui Mendes,de GER,MF,Telstar,27-031,1999,12,601,50,44.5,6.7,8,66,0,4,18,0,0.58,6,12,-6,-0.90,-0.42,Matches,92015ac1
-308,Tyrique Mercera,cw CUW,DF,Groningen,22-357,2003,4,81,20,6.0,0.9,0,,0,4,20,2,1.00,0,4,-4,-4.44,-4.66,Matches,19456d30
-309,Fabian Merién,nl NED,DF,PSV,18-076,2008,0,,,,,0,,0,0,,3,,,,,,,Matches,1210f150
-310,Ryan Metu,nl NED,FW,Groningen,18-105,2008,4,36,9,2.7,0.4,0,,0,4,9,1,1.50,2,0,+2,+5.00,+5.21,Matches,2a45a35b
-311,Melle Meulensteen,nl NED,MF,Go Ahead Eagles,27-160,1999,14,1135,81,84.1,12.6,14,81,10,0,,0,1.36,21,28,-7,-0.56,-0.56,Matches,dbd869a1
-312,Edouard Michut,fr FRA,MF,Fortuna Sittard,23-282,2003,10,785,79,58.1,8.7,8,89,6,2,38,0,1.80,13,14,-1,-0.11,-0.27,Matches,fe6c1add
-313,Daryl van Mieghem,nl NED,MF,ADO Den Haag,37-006,1989,14,689,49,54.7,7.7,7,69,2,7,30,0,0.64,13,18,-5,-0.65,+0.61,Matches,b92e54dc
-314,Sven Mijnans,nl NED,"MF,FW",PSV,26-277,2000,13,776,60,57.5,8.6,9,72,4,4,32,1,2.38,33,8,+25,+2.90,+1.65,Matches,3e02d0f9
-315,David Min,nl NED,FW,Utrecht,27-171,1999,2,79,40,5.9,0.9,1,61,0,1,18,1,0.50,1,3,-2,-2.28,-1.22,Matches,f6f3699e
-316,Shunsuke Mito,jp JPN,MF,Sparta R.,24-074,2002,10,711,71,52.7,7.9,9,77,3,1,20,0,0.90,13,18,-5,-0.63,+0.78,Matches,59b5dca2
-317,Jakub Moder,pl POL,MF,Feyenoord,27-248,1999,2,47,24,3.5,0.5,1,45,0,1,2,1,0.50,0,1,-1,-1.91,-3.16,Matches,f230bc30
-318,Jorthy Mokio,be BEL,MF,Ajax,18-285,2008,13,925,71,68.5,10.3,11,80,6,2,24,0,2.15,29,13,+16,+1.56,-0.14,Matches,8912cc33
-319,Jamiro Monteiro,cv CPV,MF,NEC Nijmegen,33-018,1993,13,715,55,53.0,7.9,8,80,4,5,16,2,1.31,14,11,+3,+0.38,+1.09,Matches,d384bddd
-320,Emre Mor,tr TUR,MF,NEC Nijmegen,29-140,1997,4,76,19,5.6,0.8,0,,0,4,19,0,1.50,3,1,+2,+2.37,+2.65,Matches,0c3f7197
-321,Yassin Moslih,nl NED,DF,NEC Nijmegen,19-140,2007,0,,,,,0,,0,0,,8,,,,,,,Matches,3c83f49b
-322,Jesper Mosselaar,nl NED,DF,Groningen,21-300,2005,1,1,1,0.1,0.0,0,,0,1,1,13,3.00,0,0,0,0.00,+0.07,Matches,483cb3fa
-323,Ismael Mouhoul,nl NED,MF,Willem II,20-159,2006,1,1,1,0.1,0.0,0,,0,1,1,1,0.00,0,0,0,0.00,+1.93,Matches,014de323
-324,Finn Mulder,nl NED,GK,Telstar,18-313,2008,0,,,,,0,,0,0,,15,,,,,,,Matches,b605239a
-325,Pascal Mulder,nl NED,DF,ADO Den Haag,27-326,1999,14,1122,80,89.0,12.5,14,80,10,0,,0,0.64,14,28,-14,-1.12,-1.78,Matches,a19903fd
-326,Rik Mulders,nl NED,DF,Cambuur,26-127,2000,7,195,28,14.4,2.2,2,58,0,5,16,8,1.57,7,6,+1,+0.46,+0.70,Matches,54976ebd
-327,Benjamin Nagel,nl NED,MF,Twente,19-030,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,d899f29a
-328,Younes Namli,dk DEN,"MF,FW",Zwolle,32-174,1994,5,383,77,28.4,4.3,5,77,1,0,,1,1.80,6,2,+4,+0.94,+2.15,Matches,1a672e2d
-329,Andrea Natali,it ITA,DF,AZ Alkmaar,18-317,2008,0,,,,,0,,0,0,,8,,,,,,,Matches,1bdba8e4
-330,Gerrit Nauber,de GER,DF,Go Ahead Eagles,34-242,1992,3,21,7,1.6,0.2,0,,0,3,7,6,2.00,1,0,+1,+4.29,+4.83,Matches,a72ead5e
-331,Noah Naujoks,nl NED,MF,Excelsior,24-223,2002,7,468,67,37.1,5.2,6,76,2,1,14,0,1.29,8,13,-5,-0.96,-0.28,Matches,7ed4b1dc
-332,Darko Nejašmić,hr CRO,MF,NEC Nijmegen,27-320,1999,13,1064,82,78.8,11.8,13,82,9,0,,0,1.00,16,22,-6,-0.51,-1.77,Matches,0e2ea5fd
-333,Reiss Nelson,eng ENG,FW,Feyenoord,27-001,1999,4,127,32,9.4,1.4,1,63,0,3,21,1,1.00,1,3,-2,-1.42,-2.82,Matches,c5bdb6e3
-334,Khadim Ngom,nl NED,GK,PSV,21-128,2005,0,,,,,0,,0,0,,5,,,,,,,Matches,3bd4aee1
-335,Ruud Nijstad,nl NED,DF,Twente,18-328,2008,13,1125,87,83.3,12.5,13,87,12,0,,1,2.31,29,12,+17,+1.36,+0.56,Matches,ff084412
-336,Kilian Nikiema,bf BFA,GK,ADO Den Haag,23-172,2003,14,1260,90,100.0,14.0,14,90,14,0,,0,0.64,19,32,-13,-0.93,,Matches,8d147a40
-337,Kristian Nökkvi Hlynsson,is ISL,MF,Twente,22-322,2004,7,229,33,17.0,2.5,2,60,0,5,22,3,1.86,4,1,+3,+1.18,-0.11,Matches,eccf6574
-338,Andries Noppert,nl NED,GK,Heerenveen,32-248,1994,0,,,,,0,,0,0,,15,,,,,,,Matches,2dc9d6fb
-339,Alvin Nordin,se SWE,MF,Groningen,18-352,2007,2,15,8,1.1,0.2,0,,0,2,8,13,1.50,1,0,+1,+6.00,+6.13,Matches,a36ef1ed
-340,Bram Nuytinck,nl NED,DF,NEC Nijmegen,36-221,1990,5,250,50,18.5,2.8,3,68,0,2,24,1,1.60,4,5,-1,-0.36,-0.28,Matches,e33f36d5
-341,Nigel Nwankwo,nl NED,DF,Telstar,28-129,1998,0,,,,,0,,0,0,,13,,,,,,,Matches,f85e4579
-342,Chidozie Obi-Martin,dk DEN,FW,Willem II,19-012,2007,6,68,11,5.0,0.8,0,,0,6,11,6,0.00,1,5,-4,-5.29,-3.54,Matches,0c9bfc3b
-343,Armando Obispo,cw CUW,DF,PSV,27-281,1999,14,1218,87,90.2,13.5,14,87,10,0,,1,2.29,41,17,+24,+1.77,-4.36,Matches,2ffa6348
-344,Julian Oerip,nl NED,MF,AZ Alkmaar,20-046,2006,0,,,,,0,,0,0,,2,,,,,,,Matches,02e79972
-345,Guus Offerhaus,nl NED,"MF,DF",Utrecht,25-342,2001,7,334,48,24.7,3.7,3,80,2,4,24,8,0.71,3,16,-13,-3.50,-3.15,Matches,d50e7fdd
-346,Neville Ogidi Nwankwo,sr SUR,DF,Utrecht,24-064,2002,3,172,57,12.7,1.9,2,81,1,1,11,11,0.33,3,9,-6,-3.14,-2.30,Matches,da26162b
-347,Nick Olij,nl NED,GK,PSV,31-132,1995,0,,,,,0,,0,0,,15,,,,,,,Matches,fdc67d9a
-348,Lucas Oliveira Rosa,br BRA,DF,Ajax,26-252,2000,11,943,86,69.9,10.5,11,86,9,0,,3,2.27,28,10,+18,+1.72,+0.39,Matches,5132b92c
-349,Jaygo van Ommeren,nl NED,MF,Utrecht,18-217,2008,0,,,,,0,,0,0,,1,,,,,,,Matches,588be7e3
-350,Jacob Ondrejka,se SWE,MF,Groningen,24-100,2002,13,612,47,45.3,6.8,6,72,0,7,26,1,1.00,14,14,0,0.00,+0.12,Matches,752e09ed
-351,Thijs Oosting,nl NED,"MF,FW",Zwolle,26-223,2000,14,774,55,57.3,8.6,9,74,2,5,22,1,1.14,10,10,0,0.00,+1.41,Matches,995c6783
-352,Ágúst Orri Þorsteinsson,is ISL,"FW,MF",Excelsior,21-331,2005,11,754,69,59.8,8.4,10,71,0,1,45,1,1.27,12,14,-2,-0.24,+1.36,Matches,193b2e7f
-353,Sami Ouaissa,nl NED,MF,NEC Nijmegen,22-070,2004,1,78,78,5.8,0.9,1,78,0,0,,0,0.00,0,2,-2,-2.31,-2.31,Matches,d9b54c17
-354,Abdellah Ouazane,ma MAR,"MF,FW",Ajax,17-330,2009,13,466,36,34.5,5.2,4,69,0,9,21,2,2.15,15,7,+8,+1.55,-0.08,Matches,bc7e913a
-355,Rojendro Oudsten,sr SUR,FW,Telstar,19-029,2007,7,184,26,13.6,2.0,0,,0,7,26,5,0.71,3,2,+1,+0.49,+1.34,Matches,c808880f
-356,Ayoub Oufkir,ma MAR,"MF,FW",AZ Alkmaar,20-341,2006,14,581,42,43.0,6.5,6,80,4,8,13,0,1.93,15,13,+2,+0.31,-0.74,Matches,b75986f6
-357,Yassin Oukili,nl NED,MF,Fortuna Sittard,25-342,2001,6,249,42,18.4,2.8,2,88,1,4,18,1,1.83,4,5,-1,-0.36,-0.44,Matches,c960bc58
-358,Sékou Oumar Sylla,gn GUI,DF,ADO Den Haag,27-336,1999,13,583,45,46.3,6.5,7,67,2,6,19,1,0.69,3,15,-12,-1.85,-1.72,Matches,95fb78a3
-359,Thomas Ouwejan,nl NED,"DF,MF",NEC Nijmegen,30-072,1996,0,,,,,0,,0,0,,2,,,,,,,Matches,36d9dabe
-360,Joris van Overeem,nl NED,MF,Utrecht,32-193,1994,11,846,77,62.7,9.4,9,86,8,2,35,1,1.18,18,23,-5,-0.53,+1.61,Matches,ced2aa0d
-361,Emmanuel Owen,de GER,FW,Utrecht,19-183,2007,1,7,7,0.5,0.1,0,,0,1,7,6,0.00,0,3,-3,-38.57,-37.63,Matches,923b83d9
-362,Tyrone Owusu,nl NED,MF,Telstar,27-281,1999,13,1108,85,82.1,12.3,13,85,8,0,,0,0.77,18,26,-8,-0.65,+0.09,Matches,c463966e
-363,Rome-Jayden Owusu-Oduro,nl NED,GK,AZ Alkmaar,22-162,2004,0,,,,,0,,0,0,,15,,,,,,,Matches,169df85b
-364,Luca Oyen,be BEL,MF,Heerenveen,23-272,2003,14,251,18,18.6,2.8,1,57,0,13,15,1,2.14,9,4,+5,+1.79,+1.22,Matches,e4eea72d
-365,Sergio Padt,nl NED,GK,Utrecht,36-188,1990,3,270,90,20.0,3.0,3,90,3,0,,7,1.33,5,6,-1,-0.33,+1.00,Matches,be855308
-366,Maarten Paes,id IDN,GK,Ajax,28-211,1998,4,360,90,26.7,4.0,4,90,4,0,,11,2.50,13,2,+11,+2.75,+1.57,Matches,eb343262
-367,Nikolas Panayiotou,cy CYP,DF,Utrecht,26-213,2000,11,956,87,70.8,10.6,11,87,9,0,,0,1.27,20,28,-8,-0.75,+1.30,Matches,16ea3bb1
-368,Kevin Paredes,us USA,MF,Utrecht,23-218,2003,4,83,21,6.1,0.9,0,,0,4,21,0,0.25,2,3,-1,-1.08,+0.05,Matches,5c50fdbc
-369,Troy Parrott,ie IRL,FW,AZ Alkmaar,24-310,2002,1,34,34,2.5,0.4,0,,0,1,34,0,3.00,2,0,+2,+5.29,+4.68,Matches,4357f557
-370,Remko Pasveer,nl NED,GK,Twente,43-033,1983,0,,,,,0,,0,0,,15,,,,,,,Matches,3392603d
-371,Weslley Patati,br BRA,MF,AZ Alkmaar,23-071,2003,10,524,52,38.8,5.8,7,65,2,3,23,1,1.90,7,8,-1,-0.17,-1.48,Matches,0df16cd7
-372,Ryan van de Pavert,nl NED,MF,Cambuur,20-321,2006,1,45,45,3.3,0.5,1,45,0,0,,1,0.00,0,3,-3,-6.00,-6.07,Matches,1c3aee4e
-373,Marvin Peersman,be BEL,DF,Telstar,35-304,1991,15,1271,85,94.1,14.1,15,85,11,0,,0,0.73,20,29,-9,-0.64,+0.50,Matches,d4164b83
-374,Guilherme Peixoto,pt POR,DF,Twente,20-200,2006,2,28,14,2.1,0.3,0,,0,2,14,1,3.00,0,1,-1,-3.21,-4.58,Matches,0d0adc6f
-375,Ricardo Pepi,us USA,FW,PSV,23-336,2003,12,659,55,48.8,7.3,7,68,1,5,36,0,2.58,24,7,+17,+2.32,+0.24,Matches,a2b1ed42
-376,Brayann Pereira,fr FRA,DF,NEC Nijmegen,23-204,2003,3,191,64,14.1,2.1,2,90,2,1,11,0,2.00,6,3,+3,+1.41,+1.80,Matches,5c42e7ce
-377,Ivan Perišić,hr CRO,"MF,FW",PSV,37-312,1989,12,802,67,59.4,8.9,10,75,3,2,29,1,2.42,28,10,+18,+2.02,-0.44,Matches,6fe90922
-378,Justin Peterson,aw ARU,DF,Telstar,19-358,2006,0,,,,,0,,0,0,,1,,,,,,,Matches,df7a52ea
-379,Kristoffer Peterson,se SWE,"MF,FW",Fortuna Sittard,32-013,1994,9,415,46,30.7,4.6,4,66,0,5,30,0,1.56,6,4,+2,+0.43,+0.63,Matches,d2b135e1
-380,Hristiyan Petrov,bg BUL,DF,Heerenveen,24-170,2002,8,107,13,7.9,1.2,0,,0,8,13,6,1.75,1,0,+1,+0.84,+0.04,Matches,0e9c4d5d
-381,Cameron Peupion,au AUS,MF,ADO Den Haag,24-079,2002,4,135,34,10.7,1.5,0,,0,4,34,2,0.75,4,2,+2,+1.33,+2.53,Matches,0bdeb013
-382,Ivo Pinto,pt POR,"DF,MF",Fortuna Sittard,36-338,1990,15,1238,83,91.7,13.8,14,85,11,1,45,0,1.60,20,22,-2,-0.15,-1.75,Matches,8d82551b
-383,Marko Pjaca,hr CRO,MF,Twente,31-219,1995,15,635,42,47.0,7.1,7,64,0,8,24,0,2.00,18,9,+9,+1.28,+0.02,Matches,2c38b327
-384,Viggo Plantinga,nl NED,DF,Utrecht,,,0,,,,,0,,0,0,,2,,,,,,,Matches,5ca4b1ec
-385,Alassane Pléa,fr FRA,"FW,MF",PSV,33-276,1993,1,23,23,1.7,0.3,0,,0,1,23,0,1.00,1,1,0,0.00,-2.24,Matches,bc6bd723
-386,Luca Plogmann,de GER,GK,Cambuur,26-276,2000,0,,,,,0,,0,0,,11,,,,,,,Matches,206c37d3
-387,Jan Plug,nl NED,DF,Excelsior,21-253,2005,14,1260,90,100.0,14.0,14,90,14,0,,0,1.21,20,31,-11,-0.79,,Matches,9d316080
-388,Ferdinand Pohl,de GER,MF,Utrecht,19-312,2007,2,122,61,9.0,1.4,2,61,0,0,,3,0.00,1,5,-4,-2.95,-2.00,Matches,4800f3af
-389,Nikolas Polster,at AUT,GK,NEC Nijmegen,24-157,2002,3,225,75,16.7,2.5,2,90,2,1,45,11,0.67,3,5,-2,-0.80,-0.80,Matches,c35e132a
-390,Alejandro Pozo Pozo,es ESP,MF,ADO Den Haag,27-292,1999,3,76,25,6.0,0.8,1,45,0,2,16,2,1.33,3,2,+1,+1.18,+2.25,Matches,3c16d927
-391,Wouter Prins,nl NED,DF,Groningen,22-308,2004,13,744,57,55.1,8.3,9,77,2,4,13,1,0.85,13,18,-5,-0.60,-1.20,Matches,888ac4a5
-392,Dirk Proper,nl NED,MF,Heerenveen,24-290,2002,9,508,56,37.6,5.6,5,82,3,4,25,1,1.89,13,8,+5,+0.89,+0.14,Matches,77b49e13
-393,Robin Pröpper,nl NED,DF,Twente,33-079,1993,15,1178,79,87.3,13.1,14,83,10,1,18,0,2.00,31,15,+16,+1.22,-0.35,Matches,996fc502
-394,Diego Pugno,it ITA,DF,Ajax,20-157,2006,0,,,,,0,,0,0,,2,,,,,,,Matches,e4b616dc
-395,Sanyika Puljhun,sr SUR,FW,ADO Den Haag,19-133,2007,0,,,,,0,,0,0,,6,,,,,,,Matches,274b4b93
-396,Teo Quintero,ve VEN,MF,Sparta R.,27-284,1999,9,255,28,18.9,2.8,1,90,1,8,21,3,1.22,5,8,-3,-1.06,-0.07,Matches,d6beca48
-397,Givaro Rahajaän,nl NED,MF,Zwolle,18-295,2008,0,,,,,0,,0,0,,4,,,,,,,Matches,6cf10b4d
-398,Othniel Raterink,nl NED,"DF,MF",ADO Den Haag,20-248,2006,11,708,64,56.2,7.9,6,84,4,5,40,1,0.55,12,17,-5,-0.64,+0.67,Matches,f3eb2f17
-399,Givairo Read,nl NED,DF,Feyenoord,20-192,2006,15,1287,86,95.3,14.3,15,86,11,0,,0,1.73,37,21,+16,+1.12,-0.31,Matches,1ba6c2b3
-400,Youri Regeer,nl NED,MF,Ajax,23-115,2003,2,150,75,11.1,1.7,2,75,1,0,,0,2.00,2,2,0,0.00,-1.80,Matches,e0782abd
-401,Gyan de Regt,nl NED,MF,Excelsior,23-084,2003,1,84,84,6.7,0.9,1,84,0,0,,0,3.00,4,0,+4,+4.29,+5.43,Matches,bae360fd
-402,Luka Reischl,at AUT,FW,ADO Den Haag,22-335,2004,2,59,30,4.7,0.7,0,,0,2,30,4,0.00,1,1,0,0.00,+0.97,Matches,1af7021f
-403,Boyd Reith,nl NED,DF,Sparta R.,27-220,1999,3,199,66,14.7,2.2,2,90,2,1,19,12,0.33,2,6,-4,-1.81,-0.95,Matches,be25d642
-404,Kaylen Reitmeier,de GER,GK,Fortuna Sittard,22-250,2004,0,,,,,0,,0,0,,15,,,,,,,Matches,1b05d05f
-405,Daan Reiziger,nl NED,GK,Telstar,25-176,2001,0,,,,,0,,0,0,,15,,,,,,,Matches,78ddabe7
-406,Gabriel Reiziger,nl NED,MF,Zwolle,21-062,2005,8,156,20,11.6,1.7,0,,0,8,20,6,0.88,0,6,-6,-3.46,-3.24,Matches,6bcd2de7
-407,Marco Rente,de GER,DF,Groningen,29-289,1997,10,572,57,42.4,6.4,7,76,3,3,13,2,1.20,17,17,0,0.00,+0.12,Matches,ec76c977
-408,Maxence Rivera,fr FRA,MF,Heerenveen,24-195,2002,14,798,57,59.1,8.9,10,69,1,4,27,1,1.93,19,10,+9,+1.02,+0.53,Matches,46a7b605
-409,Alwande Roaldsøy,no NOR,MF,Sparta R.,22-185,2004,7,140,20,10.4,1.6,0,,0,7,20,8,1.00,1,4,-3,-1.93,-1.04,Matches,f7b72cd7
-410,Ole Romeny,id IDN,"FW,MF",Fortuna Sittard,26-174,2000,6,356,59,26.4,4.0,5,62,1,1,45,1,1.67,6,7,-1,-0.25,-0.34,Matches,3e17193f
-411,Bart van Rooij,nl NED,DF,Twente,25-199,2001,15,1210,81,89.6,13.4,15,81,10,0,,0,2.00,27,13,+14,+1.04,-2.17,Matches,30fb2f9c
-412,Michal Rosiak,pl POL,MF,Twente,21-060,2005,3,112,37,8.3,1.2,0,,0,3,37,9,2.00,8,2,+6,+4.82,+3.88,Matches,dbd6a18f
-413,Nils Rossen,nl NED,MF,Telstar,21-132,2005,15,1286,86,95.3,14.3,15,86,12,0,,0,0.73,18,29,-11,-0.77,-2.18,Matches,408ba138
-414,Daan Rots,nl NED,MF,Twente,25-139,2001,14,990,71,73.3,11.0,11,82,7,3,28,1,1.93,25,9,+16,+1.45,+0.70,Matches,d40b01f6
-415,Evan Rottier,nl NED,"MF,FW",ADO Den Haag,24-303,2002,14,1153,82,91.5,12.8,13,87,11,1,22,0,0.64,18,28,-10,-0.78,+1.74,Matches,81a6ef4f
-416,Illaijh de Ruijter,nl NED,"MF,DF",ADO Den Haag,20-088,2006,6,272,45,21.6,3.0,2,80,1,4,28,7,0.67,5,10,-5,-1.65,-0.93,Matches,96a2f173
-417,Fabiano Rust,nl NED,FW,Telstar,21-329,2005,2,40,20,3.0,0.4,0,,0,2,20,7,1.50,0,1,-1,-2.25,-1.63,Matches,ad5057eb
-418,Dylan Ruward,nl NED,DF,Zwolle,21-324,2005,0,,,,,0,,0,0,,8,,,,,,,Matches,e924d12c
-419,Yassir Salah Rahmouni,nl NED,MF,Go Ahead Eagles,20-181,2006,12,550,46,40.7,6.1,5,84,3,7,19,3,1.33,10,15,-5,-0.82,-0.59,Matches,ded89b56
-420,Alfons Sampsted,is ISL,DF,Go Ahead Eagles,28-249,1998,15,1161,77,86.0,12.9,15,77,7,0,,0,1.33,24,28,-4,-0.31,+1.12,Matches,5d873dfb
-421,Philippe Sandler,nl NED,DF,NEC Nijmegen,29-304,1997,4,143,36,10.6,1.6,1,57,0,3,29,0,1.00,2,3,-1,-0.63,-0.55,Matches,60740e70
-422,Kodai Sano,jp JPN,MF,PSV,23-077,2003,14,1183,85,87.6,13.1,13,89,12,1,28,0,2.43,46,14,+32,+2.43,+1.90,Matches,f2b91fdf
-423,Ayoni Santos,cv CPV,MF,PSV,25-147,2001,8,156,20,11.6,1.7,1,57,0,7,14,3,2.63,8,4,+4,+2.31,+0.12,Matches,e7d88225
-424,Ayoni Santos,cv CPV,"MF,FW",Sparta R.,25-147,2001,3,256,85,19.0,2.8,3,85,2,0,,0,1.33,6,5,+1,+0.35,+1.67,Matches,e7d88225
-425,Jerayno Schaken,nl NED,FW,Feyenoord,17-176,2009,4,130,33,9.6,1.4,1,63,0,3,22,7,0.75,4,5,-1,-0.69,-2.02,Matches,7556c1e9
-426,Kirayno Schaken,nl NED,FW,Heerenveen,17-176,2009,0,,,,,0,,0,0,,3,,,,,,,Matches,7190364a
-427,Jasper Schendelaar,nl NED,GK,Zwolle,26-100,2000,15,1350,90,100.0,15.0,15,90,15,0,,0,1.13,17,26,-9,-0.60,,Matches,0c43c76c
-428,Jimte Scholten,nl NED,DF,Heerenveen,,,0,,,,,0,,0,0,,8,,,,,,,Matches,2878dcba
-429,Lewis Schouten,nl NED,DF,AZ Alkmaar,22-310,2004,11,984,89,72.9,10.9,11,89,10,0,,0,1.82,20,13,+7,+0.64,-0.34,Matches,2efecbd8
-430,Timo Schreuder,nl NED,GK,Heerenveen,20-077,2006,0,,,,,0,,0,0,,15,,,,,,,Matches,df81aef7
-431,Jorg Schreuders,nl NED,"DF,MF",Groningen,22-093,2004,15,1285,86,95.2,14.3,15,86,12,0,,0,1.13,32,29,+3,+0.21,+5.75,Matches,fb812174
-432,Jamie Schuldes,de GER,DF,Utrecht,19-319,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,2e2268b5
-433,Jari Schuurman,nl NED,MF,Willem II,29-292,1997,2,46,23,3.4,0.5,0,,0,2,23,8,0.50,0,0,0,0.00,+2.00,Matches,760b7db4
-434,Perr Schuurs,nl NED,DF,NEC Nijmegen,27-015,1999,8,307,38,22.7,3.4,4,58,0,4,19,0,1.00,5,6,-1,-0.29,-0.21,Matches,e613313c
-435,Jelani Seedorf,nl NED,FW,Telstar,,,11,509,46,37.7,5.7,5,76,1,6,22,0,0.64,8,10,-2,-0.35,+0.50,Matches,d78d82de
-436,Charlie Setford,eng ENG,GK,Ajax,22-214,2004,0,,,,,0,,0,0,,4,,,,,,,Matches,a41272b3
-437,Noach Shenkman,nl NED,MF,Telstar,20-070,2006,10,400,40,29.6,4.4,4,72,0,6,19,5,0.90,8,13,-5,-1.13,-0.65,Matches,a7e2101c
-438,Kaj Sierhuis,nl NED,FW,NEC Nijmegen,28-228,1998,9,402,45,29.8,4.5,3,77,1,6,29,4,0.89,10,7,+3,+0.67,+1.15,Matches,9c2b1f11
-439,Oskar Siira Sivertsen,no NOR,MF,Go Ahead Eagles,22-299,2004,12,290,24,21.5,3.2,2,60,0,10,17,3,1.08,8,10,-2,-0.62,-0.20,Matches,d50829e9
-440,Kiliann Sildillia,fr FRA,DF,PSV,24-209,2002,6,107,18,7.9,1.2,0,,0,6,18,3,2.67,6,4,+2,+1.68,-0.56,Matches,313254a3
-441,Eric da Silva Moreira,de GER,"DF,MF",Excelsior,20-222,2006,10,563,56,44.7,6.3,6,68,0,4,39,2,1.40,8,13,-5,-0.80,-0.02,Matches,0a4f579a
-442,Sven Simons,nl NED,"MF,FW",Fortuna Sittard,22-284,2004,8,234,29,17.3,2.6,3,45,0,5,20,0,1.38,2,3,-1,-0.38,-0.47,Matches,ed87ffe4
-443,Matej Sin,cz CZE,"FW,MF",AZ Alkmaar,22-192,2004,0,,,,,0,,0,0,,1,,,,,,,Matches,ef1cfbe4
-444,Matej Sin,cz CZE,MF,ADO Den Haag,22-192,2004,7,363,52,28.8,4.0,5,55,0,2,45,2,0.71,4,11,-7,-1.74,-1.13,Matches,ef1cfbe4
-445,Daley Sinkgraven,nl NED,"DF,MF",Fortuna Sittard,31-160,1995,4,62,16,4.6,0.7,0,,0,4,16,0,1.50,2,1,+1,+1.45,+1.52,Matches,73000a79
-446,Aymen Sliti,nl NED,"FW,MF",Excelsior,20-262,2006,14,868,62,68.9,9.6,12,69,2,2,20,0,1.21,12,20,-8,-0.83,-0.14,Matches,0b24acbc
-447,Dani Slory,nl NED,DF,Feyenoord,18-018,2008,0,,,,,0,,0,0,,2,,,,,,,Matches,13a8a030
-448,Jaden Slory,nl NED,MF,Willem II,21-216,2005,13,857,66,63.5,9.5,10,81,2,3,17,0,0.46,8,27,-19,-2.00,-0.17,Matches,c7505634
-449,Gijs Smal,nl NED,DF,Feyenoord,29-102,1997,1,45,45,3.3,0.5,0,,0,1,45,2,0.00,0,0,0,0.00,-1.17,Matches,0eb4a4f3
-450,Levi Smans,nl NED,MF,Heerenveen,22-261,2004,12,767,64,56.8,8.5,9,78,2,3,21,2,1.92,16,9,+7,+0.82,+0.05,Matches,c4ec710e
-451,Kees Smit,nl NED,MF,AZ Alkmaar,20-325,2006,6,370,62,27.4,4.1,4,74,0,2,38,0,3.00,13,2,+11,+2.68,+2.68,Matches,53888a90
-452,Tijn Smolenaars,nl NED,GK,PSV,21-291,2005,0,,,,,0,,0,0,,9,,,,,,,Matches,c06b9ec2
-453,Tobias Sommer,dk DEN,MF,Zwolle,25-014,2001,14,1173,84,86.9,13.0,13,89,9,1,20,1,1.00,13,24,-11,-0.84,-1.86,Matches,8d56ca42
-454,Abdelnour Soualhia,fr FRA,DF,Telstar,25-167,2001,15,1350,90,100.0,15.0,15,90,15,0,,0,0.73,20,30,-10,-0.67,,Matches,ccf3ee38
-455,Nicky Souren,cw CUW,MF,Cambuur,26-358,1999,15,1313,88,97.3,14.6,15,88,12,0,,0,1.27,30,33,-3,-0.21,-2.64,Matches,fc31497b
-456,Jerry St. Juste,nl NED,DF,Feyenoord,30-053,1996,8,663,83,49.1,7.4,8,83,6,0,,1,2.50,25,6,+19,+2.58,+2.84,Matches,90339309
-457,Finn Stam,nl NED,DF,Willem II,23-242,2003,14,1164,83,86.2,12.9,13,86,11,1,45,0,0.29,13,41,-28,-2.16,-1.68,Matches,0be2a8c4
-458,Sem Steijn,nl NED,MF,Feyenoord,25-024,2001,8,352,44,26.1,3.9,2,83,1,6,31,7,1.38,10,9,+1,+0.26,-1.19,Matches,ef58c4bc
-459,Calvin Stengs,nl NED,MF,AZ Alkmaar,27-358,1998,15,673,45,49.9,7.5,5,75,1,10,30,0,1.80,19,9,+10,+1.34,+1.20,Matches,8f7e6783
-460,Artem Stepanov,ua UKR,FW,Utrecht,19-123,2007,12,760,63,56.3,8.4,10,70,3,2,31,0,0.75,15,28,-13,-1.54,-0.93,Matches,44a78efb
-461,David Stockbrink,ng NGA,FW,Fortuna Sittard,20-042,2006,0,,,,,0,,0,0,,5,,,,,,,Matches,553e52f6
-462,Tobias Storm,dk DEN,"DF,MF",NEC Nijmegen,22-160,2004,12,860,72,63.7,9.6,9,88,7,3,23,1,1.17,16,15,+1,+0.10,+0.66,Matches,ca882002
-463,Lovro Štubljar,si SVN,GK,Groningen,22-124,2004,2,91,46,6.7,1.0,1,90,1,1,1,13,0.00,1,4,-3,-2.97,-3.11,Matches,4c909198
-464,Valentin Sulzbacher,at AUT,DF,Excelsior,21-275,2005,6,121,20,9.6,1.3,0,,0,6,20,8,0.17,2,7,-5,-3.72,-3.24,Matches,023bb257
-465,Mathis Suray,be BEL,MF,Go Ahead Eagles,25-138,2001,15,1256,84,93.0,14.0,15,84,8,0,,0,1.33,25,31,-6,-0.43,+0.53,Matches,906b2fb4
-466,Rik Suur,nl NED,GK,Sparta R.,,,0,,,,,0,,0,0,,6,,,,,,,Matches,3f82e50e
-467,Elias Sørensen,dk DEN,MF,Zwolle,27-084,1999,10,426,43,31.6,4.7,3,67,0,7,32,5,0.60,5,13,-8,-1.69,-1.59,Matches,bcda3f33
-468,Dušan Tadić,rs SRB,"MF,FW",NEC Nijmegen,38-021,1988,11,976,89,72.3,10.8,11,89,9,0,,1,1.36,20,18,+2,+0.18,+1.15,Matches,2475dcc6
-469,Adam Tahaui,nl NED,MF,NEC Nijmegen,21-133,2005,11,500,45,37.0,5.6,5,77,1,6,19,4,1.18,13,6,+7,+1.26,+2.21,Matches,1be9e9e5
-470,Oussama Targhalline,ma MAR,MF,Feyenoord,24-205,2002,13,885,68,65.6,9.8,10,83,6,3,19,2,1.92,24,13,+11,+1.12,-0.04,Matches,abd56820
-471,Juho Teemu Kilo,fi FIN,MF,ADO Den Haag,24-171,2002,14,1260,90,100.0,14.0,14,90,14,0,,0,0.64,19,32,-13,-0.93,,Matches,365b2b6e
-472,Casper Tengstedt,dk DEN,FW,Feyenoord,26-193,2000,0,,,,,0,,0,0,,1,,,,,,,Matches,ff2fb007
-473,Søren Tengstedt,dk DEN,MF,Go Ahead Eagles,26-164,2000,15,1257,84,93.1,14.0,15,84,7,0,,0,1.33,25,30,-5,-0.36,+1.58,Matches,3476496c
-474,Hidde ter Avest,nl NED,DF,Willem II,29-205,1997,14,1133,81,83.9,12.6,13,85,11,1,22,0,0.50,12,29,-17,-1.35,+3.63,Matches,18f9dbd0
-475,Marc-André ter Stegen,de GER,GK,Ajax,34-225,1992,11,990,90,73.3,11.0,11,90,11,0,,2,2.00,27,14,+13,+1.18,-1.57,Matches,6f51e382
-476,Casper Terho,fi FIN,MF,Sparta R.,23-170,2003,10,444,44,32.9,4.9,5,67,1,5,22,5,0.60,7,11,-4,-0.81,+0.28,Matches,bd2f622a
-477,Jesse Tetteroo,nl NED,GK,Groningen,20-293,2006,0,,,,,0,,0,0,,1,,,,,,,Matches,1fb9b306
-478,Niclas Thiede,de GER,GK,ADO Den Haag,27-241,1999,0,,,,,0,,0,0,,12,,,,,,,Matches,cac55e10
-479,Ayodele Thomas,nl NED,MF,NEC Nijmegen,19-141,2007,4,197,49,14.6,2.2,2,80,1,2,19,3,0.50,3,3,0,0.00,+0.16,Matches,e99c5977
-480,Nigel Thomas,nl NED,"MF,FW",ADO Den Haag,25-313,2001,10,548,55,43.5,6.1,8,61,0,2,31,4,0.50,8,15,-7,-1.15,-0.39,Matches,982cec7f
-481,Ryan Thomas,nz NZL,MF,Zwolle,31-356,1994,12,1025,85,75.9,11.4,12,85,7,0,,0,1.33,16,14,+2,+0.18,+3.22,Matches,95efdac2
-482,Filip Thorvaldsen,no NOR,MF,Twente,20-240,2006,6,181,30,13.4,2.0,1,57,0,5,25,1,2.67,5,3,+2,+0.99,-0.31,Matches,a4050148
-483,Dani Tijman,nl NED,FW,Go Ahead Eagles,,,0,,,,,0,,0,0,,4,,,,,,,Matches,0ea14b3c
-484,Guus Til,nl NED,"MF,FW",PSV,28-354,1997,15,1116,74,82.7,12.4,14,78,8,1,18,0,2.33,42,13,+29,+2.34,+0.80,Matches,6e44569a
-485,Ilano Timas,,FW,Excelsior,24-073,2002,8,239,30,19.0,2.7,2,63,0,6,19,6,1.75,4,4,0,0.00,+0.97,Matches,e09173d2
-486,Nathan Tjoe-A-On,id IDN,DF,Willem II,24-354,2001,14,1153,82,85.4,12.8,14,82,9,0,,0,0.43,11,38,-27,-2.11,-1.19,Matches,b52223b2
-487,Jens Toornstra,nl NED,MF,Sparta R.,37-251,1989,10,483,48,35.8,5.4,7,66,0,3,8,5,1.20,11,11,0,0.00,+1.56,Matches,ade993b9
-488,Jofre Torrents,es ESP,DF,Ajax,19-317,2007,2,17,9,1.3,0.2,0,,0,2,9,11,3.00,0,0,0,0.00,-1.62,Matches,5ec25d0e
-489,Jacob Trenskow,dk DEN,MF,Heerenveen,26-015,2000,15,1311,87,97.1,14.6,15,87,9,0,,0,2.00,30,19,+11,+0.76,-1.55,Matches,bcd60cb7
-490,Viktor Tsyhankov,ua UKR,FW,Ajax,29-026,1997,7,272,39,20.1,3.0,3,55,0,4,27,1,2.00,11,5,+6,+1.99,+0.48,Matches,f7e87032
-491,Fofin Turay,nl NED,FW,Telstar,22-187,2004,2,40,20,3.0,0.4,0,,0,2,20,11,1.50,0,1,-1,-2.25,-1.63,Matches,ff5ff9fc
-492,Osman Turay,de GER,DF,Excelsior,18-269,2008,3,80,27,6.3,0.9,0,,0,3,27,8,1.00,1,3,-2,-2.25,-1.56,Matches,d947db2a
-493,Calvin Twigt,nl NED,MF,Go Ahead Eagles,23-315,2003,2,27,14,2.0,0.3,0,,0,2,14,0,2.00,0,0,0,0.00,+0.48,Matches,e8e125b0
-494,Calvin Twigt,nl NED,MF,Willem II,23-315,2003,12,1047,87,77.6,11.6,12,87,7,0,,0,0.58,10,31,-21,-1.81,+0.57,Matches,e8e125b0
-495,Ayase Ueda,jp JPN,FW,Feyenoord,28-092,1998,4,305,76,22.6,3.4,4,76,1,0,,0,2.00,9,4,+5,+1.48,+0.44,Matches,c0295327
-496,Roberts Uldriķis,lv LVA,FW,Heerenveen,28-252,1998,7,117,17,8.7,1.3,0,,0,7,17,4,2.29,5,2,+3,+2.31,+1.65,Matches,9c86b2b8
-497,Lars Unnerstall,de GER,GK,Twente,36-144,1990,6,540,90,40.0,6.0,6,90,6,0,,1,2.17,11,6,+5,+0.83,-0.72,Matches,4b1793b0
-498,Naci Ünüvar,nl NED,"FW,MF",Twente,23-181,2003,0,,,,,0,,0,0,,7,,,,,,,Matches,bf25cb29
-499,Etienne Vaessen,sr SUR,GK,Groningen,31-138,1995,14,1257,90,93.1,14.0,14,90,13,0,,0,1.21,31,29,+2,+0.14,+3.05,Matches,5622d68b
-500,Luciano Valente,nl NED,"FW,MF",Feyenoord,23-068,2003,15,1213,81,89.9,13.5,14,86,9,1,14,0,1.73,32,17,+15,+1.11,-0.20,Matches,5ef7613f
-501,Sem Valk,nl NED,DF,Telstar,24-298,2002,13,1170,90,86.7,13.0,13,90,13,0,,0,0.62,17,26,-9,-0.69,-0.19,Matches,62b3e150
-502,Dave Van Den Berg,nl NED,MF,Utrecht,26-310,2000,13,674,52,49.9,7.5,7,76,4,6,24,2,1.15,18,22,-4,-0.53,+1.20,Matches,d3ea4a10
-503,Tobias Elshout Van Den,nl NED,MF,Feyenoord,19-312,2007,7,145,21,10.7,1.6,0,,0,7,21,8,2.00,0,0,0,0.00,-1.27,Matches,e261e570
-504,Per Van Loon,nl NED,"MF,DF",Willem II,,,9,405,45,30.0,4.5,4,68,1,5,27,5,0.33,3,18,-15,-3.33,-2.00,Matches,615efe51
-505,Syb Van Ottele,nl NED,DF,Fortuna Sittard,24-312,2002,15,937,62,69.4,10.4,10,86,7,5,16,0,1.60,13,15,-2,-0.19,-0.63,Matches,341dc28c
-506,Shaqueel Van Persie,nl NED,FW,Feyenoord,20-025,2006,10,201,20,14.9,2.2,0,,0,10,20,0,1.50,6,2,+4,+1.79,+0.77,Matches,0722794b
-507,Charles Vanhoutte,be BEL,MF,Feyenoord,28-086,1998,14,1017,73,75.3,11.3,13,78,5,1,2,1,1.86,34,16,+18,+1.59,+1.86,Matches,a1507cc7
-508,Joey Veerman,nl NED,MF,PSV,28-022,1998,1,90,90,6.7,1.0,1,90,1,0,,0,3.00,2,1,+1,+1.00,-1.29,Matches,18fae4ac
-509,Odysseus Velanas,nl NED,MF,Zwolle,28-189,1998,6,113,19,8.4,1.3,1,45,0,5,14,3,0.67,1,6,-5,-3.98,-3.69,Matches,8185305c
-510,Tijs Velthuis,nl NED,DF,Zwolle,24-333,2002,10,305,31,22.6,3.4,2,90,2,8,16,5,1.50,2,7,-5,-1.48,-1.13,Matches,3925ee80
-511,Dylan Vente,nl NED,FW,Heerenveen,27-216,1999,15,1264,84,93.6,14.0,15,84,8,0,,0,2.00,29,17,+12,+0.85,+0.85,Matches,80b81359
-512,Nando Verdoni,nl NED,GK,Go Ahead Eagles,22-075,2004,0,,,,,0,,0,0,,15,,,,,,,Matches,aa2d6b1d
-513,Duke Verduin,nl NED,GK,Zwolle,23-042,2003,0,,,,,0,,0,0,,15,,,,,,,Matches,374ed678
-514,Thomas Verheydt,nl NED,FW,Willem II,34-321,1992,10,169,17,12.5,1.9,0,,0,10,17,5,0.60,3,5,-2,-1.07,+0.99,Matches,a18c1b8b
-515,Hobie Verhulst,nl NED,GK,AZ Alkmaar,33-253,1993,0,,,,,0,,0,0,,8,,,,,,,Matches,9f82f7c2
-516,Nick Verschuren,nl NED,DF,Sparta R.,21-332,2005,13,846,65,62.7,9.4,10,81,8,3,12,0,1.00,16,24,-8,-0.85,+0.40,Matches,a6c21671
-517,Alexander Veselov,nl NED,MF,ADO Den Haag,16-340,2010,0,,,,,0,,0,0,,1,,,,,,,Matches,7f90b26f
-518,Niklas Vesterlund,dk DEN,"MF,DF",Utrecht,27-188,1999,13,975,75,72.2,10.8,12,81,6,1,5,0,1.08,14,30,-16,-1.48,-1.24,Matches,3829be9f
-519,Giannino Vianello,nl NED,MF,Sparta R.,19-184,2007,3,99,33,7.3,1.1,1,71,0,2,14,12,1.33,2,4,-2,-1.82,-0.88,Matches,732b56c9
-520,Daniel van Vianen,nl NED,MF,Excelsior,23-227,2003,7,414,59,32.9,4.6,5,72,2,2,26,7,1.29,7,11,-4,-0.87,-0.12,Matches,4d1584af
-521,Nick Viergever,nl NED,DF,Zwolle,37-130,1989,15,1350,90,100.0,15.0,15,90,15,0,,0,1.13,17,26,-9,-0.60,,Matches,e38f1636
-522,Tonny Vilhena,nl NED,MF,Willem II,31-342,1995,12,728,61,53.9,8.1,10,67,2,2,31,0,0.50,5,16,-11,-1.36,+1.24,Matches,c7069d87
-523,Skye Vink,nl NED,"MF,FW",Cambuur,20-163,2006,9,265,29,19.6,2.9,3,67,0,6,11,3,1.11,4,14,-10,-3.40,-4.06,Matches,c30c6a90
-524,Daan Visser,nl NED,FW,Cambuur,,,3,84,28,6.2,0.9,0,,0,3,28,1,2.33,2,3,-1,-1.07,-1.00,Matches,34e4e40a
-525,Buddy Vogelzang,nl NED,DF,Cambuur,21-018,2005,0,,,,,0,,0,0,,6,,,,,,,Matches,1bab8807
-526,Eus Waayers,nl NED,DF,Go Ahead Eagles,20-125,2006,2,67,34,5.0,0.7,0,,0,2,34,8,0.00,1,4,-3,-4.03,-3.75,Matches,42575af5
-527,Matteo Waem,be BEL,DF,ADO Den Haag,26-173,2000,12,837,70,66.4,9.3,10,80,8,2,18,1,0.75,11,19,-8,-0.86,+0.20,Matches,155a5669
-528,Paul Wanner,at AUT,MF,PSV,20-353,2005,9,561,62,41.6,6.2,6,78,1,3,31,1,2.44,17,6,+11,+1.76,-0.74,Matches,cb64672e
-529,Tsuyoshi Watanabe,jp JPN,DF,Feyenoord,29-309,1997,12,877,73,65.0,9.7,11,79,6,1,11,1,1.67,32,14,+18,+1.85,+2.04,Matches,d5f5955a
-530,Wout Weghorst,nl NED,FW,Twente,34-126,1992,15,1276,85,94.5,14.2,15,85,10,0,,0,2.00,31,16,+15,+1.06,-3.81,Matches,c4e87b8b
-531,Daouda Weidmann,ci CIV,MF,Twente,23-221,2003,13,1002,77,74.2,11.1,12,81,5,1,31,0,2.08,22,14,+8,+0.72,-2.13,Matches,535a991e
-532,Robbin Weijenberg,nl NED,MF,Go Ahead Eagles,22-033,2004,4,74,19,5.5,0.8,1,45,0,3,10,7,1.50,1,3,-2,-2.43,-2.08,Matches,958d04b9
-533,Sebas Wermenbol,nl NED,MF,Willem II,,,0,,,,,0,,0,0,,1,,,,,,,Matches,22893f25
-534,Tijme Wessels,nl NED,DF,Feyenoord,19-291,2007,1,19,19,1.4,0.2,0,,0,1,19,7,3.00,0,0,0,0.00,-1.15,Matches,8332faa7
-535,Damian Westerhof,nl NED,MF,Cambuur,17-353,2008,0,,,,,0,,0,0,,5,,,,,,,Matches,f2c55e95
-536,Milan Westerhuis,nl NED,DF,Zwolle,18-074,2008,0,,,,,0,,0,0,,1,,,,,,,Matches,72865b32
-537,Casper Widell,se SWE,DF,Excelsior,23-220,2003,14,1186,85,94.1,13.2,13,90,13,1,16,0,1.21,16,31,-15,-1.14,-6.00,Matches,3d7f0ce3
-538,Merijn van de Wiel,nl NED,MF,NEC Nijmegen,20-353,2005,0,,,,,0,,0,0,,2,,,,,,,Matches,ff6f1290
-539,Owen Wijndal,nl NED,DF,Ajax,27-013,1999,9,675,75,50.0,7.5,7,85,5,2,40,5,2.11,17,8,+9,+1.20,-0.80,Matches,83300259
-540,Lasse Wilhelm,de GER,DF,ADO Den Haag,23-266,2003,6,277,46,22.0,3.1,2,68,1,4,36,8,1.00,6,8,-2,-0.65,+0.36,Matches,ae016ec7
-541,Maas Willemsen,nl NED,DF,Heerenveen,23-226,2003,13,1165,90,86.3,12.9,13,90,12,0,,0,1.85,26,17,+9,+0.70,-0.76,Matches,d378abf8
-542,Brynjólfur Willumsson,is ISL,FW,Groningen,26-121,2000,15,1181,79,87.5,13.1,15,79,2,0,,0,1.13,29,29,0,0.00,+0.53,Matches,a597bf9a
-543,Dani de Wit,nl NED,"MF,FW",Utrecht,28-317,1998,14,1224,87,90.7,13.6,14,87,13,0,,0,1.07,26,39,-13,-0.96,+1.90,Matches,48a2b92a
-544,Hessel de Wit,nl NED,MF,AZ Alkmaar,19-337,2007,1,19,19,1.4,0.2,0,,0,1,19,6,3.00,0,0,0,0.00,-0.74,Matches,6a620327
-545,Mees de Wit,nl NED,DF,AZ Alkmaar,28-238,1998,8,210,26,15.6,2.3,1,77,0,7,19,6,1.75,6,3,+3,+1.29,+0.65,Matches,116a67ee
-546,Siebe Wylin,be BEL,"DF,MF",Fortuna Sittard,23-198,2003,10,295,30,21.9,3.3,3,70,1,7,12,1,1.20,6,7,-1,-0.31,-0.39,Matches,243efed8
-547,Irakli Yegoian,ge GEO,"MF,FW",Excelsior,22-267,2004,14,1216,87,96.5,13.5,14,87,12,0,,0,1.21,20,29,-9,-0.67,+3.42,Matches,5d093e71
-548,Marvin Young,nl NED,DF,Sparta R.,21-070,2005,15,1331,89,98.6,14.8,15,89,13,0,,0,0.87,23,39,-16,-1.08,-5.82,Matches,bd94ce40
-549,Vasilios Zagaritis,gr GRE,DF,Heerenveen,25-221,2001,15,1340,89,99.3,14.9,15,89,14,0,,0,2.00,29,19,+10,+0.67,-17.33,Matches,b4a3d61a
-550,Arthur Zagre,bf BFA,"DF,MF",Utrecht,25-068,2001,12,909,76,67.3,10.1,11,79,5,1,45,3,1.00,13,27,-14,-1.39,-0.77,Matches,3225654e
-551,Jan Žambůrek,cz CZE,MF,ADO Den Haag,25-301,2001,7,326,47,25.9,3.6,4,58,0,3,31,7,1.14,4,10,-6,-1.66,-0.98,Matches,395880a4
-552,Anass Zarrouk,nl NED,MF,Willem II,20-146,2006,7,283,40,21.0,3.1,3,61,0,4,25,3,0.57,3,16,-13,-4.13,-2.78,Matches,ff1fef4f
-553,Oskar Zawada,pl POL,FW,Groningen,30-313,1996,7,103,15,7.6,1.1,0,,0,7,15,6,0.86,3,2,+1,+0.87,+1.02,Matches,e0b94dc4
-554,Gjivai Zechiël,nl NED,MF,Feyenoord,22-193,2004,14,1136,81,84.1,12.6,14,81,9,0,,0,1.86,39,20,+19,+1.51,+2.35,Matches,dd0fd043
-555,Lequincio Zeefuik,nl NED,FW,Fortuna Sittard,22-015,2004,10,692,69,51.3,7.7,9,73,3,1,32,0,1.60,13,11,+2,+0.26,+0.53,Matches,e38b5f28
-556,Ramiz Zerrouki,dz ALG,MF,Twente,28-199,1998,15,1336,89,99.0,14.8,15,89,14,0,,0,2.00,35,16,+19,+1.28,+1.28,Matches,c762b1a6
-557,Jivayno Zinhagel,nl NED,FW,Feyenoord,17-237,2009,2,46,23,3.4,0.5,0,,0,2,23,6,3.00,2,0,+2,+3.91,+2.88,Matches,e8ef91c4
-558,Milan Zonneveld,nl NED,FW,Sparta R.,23-064,2003,15,1049,70,77.7,11.7,12,82,7,3,21,0,0.87,20,34,-14,-1.20,-0.90,Matches,9e92c29a
-559,Giovanni van Zwam,nl NED,DF,Go Ahead Eagles,22-343,2004,7,322,46,23.9,3.6,3,86,2,4,16,6,1.43,8,9,-1,-0.28,+0.25,Matches,cd407f1c
-560,Sondre Ørjasæter,no NOR,MF,Twente,23-013,2003,14,969,69,71.8,10.8,13,73,2,1,23,0,2.07,24,12,+12,+1.11,-0.54,Matches,9ffe5479
-561,Willum Þór Willumsson,is ISL,MF,NEC Nijmegen,28-049,1998,10,266,27,19.7,3.0,2,83,1,8,13,5,1.20,6,3,+3,+1.02,+1.43,Matches,f3f80000
-562,Nökkvi Þórisson,is ISL,FW,Sparta R.,27-120,1999,3,206,69,15.3,2.3,3,69,0,0,,0,1.33,3,3,0,0.00,+1.18,Matches,b4f37ef6
-563,Nökkvi Þórisson,is ISL,FW,Telstar,27-120,1999,11,653,59,48.4,7.3,9,65,0,2,33,0,0.73,9,12,-3,-0.41,+0.49,Matches,b4f37ef6
+1,Shiloh 't Zand,sr SUR,MF,Fortuna Sittard,23-232,2003,15,1205,80,78.8,13.4,14,85,7,1,19,0,1.53,18,17,+1,+0.07,+0.91,Matches,1569ec50
+2,Uriel van Aalst,nl NED,MF,Willem II,,,13,1109,85,72.5,12.3,13,85,9,0,,0,0.23,12,40,-28,-2.27,-1.63,Matches,ba469ddc
+3,Jonas Abbew,dk DEN,DF,ADO Den Haag,24-256,2002,10,600,60,41.7,6.7,6,74,2,4,40,3,0.80,10,13,-3,-0.45,+0.94,Matches,c93f728c
+4,Mohamed Abdalla,nl NED,MF,Ajax,17-074,2009,1,3,3,0.2,0.0,0,,0,1,3,8,3.00,0,0,0,0.00,-1.47,Matches,5fc208fe
+5,Aske Adelgaard,dk DEN,DF,Twente,23-052,2003,12,983,82,68.3,10.9,12,82,5,0,,3,1.92,26,11,+15,+1.37,-0.01,Matches,3397a49f
+6,Simon Adingra,ci CIV,"FW,MF",Ajax,25-000,2002,1,31,31,2.0,0.3,0,,0,1,31,3,1.00,0,0,0,0.00,-1.50,Matches,4dcec659
+7,Prince Adu-Addae Aning,nl NED,DF,Telstar,22-253,2004,9,135,15,8.8,1.5,0,,0,9,15,8,1.00,3,5,-2,-1.33,-0.75,Matches,6d0b05f5
+8,Olivier Aertssen,nl NED,DF,Zwolle,22-147,2004,17,1388,82,90.7,15.4,16,86,11,1,18,0,1.00,14,28,-14,-0.91,-2.18,Matches,69bff230
+9,Oualid Agougil,nl NED,MF,Utrecht,21-147,2005,7,364,52,23.8,4.0,5,64,0,2,23,2,1.43,7,7,0,0.00,+1.23,Matches,e87f6b66
+10,Isaiah Ahmed,cw CUW,"MF,DF",Telstar,21-004,2005,9,569,63,37.2,6.3,6,86,3,3,18,8,1.33,12,13,-1,-0.16,+0.78,Matches,f0f32aff
+11,Ángel Alarcón,es ESP,"MF,FW",Utrecht,22-231,2004,14,833,60,54.4,9.3,10,70,2,4,34,1,1.14,16,22,-6,-0.65,+0.64,Matches,455c26a4
+12,Gerald Alders,nl NED,"MF,DF",Telstar,21-239,2005,13,977,75,63.9,10.9,12,79,5,1,34,0,0.77,12,18,-6,-0.55,+0.26,Matches,04d6cc51
+13,Jamal Amofa,nl NED,"DF,MF",Cambuur,28-037,1998,8,465,58,30.4,5.2,5,83,3,3,17,0,1.00,6,17,-11,-2.13,-2.72,Matches,ec3e9827
+14,Nordin Amrabat,ma MAR,MF,Utrecht,39-276,1987,8,363,45,23.7,4.0,4,66,0,4,25,5,1.38,9,8,+1,+0.25,+1.56,Matches,7c2a398c
+15,Sofyan Amrabat,ma MAR,MF,Ajax,30-133,1996,13,872,67,57.0,9.7,8,90,8,5,30,1,2.00,24,10,+14,+1.44,-0.06,Matches,5a2cb25d
+16,Valdemar Andreasen,dk DEN,MF,AZ Alkmaar,21-341,2005,11,398,36,26.0,4.4,5,58,0,6,18,2,1.64,7,6,+1,+0.23,-0.65,Matches,4f9f721c
+17,Ethan Apkakou,fr FRA,MF,Cambuur,20-078,2006,8,222,28,14.5,2.5,1,45,0,7,25,9,0.88,4,6,-2,-0.81,-0.67,Matches,7e0f99f5
+18,Tolu Arokodare,ng NGA,FW,Ajax,26-039,2000,16,996,62,65.1,11.1,12,77,4,4,17,1,2.06,28,9,+19,+1.72,+0.71,Matches,a42760bc
+19,Wout Asselman,be BEL,MF,Cambuur,21-346,2005,4,51,13,3.3,0.6,0,,0,4,13,1,1.00,1,3,-2,-3.53,-3.41,Matches,b3296aac
+20,Julian Baas,nl NED,MF,Sparta R.,24-260,2002,10,729,73,50.6,8.1,9,81,3,1,1,4,0.90,11,20,-9,-1.11,-0.48,Matches,7156acb5
+21,Youri Baas,nl NED,DF,Ajax,23-290,2003,15,1253,84,81.9,13.9,14,88,11,1,25,1,2.13,34,14,+20,+1.44,-0.19,Matches,ca002b1a
+22,Isaac Babadi,nl NED,MF,Sparta R.,21-270,2005,11,696,63,48.3,7.7,8,78,3,3,23,1,1.09,13,22,-9,-1.16,-0.56,Matches,52f7e3a7
+23,Thibo Baeten,be BEL,"DF,MF",Go Ahead Eagles,24-211,2002,17,732,43,47.8,8.1,6,79,1,11,23,0,1.24,10,16,-6,-0.74,-0.29,Matches,f976899a
+24,Alhaji Bah,nl NED,MF,Fortuna Sittard,,,0,,,,,0,,0,0,,2,,,,,,,Matches,9bdeb317
+25,Esmir Bajraktarevic,ba BIH,"MF,FW",PSV,21-297,2005,13,686,53,44.8,7.6,7,80,3,6,21,4,2.62,26,9,+17,+2.23,+0.10,Matches,dff24174
+26,Len Bakker,nl NED,GK,Zwolle,20-201,2006,0,,,,,0,,0,0,,2,,,,,,,Matches,a0da6f9f
+27,Mitchel Bakker,nl NED,"DF,MF",NEC Nijmegen,26-195,2000,9,621,69,40.6,6.9,6,90,6,3,27,0,1.67,14,7,+7,+1.01,+1.51,Matches,a8567629
+28,Jesse Bal,nl NED,FW,ADO Den Haag,20-092,2006,15,493,33,34.2,5.5,3,59,0,12,26,1,0.60,7,12,-5,-0.91,+0.13,Matches,f60ea55c
+29,Ismael Baouf,ma MAR,DF,Cambuur,20-106,2006,16,1384,87,90.5,15.4,16,87,14,0,,0,1.19,30,33,-3,-0.20,+0.42,Matches,ddb3e73f
+30,Donát Bárány,hu HUN,FW,ADO Den Haag,26-119,2000,5,86,17,6.0,1.0,0,,0,5,17,2,0.40,1,1,0,0.00,+1.06,Matches,8fc82ac0
+31,Vasilios Barkas,gr GRE,GK,Utrecht,32-216,1994,13,1170,90,76.5,13.0,13,90,13,0,,1,1.15,22,36,-14,-1.08,-0.58,Matches,c2e41cfb
+32,Essiën Bassey,nl NED,DF,PSV,20-061,2006,0,,,,,0,,0,0,,1,,,,,,,Matches,ad68a9f6
+33,Jordy Bawuah,be BEL,MF,Twente,20-045,2006,6,103,17,7.2,1.1,0,,0,6,17,7,2.50,5,1,+4,+3.50,+2.28,Matches,66bc8dc6
+34,Filip Bednarek,pl POL,GK,Sparta R.,34-097,1992,9,733,81,50.9,8.1,8,90,8,1,13,7,0.89,12,19,-7,-0.86,+0.03,Matches,93b95f72
+35,Mitchell van Bergen,nl NED,MF,Sparta R.,27-127,1999,14,797,57,55.3,8.9,8,83,3,6,22,0,1.07,15,22,-7,-0.79,+0.19,Matches,0b2c9aec
+36,Thom van Bergen,nl NED,MF,Groningen,22-360,2004,17,1508,89,98.6,16.8,17,89,15,0,,0,1.35,39,38,+1,+0.06,+0.06,Matches,8455a7fa
+37,Mannou Berger,sr SUR,GK,Feyenoord,22-078,2004,0,,,,,0,,0,0,,1,,,,,,,Matches,be216bdd
+38,Steven Berghuis,nl NED,"FW,MF",Ajax,35-013,1991,10,562,56,36.7,6.2,8,66,0,2,19,1,2.30,14,6,+8,+1.28,-0.30,Matches,713c144a
+39,Jerolldino Bergraaf,nl NED,FW,AZ Alkmaar,20-180,2006,1,2,2,0.1,0.0,0,,0,1,2,4,1.00,0,0,0,0.00,-0.71,Matches,641bf367
+40,Jorn Berkhout,nl NED,MF,Cambuur,24-289,2002,3,109,36,7.1,1.2,1,76,0,2,17,11,1.33,1,4,-3,-2.48,-2.41,Matches,3a27b25b
+41,Gijs Besselink,nl NED,MF,Twente,22-199,2004,0,,,,,0,,0,0,,3,,,,,,,Matches,689b9ef0
+42,Celton Biai,pt POR,GK,Excelsior,26-141,2000,0,,,,,0,,0,0,,14,,,,,,,Matches,545599ea
+43,Glenn Bijl,nl NED,DF,Excelsior,31-172,1995,2,126,63,8.8,1.4,2,63,0,0,,0,1.50,3,1,+2,+1.43,+2.32,Matches,c2b3fd82
+44,Nicolas Binder,at AUT,FW,Cambuur,24-353,2002,14,897,64,58.6,10.0,10,76,1,4,34,2,1.29,25,17,+8,+0.80,+2.51,Matches,4743a43f
+45,Clement Bischoff,dk DEN,MF,NEC Nijmegen,21-016,2005,15,1021,68,66.7,11.3,12,81,6,3,16,1,1.40,20,15,+5,+0.44,+0.97,Matches,a1c72f3d
+46,Yves Bissouma,ml MLI,MF,Ajax,30-124,1996,9,395,44,25.8,4.4,4,72,1,5,22,1,2.33,6,2,+4,+0.91,-0.75,Matches,6c203af0
+47,Darling Bladi,fr FRA,FW,Heerenveen,22-204,2004,1,8,8,0.5,0.1,0,,0,1,8,16,3.00,0,0,0,0.00,-0.89,Matches,4a153f17
+48,Adrian Blake,eng ENG,MF,Utrecht,21-170,2005,14,423,30,27.6,4.7,2,53,0,12,26,3,0.86,10,15,-5,-1.06,-0.17,Matches,d9a21f02
+49,Daley Blind,nl NED,"DF,MF",Ajax,36-298,1990,3,32,11,2.1,0.4,0,,0,3,11,3,2.33,0,1,-1,-2.81,-4.37,Matches,691bef82
+50,Thijmen Blokzijl,nl NED,DF,Groningen,21-310,2005,17,1530,90,100.0,17.0,17,90,17,0,,0,1.35,40,39,+1,+0.06,,Matches,c75ad7ab
+51,Ofosu Boakye,gh GHA,FW,Go Ahead Eagles,19-175,2007,2,10,5,0.7,0.1,0,,0,2,5,5,0.50,0,1,-1,-9.00,-8.47,Matches,d6164689
+52,Pelle Boevink,nl NED,GK,Groningen,28-360,1998,1,90,90,5.9,1.0,1,90,1,0,,12,3.00,2,1,+1,+1.00,+1.00,Matches,a775d6e8
+53,Ruben van Bommel,nl NED,"MF,FW",PSV,22-151,2004,16,1115,70,72.9,12.4,15,72,2,1,31,0,2.56,38,8,+30,+2.42,+0.90,Matches,c9314f57
+54,Kasper Boogaard,nl NED,"MF,DF",Willem II,20-337,2006,12,854,71,55.8,9.5,9,86,4,3,28,2,0.67,8,19,-11,-1.16,+1.50,Matches,f3075d99
+55,Gonçalo Borges,pt POR,MF,Feyenoord,25-278,2001,3,83,28,5.4,0.9,0,,0,3,28,8,0.33,3,3,0,0.00,-0.81,Matches,4d1c4a5d
+56,Kasey Bos,au AUS,DF,Excelsior,22-238,2004,12,765,64,53.1,8.5,8,83,4,4,26,1,1.17,9,18,-9,-1.06,-0.79,Matches,b4b7fa54
+57,Torben Bos,nl NED,DF,Zwolle,20-109,2006,0,,,,,0,,0,0,,3,,,,,,,Matches,f8f508c3
+58,Liam Bossin,ie IRL,GK,Feyenoord,30-170,1996,0,,,,,0,,0,0,,17,,,,,,,Matches,46eeccae
+59,Devid Bouah,it ITA,DF,Cambuur,25-141,2001,14,993,71,64.9,11.0,12,80,3,2,17,0,1.14,21,19,+2,+0.18,+1.19,Matches,8c257a54
+60,Amir Bouhamdi,nl NED,FW,PSV,18-198,2008,6,201,34,13.1,2.2,1,59,0,5,28,5,2.17,7,3,+4,+1.79,-0.44,Matches,314927c2
+61,Sami Bouhoudane,nl NED,FW,Cambuur,18-353,2008,16,614,38,40.1,6.8,5,69,2,11,25,1,1.00,10,18,-8,-1.17,-1.57,Matches,7f4486d2
+62,Rayane Bounida,be BEL,FW,Ajax,20-304,2006,7,320,46,20.9,3.6,3,74,1,4,24,4,2.14,6,4,+2,+0.56,-1.15,Matches,40323b50
+63,Aaron Bouwman,nl NED,DF,Ajax,19-126,2007,13,1091,84,71.3,12.1,12,89,11,1,18,1,2.00,27,10,+17,+1.40,-0.24,Matches,78669b04
+64,Anass Bouziane,nl NED,MF,Heerenveen,,,1,6,6,0.4,0.1,0,,0,1,6,5,3.00,0,0,0,0.00,-0.89,Matches,4a59ed63
+65,Wassim Bouziane,nl NED,MF,AZ Alkmaar,20-010,2006,1,11,11,0.7,0.1,0,,0,1,11,5,3.00,1,0,+1,+8.18,+7.53,Matches,75218497
+66,Mattijs Branderhorst,nl NED,GK,Fortuna Sittard,33-001,1993,13,1170,90,76.5,13.0,13,90,13,0,,1,1.54,21,22,-1,-0.08,+0.17,Matches,b74a2c78
+67,Nikolas Brandis,sk SVK,DF,Groningen,21-240,2005,3,49,16,3.2,0.5,0,,0,3,16,7,1.33,0,1,-1,-1.84,-1.96,Matches,6eded91c
+68,Julian Brandt,de GER,MF,Ajax,30-244,1996,16,1030,64,67.3,11.4,13,73,3,3,26,0,2.19,26,12,+14,+1.22,-0.76,Matches,a167537f
+69,Gabriel Brás,pt POR,DF,NEC Nijmegen,22-282,2004,7,453,65,29.6,5.0,5,84,2,2,16,9,0.86,6,10,-4,-0.79,-1.30,Matches,8a7d7e39
+70,Oliver Braude,no NOR,DF,Heerenveen,22-314,2004,16,1394,87,91.1,15.5,16,87,13,0,,0,1.94,33,19,+14,+0.90,+0.24,Matches,409ccdb7
+71,Philip Brittijn,nl NED,"MF,DF",Fortuna Sittard,22-267,2004,14,1194,85,78.0,13.3,14,85,11,0,,0,1.64,19,20,-1,-0.08,+0.19,Matches,1275f22a
+72,Marius Broholm,no NOR,"MF,FW",Utrecht,22-006,2004,9,407,45,26.6,4.5,4,67,0,5,28,2,1.11,9,13,-4,-0.88,+0.08,Matches,b5d543e4
+73,Michael Brouwer,nl NED,GK,Sparta R.,33-345,1993,8,707,88,49.1,7.9,8,88,7,0,,0,1.00,14,21,-7,-0.89,-0.03,Matches,4f521fcf
+74,Michael Brouwer,nl NED,GK,Utrecht,33-345,1993,1,90,90,5.9,1.0,1,90,1,0,,3,0.00,1,2,-1,-1.00,-0.06,Matches,4f521fcf
+75,Patrick Brouwer,nl NED,"MF,FW",Telstar,25-288,2001,16,1396,87,91.2,15.5,16,87,14,0,,0,0.69,19,32,-13,-0.84,-2.18,Matches,838bfd05
+76,Luuk Brouwers,nl NED,MF,Heerenveen,28-243,1998,2,33,17,2.2,0.4,0,,0,2,17,2,0.50,1,1,0,0.00,-0.90,Matches,82306565
+77,Finn de Bruin,nl NED,MF,ADO Den Haag,22-271,2004,4,176,44,12.2,2.0,2,51,0,2,38,11,0.00,2,3,-1,-0.51,+0.56,Matches,16a2b69f
+78,Max Bruns,nl NED,DF,Twente,24-056,2002,6,456,76,31.7,5.1,5,90,5,1,6,0,2.17,8,6,+2,+0.39,-1.43,Matches,ff9eae4d
+79,Jan Bürger,de GER,"MF,DF",Zwolle,19-297,2007,10,291,29,19.0,3.2,2,79,0,8,17,3,1.20,5,4,+1,+0.31,+1.25,Matches,58d16724
+80,Kevin Burgsteden,nl NED,DF,Fortuna Sittard,,,1,2,2,0.1,0.0,0,,0,1,2,7,0.00,0,1,-1,-45.00,-44.94,Matches,08381c54
+81,Gani Büyükhan,nl NED,MF,Fortuna Sittard,17-086,2009,2,12,6,0.8,0.1,0,,0,2,6,12,0.50,1,0,+1,+7.50,+7.68,Matches,34d7c123
+82,Guilliano Cairo,nl NED,,Excelsior,,,3,39,13,2.7,0.4,0,,0,3,13,13,2.00,1,1,0,0.00,+0.71,Matches,2480cf31
+83,Maher Carrizo,ar ARG,MF,Ajax,20-316,2006,0,,,,,0,,0,0,,2,,,,,,,Matches,9ce60d15
+84,Gabi Caschili,nl NED,DF,Telstar,23-171,2003,8,356,45,23.3,4.0,5,62,0,3,15,3,0.88,8,14,-6,-1.52,-1.13,Matches,c4c63c88
+85,Yoann Cathline,fr FRA,"MF,FW",Utrecht,24-163,2002,17,1249,73,81.6,13.9,15,78,5,2,37,0,1.12,20,34,-14,-1.01,-0.37,Matches,4db5915d
+86,Jason Ceka,de GER,"MF,FW",Cambuur,27-052,1999,11,787,72,51.4,8.7,9,80,3,2,34,2,1.36,21,16,+5,+0.57,+1.66,Matches,92b719a1
+87,Mateo Chávez,mx MEX,DF,AZ Alkmaar,22-234,2004,17,1247,73,81.5,13.9,16,77,6,1,13,0,1.76,25,18,+7,+0.51,-1.08,Matches,f82246a1
+88,Tjaronn Chery,sr SUR,"MF,FW",NEC Nijmegen,38-211,1988,12,1020,85,66.7,11.3,12,85,8,0,,3,1.00,15,22,-7,-0.62,-2.21,Matches,71031a25
+89,Jasper Cillessen,nl NED,GK,Go Ahead Eagles,37-254,1989,7,630,90,41.2,7.0,7,90,7,0,,1,1.00,4,14,-10,-1.43,-1.43,Matches,04ac8285
+90,Alessandro Ciranni,be BEL,MF,Willem II,30-187,1996,7,251,36,16.4,2.8,2,79,1,5,19,10,0.29,3,13,-10,-3.59,-2.11,Matches,38d40896
+91,Ibrahim Cissoko,nl NED,MF,Zwolle,23-281,2003,15,638,43,41.7,7.1,8,57,0,7,26,2,1.00,6,9,-3,-0.42,+0.48,Matches,abddf25d
+92,Jordy Clasie,nl NED,MF,AZ Alkmaar,35-188,1991,13,689,53,45.0,7.7,7,73,2,6,30,2,1.62,16,13,+3,+0.39,-0.57,Matches,31c01b85
+93,Pelle Clement,nl NED,MF,Groningen,30-227,1996,17,1446,85,94.5,16.1,17,85,11,0,,0,1.35,38,36,+2,+0.12,+1.20,Matches,f7226e46
+94,Shuryjano Cornecion,nl NED,MF,PSV,18-189,2008,4,59,15,3.9,0.7,0,,0,4,15,3,1.75,1,1,0,0.00,-2.26,Matches,174f1d6c
+95,Morgan Costarelli,fr FRA,DF,Cambuur,21-248,2005,17,1286,76,84.1,14.3,15,80,10,2,45,0,1.12,30,23,+7,+0.49,+4.55,Matches,0f183610
+96,Nolhan Courtens,be BEL,MF,Heerenveen,20-012,2006,15,1127,75,73.7,12.5,14,78,3,1,36,2,2.20,20,14,+6,+0.48,-1.53,Matches,d93d5b2f
+97,Gonzalo Crettaz,ar ARG,GK,NEC Nijmegen,26-307,2000,15,1305,87,85.3,14.5,15,87,14,0,,1,1.40,25,21,+4,+0.28,+1.08,Matches,3adfa4a6
+98,Vito van Crooij,nl NED,MF,Willem II,30-337,1996,11,728,66,47.6,8.1,10,71,2,1,20,0,0.55,7,17,-10,-1.24,+1.12,Matches,4b8b9e6c
+99,Vito van Crooij,nl NED,"FW,MF",NEC Nijmegen,30-337,1996,0,,,,,0,,0,0,,1,,,,,,,Matches,4b8b9e6c
+100,Robin van Cruijsen,nl NED,"MF,FW",Sparta R.,,,13,601,46,41.7,6.7,6,69,0,7,26,2,1.08,12,16,-4,-0.60,+0.47,Matches,15c6be20
+101,Márk Csinger,hu HUN,DF,Groningen,23-215,2003,13,886,68,57.9,9.8,10,81,4,3,25,2,1.00,19,24,-5,-0.51,-1.35,Matches,6a4efe2a
+102,Armin Culum,se SWE,FW,Willem II,23-057,2003,3,81,27,5.3,0.9,0,,0,3,27,4,1.33,1,3,-2,-2.22,-0.42,Matches,bc901df4
+103,Ro-Zangelo Daal,nl NED,"MF,FW",AZ Alkmaar,22-325,2004,17,1408,83,92.0,15.6,17,83,8,0,,0,1.76,30,20,+10,+0.64,-0.84,Matches,3e4b25f3
+104,Jasper Dahlhaus,nl NED,"DF,MF",Fortuna Sittard,25-035,2001,15,1108,74,72.4,12.3,12,84,5,3,32,0,1.47,17,19,-2,-0.16,-0.16,Matches,e228eac9
+105,Jari De Busser,be BEL,GK,AZ Alkmaar,27-072,1999,17,1530,90,100.0,17.0,17,90,17,0,,0,1.76,34,22,+12,+0.71,,Matches,aaa13f87
+106,Sam De Grand,nl NED,DF,AZ Alkmaar,22-088,2004,0,,,,,0,,0,0,,1,,,,,,,Matches,e9acb98d
+107,Tycho De Wit,nl NED,MF,AZ Alkmaar,19-358,2007,0,,,,,0,,0,0,,2,,,,,,,Matches,172f33e0
+108,Mats Deijl,nl NED,DF,Feyenoord,29-170,1997,3,44,15,2.9,0.5,0,,0,3,15,14,2.00,1,1,0,0.00,-0.79,Matches,709e48d4
+109,Maxim Dekker,nl NED,DF,Willem II,22-255,2004,14,1159,83,75.8,12.9,13,86,9,1,45,0,0.50,9,29,-20,-1.55,+1.12,Matches,17d0d996
+110,Maxime Delanghe,be BEL,GK,Willem II,25-223,2001,10,900,90,58.8,10.0,10,90,10,0,,1,0.30,8,27,-19,-1.90,-0.19,Matches,e7403902
+111,Theodoros Delianidis,gr GRE,FW,Feyenoord,20-296,2006,1,5,5,0.3,0.1,0,,0,1,5,4,0.00,0,1,-1,-18.00,-18.83,Matches,05b00034
+112,Emirhan Demircan,tr TUR,MF,Telstar,21-346,2005,10,384,38,25.1,4.3,3,71,0,7,24,5,0.80,6,9,-3,-0.70,-0.07,Matches,ed208ee2
+113,Thomas van den Belt,nl NED,MF,Twente,25-197,2001,12,328,27,22.8,3.6,2,79,1,10,17,0,2.00,13,3,+10,+2.74,+1.77,Matches,a686ef30
+114,Joël van den Berg,nl NED,MF,PSV,19-324,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,a312cb06
+115,Damian van der Haar,nl NED,DF,Zwolle,22-350,2004,15,979,65,64.0,10.9,11,78,6,4,30,2,1.13,14,18,-4,-0.37,+0.94,Matches,fb0346ad
+116,Wouter van der Steen,nl NED,GK,Willem II,36-212,1990,1,23,23,1.5,0.3,0,,0,1,23,14,0.00,0,1,-1,-3.91,-2.12,Matches,53d40dd7
+117,Gilles van der Wal,nl NED,MF,Zwolle,18-191,2008,10,539,54,35.2,6.0,6,79,2,4,16,6,1.00,6,7,-1,-0.17,+0.83,Matches,812ddb23
+118,David van der Werff,nl NED,MF,Groningen,22-123,2004,13,987,76,64.5,11.0,13,76,3,0,,0,1.31,23,23,0,0.00,-0.17,Matches,6944029c
+119,Anthony Descotte,be BEL,FW,Fortuna Sittard,23-151,2003,16,1151,72,75.2,12.8,13,83,8,3,26,0,1.31,18,18,0,0.00,+0.47,Matches,0e67374f
+120,Sergiño Dest,us USA,DF,PSV,26-059,2000,16,1357,85,88.7,15.1,16,85,12,0,,0,2.50,47,14,+33,+2.19,+0.11,Matches,5976f83e
+121,Gaoussou Diarra,ml MLI,"FW,MF",Feyenoord,24-041,2002,11,445,40,29.1,4.9,6,63,0,5,13,6,1.91,13,8,+5,+1.01,+0.35,Matches,b308158c
+122,Matisse Didden,be BEL,DF,Utrecht,25-085,2001,13,1103,85,72.1,12.3,12,88,11,1,45,2,1.15,25,35,-10,-0.82,+0.45,Matches,cbca9383
+123,Thomas Didillon,fr FRA,GK,Willem II,31-034,1995,2,157,79,10.3,1.7,2,79,1,0,,0,0.00,2,9,-7,-4.01,-2.44,Matches,a3d524cb
+124,Elijah Dijkstra,nl NED,DF,AZ Alkmaar,20-149,2006,17,1366,80,89.3,15.2,17,80,5,0,,0,1.76,26,18,+8,+0.53,-1.67,Matches,8123650b
+125,Jismerai Dillema,nl NED,MF,Groningen,19-321,2007,2,13,7,0.8,0.1,0,,0,2,7,13,1.50,1,3,-2,-13.85,-14.02,Matches,3b79cfa0
+126,Julius Dirksen,nl NED,DF,Go Ahead Eagles,23-333,2003,14,1170,84,76.5,13.0,14,84,7,0,,1,1.36,18,27,-9,-0.69,-0.44,Matches,6802abb5
+127,Kasper Dolberg,dk DEN,FW,Ajax,29-087,1997,6,328,55,21.4,3.6,4,70,1,2,24,1,1.83,10,5,+5,+1.37,-0.13,Matches,cc83b74d
+128,Mario Dominguez,es ESP,FW,Excelsior,22-325,2004,11,493,45,34.2,5.5,5,68,0,6,26,3,0.91,7,13,-6,-1.10,-0.62,Matches,d709cd5c
+129,Joel Drommel,nl NED,GK,Twente,30-046,1996,10,900,90,62.5,10.0,10,90,10,0,,6,2.00,28,11,+17,+1.70,+0.87,Matches,510c6a3f
+130,Billy van Duijl,nl NED,DF,AZ Alkmaar,21-089,2005,0,,,,,0,,0,0,,3,,,,,,,Matches,8e75af55
+131,Billy van Duijl,nl NED,DF,Cambuur,21-089,2005,14,1234,88,80.7,13.7,14,88,13,0,,0,1.36,29,24,+5,+0.36,+3.10,Matches,8e75af55
+132,Sem van Duijn,nl NED,"FW,MF",Utrecht,22-289,2004,13,389,30,25.4,4.3,3,70,0,10,18,1,1.15,7,11,-4,-0.93,+0.02,Matches,840b6ead
+133,Sem van Duijn,nl NED,FW,AZ Alkmaar,22-289,2004,0,,,,,0,,0,0,,1,,,,,,,Matches,840b6ead
+134,Yannick Eduardo,cz CZE,FW,ADO Den Haag,20-343,2006,15,1089,73,75.6,12.1,15,73,6,0,,0,0.47,14,27,-13,-1.07,-0.31,Matches,345047a0
+135,Oliver Edvardsen,no NOR,FW,Ajax,27-288,1999,7,190,27,12.4,2.1,1,56,0,6,22,6,2.14,4,2,+2,+0.95,-0.60,Matches,b54b05e2
+136,Victor Edvardsen,se SWE,"MF,FW",Go Ahead Eagles,30-352,1996,17,1396,82,91.2,15.5,16,85,10,1,31,0,1.24,25,32,-7,-0.45,+1.56,Matches,817f3a14
+137,Sem Eekhout,nl NED,FW,ADO Den Haag,20-069,2006,0,,,,,0,,0,0,,8,,,,,,,Matches,f2959c1e
+138,Mike Eerdhuijzen,nl NED,DF,Utrecht,26-172,2000,2,135,68,8.8,1.5,2,68,1,0,,0,0.00,1,3,-2,-1.33,-0.43,Matches,7c0ade01
+139,Mats Egbring,nl NED,DF,Heerenveen,20-106,2006,3,93,31,6.1,1.0,1,67,0,2,13,8,2.00,3,0,+3,+2.90,+2.15,Matches,a1cce7ea
+140,Nils Eggens,nl NED,FW,Groningen,21-268,2005,10,88,9,5.8,1.0,0,,0,10,9,5,1.10,4,3,+1,+1.02,+1.02,Matches,a631cdc2
+141,Rafik el Arguioui,nl NED,MF,Cambuur,21-154,2005,17,1469,86,96.0,16.3,17,86,12,0,,0,1.12,32,35,-3,-0.18,+1.29,Matches,74aa1e15
+142,Alonzo Engwanda,be BEL,MF,Utrecht,23-339,2003,2,30,15,2.0,0.3,0,,0,2,15,0,2.00,0,0,0,0.00,+0.96,Matches,5ddb99b5
+143,Bashan Enoh,nl NED,MF,NEC Nijmegen,19-279,2007,1,11,11,0.7,0.1,0,,0,1,11,0,3.00,0,0,0,0.00,-0.12,Matches,dc016016
+144,Travis Enrique Hernes,no NOR,MF,Groningen,21-058,2005,6,56,9,3.7,0.6,0,,0,6,9,1,1.33,1,0,+1,+1.61,+1.61,Matches,f943652c
+145,Freek Entius,nl NED,GK,NEC Nijmegen,20-220,2006,0,,,,,0,,0,0,,10,,,,,,,Matches,a92b8761
+146,Mees Eppink,nl NED,GK,Utrecht,20-303,2006,0,,,,,0,,0,0,,5,,,,,,,Matches,9a1c8487
+147,Daan Erdman,nl NED,GK,Groningen,17-161,2009,0,,,,,0,,0,0,,1,,,,,,,Matches,21602a23
+148,Tjark Ernst,de GER,GK,Feyenoord,23-292,2003,13,1170,90,76.5,13.0,13,90,13,0,,3,1.92,38,20,+18,+1.38,+2.63,Matches,3f6c3ae0
+149,Julian van Esdonk,nl NED,MF,Willem II,20-249,2006,1,1,1,0.1,0.0,0,,0,1,1,2,0.00,0,0,0,0.00,+1.82,Matches,1ade2515
+150,Amine Et-Taibi,be BEL,DF,Willem II,23-330,2003,5,90,18,5.9,1.0,0,,0,5,18,11,0.40,1,6,-5,-5.00,-3.38,Matches,6b0c11ce
+151,Marko Farji,iq IRQ,MF,Heerenveen,22-291,2004,9,113,13,7.4,1.3,0,,0,9,13,4,2.22,5,1,+4,+3.19,+2.49,Matches,e046cff6
+152,Noah Fernandez,be BEL,MF,PSV,18-357,2008,10,451,45,29.5,5.0,5,66,1,5,24,6,2.80,22,7,+15,+2.99,+1.16,Matches,0fb2bede
+153,Nacho Ferri,es ESP,FW,Feyenoord,22-088,2004,16,954,60,62.4,10.6,12,73,2,4,20,1,1.56,28,21,+7,+0.66,-0.28,Matches,58468842
+154,Nick Fichtinger,nl NED,MF,Zwolle,22-270,2004,7,424,61,27.7,4.7,5,81,4,2,10,8,0.86,4,8,-4,-0.85,-0.20,Matches,7a09122b
+155,Yaqub Finey,se SWE,MF,Excelsior,23-099,2003,2,23,12,1.6,0.3,0,,0,2,12,8,0.00,0,0,0,0.00,+0.70,Matches,aa8bfa00
+156,Ryan Flamingo,nl NED,DF,PSV,24-001,2002,10,539,54,35.2,6.0,5,90,5,5,18,6,2.20,20,9,+11,+1.84,-0.52,Matches,1787acb3
+157,Erik Flataker,no NOR,FW,Go Ahead Eagles,22-006,2004,13,537,41,35.1,6.0,6,65,0,7,21,4,1.23,10,10,0,0.00,+0.91,Matches,65272949
+158,Sherel Floranus,cw CUW,DF,Zwolle,28-131,1998,9,593,66,38.8,6.6,7,73,3,2,42,2,0.56,2,12,-10,-1.52,-1.33,Matches,5ad49fbb
+159,Deveron Fonville,cw CUW,DF,NEC Nijmegen,23-230,2003,12,838,70,54.8,9.3,11,75,4,1,18,1,1.75,18,15,+3,+0.32,+0.45,Matches,21932982
+160,Anton Gaaei,dk DEN,DF,Ajax,24-043,2002,7,564,81,36.9,6.3,6,89,5,1,29,5,2.00,14,7,+7,+1.12,-0.56,Matches,6f7d7bc2
+161,Kevin Gadellaa,nl NED,GK,Utrecht,23-268,2003,0,,,,,0,,0,0,,14,,,,,,,Matches,1f721e35
+162,Tomas Galvez,fi FIN,DF,Go Ahead Eagles,21-338,2005,10,296,30,19.3,3.3,1,90,1,9,23,2,1.10,2,7,-5,-1.52,-1.16,Matches,a1238b70
+163,Jadiel Pereira da Gama,nl NED,MF,Zwolle,17-017,2009,0,,,,,0,,0,0,,16,,,,,,,Matches,9ab582c1
+164,David Garden,sr SUR,FW,Excelsior,22-271,2004,12,698,58,48.5,7.8,9,68,0,3,28,3,1.17,12,14,-2,-0.26,+0.83,Matches,f50da1e4
+165,Yarek Gasiorowski,es ESP,DF,PSV,21-354,2005,6,306,51,20.0,3.4,3,90,3,3,12,10,3.00,20,1,+19,+5.59,+4.26,Matches,20a65cdf
+166,Stijn van Gassel,nl NED,GK,Excelsior,30-075,1996,16,1440,90,100.0,16.0,16,90,16,0,,0,1.25,23,34,-11,-0.69,,Matches,af72ff2d
+167,Moussa Gbemou,be BEL,MF,Fortuna Sittard,19-114,2007,7,222,32,14.5,2.5,3,70,0,4,3,9,1.14,3,4,-1,-0.41,-0.34,Matches,dfd7108d
+168,Lutsharel Geertruida,nl NED,DF,PSV,26-167,2000,13,1063,82,69.5,11.8,12,88,10,1,6,2,2.38,36,13,+23,+1.95,-0.75,Matches,242e1043
+169,Dennis Geiger,de GER,MF,NEC Nijmegen,28-205,1998,10,478,48,31.2,5.3,5,77,2,5,19,1,1.20,8,5,+3,+0.56,+0.65,Matches,37f606f0
+170,Joep Geneste,nl NED,GK,NEC Nijmegen,19-078,2007,0,,,,,0,,0,0,,7,,,,,,,Matches,fe1944b5
+171,Yannick Gerritsen,nl NED,GK,Twente,20-321,2006,0,,,,,0,,0,0,,9,,,,,,,Matches,38f99dd9
+172,Djomar Giersthove,nl NED,DF,Sparta R.,21-302,2005,3,31,10,2.2,0.3,0,,0,3,10,1,1.33,0,1,-1,-2.90,-2.07,Matches,ecf0da2e
+173,Oscar Gloukh,il ISR,"FW,MF",Ajax,22-275,2004,17,1114,66,72.8,12.4,14,72,3,3,33,0,2.12,31,11,+20,+1.62,+0.53,Matches,ab57e591
+174,Mika Godts,be BEL,"FW,MF",Ajax,21-208,2005,1,30,30,2.0,0.3,0,,0,1,30,0,3.00,2,0,+2,+6.00,+4.62,Matches,da84230f
+175,Wouter Goes,nl NED,DF,AZ Alkmaar,22-205,2004,16,1279,80,83.6,14.2,16,80,10,0,,0,1.88,28,19,+9,+0.63,-0.44,Matches,a65fd9ac
+176,Wessel Goot,nl NED,MF,Cambuur,18-247,2008,2,19,10,1.2,0.2,0,,0,2,10,1,0.00,0,1,-1,-4.74,-4.56,Matches,79621a12
+177,Tom de Graaff,nl NED,GK,Zwolle,22-022,2004,0,,,,,0,,0,0,,15,,,,,,,Matches,e24bb377
+178,Simon Graves Jensen,dk DEN,DF,Zwolle,27-224,1999,15,1337,89,87.4,14.9,15,89,14,0,,0,1.00,16,28,-12,-0.81,-0.81,Matches,b1027206
+179,Nesto Groen,nl NED,FW,Excelsior,22-163,2004,10,231,23,16.0,2.6,2,30,0,8,22,4,1.60,4,2,+2,+0.78,+1.75,Matches,d1e43b15
+180,Nigel Groenewald,nl NED,FW,Twente,19-334,2007,1,28,28,1.9,0.3,0,,0,1,28,1,3.00,3,0,+3,+9.64,+8.43,Matches,8ac9aa01
+181,Nick de Groot,nl NED,DF,Fortuna Sittard,25-134,2001,13,350,27,22.9,3.9,3,71,0,10,14,4,1.46,4,8,-4,-1.03,-1.18,Matches,cb629593
+182,Eser Gürbüz,nl NED,MF,Willem II,19-301,2007,13,621,48,40.6,6.9,9,63,0,4,13,4,0.54,4,15,-11,-1.59,+0.39,Matches,2e5f2707
+183,Rodrigo Guth,br BRA,DF,Fortuna Sittard,26-052,2000,13,1025,79,67.0,11.4,12,84,10,1,16,0,1.46,14,15,-1,-0.09,+0.09,Matches,cb1916e0
+184,Anis Hadj Moussa,dz ALG,"FW,MF",Feyenoord,24-324,2002,15,1334,89,87.2,14.8,15,89,13,0,,0,1.53,40,28,+12,+0.81,+0.35,Matches,7bc7eef2
+185,Devin Haen,nl NED,FW,Willem II,22-197,2004,17,1500,88,98.0,16.7,17,88,15,0,,0,0.47,14,44,-30,-1.80,+1.20,Matches,1cf90fdd
+186,Tim Haksteeg,nl NED,GK,Feyenoord,20-196,2006,0,,,,,0,,0,0,,1,,,,,,,Matches,4af3574e
+187,Jahelille Hall,nl NED,MF,Groningen,19-037,2007,0,,,,,0,,0,0,,9,,,,,,,Matches,102230bd
+188,Ilyes Hamache,fr FRA,"MF,FW",Cambuur,23-324,2003,16,1276,80,83.4,14.2,15,85,10,1,6,0,1.19,29,28,+1,+0.07,+1.84,Matches,c6a32d8a
+189,Noa El Hamdaoui,nl NED,MF,Excelsior,,,0,,,,,0,,0,0,,1,,,,,,,Matches,e0494677
+190,Mikkel Hansen,dk DEN,FW,PSV,17-341,2009,2,66,33,4.3,0.7,0,,0,2,33,6,0.50,0,2,-2,-2.73,-5.12,Matches,42c61698
+191,Isak Hansen-Aarøen,no NOR,MF,NEC Nijmegen,22-132,2004,3,156,52,10.2,1.7,2,76,1,1,4,14,1.33,2,3,-1,-0.58,-0.77,Matches,4f96ed39
+192,Jeff Hardeveld,nl NED,"MF,DF",Telstar,31-308,1995,14,831,59,54.3,9.2,10,76,3,4,18,3,0.86,6,13,-7,-0.76,-0.24,Matches,cc98db28
+193,Lennard Hartjes,nl NED,MF,Excelsior,23-269,2003,16,1417,89,98.4,15.7,16,89,14,0,,0,1.25,23,33,-10,-0.64,+3.28,Matches,6f8a0bc9
+194,Jasper Hartog,nl NED,MF,AZ Alkmaar,20-284,2006,1,20,20,1.3,0.2,0,,0,1,20,2,0.00,0,0,0,0.00,-0.72,Matches,67ca0ed5
+195,Hans Hateboer,nl NED,DF,Groningen,32-357,1994,10,815,82,53.3,9.1,9,88,7,1,25,0,1.50,24,22,+2,+0.22,+0.35,Matches,3b333ac3
+196,Cedric Hatenboer,nl NED,MF,Sparta R.,21-288,2005,11,905,82,62.8,10.1,11,82,6,0,,1,0.82,17,30,-13,-1.29,-1.12,Matches,dde3368b
+197,Kjetil Haug,no NOR,GK,Go Ahead Eagles,28-203,1998,10,900,90,58.8,10.0,10,90,10,0,,7,1.40,23,23,0,0.00,+1.43,Matches,d3ae48eb
+198,Jalen Hawkins,de GER,"MF,FW",ADO Den Haag,25-342,2001,11,562,51,39.0,6.2,7,60,0,4,35,1,0.82,10,12,-2,-0.32,+1.11,Matches,8320981e
+199,Jesse Heerkens,nl NED,GK,Ajax,20-238,2006,0,,,,,0,,0,0,,10,,,,,,,Matches,7d4439e6
+200,Wiebe Heide,nl NED,MF,Cambuur,,,0,,,,,0,,0,0,,3,,,,,,,Matches,9ffa0170
+201,Stan Henderikx,nl NED,DF,Excelsior,23-177,2003,0,,,,,0,,0,0,,3,,,,,,,Matches,91f86c54
+202,Caio Henrique,br BRA,DF,Ajax,29-154,1997,8,492,62,32.2,5.5,6,77,4,2,15,2,1.88,17,7,+10,+1.83,+0.53,Matches,30af8b93
+203,Iwan Henstra,nl NED,"MF,FW",Cambuur,,,15,519,35,33.9,5.8,5,75,1,10,14,2,1.00,8,20,-12,-2.08,-2.79,Matches,7477e56f
+204,Lucas Vennegoor of Hesselink,nl NED,FW,Twente,20-293,2006,12,216,18,15.0,2.4,1,45,0,11,16,4,1.75,8,1,+7,+2.92,+1.81,Matches,7993ca0a
+205,Soufiane Hetli,nl NED,MF,Telstar,25-216,2001,2,152,76,9.9,1.7,2,76,1,0,,0,1.50,3,3,0,0.00,+0.72,Matches,ce668808
+206,Mees Hilgers,id IDN,DF,Heerenveen,25-233,2001,6,361,60,23.6,4.0,4,84,2,2,14,4,2.67,7,2,+5,+1.25,+0.48,Matches,4eb00fda
+207,Wesley Hoedt,nl NED,DF,AZ Alkmaar,32-301,1994,8,634,79,41.4,7.0,7,84,5,1,45,4,1.25,13,9,+4,+0.57,-0.24,Matches,875898c7
+208,Milan Hokke,nl NED,DF,ADO Den Haag,23-082,2003,15,1179,79,81.9,13.1,14,82,9,1,35,0,0.47,15,30,-15,-1.15,-0.80,Matches,23323e53
+209,Tijmen Holla,nl NED,GK,Excelsior,,,0,,,,,0,,0,0,,2,,,,,,,Matches,cdead6d3
+210,Jayden Holtman,nl NED,DF,Zwolle,18-077,2008,0,,,,,0,,0,0,,1,,,,,,,Matches,2c26b216
+211,Justin Hoogma,nl NED,DF,Willem II,28-204,1998,3,225,75,14.7,2.5,3,75,2,0,,0,0.33,2,8,-6,-2.40,-0.68,Matches,816192f0
+212,Sydney van Hooijdonk,nl NED,FW,Zwolle,26-329,2000,13,893,69,58.4,9.9,9,86,7,4,31,0,1.08,11,14,-3,-0.30,+0.97,Matches,5b418e15
+213,Nikolai Hopland,no NOR,DF,Heerenveen,22-161,2004,1,8,8,0.5,0.1,0,,0,1,8,3,3.00,0,0,0,0.00,-0.89,Matches,72a1ac35
+214,Siebe Horemans,be BEL,DF,Utrecht,28-213,1998,16,1180,74,77.1,13.1,15,78,8,1,11,1,1.19,19,34,-15,-1.14,-0.89,Matches,025190a5
+215,Jizz Hornkamp,nl NED,FW,AZ Alkmaar,28-300,1998,3,78,26,5.1,0.9,0,,0,3,26,2,2.33,2,1,+1,+1.15,+0.47,Matches,862a72ea
+216,Justin Hubner,id IDN,DF,Fortuna Sittard,23-109,2003,15,1350,90,88.2,15.0,15,90,15,0,,0,1.60,22,22,0,0.00,+1.00,Matches,f233ed69
+217,Thomas Hulleman,nl NED,GK,Go Ahead Eagles,17-007,2009,0,,,,,0,,0,0,,5,,,,,,,Matches,a96519d9
+218,Rion Ichihara,jp JPN,DF,AZ Alkmaar,21-178,2005,2,69,35,4.5,0.8,1,58,0,1,11,13,3.00,2,1,+1,+1.30,+0.63,Matches,3c9fe53d
+219,Joël Ideho,nl NED,MF,Sparta R.,23-168,2003,9,232,26,16.1,2.6,1,61,0,8,21,7,0.56,5,6,-1,-0.39,+0.58,Matches,f8f470ba
+220,Younes Taha El Idrissi,ma MAR,MF,Twente,24-035,2002,15,1107,74,76.9,12.3,13,80,4,2,32,1,2.00,31,14,+17,+1.38,+0.03,Matches,2b10cb1d
+221,Divano Iglesias,nl NED,MF,Willem II,,,1,2,2,0.1,0.0,0,,0,1,2,2,0.00,0,0,0,0.00,+1.83,Matches,bb6964ea
+222,Mohammed Ihattaren,nl NED,"MF,FW",Fortuna Sittard,24-323,2002,16,1206,75,78.8,13.4,14,84,8,2,17,1,1.44,19,16,+3,+0.22,+1.61,Matches,86878265
+223,Stefán Ingi Sigurðarson,is ISL,FW,Go Ahead Eagles,25-339,2001,15,792,53,51.8,8.8,8,78,3,7,24,1,1.20,12,19,-7,-0.80,-0.43,Matches,c9933d81
+224,Zidane Iqbal,iq IRQ,MF,Utrecht,23-249,2003,2,59,30,3.9,0.7,0,,0,2,30,2,0.00,1,4,-3,-4.58,-3.78,Matches,6fa3c28e
+225,Ko Itakura,jp JPN,"DF,MF",Ajax,29-339,1997,0,,,,,0,,0,0,,1,,,,,,,Matches,97d545ae
+226,Alireza Jahanbakhsh,ir IRN,"FW,MF",Excelsior,33-143,1993,11,176,16,12.2,2.0,0,,0,11,16,3,1.00,1,6,-5,-2.56,-2.13,Matches,08452314
+227,Dean James,id IDN,DF,Go Ahead Eagles,26-246,2000,11,802,73,52.4,8.9,11,73,3,0,,2,1.27,18,20,-2,-0.22,+0.76,Matches,7005fd4c
+228,Dies Janse,nl NED,DF,Ajax,20-349,2006,8,577,72,37.7,6.4,6,90,6,2,19,7,2.25,18,5,+13,+2.03,+0.89,Matches,65295b0d
+229,Rijk Janse,nl NED,GK,Groningen,24-260,2002,0,,,,,0,,0,0,,3,,,,,,,Matches,97d958b5
+230,Thijs Jansen,nl NED,GK,Cambuur,25-033,2001,17,1530,90,100.0,17.0,17,90,17,0,,0,1.12,33,37,-4,-0.24,,Matches,faa1223d
+231,Simon Janssen,nl NED,"DF,MF",Excelsior,26-098,2000,13,683,53,47.4,7.6,8,75,2,5,17,2,0.85,14,16,-2,-0.26,+0.81,Matches,437f1089
+232,Isak Jensen,dk DEN,"FW,MF",AZ Alkmaar,23-009,2003,0,,,,,0,,0,0,,1,,,,,,,Matches,471c3240
+233,Victor Jensen,dk DEN,"FW,MF",Utrecht,26-327,2000,0,,,,,0,,0,0,,1,,,,,,,Matches,97b2279d
+234,Lucas Jetten,nl NED,"DF,MF",Cambuur,19-208,2007,6,350,58,22.9,3.9,4,76,2,2,23,11,0.67,3,16,-13,-3.34,-4.03,Matches,49076af9
+235,Mylian Jimenez,nl NED,MF,ADO Den Haag,23-353,2003,7,369,53,25.6,4.1,5,61,0,2,31,7,0.71,4,12,-8,-1.95,-1.28,Matches,84605a40
+236,Tika de Jonge,nl NED,MF,Groningen,23-296,2003,17,1482,87,96.9,16.5,17,87,10,0,,0,1.35,38,36,+2,+0.12,+2.00,Matches,a5e58360
+237,Tino Jukić,hr CRO,"DF,MF",Go Ahead Eagles,25-083,2001,3,28,9,1.8,0.3,0,,0,3,9,11,2.33,1,1,0,0.00,+0.60,Matches,6e9dfcc5
+238,Mauro Júnior,br BRA,"DF,MF",PSV,27-240,1999,13,1024,79,66.9,11.4,13,79,7,0,,0,2.23,38,14,+24,+2.11,-0.20,Matches,a29e5244
+239,Ismail Ka,nl NED,GK,AZ Alkmaar,20-298,2006,0,,,,,0,,0,0,,2,,,,,,,Matches,2b45f42d
+240,Almugera Kabar,de GER,DF,NEC Nijmegen,20-209,2006,5,233,47,15.2,2.6,2,81,1,3,24,11,1.80,2,7,-5,-1.93,-2.42,Matches,02a10dc0
+241,Matthijs Kalisvaart,nl NED,GK,Cambuur,,,0,,,,,0,,0,0,,15,,,,,,,Matches,38fb90c9
+242,Ahmetcan Kaplan,tr TUR,DF,NEC Nijmegen,23-350,2003,10,794,79,51.9,8.8,9,86,8,1,19,0,1.50,13,12,+1,+0.11,-0.01,Matches,c46366f5
+243,Neraysho Kasanwirjo,nl NED,DF,Feyenoord,24-317,2002,0,,,,,0,,0,0,,1,,,,,,,Matches,6d25f2fb
+244,Denso Kasius,nl NED,DF,AZ Alkmaar,24-087,2002,7,118,17,7.7,1.3,0,,0,7,17,3,0.57,3,3,0,0.00,-0.76,Matches,7ae36711
+245,Florian Kastenmeier,de GER,GK,Feyenoord,29-187,1997,4,360,90,23.5,4.0,4,90,4,0,,9,0.25,7,12,-5,-1.25,-2.63,Matches,dc2e4736
+246,Thilo Kehrer,de GER,DF,Ajax,30-102,1996,6,443,74,29.0,4.9,5,87,4,1,7,7,1.83,14,7,+7,+1.42,-0.07,Matches,51dbeea9
+247,Kevin Kers,nl NED,MF,NEC Nijmegen,20-362,2006,12,587,49,38.4,6.5,7,70,0,5,19,5,1.42,10,15,-5,-0.77,-1.43,Matches,81e5c8b7
+248,Sam Kersten,nl NED,DF,Heerenveen,28-336,1998,17,1447,85,94.6,16.1,17,85,12,0,,0,2.00,31,19,+12,+0.75,-2.51,Matches,16ca1157
+249,Mathias Kjølø,no NOR,MF,Twente,25-188,2001,1,23,23,1.6,0.3,0,,0,1,23,1,0.00,0,0,0,0.00,-1.40,Matches,4066ff66
+250,Davy Klaassen,nl NED,MF,Ajax,33-314,1993,17,1001,59,65.4,11.1,13,69,1,4,26,0,2.12,33,8,+25,+2.25,+2.25,Matches,15fd5593
+251,Bernt Klaverboer,nl NED,GK,Heerenveen,21-097,2005,17,1530,90,100.0,17.0,17,90,17,0,,0,2.00,34,19,+15,+0.88,,Matches,98eb5284
+252,Per Kloosterboer,nl NED,DF,Utrecht,21-299,2005,8,432,54,28.2,4.8,4,75,2,4,33,6,0.88,11,18,-7,-1.46,-0.72,Matches,f1a3721a
+253,Ronald Koeman Jr.,nl NED,GK,Telstar,31-223,1995,17,1530,90,100.0,17.0,17,90,17,0,,0,0.82,23,34,-11,-0.65,,Matches,2536dab8
+254,Wiebe Kooistra,nl NED,DF,Cambuur,20-162,2006,7,208,30,13.6,2.3,1,90,1,6,20,9,1.14,4,8,-4,-1.73,-1.73,Matches,09922e6b
+255,Luuk Koopmans,nl NED,GK,Fortuna Sittard,33-044,1993,4,360,90,23.5,4.0,4,90,4,0,,13,1.00,2,3,-1,-0.25,-0.17,Matches,71be74bb
+256,Peer Koopmeiners,nl NED,MF,AZ Alkmaar,26-242,2000,17,1516,89,99.1,16.8,17,89,15,0,,0,1.76,33,22,+11,+0.65,-5.78,Matches,83454d60
+257,Andrej Kostić,me MNE,FW,Sparta R.,19-350,2007,9,192,21,13.3,2.1,0,,0,9,21,4,0.56,2,5,-3,-1.41,-0.61,Matches,71a09e0f
+258,Filip Kostić,rs SRB,DF,PSV,34-061,1992,11,709,64,46.3,7.9,8,81,4,3,20,4,2.55,19,6,+13,+1.65,-0.98,Matches,b1cd37e6
+259,Koen Kostons,nl NED,FW,Zwolle,27-105,1999,12,738,62,48.2,8.2,8,82,4,4,21,5,0.67,7,20,-13,-1.59,-1.70,Matches,c5fc9820
+260,Argjend Kosumi,xk KVX,FW,Fortuna Sittard,16-133,2010,0,,,,,0,,0,0,,1,,,,,,,Matches,a5085096
+261,Tygo Kotte,hu HUN,GK,Willem II,19-280,2007,0,,,,,0,,0,0,,6,,,,,,,Matches,0851a9d1
+262,Bendegúz Kovács,hu HUN,FW,AZ Alkmaar,19-276,2007,10,200,20,13.1,2.2,1,58,0,9,16,7,0.90,6,3,+3,+1.35,+0.74,Matches,55722ccf
+263,Matej Kovar,cz CZE,GK,PSV,26-229,2000,17,1530,90,100.0,17.0,17,90,17,0,,0,2.41,55,18,+37,+2.18,,Matches,bc67a0e1
+264,Thijs Kraaijeveld,nl NED,DF,Feyenoord,19-243,2007,12,569,47,37.2,6.3,6,81,3,6,14,5,1.33,10,14,-4,-0.63,-2.22,Matches,eaa9d491
+265,Quinten Kraaivanger,nl NED,MF,Excelsior,19-358,2007,0,,,,,0,,0,0,,4,,,,,,,Matches,f454cc01
+266,Caleb Kramer,ke KEN,GK,ADO Den Haag,20-153,2006,0,,,,,0,,0,0,,6,,,,,,,Matches,d1a75805
+267,Joris Kramer,nl NED,DF,Go Ahead Eagles,30-152,1996,17,1530,90,100.0,17.0,17,90,17,0,,0,1.24,27,37,-10,-0.59,,Matches,04e82fa0
+268,Sten Kremers,nl NED,GK,Heerenveen,22-319,2004,0,,,,,0,,0,0,,1,,,,,,,Matches,f1a07115
+269,Pascal Kuiper,nl NED,GK,Sparta R.,22-290,2004,0,,,,,0,,0,0,,14,,,,,,,Matches,f55c6f15
+270,Bas Kuipers,nl NED,"DF,MF",Sparta R.,32-137,1994,16,1416,89,98.3,15.7,16,89,15,0,,0,1.00,26,38,-12,-0.76,+6.74,Matches,149b617e
+271,Krzysztof Kurowski,pl POL,DF,Twente,20-125,2006,2,104,52,7.2,1.2,1,90,1,1,14,11,3.00,5,2,+3,+2.60,+1.32,Matches,ea678ad0
+272,Harry Kuster,nl NED,MF,Telstar,21-112,2005,8,98,12,6.4,1.1,0,,0,8,12,9,0.38,3,2,+1,+0.92,+1.67,Matches,a38d6937
+273,Fabian Kvam,no NOR,MF,Cambuur,21-075,2005,11,423,38,27.6,4.7,4,64,0,7,24,6,0.82,9,8,+1,+0.21,+0.62,Matches,43b15c29
+274,Dave Kwakman,nl NED,MF,AZ Alkmaar,22-147,2004,16,1232,77,80.5,13.7,14,84,10,2,30,1,1.88,27,16,+11,+0.80,+0.50,Matches,2cc959a8
+275,Elvis Laan,se SWE,DF,Groningen,18-306,2008,4,174,44,11.4,1.9,1,58,0,3,39,8,1.75,4,2,+2,+1.03,+1.10,Matches,5109ff73
+276,Sam Lammers,nl NED,FW,Twente,29-246,1997,2,23,12,1.6,0.3,0,,0,2,12,0,1.50,0,0,0,0.00,-1.40,Matches,c283ddef
+277,Sam Lammers,nl NED,FW,PSV,29-246,1997,3,84,28,5.5,0.9,0,,0,3,28,3,3.00,5,1,+4,+4.29,+2.23,Matches,c283ddef
+278,Tygo Land,nl NED,MF,Groningen,20-355,2006,17,882,52,57.6,9.8,9,82,4,8,18,0,1.35,22,20,+2,+0.20,+0.34,Matches,bd448460
+279,Terence Lantveld,nl NED,DF,Go Ahead Eagles,20-013,2006,0,,,,,0,,0,0,,2,,,,,,,Matches,722f7b60
+280,Noé Lebreton,fr FRA,MF,NEC Nijmegen,22-313,2004,17,1275,75,83.3,14.2,15,81,9,2,27,0,1.35,20,25,-5,-0.35,-2.82,Matches,84d63b2a
+281,Karst de Leeuw,nl NED,GK,Willem II,22-257,2004,5,450,90,29.4,5.0,5,90,5,0,,12,1.00,4,8,-4,-0.80,+1.45,Matches,96ce4680
+282,Stav Lemkin,il ISR,DF,Twente,23-274,2003,4,198,50,13.8,2.2,2,79,1,2,21,0,2.25,6,3,+3,+1.36,-0.01,Matches,0f422610
+283,Mats Lemmens,be BEL,DF,Willem II,24-297,2002,16,771,48,50.4,8.6,7,84,6,9,21,1,0.50,9,20,-11,-1.28,+1.09,Matches,68b2281a
+284,Marcos Leonardo,br BRA,FW,Ajax,23-244,2003,11,297,27,19.4,3.3,1,73,0,10,22,4,1.82,7,4,+3,+0.91,-0.70,Matches,3f47ebce
+285,Marcus Linday,se SWE,MF,Heerenveen,23-213,2003,14,1161,83,75.9,12.9,13,88,10,1,18,0,2.29,26,14,+12,+0.93,+0.20,Matches,521c90b8
+286,Duncan Lindhout,nl NED,GK,Sparta R.,18-030,2008,0,,,,,0,,0,0,,3,,,,,,,Matches,64c44025
+287,Bryan Linssen,nl NED,FW,NEC Nijmegen,36-085,1990,15,1154,77,75.4,12.8,13,84,7,2,30,0,1.27,21,19,+2,+0.16,+0.16,Matches,5700824a
+288,Evert Linthorst,nl NED,MF,Go Ahead Eagles,26-304,2000,13,951,73,62.2,10.6,11,76,6,2,56,3,1.31,22,26,-4,-0.38,+0.55,Matches,baa31f3d
+289,Dani van Loenen,nl NED,FW,ADO Den Haag,19-323,2007,0,,,,,0,,0,0,,6,,,,,,,Matches,a83b455d
+290,Javi López,es ESP,DF,Feyenoord,24-282,2002,12,715,60,46.7,7.9,7,78,3,5,34,3,1.33,14,17,-3,-0.38,-2.14,Matches,e9ada8cf
+291,Jordan Lotomba,ch SUI,"DF,MF",Feyenoord,28-094,1998,2,36,18,2.4,0.4,0,,0,2,18,2,2.00,1,1,0,0.00,-0.78,Matches,fc4cf6a7
+292,Luca Maal,nl NED,FW,Willem II,,,0,,,,,0,,0,0,,2,,,,,,,Matches,f3333dec
+293,Lanroy Machine,fr FRA,MF,Heerenveen,21-080,2005,6,107,18,7.0,1.2,1,45,0,5,12,11,1.67,1,0,+1,+0.84,-0.04,Matches,e7cf1d4c
+294,Mathieu Maertens,be BEL,MF,Cambuur,31-280,1995,13,823,63,53.8,9.1,12,67,1,1,23,1,1.46,21,10,+11,+1.20,+3.11,Matches,bb8c40dd
+295,Younes Jaber el Maftahi,nl NED,MF,Sparta R.,19-082,2007,0,,,,,0,,0,0,,3,,,,,,,Matches,4aaf009e
+296,Amine Mahdar,nl NED,FW,Telstar,20-114,2006,0,,,,,0,,0,0,,3,,,,,,,Matches,1b0233cc
+297,Seiya Maikuma,jp JPN,"DF,MF",AZ Alkmaar,29-077,1997,6,58,10,3.8,0.6,0,,0,6,10,11,3.00,5,1,+4,+6.21,+5.72,Matches,7d97cf0e
+298,Dennis Man,ro ROU,MF,PSV,28-128,1998,6,114,19,7.5,1.3,1,45,0,5,14,9,1.83,3,1,+2,+1.58,-0.65,Matches,2079b3cc
+299,Richonell Margaret,sr SUR,"FW,MF",Go Ahead Eagles,26-116,2000,4,67,17,4.4,0.7,0,,0,4,17,8,1.00,1,3,-2,-2.69,-2.19,Matches,7044f85d
+300,Mika Mármol,es ESP,DF,Feyenoord,25-184,2001,17,1491,88,97.5,16.6,17,88,15,0,,0,1.53,44,32,+12,+0.72,-1.58,Matches,e7630876
+301,Iván Márquez,es ESP,DF,Fortuna Sittard,32-206,1994,8,449,56,29.3,5.0,4,84,3,4,29,0,1.13,5,8,-3,-0.60,-0.68,Matches,691d6a54
+302,Nick Marsman,nl NED,GK,Go Ahead Eagles,36-092,1990,0,,,,,0,,0,0,,4,,,,,,,Matches,f352799f
+303,Nolan Martens,be BEL,DF,Excelsior,22-178,2004,2,119,60,8.3,1.3,1,74,0,1,45,0,1.50,5,1,+4,+3.03,+4.05,Matches,c3bbad62
+304,Lushendry Martes,nl NED,"DF,MF",Sparta R.,18-240,2008,15,1190,79,82.6,13.2,13,89,12,2,20,1,1.07,24,33,-9,-0.68,+1.12,Matches,cb3fc225
+305,Ar'jany Martha,cw CUW,"MF,FW",Telstar,23-119,2003,12,816,68,53.3,9.1,9,84,5,3,20,2,0.75,15,20,-5,-0.55,+0.20,Matches,364f602a
+306,Bruno Martins Indi,nl NED,DF,Sparta R.,34-327,1992,14,1106,79,76.8,12.3,14,79,5,0,,1,0.86,18,33,-15,-1.22,-1.49,Matches,7bc34048
+307,Enoch Mastoras,nl NED,MF,AZ Alkmaar,20-222,2006,0,,,,,0,,0,0,,1,,,,,,,Matches,b7247b16
+308,Jens Mathijsen,nl NED,DF,Willem II,,,0,,,,,0,,0,0,,11,,,,,,,Matches,5cf3719b
+309,Dylan Mbayo,be BEL,MF,Zwolle,25-082,2001,17,1172,69,76.6,13.0,16,73,4,1,12,0,1.00,15,21,-6,-0.46,+1.05,Matches,18d5f9e8
+310,Jakov Medić,hr CRO,DF,Utrecht,28-116,1998,6,234,39,15.3,2.6,2,90,2,4,14,7,1.33,4,0,+4,+1.54,+2.93,Matches,5f5ebdae
+311,Mexx Meerdink,nl NED,FW,AZ Alkmaar,23-161,2003,17,1331,78,87.0,14.8,16,81,10,1,32,0,1.76,28,20,+8,+0.54,-1.27,Matches,4d5f6b4a
+312,Ringo Meerveld,nl NED,MF,Heerenveen,26-011,2000,16,873,55,57.1,9.7,11,68,2,5,24,0,2.06,18,15,+3,+0.31,-1.33,Matches,c148865c
+313,Jasper Meijster,nl NED,GK,Cambuur,21-363,2005,0,,,,,0,,0,0,,6,,,,,,,Matches,8b66dcdc
+314,Jip Meilink,nl NED,DF,Twente,19-070,2007,0,,,,,0,,0,0,,7,,,,,,,Matches,c8a9d116
+315,Rick Meissen,nl NED,"DF,MF",Excelsior,24-311,2002,16,1378,86,95.7,15.3,16,86,15,0,,0,1.25,22,34,-12,-0.78,-2.24,Matches,86a3a76d
+316,Rui Mendes,de GER,"MF,FW",Telstar,27-052,1999,14,711,51,46.5,7.9,9,68,0,5,20,0,0.71,9,14,-5,-0.63,+0.03,Matches,92015ac1
+317,Tyrique Mercera,cw CUW,DF,Groningen,23-013,2003,6,138,23,9.0,1.5,0,,0,6,23,2,1.67,3,6,-3,-1.96,-2.22,Matches,19456d30
+318,Fabian Merién,nl NED,DF,PSV,18-097,2008,0,,,,,0,,0,0,,5,,,,,,,Matches,1210f150
+319,Ryan Metu,nl NED,FW,Groningen,18-126,2008,6,77,13,5.0,0.9,0,,0,6,13,1,2.00,5,2,+3,+3.51,+3.63,Matches,2a45a35b
+320,Melle Meulensteen,nl NED,MF,Go Ahead Eagles,27-181,1999,14,1135,81,74.2,12.6,14,81,10,0,,0,1.36,21,28,-7,-0.56,+0.13,Matches,dbd869a1
+321,Edouard Michut,fr FRA,MF,Fortuna Sittard,23-303,2003,12,800,67,52.3,8.9,8,89,6,4,23,0,1.50,13,14,-1,-0.11,+0.01,Matches,fe6c1add
+322,Daryl van Mieghem,nl NED,MF,ADO Den Haag,37-027,1989,15,751,50,52.2,8.3,8,68,2,7,30,1,0.67,13,18,-5,-0.60,+0.84,Matches,b92e54dc
+323,Sven Mijnans,nl NED,"MF,FW",PSV,26-298,2000,13,776,60,50.7,8.6,9,72,4,4,32,1,2.38,33,8,+25,+2.90,+1.47,Matches,3e02d0f9
+324,David Min,nl NED,FW,Utrecht,27-192,1999,2,79,40,5.2,0.9,1,61,0,1,18,1,0.50,1,3,-2,-2.28,-1.41,Matches,f6f3699e
+325,Shunsuke Mito,jp JPN,MF,Sparta R.,24-095,2002,11,800,73,55.6,8.9,10,78,3,1,20,0,1.09,15,19,-4,-0.45,+0.96,Matches,59b5dca2
+326,Jakub Moder,pl POL,MF,Feyenoord,27-269,1999,4,163,41,10.7,1.8,1,45,0,3,39,1,0.25,5,10,-5,-2.76,-3.95,Matches,f230bc30
+327,Jorthy Mokio,be BEL,MF,Ajax,18-306,2008,13,925,71,60.5,10.3,11,80,6,2,24,0,2.15,29,13,+16,+1.56,+0.22,Matches,8912cc33
+328,Jamiro Monteiro,cv CPV,MF,NEC Nijmegen,33-039,1993,15,895,60,58.5,9.9,10,82,6,5,16,2,1.53,18,11,+7,+0.70,+1.41,Matches,d384bddd
+329,Emre Mor,tr TUR,MF,NEC Nijmegen,29-161,1997,4,76,19,5.0,0.8,0,,0,4,19,0,1.50,3,1,+2,+2.37,+2.37,Matches,0c3f7197
+330,Yassin Moslih,nl NED,DF,NEC Nijmegen,19-161,2007,1,3,3,0.2,0.0,0,,0,1,3,9,3.00,0,0,0,0.00,-0.12,Matches,3c83f49b
+331,Jesper Mosselaar,nl NED,DF,Groningen,21-321,2005,1,1,1,0.1,0.0,0,,0,1,1,13,3.00,0,0,0,0.00,-0.06,Matches,483cb3fa
+332,Ismael Mouhoul,nl NED,MF,Willem II,20-180,2006,1,1,1,0.1,0.0,0,,0,1,1,1,0.00,0,0,0,0.00,+1.82,Matches,014de323
+333,Finn Mulder,nl NED,GK,Telstar,18-334,2008,0,,,,,0,,0,0,,17,,,,,,,Matches,b605239a
+334,Pascal Mulder,nl NED,DF,ADO Den Haag,27-347,1999,16,1301,81,90.3,14.5,16,81,11,0,,0,0.63,14,31,-17,-1.18,-1.82,Matches,a19903fd
+335,Rik Mulders,nl NED,DF,Cambuur,26-148,2000,7,195,28,12.7,2.2,2,58,0,5,16,10,1.57,7,6,+1,+0.46,+0.80,Matches,54976ebd
+336,Thijs Muller,nl NED,MF,Willem II,19-260,2007,0,,,,,0,,0,0,,2,,,,,,,Matches,caa33991
+337,Benjamin Nagel,nl NED,MF,Twente,19-051,2007,1,9,9,0.6,0.1,0,,0,1,9,1,3.00,0,0,0,0.00,-1.38,Matches,d899f29a
+338,Younes Namli,dk DEN,"MF,FW",Zwolle,32-195,1994,7,563,80,36.8,6.3,7,80,3,0,,1,1.29,6,5,+1,+0.16,+1.37,Matches,1a672e2d
+339,Andrea Natali,it ITA,DF,AZ Alkmaar,18-338,2008,0,,,,,0,,0,0,,9,,,,,,,Matches,1bdba8e4
+340,Gerrit Nauber,de GER,DF,Go Ahead Eagles,34-263,1992,3,21,7,1.4,0.2,0,,0,3,7,8,2.00,1,0,+1,+4.29,+4.94,Matches,a72ead5e
+341,Noah Naujoks,nl NED,MF,Excelsior,24-244,2002,7,468,67,32.5,5.2,6,76,2,1,14,0,1.29,8,13,-5,-0.96,-0.41,Matches,7ed4b1dc
+342,Darko Nejašmić,hr CRO,"MF,DF",NEC Nijmegen,27-341,1999,14,1154,82,75.4,12.8,14,82,10,0,,0,1.14,17,22,-5,-0.39,-2.07,Matches,0e2ea5fd
+343,Reiss Nelson,eng ENG,FW,Feyenoord,27-022,1999,4,127,32,8.3,1.4,1,63,0,3,21,1,1.00,1,3,-2,-1.42,-2.38,Matches,c5bdb6e3
+344,Khadim Ngom,nl NED,GK,PSV,21-149,2005,0,,,,,0,,0,0,,5,,,,,,,Matches,3bd4aee1
+345,Ruud Nijstad,nl NED,DF,Twente,18-349,2008,13,1125,87,78.1,12.5,13,87,12,0,,1,2.31,29,12,+17,+1.36,-0.07,Matches,ff084412
+346,Kilian Nikiema,bf BFA,GK,ADO Den Haag,23-193,2003,16,1440,90,100.0,16.0,16,90,16,0,,0,0.63,19,35,-16,-1.00,,Matches,8d147a40
+347,Kristian Nökkvi Hlynsson,is ISL,MF,Twente,22-343,2004,8,274,34,19.0,3.0,2,60,0,6,26,3,2.00,8,1,+7,+2.30,+1.14,Matches,eccf6574
+348,Andries Noppert,nl NED,GK,Heerenveen,32-269,1994,0,,,,,0,,0,0,,17,,,,,,,Matches,2dc9d6fb
+349,Alvin Nordin,se SWE,MF,Groningen,19-008,2007,4,77,19,5.0,0.9,0,,0,4,19,13,2.25,3,3,0,0.00,-0.06,Matches,a36ef1ed
+350,Bram Nuytinck,nl NED,DF,NEC Nijmegen,36-242,1990,5,250,50,16.3,2.8,3,68,0,2,24,1,1.60,4,5,-1,-0.36,-0.57,Matches,e33f36d5
+351,Nigel Nwankwo,nl NED,DF,Telstar,28-150,1998,0,,,,,0,,0,0,,15,,,,,,,Matches,f85e4579
+352,Chidozie Obi-Martin,dk DEN,FW,Willem II,19-033,2007,6,68,11,4.4,0.8,0,,0,6,11,8,0.00,1,5,-4,-5.29,-3.63,Matches,0c9bfc3b
+353,Armando Obispo,cw CUW,DF,PSV,27-302,1999,15,1308,87,85.5,14.5,15,87,11,0,,2,2.33,42,17,+25,+1.72,-3.14,Matches,2ffa6348
+354,Julian Oerip,nl NED,MF,AZ Alkmaar,20-067,2006,0,,,,,0,,0,0,,2,,,,,,,Matches,02e79972
+355,Guus Offerhaus,nl NED,"MF,DF",Utrecht,25-363,2001,7,334,48,21.8,3.7,3,80,2,4,24,10,0.71,3,16,-13,-3.50,-3.28,Matches,d50e7fdd
+356,Neville Ogidi Nwankwo,sr SUR,DF,Utrecht,24-085,2002,3,172,57,11.2,1.9,2,81,1,1,11,12,0.33,3,9,-6,-3.14,-2.48,Matches,da26162b
+357,Nick Olij,nl NED,GK,PSV,31-153,1995,0,,,,,0,,0,0,,17,,,,,,,Matches,fdc67d9a
+358,Lucas Oliveira Rosa,br BRA,DF,Ajax,26-273,2000,13,1123,86,73.4,12.5,13,86,11,0,,3,2.23,30,11,+19,+1.52,+0.20,Matches,5132b92c
+359,Jaygo van Ommeren,nl NED,MF,Utrecht,18-238,2008,0,,,,,0,,0,0,,1,,,,,,,Matches,588be7e3
+360,Jacob Ondrejka,se SWE,MF,Groningen,24-121,2002,15,703,47,45.9,7.8,8,65,0,7,26,1,1.27,19,17,+2,+0.26,+0.36,Matches,752e09ed
+361,Thijs Oosting,nl NED,"MF,FW",Zwolle,26-244,2000,15,787,52,51.4,8.7,9,74,2,6,20,2,1.07,10,10,0,0.00,+1.45,Matches,995c6783
+362,Ágúst Orri Þorsteinsson,is ISL,"FW,MF",Excelsior,21-352,2005,13,916,70,63.6,10.2,12,73,0,1,45,1,1.31,15,16,-1,-0.10,+1.62,Matches,193b2e7f
+363,Sami Ouaissa,nl NED,MF,NEC Nijmegen,22-091,2004,1,78,78,5.1,0.9,1,78,0,0,,0,0.00,0,2,-2,-2.31,-2.56,Matches,d9b54c17
+364,Abdellah Ouazane,ma MAR,"MF,FW",Ajax,17-351,2009,15,498,33,32.5,5.5,4,69,0,11,20,2,2.13,16,7,+9,+1.63,+0.23,Matches,bc7e913a
+365,Rojendro Oudsten,sr SUR,FW,Telstar,19-050,2007,7,184,26,12.0,2.0,0,,0,7,26,6,0.71,3,2,+1,+0.49,+1.29,Matches,c808880f
+366,Ayoub Oufkir,ma MAR,"MF,FW",AZ Alkmaar,20-362,2006,14,581,42,38.0,6.5,6,80,4,8,13,0,1.93,15,13,+2,+0.31,-0.64,Matches,b75986f6
+367,Yassin Oukili,nl NED,MF,Fortuna Sittard,25-363,2001,8,288,36,18.8,3.2,2,88,1,6,19,1,1.38,4,6,-2,-0.62,-0.62,Matches,c960bc58
+368,Sékou Oumar Sylla,gn GUI,DF,ADO Den Haag,27-357,1999,15,648,43,45.0,7.2,7,67,2,8,22,1,0.67,3,17,-14,-1.94,-1.72,Matches,95fb78a3
+369,Thomas Ouwejan,nl NED,"DF,MF",NEC Nijmegen,30-093,1996,0,,,,,0,,0,0,,2,,,,,,,Matches,36d9dabe
+370,Joris van Overeem,nl NED,MF,Utrecht,32-214,1994,13,1005,77,65.7,11.2,11,85,9,2,35,1,1.31,19,23,-4,-0.36,+1.70,Matches,ced2aa0d
+371,Emmanuel Owen,de GER,FW,Utrecht,19-204,2007,1,7,7,0.5,0.1,0,,0,1,7,6,0.00,0,3,-3,-38.57,-37.80,Matches,923b83d9
+372,Tyrone Owusu,nl NED,MF,Telstar,27-302,1999,13,1108,85,72.4,12.3,13,85,8,0,,0,0.77,18,26,-8,-0.65,-0.01,Matches,c463966e
+373,Rome-Jayden Owusu-Oduro,nl NED,GK,AZ Alkmaar,22-183,2004,0,,,,,0,,0,0,,17,,,,,,,Matches,169df85b
+374,Luca Oyen,be BEL,MF,Heerenveen,23-293,2003,16,271,17,17.7,3.0,1,57,0,15,14,1,2.13,11,4,+7,+2.32,+1.75,Matches,e4eea72d
+375,Sergio Padt,nl NED,GK,Utrecht,36-209,1990,3,270,90,17.6,3.0,3,90,3,0,,9,1.33,5,6,-1,-0.33,+0.74,Matches,be855308
+376,Maarten Paes,id IDN,GK,Ajax,28-232,1998,5,450,90,29.4,5.0,5,90,5,0,,12,2.60,15,3,+12,+2.40,+1.32,Matches,eb343262
+377,Nikolas Panayiotou,cy CYP,DF,Utrecht,26-234,2000,13,1136,87,74.2,12.6,13,87,11,0,,0,1.38,21,28,-7,-0.55,+1.50,Matches,16ea3bb1
+378,Kevin Paredes,us USA,MF,Utrecht,23-239,2003,6,114,19,7.5,1.3,0,,0,6,19,0,0.83,2,3,-1,-0.79,+0.16,Matches,5c50fdbc
+379,Troy Parrott,ie IRL,FW,AZ Alkmaar,24-331,2002,1,34,34,2.2,0.4,0,,0,1,34,0,3.00,2,0,+2,+5.29,+4.69,Matches,4357f557
+380,Remko Pasveer,nl NED,GK,Twente,43-054,1983,0,,,,,0,,0,0,,16,,,,,,,Matches,3392603d
+381,Weslley Patati,br BRA,MF,AZ Alkmaar,23-092,2003,11,531,48,34.7,5.9,7,65,2,4,19,1,2.00,8,8,0,0.00,-1.08,Matches,0df16cd7
+382,Ryan van de Pavert,nl NED,MF,Cambuur,20-342,2006,1,45,45,2.9,0.5,1,45,0,0,,1,0.00,0,3,-3,-6.00,-5.94,Matches,1c3aee4e
+383,Marvin Peersman,be BEL,DF,Telstar,35-325,1991,17,1451,85,94.8,16.1,17,85,13,0,,0,0.82,23,33,-10,-0.62,+0.52,Matches,d4164b83
+384,Guilherme Peixoto,pt POR,DF,Twente,20-221,2006,2,28,14,1.9,0.3,0,,0,2,14,1,3.00,0,1,-1,-3.21,-4.68,Matches,0d0adc6f
+385,Ricardo Pepi,us USA,FW,PSV,23-357,2003,14,839,60,54.8,9.3,9,73,3,5,36,0,2.64,29,8,+21,+2.25,+0.17,Matches,a2b1ed42
+386,Brayann Pereira,fr FRA,DF,NEC Nijmegen,23-225,2003,3,191,64,12.5,2.1,2,90,2,1,11,0,2.00,6,3,+3,+1.41,+1.48,Matches,5c42e7ce
+387,Ivan Perišić,hr CRO,"MF,FW",PSV,37-333,1989,12,802,67,52.4,8.9,10,75,3,2,29,1,2.42,28,10,+18,+2.02,-0.33,Matches,6fe90922
+388,Justin Peterson,aw ARU,DF,Telstar,20-014,2006,0,,,,,0,,0,0,,2,,,,,,,Matches,df7a52ea
+389,Kristoffer Peterson,se SWE,"MF,FW",Fortuna Sittard,32-034,1994,11,529,48,34.6,5.9,6,63,0,5,30,0,1.27,7,6,+1,+0.17,+0.44,Matches,d2b135e1
+390,Hristiyan Petrov,bg BUL,DF,Heerenveen,24-191,2002,9,117,13,7.6,1.3,0,,0,9,13,7,1.67,1,0,+1,+0.77,-0.12,Matches,0e9c4d5d
+391,Cameron Peupion,au AUS,MF,ADO Den Haag,24-100,2002,6,298,50,20.7,3.3,2,82,1,4,34,2,0.67,4,4,0,0.00,+1.26,Matches,0bdeb013
+392,Ivo Pinto,pt POR,"DF,MF",Fortuna Sittard,36-359,1990,17,1393,82,91.0,15.5,16,84,11,1,45,0,1.41,21,24,-3,-0.19,-0.85,Matches,8d82551b
+393,Marko Pjaca,hr CRO,MF,Twente,31-240,1995,15,635,42,44.1,7.1,7,64,0,8,24,1,2.00,18,9,+9,+1.28,-0.18,Matches,2c38b327
+394,Viggo Plantinga,nl NED,DF,Utrecht,,,0,,,,,0,,0,0,,2,,,,,,,Matches,5ca4b1ec
+395,Alassane Pléa,fr FRA,"FW,MF",PSV,33-297,1993,1,23,23,1.5,0.3,0,,0,1,23,0,1.00,1,1,0,0.00,-2.21,Matches,bc6bd723
+396,Luca Plogmann,de GER,GK,Cambuur,26-297,2000,0,,,,,0,,0,0,,13,,,,,,,Matches,206c37d3
+397,Jan Plug,nl NED,DF,Excelsior,21-274,2005,16,1440,90,100.0,16.0,16,90,16,0,,0,1.25,23,34,-11,-0.69,,Matches,9d316080
+398,Ferdinand Pohl,de GER,MF,Utrecht,19-333,2007,2,122,61,8.0,1.4,2,61,0,0,,3,0.00,1,5,-4,-2.95,-2.18,Matches,4800f3af
+399,Nikolas Polster,at AUT,GK,NEC Nijmegen,24-178,2002,3,225,75,14.7,2.5,2,90,2,1,45,13,0.67,3,5,-2,-0.80,-1.08,Matches,c35e132a
+400,Alejandro Pozo Pozo,es ESP,MF,ADO Den Haag,27-313,1999,3,76,25,5.3,0.8,1,45,0,2,16,2,1.33,3,2,+1,+1.18,+2.31,Matches,3c16d927
+401,Wouter Prins,nl NED,DF,Groningen,22-329,2004,15,867,58,56.7,9.6,11,74,2,4,13,1,1.13,18,22,-4,-0.42,-1.09,Matches,888ac4a5
+402,Dirk Proper,nl NED,MF,Heerenveen,24-311,2002,11,601,55,39.3,6.7,6,83,4,5,21,1,1.91,16,8,+8,+1.20,+0.52,Matches,77b49e13
+403,Robin Pröpper,nl NED,DF,Twente,33-100,1993,16,1268,79,88.1,14.1,15,83,11,1,18,0,2.06,35,16,+19,+1.35,-0.22,Matches,996fc502
+404,Diego Pugno,it ITA,DF,Ajax,20-178,2006,0,,,,,0,,0,0,,3,,,,,,,Matches,e4b616dc
+405,Sanyika Puljhun,sr SUR,FW,ADO Den Haag,19-154,2007,0,,,,,0,,0,0,,6,,,,,,,Matches,274b4b93
+406,Teo Quintero,ve VEN,MF,Sparta R.,27-305,1999,9,255,28,17.7,2.8,1,90,1,8,21,3,1.22,5,8,-3,-1.06,-0.22,Matches,d6beca48
+407,Givaro Rahajaän,nl NED,MF,Zwolle,18-316,2008,0,,,,,0,,0,0,,4,,,,,,,Matches,6cf10b4d
+408,Othniel Raterink,nl NED,"DF,MF",ADO Den Haag,20-269,2006,13,888,68,61.7,9.9,8,86,6,5,40,1,0.54,12,20,-8,-0.81,+0.49,Matches,f3eb2f17
+409,Givairo Read,nl NED,DF,Feyenoord,20-213,2006,17,1450,85,94.8,16.1,17,85,12,0,,0,1.53,43,30,+13,+0.81,+0.81,Matches,1ba6c2b3
+410,Youri Regeer,nl NED,MF,Ajax,23-136,2003,2,150,75,9.8,1.7,2,75,1,0,,0,2.00,2,2,0,0.00,-1.63,Matches,e0782abd
+411,Gyan de Regt,nl NED,MF,Excelsior,23-105,2003,1,84,84,5.8,0.9,1,84,0,0,,0,3.00,4,0,+4,+4.29,+5.28,Matches,bae360fd
+412,Luka Reischl,at AUT,FW,ADO Den Haag,22-356,2004,2,59,30,4.1,0.7,0,,0,2,30,4,0.00,1,1,0,0.00,+1.04,Matches,1af7021f
+413,Boyd Reith,nl NED,DF,Sparta R.,27-241,1999,4,256,64,17.8,2.8,3,79,2,1,19,12,1.00,2,7,-5,-1.76,-1.07,Matches,be25d642
+414,Kaylen Reitmeier,de GER,GK,Fortuna Sittard,22-271,2004,0,,,,,0,,0,0,,17,,,,,,,Matches,1b05d05f
+415,Daan Reiziger,nl NED,GK,Telstar,25-197,2001,0,,,,,0,,0,0,,17,,,,,,,Matches,78ddabe7
+416,Gabriel Reiziger,nl NED,MF,Zwolle,21-083,2005,8,156,20,10.2,1.7,0,,0,8,20,6,0.88,0,6,-6,-3.46,-3.07,Matches,6bcd2de7
+417,Marco Rente,de GER,DF,Groningen,29-310,1997,12,590,49,38.6,6.6,7,76,3,5,12,2,1.50,19,19,0,0.00,-0.10,Matches,ec76c977
+418,Maxence Rivera,fr FRA,MF,Heerenveen,24-216,2002,16,918,57,60.0,10.2,11,68,1,5,33,1,1.94,22,10,+12,+1.18,+0.74,Matches,46a7b605
+419,Alwande Roaldsøy,no NOR,MF,Sparta R.,22-206,2004,7,140,20,9.7,1.6,0,,0,7,20,9,1.00,1,4,-3,-1.93,-1.17,Matches,f7b72cd7
+420,Ole Romeny,id IDN,"FW,MF",Fortuna Sittard,26-195,2000,6,356,59,23.3,4.0,5,62,1,1,45,1,1.67,6,7,-1,-0.25,-0.18,Matches,3e17193f
+421,Bart van Rooij,nl NED,DF,Twente,25-220,2001,15,1210,81,84.0,13.4,15,81,10,0,,0,2.00,27,13,+14,+1.04,-2.09,Matches,30fb2f9c
+422,Michal Rosiak,pl POL,DF,Twente,21-081,2005,4,202,51,14.0,2.2,1,90,1,3,37,9,2.25,12,3,+9,+4.01,+3.06,Matches,dbd6a18f
+423,Nils Rossen,nl NED,MF,Telstar,21-153,2005,17,1466,86,95.8,16.3,17,86,14,0,,0,0.82,21,33,-12,-0.74,-2.14,Matches,408ba138
+424,Daan Rots,nl NED,MF,Twente,25-160,2001,14,990,71,68.8,11.0,11,82,7,3,28,1,1.93,25,9,+16,+1.45,+0.25,Matches,d40b01f6
+425,Evan Rottier,nl NED,"MF,FW",ADO Den Haag,24-324,2002,16,1333,83,92.6,14.8,15,87,13,1,22,0,0.63,18,31,-13,-0.88,+1.65,Matches,81a6ef4f
+426,Illaijh de Ruijter,nl NED,"MF,DF",ADO Den Haag,20-109,2006,7,317,45,22.0,3.5,3,68,1,4,28,8,0.57,5,11,-6,-1.70,-0.90,Matches,96a2f173
+427,Fabiano Rust,nl NED,FW,Telstar,21-350,2005,3,47,16,3.1,0.5,0,,0,3,16,8,2.00,0,1,-1,-1.91,-1.31,Matches,ad5057eb
+428,Dylan Ruward,nl NED,DF,Zwolle,21-345,2005,0,,,,,0,,0,0,,8,,,,,,,Matches,e924d12c
+429,Yassir Salah Rahmouni,nl NED,MF,Go Ahead Eagles,20-202,2006,14,730,52,47.7,8.1,7,86,5,7,19,3,1.21,10,18,-8,-0.99,-0.76,Matches,ded89b56
+430,Alfons Sampsted,is ISL,DF,Go Ahead Eagles,28-270,1998,17,1303,77,85.2,14.5,17,77,7,0,,0,1.24,24,29,-5,-0.35,+1.64,Matches,5d873dfb
+431,Philippe Sandler,nl NED,DF,NEC Nijmegen,29-325,1997,4,143,36,9.3,1.6,1,57,0,3,29,0,1.00,2,3,-1,-0.63,-0.82,Matches,60740e70
+432,Kodai Sano,jp JPN,MF,PSV,23-098,2003,16,1347,84,88.0,15.0,15,88,13,1,28,0,2.50,49,14,+35,+2.34,+1.35,Matches,f2b91fdf
+433,Ayoni Santos,cv CPV,MF,PSV,25-168,2001,9,184,20,12.0,2.0,1,57,0,8,16,4,2.67,10,5,+5,+2.45,+0.31,Matches,e7d88225
+434,Ayoni Santos,cv CPV,"MF,FW",Sparta R.,25-168,2001,3,256,85,17.8,2.8,3,85,2,0,,0,1.33,6,5,+1,+0.35,+1.49,Matches,e7d88225
+435,Jerayno Schaken,nl NED,FW,Feyenoord,17-197,2009,4,130,33,8.5,1.4,1,63,0,3,22,9,0.75,4,5,-1,-0.69,-1.59,Matches,7556c1e9
+436,Kirayno Schaken,nl NED,FW,Heerenveen,17-197,2009,0,,,,,0,,0,0,,3,,,,,,,Matches,7190364a
+437,Jasper Schendelaar,nl NED,GK,Zwolle,26-121,2000,17,1530,90,100.0,17.0,17,90,17,0,,0,1.00,17,29,-12,-0.71,,Matches,0c43c76c
+438,Jimte Scholten,nl NED,DF,Heerenveen,,,0,,,,,0,,0,0,,8,,,,,,,Matches,2878dcba
+439,Lewis Schouten,nl NED,DF,AZ Alkmaar,22-331,2004,11,984,89,64.3,10.9,11,89,10,0,,0,1.82,20,13,+7,+0.64,-0.18,Matches,2efecbd8
+440,Timo Schreuder,nl NED,GK,Heerenveen,20-098,2006,0,,,,,0,,0,0,,17,,,,,,,Matches,df81aef7
+441,Jorg Schreuders,nl NED,"DF,MF",Groningen,22-114,2004,17,1465,86,95.8,16.3,17,86,14,0,,0,1.35,40,35,+5,+0.31,+5.85,Matches,fb812174
+442,Jamie Schuldes,de GER,DF,Utrecht,19-340,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,2e2268b5
+443,Jari Schuurman,nl NED,MF,Willem II,29-313,1997,3,77,26,5.0,0.9,0,,0,3,26,9,0.67,0,0,0,0.00,+1.92,Matches,760b7db4
+444,Perr Schuurs,nl NED,DF,NEC Nijmegen,27-036,1999,8,307,38,20.1,3.4,4,58,0,4,19,0,1.00,5,6,-1,-0.29,-0.51,Matches,e613313c
+445,Jelani Seedorf,nl NED,FW,Telstar,,,11,509,46,33.3,5.7,5,76,1,6,22,1,0.64,8,10,-2,-0.35,+0.44,Matches,d78d82de
+446,Charlie Setford,eng ENG,GK,Ajax,22-235,2004,0,,,,,0,,0,0,,5,,,,,,,Matches,a41272b3
+447,Noach Shenkman,nl NED,MF,Telstar,20-091,2006,12,494,41,32.3,5.5,5,74,0,7,18,5,1.00,8,15,-7,-1.28,-0.93,Matches,a7e2101c
+448,Kaj Sierhuis,nl NED,FW,NEC Nijmegen,28-249,1998,10,438,44,28.6,4.9,3,77,1,7,30,5,1.10,12,7,+5,+1.03,+1.27,Matches,9c2b1f11
+449,Oskar Siira Sivertsen,no NOR,MF,Go Ahead Eagles,22-320,2004,14,318,23,20.8,3.5,2,60,0,12,17,3,1.00,8,12,-4,-1.13,-0.69,Matches,d50829e9
+450,Kiliann Sildillia,fr FRA,DF,PSV,24-230,2002,8,145,18,9.5,1.6,0,,0,8,18,3,2.75,8,5,+3,+1.86,-0.35,Matches,313254a3
+451,Eric da Silva Moreira,de GER,"DF,MF",Excelsior,20-243,2006,12,617,51,42.8,6.9,6,68,0,6,35,2,1.42,8,15,-7,-1.02,-0.58,Matches,0a4f579a
+452,Sven Simons,nl NED,"MF,FW",Fortuna Sittard,22-305,2004,9,324,36,21.2,3.6,4,56,1,5,20,1,1.22,3,5,-2,-0.56,-0.56,Matches,ed87ffe4
+453,Matej Sin,cz CZE,"FW,MF",AZ Alkmaar,22-213,2004,0,,,,,0,,0,0,,1,,,,,,,Matches,ef1cfbe4
+454,Matej Sin,cz CZE,MF,ADO Den Haag,22-213,2004,7,363,52,25.2,4.0,5,55,0,2,45,4,0.71,4,11,-7,-1.74,-0.98,Matches,ef1cfbe4
+455,Daley Sinkgraven,nl NED,MF,Fortuna Sittard,31-181,1995,6,125,21,8.2,1.4,1,45,0,5,16,0,1.00,3,1,+2,+1.44,+1.70,Matches,73000a79
+456,Aymen Sliti,nl NED,"FW,MF",Excelsior,20-283,2006,16,1014,63,70.4,11.3,14,70,2,2,20,0,1.25,15,22,-7,-0.62,+0.22,Matches,0b24acbc
+457,Dani Slory,nl NED,DF,Feyenoord,18-039,2008,0,,,,,0,,0,0,,2,,,,,,,Matches,13a8a030
+458,Jaden Slory,nl NED,MF,Willem II,21-237,2005,15,920,61,60.1,10.2,10,81,2,5,23,0,0.47,8,27,-19,-1.86,-0.09,Matches,c7505634
+459,Gijs Smal,nl NED,DF,Feyenoord,29-123,1997,2,115,58,7.5,1.3,1,70,0,1,45,3,0.00,3,4,-1,-0.78,-1.67,Matches,0eb4a4f3
+460,Levi Smans,nl NED,MF,Heerenveen,22-282,2004,14,943,67,61.6,10.5,11,80,2,3,21,2,1.93,19,9,+10,+0.95,+0.19,Matches,c4ec710e
+461,Kees Smit,nl NED,MF,AZ Alkmaar,20-346,2006,6,370,62,24.2,4.1,4,74,0,2,38,0,3.00,13,2,+11,+2.68,+2.60,Matches,53888a90
+462,Tijn Smolenaars,nl NED,GK,PSV,21-312,2005,0,,,,,0,,0,0,,11,,,,,,,Matches,c06b9ec2
+463,Tobias Sommer,dk DEN,MF,Zwolle,25-035,2001,15,1225,82,80.1,13.6,14,86,9,1,20,2,0.93,13,26,-13,-0.96,-1.25,Matches,8d56ca42
+464,Abdelnour Soualhia,fr FRA,DF,Telstar,25-188,2001,17,1530,90,100.0,17.0,17,90,17,0,,0,0.82,23,34,-11,-0.65,,Matches,ccf3ee38
+465,Nicky Souren,cw CUW,MF,Cambuur,27-014,1999,16,1403,88,91.7,15.6,16,88,13,0,,0,1.19,31,35,-4,-0.26,-0.26,Matches,fc31497b
+466,Jerry St. Juste,nl NED,DF,Feyenoord,30-074,1996,8,663,83,43.3,7.4,8,83,6,0,,1,2.50,25,6,+19,+2.58,+3.20,Matches,90339309
+467,Finn Stam,nl NED,DF,Willem II,23-263,2003,14,1164,83,76.1,12.9,13,86,11,1,45,0,0.29,13,41,-28,-2.16,-1.43,Matches,0be2a8c4
+468,Sem Steijn,nl NED,MF,Feyenoord,25-045,2001,9,372,41,24.3,4.1,2,83,1,7,29,8,1.22,12,11,+1,+0.24,-0.69,Matches,ef58c4bc
+469,Senne Stempher,nl NED,,Go Ahead Eagles,,,0,,,,,0,,0,0,,1,,,,,,,Matches,47992678
+470,Calvin Stengs,nl NED,"MF,FW",AZ Alkmaar,28-014,1998,17,846,50,55.3,9.4,7,79,2,10,30,0,1.76,21,11,+10,+1.06,+0.80,Matches,8f7e6783
+471,Artem Stepanov,ua UKR,FW,Utrecht,19-144,2007,14,809,58,52.9,9.0,10,70,3,4,28,0,0.93,15,28,-13,-1.45,-1.07,Matches,44a78efb
+472,David Stockbrink,ng NGA,FW,Fortuna Sittard,20-063,2006,0,,,,,0,,0,0,,5,,,,,,,Matches,553e52f6
+473,Tobias Storm,dk DEN,"DF,MF",NEC Nijmegen,22-181,2004,12,860,72,56.2,9.6,9,88,7,3,23,2,1.17,16,15,+1,+0.10,-0.03,Matches,ca882002
+474,Lovro Štubljar,si SVN,GK,Groningen,22-145,2004,2,91,46,5.9,1.0,1,90,1,1,1,14,0.00,1,4,-3,-2.97,-3.22,Matches,4c909198
+475,Valentin Sulzbacher,at AUT,DF,Excelsior,21-296,2005,6,121,20,8.4,1.3,0,,0,6,20,10,0.17,2,7,-5,-3.72,-3.31,Matches,023bb257
+476,Mathis Suray,be BEL,MF,Go Ahead Eagles,25-159,2001,17,1418,83,92.7,15.8,17,83,9,0,,0,1.24,25,32,-7,-0.44,+1.97,Matches,906b2fb4
+477,Rik Suur,nl NED,GK,Sparta R.,,,0,,,,,0,,0,0,,7,,,,,,,Matches,3f82e50e
+478,Elias Sørensen,dk DEN,MF,Zwolle,27-105,1999,11,452,41,29.5,5.0,4,57,0,7,32,6,0.55,5,15,-10,-1.99,-1.82,Matches,bcda3f33
+479,Dušan Tadić,rs SRB,"MF,FW",NEC Nijmegen,38-042,1988,13,1156,89,75.6,12.8,13,89,11,0,,1,1.62,24,18,+6,+0.47,+1.43,Matches,2475dcc6
+480,Adam Tahaui,nl NED,MF,NEC Nijmegen,21-154,2005,13,638,49,41.7,7.1,7,75,1,6,19,4,1.46,15,6,+9,+1.27,+1.98,Matches,1be9e9e5
+481,Oussama Targhalline,ma MAR,MF,Feyenoord,24-226,2002,15,994,66,65.0,11.0,12,78,7,3,19,2,1.67,25,18,+7,+0.63,-0.37,Matches,abd56820
+482,Juho Teemu Kilo,fi FIN,MF,ADO Den Haag,24-192,2002,16,1385,87,96.2,15.4,16,87,15,0,,0,0.63,19,33,-14,-0.91,+2.36,Matches,365b2b6e
+483,Casper Tengstedt,dk DEN,FW,Feyenoord,26-214,2000,0,,,,,0,,0,0,,1,,,,,,,Matches,ff2fb007
+484,Søren Tengstedt,dk DEN,MF,Go Ahead Eagles,26-185,2000,17,1392,82,91.0,15.5,17,82,8,0,,0,1.24,25,33,-8,-0.52,+0.79,Matches,3476496c
+485,Hidde ter Avest,nl NED,DF,Willem II,29-226,1997,16,1313,82,85.8,14.6,15,86,13,1,22,0,0.50,12,31,-19,-1.30,+3.67,Matches,18f9dbd0
+486,Marc-André ter Stegen,de GER,GK,Ajax,34-246,1992,12,1080,90,70.6,12.0,12,90,12,0,,2,1.92,27,14,+13,+1.08,-1.32,Matches,6f51e382
+487,Casper Terho,fi FIN,MF,Sparta R.,23-191,2003,10,444,44,30.8,4.9,5,67,1,5,22,6,0.60,7,11,-4,-0.81,+0.09,Matches,bd2f622a
+488,Jesse Tetteroo,nl NED,GK,Groningen,20-314,2006,0,,,,,0,,0,0,,3,,,,,,,Matches,1fb9b306
+489,Niclas Thiede,de GER,GK,ADO Den Haag,27-262,1999,0,,,,,0,,0,0,,14,,,,,,,Matches,cac55e10
+490,Ayodele Thomas,nl NED,MF,NEC Nijmegen,19-162,2007,4,197,49,12.9,2.2,2,80,1,2,19,3,0.50,3,3,0,0.00,-0.14,Matches,e99c5977
+491,Nigel Thomas,nl NED,"MF,FW",ADO Den Haag,25-334,2001,11,565,51,39.2,6.3,8,61,0,3,26,5,0.45,8,16,-8,-1.27,-0.45,Matches,982cec7f
+492,Ryan Thomas,nz NZL,MF,Zwolle,32-012,1994,13,1053,81,68.8,11.7,12,85,7,1,28,0,1.23,16,14,+2,+0.17,+2.81,Matches,95efdac2
+493,Filip Thorvaldsen,no NOR,MF,Twente,20-261,2006,7,243,35,16.9,2.7,2,60,0,5,25,1,2.71,6,4,+2,+0.74,-0.76,Matches,a4050148
+494,Dani Tijman,nl NED,FW,Go Ahead Eagles,,,0,,,,,0,,0,0,,4,,,,,,,Matches,0ea14b3c
+495,Guus Til,nl NED,"MF,FW",PSV,29-010,1997,17,1268,75,82.9,14.1,16,78,9,1,18,0,2.41,45,13,+32,+2.27,+0.55,Matches,6e44569a
+496,Ilano Timas,cv CPV,FW,Excelsior,24-094,2002,10,273,27,19.0,3.0,2,63,0,8,19,6,1.70,4,5,-1,-0.33,+0.44,Matches,e09173d2
+497,Björn Titulaer,nl NED,DF,Twente,18-141,2008,1,2,2,0.1,0.0,0,,0,1,2,0,3.00,0,0,0,0.00,-1.38,Matches,d79c723f
+498,Nathan Tjoe-A-On,id IDN,DF,Willem II,25-010,2001,16,1333,83,87.1,14.8,16,83,11,0,,0,0.44,11,40,-29,-1.96,-1.04,Matches,b52223b2
+499,Jens Toornstra,nl NED,MF,Sparta R.,37-272,1989,11,573,52,39.8,6.4,8,69,1,3,8,5,1.36,13,12,+1,+0.16,+1.71,Matches,ade993b9
+500,Jofre Torrents,es ESP,DF,Ajax,19-338,2007,2,17,9,1.1,0.2,0,,0,2,9,13,3.00,0,0,0,0.00,-1.49,Matches,5ec25d0e
+501,Jacob Trenskow,dk DEN,MF,Heerenveen,26-036,2000,17,1490,88,97.4,16.6,17,88,10,0,,0,2.00,33,19,+14,+0.85,-1.40,Matches,bcd60cb7
+502,Viktor Tsyhankov,ua UKR,FW,Ajax,29-047,1997,7,272,39,17.8,3.0,3,55,0,4,27,3,2.00,11,5,+6,+1.99,+0.63,Matches,f7e87032
+503,Fofin Turay,nl NED,FW,Telstar,22-208,2004,3,41,14,2.7,0.5,0,,0,3,14,12,2.00,0,1,-1,-2.20,-1.59,Matches,ff5ff9fc
+504,Osman Turay,de GER,DF,Excelsior,18-290,2008,4,81,20,5.6,0.9,0,,0,4,20,9,1.50,1,3,-2,-2.22,-1.63,Matches,d947db2a
+505,Calvin Twigt,nl NED,MF,Go Ahead Eagles,23-336,2003,2,27,14,1.8,0.3,0,,0,2,14,0,2.00,0,0,0,0.00,+0.60,Matches,e8e125b0
+506,Calvin Twigt,nl NED,MF,Willem II,23-336,2003,14,1203,86,78.6,13.4,14,86,7,0,,0,0.57,10,33,-23,-1.72,+0.48,Matches,e8e125b0
+507,Ayase Ueda,jp JPN,FW,Feyenoord,28-113,1998,4,305,76,19.9,3.4,4,76,1,0,,0,2.00,9,4,+5,+1.48,+0.89,Matches,c0295327
+508,Roberts Uldriķis,lv LVA,FW,Heerenveen,28-273,1998,8,126,16,8.2,1.4,0,,0,8,16,5,2.13,5,2,+3,+2.14,+1.37,Matches,9c86b2b8
+509,Lars Unnerstall,de GER,GK,Twente,36-165,1990,6,540,90,37.5,6.0,6,90,6,0,,1,2.17,11,6,+5,+0.83,-0.87,Matches,4b1793b0
+510,Naci Ünüvar,nl NED,"FW,MF",Twente,23-202,2003,0,,,,,0,,0,0,,7,,,,,,,Matches,bf25cb29
+511,Etienne Vaessen,sr SUR,GK,Groningen,31-159,1995,15,1347,90,88.0,15.0,15,90,14,0,,0,1.33,37,34,+3,+0.20,+1.18,Matches,5622d68b
+512,Luciano Valente,nl NED,"FW,MF",Feyenoord,23-089,2003,17,1292,76,84.4,14.4,15,84,9,2,16,0,1.53,35,22,+13,+0.91,+0.91,Matches,5ef7613f
+513,Sem Valk,nl NED,DF,Telstar,24-319,2002,14,1260,90,82.4,14.0,14,90,14,0,,0,0.79,19,26,-7,-0.50,+0.83,Matches,62b3e150
+514,Dave Van Den Berg,nl NED,MF,Utrecht,26-331,2000,15,823,55,53.8,9.1,9,75,4,6,24,2,1.27,19,22,-3,-0.33,+1.33,Matches,d3ea4a10
+515,Tobias Elshout Van Den,nl NED,FW,Feyenoord,19-333,2007,9,230,26,15.0,2.6,1,65,0,8,21,8,1.56,3,4,-1,-0.39,-1.36,Matches,e261e570
+516,Per Van Loon,nl NED,"MF,DF",Willem II,,,9,405,45,26.5,4.5,4,68,1,5,27,5,0.33,3,18,-15,-3.33,-2.05,Matches,615efe51
+517,Syb Van Ottele,nl NED,DF,Fortuna Sittard,24-333,2002,17,1099,65,71.8,12.2,12,85,8,5,16,0,1.41,14,18,-4,-0.33,-0.75,Matches,341dc28c
+518,Shaqueel Van Persie,nl NED,FW,Feyenoord,20-046,2006,12,277,23,18.1,3.1,1,47,0,11,21,0,1.25,9,4,+5,+1.62,+1.05,Matches,0722794b
+519,Charles Vanhoutte,be BEL,MF,Feyenoord,28-107,1998,16,1132,71,74.0,12.6,15,75,5,1,2,1,1.63,38,20,+18,+1.43,+2.56,Matches,a1507cc7
+520,Joey Veerman,nl NED,MF,PSV,28-043,1998,1,90,90,5.9,1.0,1,90,1,0,,0,3.00,2,1,+1,+1.00,-1.25,Matches,18fae4ac
+521,Odysseus Velanas,nl NED,MF,Zwolle,28-210,1998,6,113,19,7.4,1.3,1,45,0,5,14,3,0.67,1,6,-5,-3.98,-3.54,Matches,8185305c
+522,Tijs Velthuis,nl NED,DF,Zwolle,24-354,2002,11,395,36,25.8,4.4,3,90,3,8,16,6,1.36,2,8,-6,-1.37,-0.89,Matches,3925ee80
+523,Jonas Veltman,nl NED,MF,Heerenveen,19-187,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,43341cc8
+524,Dylan Vente,nl NED,FW,Heerenveen,27-237,1999,17,1418,83,92.7,15.8,17,83,8,0,,0,2.00,30,17,+13,+0.83,-0.78,Matches,80b81359
+525,Nando Verdoni,nl NED,GK,Go Ahead Eagles,22-096,2004,0,,,,,0,,0,0,,17,,,,,,,Matches,aa2d6b1d
+526,Duke Verduin,nl NED,GK,Zwolle,23-063,2003,0,,,,,0,,0,0,,17,,,,,,,Matches,374ed678
+527,Thomas Verheydt,nl NED,FW,Willem II,34-342,1992,11,185,17,12.1,2.1,0,,0,11,17,6,0.55,3,5,-2,-0.97,+0.97,Matches,a18c1b8b
+528,Hobie Verhulst,nl NED,GK,AZ Alkmaar,33-274,1993,0,,,,,0,,0,0,,10,,,,,,,Matches,9f82f7c2
+529,Nick Verschuren,nl NED,DF,Sparta R.,21-353,2005,14,903,65,62.7,10.0,11,79,8,3,12,0,1.14,16,25,-9,-0.90,-0.06,Matches,a6c21671
+530,Alexander Veselov,nl NED,MF,ADO Den Haag,16-361,2010,0,,,,,0,,0,0,,1,,,,,,,Matches,7f90b26f
+531,Niklas Vesterlund,dk DEN,"MF,DF",Utrecht,27-209,1999,14,1005,72,65.7,11.2,12,81,6,2,18,1,1.07,14,30,-16,-1.43,-1.43,Matches,3829be9f
+532,Giannino Vianello,nl NED,MF,Sparta R.,19-205,2007,3,99,33,6.9,1.1,1,71,0,2,14,13,1.33,2,4,-2,-1.82,-1.01,Matches,732b56c9
+533,Daniel van Vianen,nl NED,MF,Excelsior,23-248,2003,8,480,60,33.3,5.3,6,71,2,2,26,8,1.50,9,11,-2,-0.37,+0.47,Matches,4d1584af
+534,Nick Viergever,nl NED,DF,Zwolle,37-151,1989,17,1530,90,100.0,17.0,17,90,17,0,,0,1.00,17,29,-12,-0.71,,Matches,e38f1636
+535,Tonny Vilhena,nl NED,MF,Willem II,31-363,1995,14,908,65,59.3,10.1,12,71,4,2,31,0,0.50,5,18,-13,-1.29,+1.32,Matches,c7069d87
+536,Skye Vink,nl NED,"MF,FW",Cambuur,20-184,2006,9,265,29,17.3,2.9,3,67,0,6,11,3,1.11,4,14,-10,-3.40,-3.82,Matches,c30c6a90
+537,Daan Visser,nl NED,"MF,DF",Cambuur,,,5,218,44,14.2,2.4,2,67,0,3,28,1,1.40,4,5,-1,-0.41,-0.21,Matches,34e4e40a
+538,Buddy Vogelzang,nl NED,DF,Cambuur,21-039,2005,0,,,,,0,,0,0,,8,,,,,,,Matches,1bab8807
+539,Eus Waayers,nl NED,DF,Go Ahead Eagles,20-146,2006,3,75,25,4.9,0.8,0,,0,3,25,9,0.00,1,5,-4,-4.80,-4.43,Matches,42575af5
+540,Matteo Waem,be BEL,DF,ADO Den Haag,26-194,2000,14,997,71,69.2,11.1,12,80,9,2,18,1,0.71,11,22,-11,-0.99,+0.02,Matches,155a5669
+541,Paul Wanner,at AUT,MF,PSV,21-009,2005,11,696,63,45.5,7.7,8,75,2,3,31,1,2.55,21,7,+14,+1.81,-0.67,Matches,cb64672e
+542,Tsuyoshi Watanabe,jp JPN,DF,Feyenoord,29-330,1997,13,967,74,63.2,10.7,12,80,7,1,11,2,1.54,37,20,+17,+1.58,+2.22,Matches,d5f5955a
+543,Wout Weghorst,nl NED,FW,Twente,34-147,1992,15,1276,85,88.6,14.2,15,85,10,0,,0,2.00,31,16,+15,+1.06,-2.78,Matches,c4e87b8b
+544,Daouda Weidmann,ci CIV,MF,Twente,23-242,2003,14,1090,78,75.7,12.1,13,81,5,1,31,0,2.14,26,15,+11,+0.91,-1.92,Matches,535a991e
+545,Robbin Weijenberg,nl NED,MF,Go Ahead Eagles,22-054,2004,6,246,41,16.1,2.7,3,72,1,3,10,7,1.17,1,5,-4,-1.46,-1.04,Matches,958d04b9
+546,Sebas Wermenbol,nl NED,MF,Willem II,,,0,,,,,0,,0,0,,1,,,,,,,Matches,22893f25
+547,Tijme Wessels,nl NED,DF,Feyenoord,19-312,2007,1,19,19,1.2,0.2,0,,0,1,19,7,3.00,0,0,0,0.00,-0.77,Matches,8332faa7
+548,Damian Westerhof,nl NED,MF,Cambuur,18-009,2008,0,,,,,0,,0,0,,6,,,,,,,Matches,f2c55e95
+549,Milan Westerhuis,nl NED,DF,Zwolle,18-095,2008,0,,,,,0,,0,0,,1,,,,,,,Matches,72865b32
+550,Casper Widell,se SWE,DF,Excelsior,23-241,2003,15,1276,85,88.6,14.2,14,90,14,1,16,0,1.13,17,34,-17,-1.20,-4.49,Matches,3d7f0ce3
+551,Merijn van de Wiel,nl NED,MF,NEC Nijmegen,21-009,2005,0,,,,,0,,0,0,,2,,,,,,,Matches,ff6f1290
+552,Owen Wijndal,nl NED,DF,Ajax,27-034,1999,9,675,75,44.1,7.5,7,85,5,2,40,5,2.11,17,8,+9,+1.20,-0.48,Matches,83300259
+553,Lasse Wilhelm,de GER,DF,ADO Den Haag,23-287,2003,7,278,40,19.3,3.1,2,68,1,5,29,9,0.86,6,8,-2,-0.65,+0.44,Matches,ae016ec7
+554,Maas Willemsen,nl NED,DF,Heerenveen,23-247,2003,13,1165,90,76.1,12.9,13,90,12,0,,1,1.85,26,17,+9,+0.70,-0.78,Matches,d378abf8
+555,Brynjólfur Willumsson,is ISL,FW,Groningen,26-142,2000,17,1361,80,89.0,15.1,17,80,4,0,,0,1.35,37,35,+2,+0.13,+0.66,Matches,a597bf9a
+556,Dani de Wit,nl NED,"MF,FW",Utrecht,28-338,1998,16,1404,88,91.8,15.6,16,88,15,0,,0,1.19,27,39,-12,-0.77,+2.09,Matches,48a2b92a
+557,Hessel de Wit,nl NED,MF,AZ Alkmaar,19-358,2007,1,19,19,1.2,0.2,0,,0,1,19,7,3.00,0,0,0,0.00,-0.71,Matches,6a620327
+558,Mees de Wit,nl NED,DF,AZ Alkmaar,28-259,1998,10,279,28,18.2,3.1,1,77,0,9,22,6,1.70,8,3,+5,+1.61,+1.11,Matches,116a67ee
+559,Siebe Wylin,be BEL,"DF,MF",Fortuna Sittard,23-219,2003,12,334,28,21.8,3.7,3,70,1,9,14,1,1.00,6,8,-2,-0.54,-0.54,Matches,243efed8
+560,Irakli Yegoian,ge GEO,"MF,FW",Excelsior,22-288,2004,16,1396,87,96.9,15.5,16,87,14,0,,0,1.25,23,32,-9,-0.58,+3.51,Matches,5d093e71
+561,Marvin Young,nl NED,"DF,MF",Sparta R.,21-091,2005,16,1421,89,98.7,15.8,16,89,14,0,,0,1.00,25,40,-15,-0.95,-5.69,Matches,bd94ce40
+562,Vasilios Zagaritis,gr GRE,DF,Heerenveen,25-242,2001,17,1520,89,99.3,16.9,17,89,16,0,,0,2.00,32,19,+13,+0.77,-17.23,Matches,b4a3d61a
+563,Arthur Zagre,bf BFA,"DF,MF",Utrecht,25-089,2001,14,1089,78,71.2,12.1,13,80,7,1,45,3,1.14,14,27,-13,-1.07,-0.46,Matches,3225654e
+564,Jan Žambůrek,cz CZE,MF,ADO Den Haag,25-322,2001,9,400,44,27.8,4.4,5,59,0,4,26,7,1.00,4,10,-6,-1.35,-0.48,Matches,395880a4
+565,Reen Zandstra,nl NED,,Cambuur,19-239,2007,0,,,,,0,,0,0,,1,,,,,,,Matches,61b87ae5
+566,Anass Zarrouk,nl NED,MF,Willem II,20-167,2006,7,283,40,18.5,3.1,3,61,0,4,25,5,0.57,3,16,-13,-4.13,-2.84,Matches,ff1fef4f
+567,Oskar Zawada,pl POL,FW,Groningen,30-334,1996,7,103,15,6.7,1.1,0,,0,7,15,8,0.86,3,2,+1,+0.87,+0.87,Matches,e0b94dc4
+568,Gjivai Zechiël,nl NED,MF,Feyenoord,22-214,2004,16,1299,81,84.9,14.4,16,81,10,0,,0,1.63,45,29,+16,+1.11,+2.28,Matches,dd0fd043
+569,Lequincio Zeefuik,nl NED,FW,Fortuna Sittard,22-036,2004,10,692,69,45.2,7.7,9,73,3,1,32,1,1.60,13,11,+2,+0.26,+0.69,Matches,e38b5f28
+570,Ramiz Zerrouki,dz ALG,MF,Twente,28-220,1998,16,1426,89,99.0,15.8,16,89,15,0,,0,2.06,39,17,+22,+1.39,+1.39,Matches,c762b1a6
+571,Jivayno Zinhagel,nl NED,FW,Feyenoord,17-258,2009,2,46,23,3.0,0.5,0,,0,2,23,6,3.00,2,0,+2,+3.91,+3.25,Matches,e8ef91c4
+572,Milan Zonneveld,nl NED,FW,Sparta R.,23-085,2003,16,1139,71,79.1,12.7,13,83,8,3,21,0,1.00,22,35,-13,-1.03,-0.73,Matches,9e92c29a
+573,Giovanni van Zwam,nl NED,DF,Go Ahead Eagles,22-364,2004,8,324,41,21.2,3.6,3,86,2,5,13,7,1.38,8,9,-1,-0.28,+0.39,Matches,cd407f1c
+574,Sondre Ørjasæter,no NOR,MF,Twente,23-034,2003,15,1050,70,72.9,11.7,14,73,2,1,23,0,2.13,28,13,+15,+1.29,-0.33,Matches,9ffe5479
+575,Willum Þór Willumsson,is ISL,MF,NEC Nijmegen,28-070,1998,11,272,25,17.8,3.0,2,83,1,9,12,6,1.36,6,3,+3,+0.99,+1.06,Matches,f3f80000
+576,Nökkvi Þórisson,is ISL,FW,Sparta R.,27-141,1999,3,206,69,14.3,2.3,3,69,0,0,,0,1.33,3,3,0,0.00,+1.02,Matches,b4f37ef6
+577,Nökkvi Þórisson,is ISL,FW,Telstar,27-141,1999,12,716,60,46.8,8.0,10,65,0,2,33,0,0.67,9,14,-5,-0.63,+0.03,Matches,b4f37ef6

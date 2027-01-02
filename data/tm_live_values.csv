@@ -722,7 +722,6 @@ player_id,name,current_club_name,tm_league,sub_position,date_of_birth,foot,contr
 1297993,Ignacio Ovando,CA Rosario Central,ARG1,Centre-Back,2007-06-29,right,2029-12-31,15000000.0,2026-12-16
 319691,Juan Cruz Komar,CA Rosario Central,ARG1,Centre-Back,1996-08-13,right,,375000.0,2026-12-16
 1000686,Juan Giménez,CA Rosario Central,ARG1,Centre-Back,2006-04-27,right,,2000000.0,2026-12-16
-984053,Julián Fernández,CA Rosario Central,ARG1,Right Winger,2004-01-30,left,2026-12-31,3800000.0,2026-12-16
 491553,Jáminton Campaz,CA Rosario Central,ARG1,Left Winger,2000-05-24,left,,5500000.0,2026-12-16
 1186213,Luca Raffin,CA Rosario Central,ARG1,Centre-Back,2006-01-13,right,,150000.0,2026-12-16
 30825,Marco Ruben,CA Rosario Central,ARG1,Centre-Forward,1986-10-26,right,,25000.0,2026-12-16
@@ -951,7 +950,6 @@ player_id,name,current_club_name,tm_league,sub_position,date_of_birth,foot,contr
 905417,Héctor Bobadilla,Club Atlético Platense,ARG1,Centre-Forward,2001-06-08,,2026-12-31,375000.0,2026-12-16
 552635,Ignacio Vázquez,Club Atlético Platense,ARG1,Centre-Back,1997-05-15,right,2028-12-31,2300000.0,2026-12-16
 459318,Iván Gómez,Club Atlético Platense,ARG1,Defensive Midfield,1997-02-28,right,2027-12-31,900000.0,2026-12-16
-847283,Juan Carlos Gauto,Club Atlético Platense,ARG1,Right Winger,2004-06-02,right,2026-12-31,1200000.0,2026-12-16
 866094,Juan Ignacio Saborido,Club Atlético Platense,ARG1,Right-Back,1998-04-25,right,2027-12-31,1300000.0,2026-12-16
 570470,Juan Pablo Cozzani,Club Atlético Platense,ARG1,Goalkeeper,1998-10-09,right,2029-12-31,3500000.0,2026-12-16
 538367,Leonardo Heredia,Club Atlético Platense,ARG1,Attacking Midfield,1996-01-11,right,2026-12-31,800000.0,2026-12-16
@@ -2453,6 +2451,361 @@ player_id,name,current_club_name,tm_league,sub_position,date_of_birth,foot,contr
 381724,Victor Sá,São Paulo Futebol Clube,BRA1,Left Winger,1994-03-27,both,2029-12-31,1000000.0,2026-12-16
 228433,Wendell,São Paulo Futebol Clube,BRA1,Left-Back,1993-07-20,left,2027-12-31,900000.0,2026-12-16
 894532,Young,São Paulo Futebol Clube,BRA1,Goalkeeper,2002-03-07,right,2026-12-31,100000.0,2026-12-16
+654415,Alan Virginius,BSC Young Boys,C1,Left Midfield,2003-01-03,right,2029-06-30,3500000.0,2027-01-02
+583058,Alvyn Sanches,BSC Young Boys,C1,Attacking Midfield,2003-02-12,left,2029-06-30,15000000.0,2027-01-02
+651269,Armin Gigović,BSC Young Boys,C1,Central Midfield,2002-04-06,right,2029-06-30,4000000.0,2027-01-02
+1119453,Bahereba Guirassy,BSC Young Boys,C1,Left Midfield,2006-08-29,right,2030-06-30,7000000.0,2027-01-02
+357868,Benjamin Kabeya,BSC Young Boys,C1,Right-Back,2001-06-16,right,2027-06-30,100000.0,2027-01-02
+250490,Christian Fassnacht,BSC Young Boys,C1,Right Midfield,1993-11-11,right,2027-06-30,1500000.0,2027-01-02
+382478,Cédric Zesiger,BSC Young Boys,C1,Centre-Back,1998-06-24,left,2031-06-30,4500000.0,2027-01-02
+254968,Dario Marzino,BSC Young Boys,C1,Goalkeeper,1996-09-19,right,2027-06-30,100000.0,2027-01-02
+1066142,Dominik Pech,BSC Young Boys,C1,Central Midfield,2006-09-04,right,2030-06-30,4000000.0,2027-01-02
+247555,Edimilson Fernandes,BSC Young Boys,C1,Defensive Midfield,1996-04-15,right,2029-06-30,2000000.0,2027-01-02
+1164260,Edin Etoski,BSC Young Boys,C1,Right Midfield,2007-04-02,left,2030-06-30,800000.0,2027-01-02
+1015825,Elio Rufener,BSC Young Boys,C1,Attacking Midfield,2007-02-12,left,2029-06-30,500000.0,2027-01-02
+1149925,Facinet Conte,BSC Young Boys,C1,Centre-Forward,2005-03-24,right,2029-06-30,400000.0,2027-01-02
+203125,Gregory Wüthrich,BSC Young Boys,C1,Centre-Back,1994-12-04,right,2028-06-30,1200000.0,2027-01-02
+449597,Isaac Schmidt,BSC Young Boys,C1,Right-Back,1999-12-07,right,2030-06-30,2500000.0,2027-01-02
+78868,Joël Mall,BSC Young Boys,C1,Goalkeeper,1991-04-05,right,,150000.0,2027-01-02
+625816,Kaly Sène,BSC Young Boys,C1,Centre-Forward,2001-05-28,right,2030-06-30,2800000.0,2027-01-02
+507455,Lewin Blum,BSC Young Boys,C1,Right-Back,2001-07-27,right,2029-06-30,2700000.0,2027-01-02
+119085,Loris Benito,BSC Young Boys,C1,Centre-Back,1992-01-07,left,2027-06-30,200000.0,2027-01-02
+500763,Marvin Keller,BSC Young Boys,C1,Goalkeeper,2002-07-03,right,2028-06-30,5000000.0,2027-01-02
+460245,Moritz Jenz,BSC Young Boys,C1,Centre-Back,1999-04-30,right,2027-06-30,5000000.0,2027-01-02
+1061051,Noë Tschanz,BSC Young Boys,C1,Defensive Midfield,2006-07-21,left,,300000.0,2027-01-02
+803401,Ryan Andrews,BSC Young Boys,C1,Right-Back,2004-08-26,right,2029-06-30,2000000.0,2027-01-02
+196435,Saidy Janko,BSC Young Boys,C1,Right-Back,1995-10-22,right,2027-06-30,400000.0,2027-01-02
+395522,Samuel Essende,BSC Young Boys,C1,Centre-Forward,1998-01-23,right,2029-06-30,5000000.0,2027-01-02
+254965,Sandro Lauper,BSC Young Boys,C1,Centre-Back,1996-10-25,right,2027-06-30,500000.0,2027-01-02
+894668,Stefan Bukinac,BSC Young Boys,C1,Left-Back,2005-07-08,left,2030-06-30,3500000.0,2027-01-02
+974996,Aaron Malouda,FC Basel 1893,C1,Right Winger,2005-11-30,right,2030-06-30,900000.0,2027-01-02
+1375919,Akpe Victory,FC Basel 1893,C1,Centre-Back,2006-07-19,right,2030-06-30,4500000.0,2027-01-02
+952776,Andrej Bačanin,FC Basel 1893,C1,Defensive Midfield,2007-03-07,right,2030-06-30,2200000.0,2027-01-02
+1317572,Asane Sow,FC Basel 1893,C1,Left Winger,2006-05-02,right,2030-06-30,4000000.0,2027-01-02
+507344,Becir Omeragic,FC Basel 1893,C1,Centre-Back,2002-01-20,right,2029-06-30,2200000.0,2027-01-02
+1172168,Bennett Hoch,FC Basel 1893,C1,Goalkeeper,2007-11-14,right,2030-06-30,,2027-01-02
+318520,Clément Michelin,FC Basel 1893,C1,Right-Back,1997-05-11,right,2028-06-30,500000.0,2027-01-02
+1169057,Coleen Louis,FC Basel 1893,C1,Left-Back,2005-06-30,left,2030-06-30,500000.0,2027-01-02
+322655,Flavius Daniliuc,FC Basel 1893,C1,Centre-Back,2001-04-27,right,2028-06-30,4000000.0,2027-01-02
+900486,Gabriel Sigua,FC Basel 1893,C1,Central Midfield,2005-06-30,right,2028-06-30,2200000.0,2027-01-02
+1138255,Giacomo Koloto,FC Basel 1893,C1,Centre-Forward,2008-01-31,right,2030-06-30,2000000.0,2027-01-02
+1343164,Jean Doucouré,FC Basel 1893,C1,Central Midfield,2009-03-17,right,,,2027-01-02
+932740,Jonas Harder,FC Basel 1893,C1,Central Midfield,2005-09-30,right,2030-06-30,1500000.0,2027-01-02
+247915,Jonas Omlin,FC Basel 1893,C1,Goalkeeper,1994-01-10,right,2029-06-30,500000.0,2027-01-02
+847283,Juan Carlos Gauto,FC Basel 1893,C1,Right Winger,2004-06-02,right,2028-06-30,1200000.0,2027-01-02
+1223857,Kaio Eduardo,FC Basel 1893,C1,Centre-Forward,2005-04-29,right,2029-06-30,300000.0,2027-01-02
+565406,Kazeem Olaigbe,FC Basel 1893,C1,Left Winger,2003-01-02,right,2027-06-30,4000000.0,2027-01-02
+353886,Keigo Tsunemoto,FC Basel 1893,C1,Right-Back,1998-10-21,right,2028-06-30,2000000.0,2027-01-02
+290032,Kevin Rüegg,FC Basel 1893,C1,Right-Back,1998-08-05,right,2027-06-30,500000.0,2027-01-02
+920272,Ludwig Malachowski Thorell,FC Basel 1893,C1,Central Midfield,2005-02-25,right,2030-06-30,1200000.0,2027-01-02
+859396,Metinho,FC Basel 1893,C1,Central Midfield,2003-04-23,right,2030-06-30,6000000.0,2027-01-02
+147027,Mirko Salvi,FC Basel 1893,C1,Goalkeeper,1994-02-14,right,2029-06-30,250000.0,2027-01-02
+620312,Moussa Cissé,FC Basel 1893,C1,Left-Back,2003-04-29,left,2028-06-30,500000.0,2027-01-02
+507488,Nicolas Vouilloz,FC Basel 1893,C1,Centre-Back,2001-05-11,right,2028-06-30,600000.0,2027-01-02
+678655,Philip Otele,FC Basel 1893,C1,Left Winger,1999-04-15,right,2028-06-30,3000000.0,2027-01-02
+1141521,Renato,FC Basel 1893,C1,Goalkeeper,2008-04-18,right,2030-06-30,,2027-01-02
+86792,Xherdan Shaqiri,FC Basel 1893,C1,Attacking Midfield,1991-10-10,left,2027-06-30,700000.0,2027-01-02
+340427,Žan Celar,FC Basel 1893,C1,Centre-Forward,1999-03-14,right,2029-06-30,2500000.0,2027-01-02
+511801,Alban Ajdini,FC Lausanne-Sport,C1,Right Winger,1999-07-09,right,2027-06-30,400000.0,2027-01-02
+236041,Alexis Blin,FC Lausanne-Sport,C1,Defensive Midfield,1996-09-16,right,2027-06-30,650000.0,2027-01-02
+970137,Beyatt Lekoueiry,FC Lausanne-Sport,C1,Attacking Midfield,2005-04-11,left,2028-06-30,1500000.0,2027-01-02
+546880,Brandon Soppy,FC Lausanne-Sport,C1,Right-Back,2002-02-21,right,2028-06-30,1500000.0,2027-01-02
+923809,Dircssi Ngonzo,FC Lausanne-Sport,C1,Centre-Back,2005-07-31,left,2029-06-30,400000.0,2027-01-02
+1004412,Emilien Grosso,FC Lausanne-Sport,C1,Goalkeeper,2006-12-13,right,2029-06-30,,2027-01-02
+1106860,Enzo Molebe,FC Lausanne-Sport,C1,Centre-Forward,2007-09-18,right,2027-06-30,1500000.0,2027-01-02
+222859,Florent Mollet,FC Lausanne-Sport,C1,Attacking Midfield,1991-11-19,right,2027-06-30,300000.0,2027-01-02
+668259,Hamza Abdallah,FC Lausanne-Sport,C1,Right-Back,2003-06-13,right,2027-06-30,300000.0,2027-01-02
+1292635,Ibrahim Bah Mendes,FC Lausanne-Sport,C1,Right Winger,2005-11-22,right,2029-06-30,800000.0,2027-01-02
+707657,Karim Sow,FC Lausanne-Sport,C1,Centre-Back,2003-05-22,right,2028-06-30,4500000.0,2027-01-02
+569375,Koba Koindredi,FC Lausanne-Sport,C1,Central Midfield,2001-10-27,left,2029-06-30,1500000.0,2027-01-02
+1267429,Levy Nene,FC Lausanne-Sport,C1,Centre-Forward,2006-03-17,right,2027-06-30,1000000.0,2027-01-02
+534398,Melvin Mastil,FC Lausanne-Sport,C1,Goalkeeper,2000-02-19,right,2029-06-30,1200000.0,2027-01-02
+272640,Morgan Poaty,FC Lausanne-Sport,C1,Left-Back,1997-07-15,left,2028-06-30,600000.0,2027-01-02
+638964,Nathan Butler-Oyedeji,FC Lausanne-Sport,C1,Centre-Forward,2003-01-04,right,2028-06-30,1000000.0,2027-01-02
+382774,Nicky Beloko,FC Lausanne-Sport,C1,Central Midfield,2000-02-16,right,2028-06-30,500000.0,2027-01-02
+485965,Nicolas Cozza,FC Lausanne-Sport,C1,Centre-Back,1999-01-08,left,2029-06-30,1800000.0,2027-01-02
+183312,Olivier Custodio,FC Lausanne-Sport,C1,Defensive Midfield,1995-02-10,right,,400000.0,2027-01-02
+1060454,Omar Janneh,FC Lausanne-Sport,C1,Centre-Forward,2006-08-23,both,2030-06-30,3500000.0,2027-01-02
+847262,Seydou Traoré,FC Lausanne-Sport,C1,Centre-Forward,2004-12-05,right,2027-06-30,700000.0,2027-01-02
+866282,Souleymane N'Diaye,FC Lausanne-Sport,C1,Central Midfield,2005-11-01,right,2027-06-30,400000.0,2027-01-02
+1133978,Sékou Koné,FC Lausanne-Sport,C1,Defensive Midfield,2006-02-03,right,2027-06-30,1000000.0,2027-01-02
+1020507,Theo Bergvall,FC Lausanne-Sport,C1,Right-Back,2004-09-21,right,2029-06-30,800000.0,2027-01-02
+165435,Thomas Castella,FC Lausanne-Sport,C1,Goalkeeper,1993-06-30,right,2028-06-30,100000.0,2027-01-02
+994247,Thomas Cordier,FC Lausanne-Sport,C1,Left-Back,2006-03-13,left,2029-06-30,150000.0,2027-01-02
+911424,Tyler Fredricson,FC Lausanne-Sport,C1,Centre-Back,2005-02-23,right,2029-06-30,1000000.0,2027-01-02
+639712,Étienne Youté Kinkoué,FC Lausanne-Sport,C1,Centre-Back,2002-01-14,right,2029-06-30,2000000.0,2027-01-02
+645764,Ahmed Kendouci,FC Lugano,C1,Central Midfield,1999-06-22,left,2028-06-30,700000.0,2027-01-02
+195906,Albian Ajeti,FC Lugano,C1,Centre-Forward,1997-02-26,right,2027-06-30,700000.0,2027-01-02
+192637,Anto Grgic,FC Lugano,C1,Central Midfield,1996-11-28,right,2031-06-30,1400000.0,2027-01-02
+482573,Antonios Papadopoulos,FC Lugano,C1,Centre-Back,1999-09-10,right,2027-06-30,4000000.0,2027-01-02
+977089,Beckham Castro,FC Lugano,C1,Left Winger,2003-09-12,left,2029-06-30,1500000.0,2027-01-02
+1106187,Bekhruz Karimov,FC Lugano,C1,Right-Back,2007-08-07,right,2031-06-30,3000000.0,2027-01-02
+1378087,Bryan Zurmühle,FC Lugano,C1,Centre-Forward,2009-02-11,,2027-12-31,,2027-01-02
+1221548,Carbone,FC Lugano,C1,Centre-Back,2005-01-29,left,2029-06-30,200000.0,2027-01-02
+1015770,Christian Raffa,FC Lugano,C1,Attacking Midfield,2007-04-07,,2028-06-30,150000.0,2027-01-02
+625768,Damian Kelvin,FC Lugano,C1,Centre-Back,2002-06-15,right,2028-06-30,800000.0,2027-01-02
+608212,Daniel Dos Santos,FC Lugano,C1,Attacking Midfield,2002-12-29,right,2028-06-30,4500000.0,2027-01-02
+203124,David von Ballmoos,FC Lugano,C1,Goalkeeper,1994-12-30,right,2029-06-30,600000.0,2027-01-02
+1223490,Dereck Moncada,FC Lugano,C1,Right Winger,2007-11-30,right,2031-06-30,7000000.0,2027-01-02
+895728,Diego Mina,FC Lugano,C1,Goalkeeper,2005-08-12,right,2028-06-30,100000.0,2027-01-02
+1236047,Elias Pihlström,FC Lugano,C1,Left Winger,2006-08-31,right,2030-06-30,2000000.0,2027-01-02
+129604,Ezgjan Alioski,FC Lugano,C1,Left-Back,1992-02-12,left,2027-06-30,300000.0,2027-01-02
+499317,Felix Gebhardt,FC Lugano,C1,Goalkeeper,2002-03-01,right,2029-06-30,350000.0,2027-01-02
+1015809,Gjan Ajdin,FC Lugano,C1,Defensive Midfield,2007-01-13,right,2030-06-30,400000.0,2027-01-02
+338635,Hannes Delcroix,FC Lugano,C1,Centre-Back,1999-02-28,left,2028-06-30,2300000.0,2027-01-02
+1407702,Ian Tiraboschi,FC Lugano,C1,Right Winger,2010-06-01,,2028-06-30,,2027-01-02
+932164,Jason Parente,FC Lugano,C1,Left Midfield,2006-06-10,left,2029-06-30,,2027-01-02
+620834,Joel Bichsel,FC Lugano,C1,Centre-Back,2002-03-04,left,2029-06-30,1000000.0,2027-01-02
+117432,Kevin Behrens,FC Lugano,C1,Centre-Forward,1991-02-03,both,2027-06-30,400000.0,2027-01-02
+345780,Lukas Mai,FC Lugano,C1,Centre-Back,2000-03-31,right,2028-06-30,3250000.0,2027-01-02
+927734,Martim Marques,FC Lugano,C1,Left-Back,2004-02-11,left,2029-06-30,3500000.0,2027-01-02
+582353,Mattia Zanotti,FC Lugano,C1,Right-Back,2003-01-11,right,2028-06-30,7000000.0,2027-01-02
+1164444,Nicolò Puddu,FC Lugano,C1,Second Striker,2007-09-19,,2028-06-30,,2027-01-02
+194638,Renato Steffen,FC Lugano,C1,Right Winger,1991-11-03,left,2028-06-30,400000.0,2027-01-02
+461461,Uran Bislimi,FC Lugano,C1,Central Midfield,1999-09-25,right,2027-06-30,3500000.0,2027-01-02
+801754,Yanis Cimignani,FC Lugano,C1,Left Midfield,2002-01-22,left,2027-06-30,4500000.0,2027-01-02
+167342,Adrian Grbic,FC Luzern,C1,Centre-Forward,1996-08-04,right,2027-06-30,350000.0,2027-01-02
+202659,Andrejs Cigaņiks,FC Luzern,C1,Left-Back,1997-04-12,left,2027-06-30,500000.0,2027-01-02
+654902,Aurelio Oehlers,FC Luzern,C1,Right Winger,2004-02-05,right,2029-06-30,400000.0,2027-01-02
+710899,Bung Hua Freimann,FC Luzern,C1,Right-Back,2004-07-11,right,2029-06-30,1000000.0,2027-01-02
+922791,Bung Meng Freimann,FC Luzern,C1,Centre-Back,2005-12-09,left,2029-06-30,3000000.0,2027-01-02
+991459,Daniel Mikołajewski,FC Luzern,C1,Centre-Forward,2006-01-24,right,2027-06-30,4000000.0,2027-01-02
+925216,Demir Xhemalija,FC Luzern,C1,Defensive Midfield,2006-06-07,left,2027-06-30,150000.0,2027-01-02
+1303665,Erblin Sadikaj,FC Luzern,C1,Centre-Back,2008-03-13,right,2029-06-30,100000.0,2027-01-02
+1351045,Faveurdi Bongeli,FC Luzern,C1,Left Winger,2007-03-21,right,2027-06-30,200000.0,2027-01-02
+392743,Jesper Löfgren,FC Luzern,C1,Centre-Back,1997-05-03,right,2027-06-30,225000.0,2027-01-02
+1015754,Jérôme Bieler,FC Luzern,C1,Goalkeeper,2007-07-21,right,2029-06-30,,2027-01-02
+318707,Karlo Letica,FC Luzern,C1,Goalkeeper,1997-02-11,right,2028-06-30,1300000.0,2027-01-02
+707759,Lars Villiger,FC Luzern,C1,Centre-Forward,2003-04-29,right,2028-06-30,1000000.0,2027-01-02
+194975,Leonardo Bertone,FC Luzern,C1,Defensive Midfield,1994-03-14,right,2028-06-30,400000.0,2027-01-02
+684606,Levin Winkler,FC Luzern,C1,Central Midfield,2003-08-13,right,2029-06-30,500000.0,2027-01-02
+583054,Loïc Lüthi,FC Luzern,C1,Centre-Back,2003-09-30,right,2029-06-30,600000.0,2027-01-02
+1201822,Lucas Silva,FC Luzern,C1,Attacking Midfield,2006-11-25,both,2030-06-30,2000000.0,2027-01-02
+421823,Matteo Di Giusto,FC Luzern,C1,Attacking Midfield,2000-08-18,right,2028-06-30,4000000.0,2027-01-02
+1015772,Mio Zimmermann,FC Luzern,C1,Central Midfield,2007-08-08,right,2030-06-30,1200000.0,2027-01-02
+728338,Nando Toggenburger,FC Luzern,C1,Centre-Forward,2004-03-17,right,2029-06-30,600000.0,2027-01-02
+1087164,Oscar Kabwit,FC Luzern,C1,Right Winger,2005-05-05,right,2029-06-30,3500000.0,2027-01-02
+192166,Pius Dorn,FC Luzern,C1,Right-Back,1996-09-24,right,2029-06-30,500000.0,2027-01-02
+507392,Raphael Radtke,FC Luzern,C1,Goalkeeper,2002-03-04,right,2028-06-30,,2027-01-02
+583039,Rúben Dantas Fernandes,FC Luzern,C1,Left-Back,2003-05-19,left,2029-06-30,1000000.0,2027-01-02
+1138268,Sandro Wyss,FC Luzern,C1,Centre-Forward,2008-05-03,right,2028-06-30,500000.0,2027-01-02
+922770,Sascha Meyer,FC Luzern,C1,Centre-Forward,2006-04-21,right,2029-06-30,500000.0,2027-01-02
+726120,Simon Simoni,FC Luzern,C1,Goalkeeper,2004-07-14,right,2029-06-30,300000.0,2027-01-02
+293247,Stefan Knezevic,FC Luzern,C1,Centre-Back,1996-10-30,right,2029-06-30,400000.0,2027-01-02
+816725,Tim Hottiger,FC Luzern,C1,Goalkeeper,2005-03-24,right,2026-12-31,100000.0,2027-01-02
+583055,Tyron Owusu,FC Luzern,C1,Central Midfield,2003-06-08,right,2029-06-30,1500000.0,2027-01-02
+1153297,Adrien Llukes,FC Sion,C1,Centre-Forward,2008-07-21,right,2028-06-30,500000.0,2027-01-02
+316613,Ali Kabacalman,FC Sion,C1,Defensive Midfield,1995-09-27,right,2028-06-30,800000.0,2027-01-02
+687241,Altin Shala,FC Sion,C1,Right Winger,2002-12-18,right,2027-06-30,100000.0,2027-01-02
+395671,Anthony Racioppi,FC Sion,C1,Goalkeeper,1998-12-31,right,2029-06-30,1500000.0,2027-01-02
+585346,Baltazar,FC Sion,C1,Central Midfield,2000-05-06,left,2028-06-30,2500000.0,2027-01-02
+1239247,Belmar Joseph,FC Sion,C1,Defensive Midfield,2005-10-13,right,2027-06-30,100000.0,2027-01-02
+191486,Benjamin Kololli,FC Sion,C1,Left Midfield,1992-05-15,right,2027-06-30,100000.0,2027-01-02
+1289003,Damien Möschinger,FC Sion,C1,Centre-Back,2008-01-10,right,2029-06-30,150000.0,2027-01-02
+534360,Donat Rrudhani,FC Sion,C1,Right Midfield,1999-05-02,left,2029-06-30,1200000.0,2027-01-02
+955359,Fodé Sylla,FC Sion,C1,Defensive Midfield,2006-04-16,right,2031-06-30,1500000.0,2027-01-02
+192968,Francesco Ruberto,FC Sion,C1,Goalkeeper,1993-03-19,right,2028-06-30,50000.0,2027-01-02
+627196,Franck Surdez,FC Sion,C1,Left Winger,2002-05-05,right,2030-06-30,1000000.0,2027-01-02
+639058,Ilyas Chouaref,FC Sion,C1,Left Winger,2000-12-12,right,2028-06-30,5500000.0,2027-01-02
+346881,Jan Kronig,FC Sion,C1,Centre-Back,2000-06-24,left,2030-06-30,1800000.0,2027-01-02
+990484,Jason Almeida,FC Sion,C1,Right Winger,2005-06-23,right,2027-06-30,,2027-01-02
+449590,Josias Lukembila,FC Sion,C1,Left Winger,1999-09-09,left,2029-06-30,900000.0,2027-01-02
+390168,Kreshnik Hajrizi,FC Sion,C1,Centre-Back,1999-05-28,right,2028-06-30,1300000.0,2027-01-02
+604780,Liam Chipperfield,FC Sion,C1,Central Midfield,2004-02-14,left,2027-06-30,600000.0,2027-01-02
+823525,Lorenzo Villa,FC Sion,C1,Centre-Back,2003-07-26,right,2029-06-30,500000.0,2027-01-02
+569805,Marquinhos Cipriano,FC Sion,C1,Left-Back,1999-02-09,left,2028-06-30,600000.0,2027-01-02
+807603,Nevio Biner,FC Sion,C1,Centre-Back,2006-08-17,right,2028-06-30,,2027-01-02
+410634,Nias Hefti,FC Sion,C1,Left-Back,1999-09-18,left,2027-06-30,1200000.0,2027-01-02
+796913,Noé Sow,FC Sion,C1,Centre-Back,1998-12-18,right,2027-06-30,500000.0,2027-01-02
+147501,Numa Lavanchy,FC Sion,C1,Right-Back,1993-08-25,right,2027-06-30,175000.0,2027-01-02
+807604,Rayan Stoll,FC Sion,C1,Centre-Forward,2006-03-19,right,2028-06-30,100000.0,2027-01-02
+396822,Rilind Nivokazi,FC Sion,C1,Centre-Forward,2000-01-26,right,2028-06-30,2500000.0,2027-01-02
+922621,Ryan Kessler,FC Sion,C1,Right-Back,2005-08-28,right,2029-06-30,200000.0,2027-01-02
+1061038,Simon Caillet,FC Sion,C1,Goalkeeper,2006-07-05,right,2027-06-30,,2027-01-02
+608160,Théo Berdayes,FC Sion,C1,Right Winger,2002-05-23,right,2030-06-30,1500000.0,2027-01-02
+541420,Timothy Fayulu,FC Sion,C1,Goalkeeper,1999-07-24,right,2027-06-30,500000.0,2027-01-02
+994389,Winsley Boteli,FC Sion,C1,Centre-Forward,2006-07-05,right,2030-06-30,15000000.0,2027-01-02
+666977,Aliou Baldé,FC St. Gallen 1879,C1,Centre-Forward,2002-12-12,right,2029-06-30,2500000.0,2027-01-02
+583011,Andrin Hunziker,FC St. Gallen 1879,C1,Centre-Forward,2003-02-21,right,2030-06-30,2000000.0,2027-01-02
+604324,Behar Neziri,FC St. Gallen 1879,C1,Defensive Midfield,2003-01-06,right,2030-06-30,900000.0,2027-01-02
+707548,Bela Dumrath,FC St. Gallen 1879,C1,Goalkeeper,2003-11-18,right,2027-06-30,100000.0,2027-01-02
+410636,Betim Fazliji,FC St. Gallen 1879,C1,Defensive Midfield,1999-04-25,right,2027-06-30,350000.0,2027-01-02
+329373,Carlo Boukhalfa,FC St. Gallen 1879,C1,Attacking Midfield,1999-05-03,left,2029-06-30,2500000.0,2027-01-02
+284035,Chima Okoroji,FC St. Gallen 1879,C1,Centre-Back,1997-04-19,left,2028-06-30,1000000.0,2027-01-02
+507490,Christian Witzig,FC St. Gallen 1879,C1,Left Midfield,2001-01-09,right,2029-06-30,2200000.0,2027-01-02
+622722,Colin Kleine-Bekel,FC St. Gallen 1879,C1,Centre-Back,2003-01-24,right,2027-06-30,700000.0,2027-01-02
+948736,Corsin Konietzke,FC St. Gallen 1879,C1,Attacking Midfield,2006-06-21,right,2030-06-30,1000000.0,2027-01-02
+1207708,Diego Besio,FC St. Gallen 1879,C1,Centre-Forward,2006-06-23,right,2030-06-30,1250000.0,2027-01-02
+883045,Enoch Owusu,FC St. Gallen 1879,C1,Right Winger,2005-01-08,right,2027-06-30,800000.0,2027-01-02
+693357,Hugo Vandermersch,FC St. Gallen 1879,C1,Right-Back,1999-05-05,right,2028-06-30,1200000.0,2027-01-02
+1061068,Joel Ruiz,FC St. Gallen 1879,C1,Centre-Back,2006-10-20,right,2030-06-30,1000000.0,2027-01-02
+333450,Jozo Stanić,FC St. Gallen 1879,C1,Centre-Back,1999-04-06,right,2030-06-30,2000000.0,2027-01-02
+445788,Kevin Csoboth,FC St. Gallen 1879,C1,Left Winger,2000-06-20,right,2028-06-30,250000.0,2027-01-02
+254285,Lawrence Ati Zigi,FC St. Gallen 1879,C1,Goalkeeper,1996-11-29,right,2029-06-30,1200000.0,2027-01-02
+688620,Leon Frokaj,FC St. Gallen 1879,C1,Central Midfield,2005-04-23,right,2030-06-30,1000000.0,2027-01-02
+334213,Lukas Daschner,FC St. Gallen 1879,C1,Attacking Midfield,1998-10-01,both,2028-06-30,1000000.0,2027-01-02
+179638,Lukas Görtler,FC St. Gallen 1879,C1,Central Midfield,1994-06-15,right,2028-06-30,900000.0,2027-01-02
+196791,Lukas Watkowiak,FC St. Gallen 1879,C1,Goalkeeper,1996-03-06,right,2027-06-30,300000.0,2027-01-02
+774771,Malamine Efekele,FC St. Gallen 1879,C1,Right Winger,2004-07-19,right,2027-06-30,400000.0,2027-01-02
+499330,Mihailo Stevanović,FC St. Gallen 1879,C1,Central Midfield,2002-01-04,right,2029-06-30,1000000.0,2027-01-02
+1147789,Mostafa Heydari,FC St. Gallen 1879,C1,Centre-Back,2007-01-01,left,,1200000.0,2027-01-02
+1263348,Nevio Scherrer,FC St. Gallen 1879,C1,Centre-Forward,2008-04-08,left,2030-06-30,1000000.0,2027-01-02
+1153553,Nino Weibel,FC St. Gallen 1879,C1,Attacking Midfield,2007-04-11,right,2030-06-30,300000.0,2027-01-02
+1065850,Pascal Büttiker,FC St. Gallen 1879,C1,Centre-Back,2006-03-07,right,2028-06-30,,2027-01-02
+327536,Stephan Ambrosius,FC St. Gallen 1879,C1,Centre-Back,1998-12-18,right,2027-06-30,500000.0,2027-01-02
+392133,Tom Gaal,FC St. Gallen 1879,C1,Centre-Back,2001-03-03,both,2027-06-30,2000000.0,2027-01-02
+989329,Yannick Bujard,FC St. Gallen 1879,C1,Goalkeeper,2003-10-20,right,,,2027-01-02
+1138248,Adam Ilic,FC Thun,C1,Central Midfield,2008-05-03,right,2028-06-30,350000.0,2027-01-02
+507454,Ashvin Balaruban,FC Thun,C1,Left-Back,2001-08-08,left,2027-06-30,125000.0,2027-01-02
+342227,Brighton Labeau,FC Thun,C1,Centre-Forward,1996-01-01,right,2028-06-30,700000.0,2027-01-02
+1046529,Dario Wälti,FC Thun,C1,Goalkeeper,2006-01-23,right,2028-06-30,,2027-01-02
+995817,Dorian Derbaci,FC Thun,C1,Central Midfield,2006-03-25,right,2029-06-30,600000.0,2027-01-02
+500099,Fabio Fehr,FC Thun,C1,Right-Back,2000-01-15,right,2027-06-30,1800000.0,2027-01-02
+357251,Fabio Saiz,FC Thun,C1,Defensive Midfield,2001-03-01,right,2029-06-30,500000.0,2027-01-02
+803045,Furkan Dursun,FC Thun,C1,Centre-Forward,2005-03-14,right,2029-06-30,1800000.0,2027-01-02
+478426,Genís Montolio,FC Thun,C1,Centre-Back,1996-07-23,right,2027-06-30,500000.0,2027-01-02
+289875,Jan Bamert,FC Thun,C1,Centre-Back,1998-03-09,right,2027-06-30,800000.0,2027-01-02
+365134,Justin Roth,FC Thun,C1,Defensive Midfield,2000-10-29,right,2027-06-30,700000.0,2027-01-02
+1054511,Leo Stucki,FC Thun,C1,Goalkeeper,2007-12-20,,2028-06-30,,2027-01-02
+1060904,Louis Passavant,FC Thun,C1,Centre-Back,2006-03-06,,,600000.0,2027-01-02
+449353,Lucien Dähler,FC Thun,C1,Right-Back,2001-03-22,right,2028-06-30,500000.0,2027-01-02
+660514,Marc Gutbub,FC Thun,C1,Centre-Forward,2003-02-04,right,2028-06-30,400000.0,2027-01-02
+172192,Marco Bürki,FC Thun,C1,Centre-Back,1993-07-10,left,2028-06-30,150000.0,2027-01-02
+902987,Mats Seiler,FC Thun,C1,Centre-Back,2005-08-04,left,2029-06-30,100000.0,2027-01-02
+205227,Mattias Käit,FC Thun,C1,Central Midfield,1998-06-29,right,2027-06-30,700000.0,2027-01-02
+628618,Nassim Zoukit,FC Thun,C1,Defensive Midfield,2001-04-30,right,2029-06-30,600000.0,2027-01-02
+346904,Nico Maier,FC Thun,C1,Attacking Midfield,2000-07-02,left,2028-06-30,600000.0,2027-01-02
+203895,Nicolas Bürgy,FC Thun,C1,Centre-Back,1995-08-07,right,2028-06-30,500000.0,2027-01-02
+496237,Niklas Steffen,FC Thun,C1,Goalkeeper,2001-01-19,right,2028-06-30,1500000.0,2027-01-02
+507412,Nils Reichmuth,FC Thun,C1,Right Midfield,2002-02-22,left,2028-06-30,2000000.0,2027-01-02
+501454,Noah Christoffersson,FC Thun,C1,Centre-Forward,1999-05-11,right,2029-06-30,800000.0,2027-01-02
+1138260,Olivier Mambwa,FC Thun,C1,Left-Back,2008-12-05,,2027-06-30,1300000.0,2027-01-02
+978438,Patrik Kristal,FC Thun,C1,Central Midfield,2007-11-12,right,2027-06-30,400000.0,2027-01-02
+934514,Riccardo Braschi,FC Thun,C1,Centre-Forward,2006-08-24,right,2029-06-30,1500000.0,2027-01-02
+1061056,Simon Lengen,FC Thun,C1,Centre-Forward,2006-09-04,right,2028-06-30,400000.0,2027-01-02
+604817,Tim Spycher,FC Thun,C1,Goalkeeper,2004-04-13,left,2028-06-30,300000.0,2027-01-02
+527343,Tom Strannegård,FC Thun,C1,Left Midfield,2002-04-29,left,2029-08-31,500000.0,2027-01-02
+66708,Benjamin Büchel,FC Vaduz,C1,Goalkeeper,1989-07-04,left,2027-06-30,50000.0,2027-01-02
+555499,Daniel Kasper,FC Vaduz,C1,Centre-Forward,2002-06-23,right,2026-12-31,200000.0,2027-01-02
+524710,Dejan Djokic,FC Vaduz,C1,Centre-Forward,2000-09-26,left,2027-06-30,300000.0,2027-01-02
+65442,Dejan Sorgić,FC Vaduz,C1,Centre-Forward,1989-09-15,right,2027-06-30,50000.0,2027-01-02
+135344,Denis Simani,FC Vaduz,C1,Centre-Back,1991-10-13,left,2027-06-30,50000.0,2027-01-02
+365112,Dominik Schwizer,FC Vaduz,C1,Left Midfield,1996-06-25,left,2027-06-30,400000.0,2027-01-02
+654724,Juan Cabrera,FC Vaduz,C1,Attacking Midfield,2003-02-27,right,2028-06-30,1200000.0,2027-01-02
+521174,Julian Stark,FC Vaduz,C1,Central Midfield,2001-03-08,right,2027-06-30,700000.0,2027-01-02
+706380,Lado Akhalaia,FC Vaduz,C1,Centre-Forward,2002-07-01,right,2028-06-30,300000.0,2027-01-02
+291383,Leon Schaffran,FC Vaduz,C1,Goalkeeper,1998-07-31,right,2029-06-30,500000.0,2027-01-02
+344647,Liridon Berisha,FC Vaduz,C1,Centre-Back,1997-09-13,left,2028-06-30,300000.0,2027-01-02
+1060602,Luca Celentano,FC Vaduz,C1,Centre-Back,2006-10-21,right,2027-06-30,400000.0,2027-01-02
+363424,Luca Mack,FC Vaduz,C1,Defensive Midfield,2000-05-25,right,2027-06-30,600000.0,2027-01-02
+1074130,Lutfi Dalipi,FC Vaduz,C1,Attacking Midfield,2006-05-23,left,2027-06-30,6000000.0,2027-01-02
+633972,Malik Sawadogo,FC Vaduz,C1,Left-Back,2003-07-12,left,2027-06-30,300000.0,2027-01-02
+405437,Marcel Monsberger,FC Vaduz,C1,Centre-Forward,2001-03-12,right,2028-06-30,750000.0,2027-01-02
+303837,Mats Hammerich,FC Vaduz,C1,Defensive Midfield,1998-02-12,right,2027-06-30,250000.0,2027-01-02
+865986,Mattia Walker,FC Vaduz,C1,Defensive Midfield,2005-02-11,left,2027-06-30,300000.0,2027-01-02
+590480,Milos Cocic,FC Vaduz,C1,Attacking Midfield,2003-06-05,left,2028-06-30,800000.0,2027-01-02
+667458,Mischa Beeli,FC Vaduz,C1,Centre-Back,2004-02-05,right,2027-06-30,400000.0,2027-01-02
+507339,Mischa Eberhard,FC Vaduz,C1,Central Midfield,2002-04-11,right,2028-06-30,200000.0,2027-01-02
+728336,Nico Föllmi,FC Vaduz,C1,Goalkeeper,2005-06-03,right,2026-12-31,,2027-01-02
+114038,Nicolas Hasler,FC Vaduz,C1,Central Midfield,1991-05-04,right,2028-06-30,50000.0,2027-01-02
+590478,Niklas Lang,FC Vaduz,C1,Centre-Back,2002-06-13,both,2028-06-30,300000.0,2027-01-02
+923434,Ranjan Neelakandan,FC Vaduz,C1,Centre-Forward,2005-01-20,right,2027-06-30,200000.0,2027-01-02
+421819,Stephan Seiler,FC Vaduz,C1,Central Midfield,2000-09-16,right,2027-06-30,400000.0,2027-01-02
+606968,Tim-Tiado Oehri,FC Vaduz,C1,Goalkeeper,2003-12-15,right,2028-06-30,50000.0,2027-01-02
+126281,Alexander Hack,FC Zürich,C1,Centre-Back,1993-09-08,left,2028-06-30,300000.0,2027-01-02
+507477,Bledian Krasniqi,FC Zürich,C1,Central Midfield,2001-06-17,right,2027-06-30,1200000.0,2027-01-02
+237986,Chris Kablan,FC Zürich,C1,Right-Back,1994-11-30,right,2027-06-30,200000.0,2027-01-02
+866219,Cosimo Fiorini,FC Zürich,C1,Defensive Midfield,2006-05-27,left,2027-06-30,,2027-01-02
+675622,Damienus Reverson,FC Zürich,C1,Centre-Forward,2003-10-18,right,2030-06-30,700000.0,2027-01-02
+1303672,Din Ramić,FC Zürich,C1,Centre-Forward,2008-12-28,right,2028-06-30,700000.0,2027-01-02
+1060993,Doron Lichtenstein,FC Zürich,C1,Right-Back,2006-02-12,right,2028-06-30,800000.0,2027-01-02
+59082,Heinz Lindner,FC Zürich,C1,Goalkeeper,1990-07-17,right,2028-06-30,100000.0,2027-01-02
+507484,Ilan Sauter,FC Zürich,C1,Centre-Back,2001-02-06,left,2030-06-30,500000.0,2027-01-02
+1138250,Jill Stiel,FC Zürich,C1,Central Midfield,2008-05-01,right,2028-06-30,300000.0,2027-01-02
+453575,Jorge Segura,FC Zürich,C1,Centre-Back,1997-01-18,left,2028-06-30,200000.0,2027-01-02
+804938,Kelechi Ihendu,FC Zürich,C1,Centre-Back,2005-09-29,right,2029-06-30,400000.0,2027-01-02
+371554,Kevin Spadanuda,FC Zürich,C1,Left Winger,1997-01-16,right,2028-06-30,500000.0,2027-01-02
+994781,Leandro Schödler,FC Zürich,C1,Defensive Midfield,2006-05-27,right,2031-06-30,1500000.0,2027-01-02
+464190,Lindrit Kamberi,FC Zürich,C1,Centre-Back,1999-10-07,right,2028-06-30,850000.0,2027-01-02
+626764,Livano Comenencia,FC Zürich,C1,Attacking Midfield,2004-02-03,right,2029-06-30,1000000.0,2027-01-02
+932193,Mario Greco,FC Zürich,C1,Attacking Midfield,2006-09-22,right,2029-06-30,100000.0,2027-01-02
+539809,Miguel Reichmuth,FC Zürich,C1,Central Midfield,2003-10-26,right,2030-06-30,1200000.0,2027-01-02
+1289190,Mohamed Bangoura,FC Zürich,C1,Defensive Midfield,2006-02-18,right,2027-06-30,500000.0,2027-01-02
+994652,Mohamed Essakkati,FC Zürich,C1,Right Winger,2005-04-25,left,2031-06-30,,2027-01-02
+1015824,Neil Volken,FC Zürich,C1,Left-Back,2007-04-23,left,2030-06-30,500000.0,2027-01-02
+922291,Nevio Di Giusto,FC Zürich,C1,Attacking Midfield,2005-03-18,left,2031-06-30,500000.0,2027-01-02
+662208,Philippe Keny,FC Zürich,C1,Centre-Forward,1999-05-18,right,2028-06-30,2200000.0,2027-01-02
+911244,Sebastian Walker,FC Zürich,C1,Left-Back,2005-10-01,left,2031-06-30,800000.0,2027-01-02
+654949,Sekou Diawara,FC Zürich,C1,Centre-Forward,2004-02-08,left,2028-06-30,,2027-01-02
+691356,Selmin Hodza,FC Zürich,C1,Right-Back,2003-05-24,right,2031-06-30,750000.0,2027-01-02
+862748,Silas Huber,FC Zürich,C1,Goalkeeper,2005-07-10,right,2029-06-30,3000000.0,2027-01-02
+1068245,Umeh Emmanuel,FC Zürich,C1,Left Winger,2004-08-31,right,2029-06-30,3000000.0,2027-01-02
+145115,Valon Berisha,FC Zürich,C1,Central Midfield,1993-02-07,right,2027-06-30,200000.0,2027-01-02
+1162282,Yevgen Morozov,FC Zürich,C1,Goalkeeper,2007-02-15,right,2030-06-30,100000.0,2027-01-02
+543379,Abdoulaye Diaby,Grasshopper Club Zurich,C1,Centre-Back,2000-07-04,right,2027-06-30,300000.0,2027-01-02
+413439,Allan Arigoni,Grasshopper Club Zurich,C1,Right-Back,1998-11-04,right,2027-06-30,200000.0,2027-01-02
+66005,Amir Abrashi,Grasshopper Club Zurich,C1,Defensive Midfield,1990-03-27,right,2028-06-30,100000.0,2027-01-02
+724843,Bujar Pllana,Grasshopper Club Zurich,C1,Centre-Back,2001-10-29,right,2028-06-30,600000.0,2027-01-02
+927542,Demis Fiechter,Grasshopper Club Zurich,C1,Centre-Forward,2005-12-30,right,,100000.0,2027-01-02
+1138287,Denis Sahin,Grasshopper Club Zurich,C1,Central Midfield,2008-06-23,right,2029-06-30,600000.0,2027-01-02
+1186998,Diego Ferrazza,Grasshopper Club Zurich,C1,Centre-Forward,2007-05-04,right,2029-06-30,150000.0,2027-01-02
+1138283,Dominik Papic,Grasshopper Club Zurich,C1,Central Midfield,2008-05-14,right,2030-06-30,150000.0,2027-01-02
+1445722,Eron Avdullahu,Grasshopper Club Zurich,C1,Goalkeeper,2007-02-17,,,,2027-01-02
+413461,Giotto Morandi,Grasshopper Club Zurich,C1,Attacking Midfield,1999-03-04,right,2028-06-30,350000.0,2027-01-02
+842074,Imourane Hassane,Grasshopper Club Zurich,C1,Defensive Midfield,2003-04-08,right,2028-06-30,500000.0,2027-01-02
+469851,John Hilton,Grasshopper Club Zurich,C1,Left-Back,2001-06-15,both,2027-06-30,400000.0,2027-01-02
+500762,Julian Von Moos,Grasshopper Club Zurich,C1,Right Winger,2001-04-01,left,2028-06-30,500000.0,2027-01-02
+496239,Justin Hammel,Grasshopper Club Zurich,C1,Goalkeeper,2000-12-02,right,2027-06-30,800000.0,2027-01-02
+412943,Kenzo Goudmijn,Grasshopper Club Zurich,C1,Central Midfield,2001-12-18,right,2027-06-30,700000.0,2027-01-02
+1430854,Luka Mikulić,Grasshopper Club Zurich,C1,Centre-Back,2005-05-07,left,2030-06-30,500000.0,2027-01-02
+586986,Luke Plange,Grasshopper Club Zurich,C1,Centre-Forward,2002-11-04,right,2028-06-30,600000.0,2027-01-02
+1055874,Manex Guibelalde,Grasshopper Club Zurich,C1,Central Midfield,2004-04-22,right,2029-06-30,1000000.0,2027-01-02
+539804,Marvin Hübel,Grasshopper Club Zurich,C1,Goalkeeper,2003-03-01,right,2028-06-30,1000000.0,2027-01-02
+1170805,Matteo Mantini,Grasshopper Club Zurich,C1,Defensive Midfield,2007-08-27,right,2028-06-30,350000.0,2027-01-02
+239934,Maximilian Ullmann,Grasshopper Club Zurich,C1,Left-Back,1996-06-17,left,2027-06-30,200000.0,2027-01-02
+1176831,Miguel Correia,Grasshopper Club Zurich,C1,Left Winger,2007-01-05,right,,,2027-01-02
+659451,Nico Rissi,Grasshopper Club Zurich,C1,Left-Back,2004-01-30,left,,900000.0,2027-01-02
+583025,Nikolas Muci,Grasshopper Club Zurich,C1,Centre-Forward,2003-02-08,right,2027-06-30,900000.0,2027-01-02
+1255019,Pantaleo Creti,Grasshopper Club Zurich,C1,Right-Back,2008-07-22,right,2028-06-30,300000.0,2027-01-02
+862746,Samuel Krasniqi,Grasshopper Club Zurich,C1,Left Midfield,2005-01-03,right,2028-06-30,2500000.0,2027-01-02
+867589,Samuel Marques,Grasshopper Club Zurich,C1,Right Midfield,2005-02-04,right,2028-06-30,400000.0,2027-01-02
+1163688,Samuele Bengondo,Grasshopper Club Zurich,C1,Centre-Forward,2005-12-22,right,2028-06-30,700000.0,2027-01-02
+659398,Simone Stroscio,Grasshopper Club Zurich,C1,Right-Back,2003-08-20,right,2027-06-30,1500000.0,2027-01-02
+807941,Tim Meyer,Grasshopper Club Zurich,C1,Defensive Midfield,2004-07-08,right,2028-06-30,1200000.0,2027-01-02
+624096,Tomás Verón Lupi,Grasshopper Club Zurich,C1,Right Winger,2000-09-03,right,2028-06-30,600000.0,2027-01-02
+911245,Yannick Bettkober,Grasshopper Club Zurich,C1,Centre-Back,2005-03-18,right,2028-06-30,1500000.0,2027-01-02
+873452,Young-jun Lee,Grasshopper Club Zurich,C1,Centre-Forward,2003-05-23,right,2028-06-30,650000.0,2027-01-02
+396340,Óscar Clemente,Grasshopper Club Zurich,C1,Attacking Midfield,1999-03-26,left,2027-06-30,500000.0,2027-01-02
+366045,Ablie Jallow,Servette FC,C1,Right Midfield,1998-11-14,left,2028-06-30,200000.0,2027-01-02
+1177477,Alonzo Vincent,Servette FC,C1,Central Midfield,2008-10-06,right,2029-06-30,150000.0,2027-01-02
+1253570,Benoît Sida,Servette FC,C1,Right Winger,2007-09-24,right,2027-06-30,700000.0,2027-01-02
+358507,Bradley Mazikou,Servette FC,C1,Left-Back,1996-06-02,right,2028-06-30,600000.0,2027-01-02
+787232,David Datro Fofana,Servette FC,C1,Centre-Forward,2002-12-22,right,2030-06-30,2000000.0,2027-01-02
+237843,David Douline,Servette FC,C1,Defensive Midfield,1993-05-28,right,2028-06-30,150000.0,2027-01-02
+450417,Dylan Bronn,Servette FC,C1,Centre-Back,1995-06-19,right,2027-06-30,400000.0,2027-01-02
+229292,Edvinas Gertmonas,Servette FC,C1,Goalkeeper,1996-06-01,right,2029-06-30,1000000.0,2027-01-02
+442552,Houboulang Mendes,Servette FC,C1,Right-Back,1998-05-04,right,2028-06-30,700000.0,2027-01-02
+810971,Jarell Njiké Simo,Servette FC,C1,Central Midfield,2004-01-12,right,2029-06-30,500000.0,2027-01-02
+367992,Jesper Karlsson,Servette FC,C1,Left Winger,1998-07-25,right,2027-06-30,2000000.0,2027-01-02
+170344,Jérémy Frick,Servette FC,C1,Goalkeeper,1993-03-08,left,2027-06-30,125000.0,2027-01-02
+1111663,Kingstone Mutandwa,Servette FC,C1,Centre-Forward,2003-01-05,right,2027-06-30,3500000.0,2027-01-02
+391376,Lamine Fomba,Servette FC,C1,Defensive Midfield,1998-01-26,right,2028-06-30,500000.0,2027-01-02
+960164,Lilian Njoh,Servette FC,C1,Left-Back,2001-11-22,left,2027-06-30,1500000.0,2027-01-02
+1206410,Louis Rieder,Servette FC,C1,Goalkeeper,2003-06-13,right,2027-06-30,,2027-01-02
+628380,Léo Besson,Servette FC,C1,Goalkeeper,2002-10-27,right,2029-06-30,400000.0,2027-01-02
+479268,Marco Burch,Servette FC,C1,Centre-Back,2000-10-19,right,2030-06-30,1500000.0,2027-01-02
+979766,Mathis Lambourde,Servette FC,C1,Centre-Forward,2006-01-09,left,2030-06-30,1500000.0,2027-01-02
+75816,Miroslav Stevanović,Servette FC,C1,Right Midfield,1990-07-29,right,2027-06-30,200000.0,2027-01-02
+646679,Pedro Naressi,Servette FC,C1,Defensive Midfield,1998-01-10,right,2028-06-30,1200000.0,2027-01-02
+274498,Quentin Maceiras,Servette FC,C1,Right-Back,1995-10-10,right,2028-06-30,400000.0,2027-01-02
+243225,Samuel Mráz,Servette FC,C1,Centre-Forward,1997-05-13,right,2027-06-30,500000.0,2027-01-02
+88404,Steve Rouiller,Servette FC,C1,Centre-Back,1990-07-10,right,2028-06-30,150000.0,2027-01-02
+1353562,Thomas Lopes,Servette FC,C1,Right Midfield,2007-01-27,left,2029-06-30,1500000.0,2027-01-02
+897461,Tiemoko Ouattara,Servette FC,C1,Left Winger,2005-05-25,right,2029-06-30,600000.0,2027-01-02
+324796,Timothé Cognat,Servette FC,C1,Central Midfield,1998-01-25,right,2029-06-30,1500000.0,2027-01-02
+1417335,Tristan Nunez,Servette FC,C1,Left Winger,2009-06-02,right,2029-06-30,200000.0,2027-01-02
+913669,Téo Allix,Servette FC,C1,Centre-Back,2004-07-05,right,2028-06-30,400000.0,2027-01-02
+340065,Yoan Severin,Servette FC,C1,Centre-Back,1997-01-24,left,2028-06-30,400000.0,2027-01-02
 1132633,Abdoulaye Gouba,AC Horsens,DK1,Central Midfield,2007-01-31,,2028-12-31,25000.0,2026-12-16
 1295909,Abdul Moro,AC Horsens,DK1,Defensive Midfield,2006-05-05,,2030-06-30,450000.0,2026-12-16
 1058533,Adam Herdonsson,AC Horsens,DK1,Defensive Midfield,2004-04-07,right,2028-06-30,900000.0,2026-12-16
@@ -5018,6 +5371,446 @@ player_id,name,current_club_name,tm_league,sub_position,date_of_birth,foot,contr
 424885,Sam Smith,Wrexham AFC,GB2,Centre-Forward,1998-03-08,left,2029-06-30,1000000.0,2026-12-16
 667925,Sebastian Revan,Wrexham AFC,GB2,Left-Back,2003-07-14,left,2027-06-30,500000.0,2026-12-16
 417955,Zak Vyner,Wrexham AFC,GB2,Centre-Back,1997-05-14,right,2029-06-30,2500000.0,2026-12-16
+422377,Aboubakary Koita,AEK Athens,GR1,Left Winger,1998-09-20,right,2029-06-30,5000000.0,2027-01-02
+146799,Alberto Brignoli,AEK Athens,GR1,Goalkeeper,1991-08-19,left,2027-06-30,500000.0,2027-01-02
+328573,Barnabás Varga,AEK Athens,GR1,Centre-Forward,1994-10-25,right,2029-06-30,4000000.0,2027-01-02
+136514,Charalampos Lykogiannis,AEK Athens,GR1,Left-Back,1993-10-22,left,2028-06-30,800000.0,2027-01-02
+898812,Christos Alexiou,AEK Athens,GR1,Centre-Back,2005-06-30,left,2027-06-30,1500000.0,2027-01-02
+237669,Dereck Kutesa,AEK Athens,GR1,Left Winger,1997-12-06,right,2028-06-30,2500000.0,2027-01-02
+895905,Dimitrios Kaloskamis,AEK Athens,GR1,Attacking Midfield,2005-03-01,right,2030-06-30,1800000.0,2027-01-02
+46083,Domagoj Vida,AEK Athens,GR1,Centre-Back,1989-04-29,right,2027-06-30,400000.0,2027-01-02
+567497,Filipe Relvas,AEK Athens,GR1,Centre-Back,1999-09-20,left,2029-06-30,5000000.0,2027-01-02
+492955,Frantzdy Pierrot,AEK Athens,GR1,Centre-Forward,1995-03-29,right,2027-06-30,800000.0,2027-01-02
+990731,Hakim Sahabo,AEK Athens,GR1,Defensive Midfield,2005-06-16,right,2029-06-30,1200000.0,2027-01-02
+272636,Harold Moukoudi,AEK Athens,GR1,Centre-Back,1997-11-27,right,2029-06-30,6000000.0,2027-01-02
+149729,João Mário,AEK Athens,GR1,Attacking Midfield,1993-01-19,right,2028-06-30,900000.0,2027-01-02
+322989,Kaan Kairinen,AEK Athens,GR1,Central Midfield,1998-12-22,left,2030-06-30,5000000.0,2027-01-02
+526050,Kervin Arriaga,AEK Athens,GR1,Defensive Midfield,1998-01-05,right,2030-06-30,2500000.0,2027-01-02
+483916,Lazaros Rota,AEK Athens,GR1,Right-Back,1997-08-23,right,2030-06-30,4500000.0,2027-01-02
+387106,Lovro Majer,AEK Athens,GR1,Attacking Midfield,1998-01-17,left,2030-06-30,8000000.0,2027-01-02
+257462,Luka Jović,AEK Athens,GR1,Centre-Forward,1997-12-23,right,2027-06-30,11000000.0,2027-01-02
+990258,Marios Balamotis,AEK Athens,GR1,Goalkeeper,2005-05-06,right,2027-06-30,150000.0,2027-01-02
+877118,Martin Georgiev,AEK Athens,GR1,Centre-Back,2005-09-24,right,2030-06-30,2000000.0,2027-01-02
+215864,Mijat Gacinovic,AEK Athens,GR1,Attacking Midfield,1995-02-08,right,2028-06-30,1200000.0,2027-01-02
+640994,Milán Vitális,AEK Athens,GR1,Central Midfield,2002-01-28,right,2030-06-30,4000000.0,2027-01-02
+289075,Oleksandr Zubkov,AEK Athens,GR1,Right Winger,1996-08-03,left,2030-06-30,4500000.0,2027-01-02
+128011,Petros Mantalos,AEK Athens,GR1,Attacking Midfield,1991-08-31,right,2027-06-30,600000.0,2027-01-02
+295183,Răzvan Marin,AEK Athens,GR1,Central Midfield,1996-05-23,right,2028-06-30,4000000.0,2027-01-02
+1177734,Spyros Christakopoulos,AEK Athens,GR1,Right-Back,2006-09-21,right,2029-06-30,150000.0,2027-01-02
+572879,Stavro Pilo,AEK Athens,GR1,Left-Back,2000-12-10,left,2030-06-30,4000000.0,2027-01-02
+222209,Thomas Strakosha,AEK Athens,GR1,Goalkeeper,1995-03-19,right,2029-06-30,3000000.0,2027-01-02
+718115,Zini,AEK Athens,GR1,Centre-Forward,2002-07-03,right,2029-06-30,5000000.0,2027-01-02
+1173952,Zois Karargyris,AEK Athens,GR1,Centre-Forward,2007-08-18,left,2027-06-30,,2027-01-02
+973754,Apostolos Barbopoulos,Aris Thessaloniki,GR1,Goalkeeper,2001-08-17,right,2027-06-30,,2027-01-02
+431698,Bosko Sutalo,Aris Thessaloniki,GR1,Centre-Back,2000-01-01,right,2027-06-30,1800000.0,2027-01-02
+139396,Bruma,Aris Thessaloniki,GR1,Left Winger,1994-10-24,right,2027-06-30,2000000.0,2027-01-02
+337725,Christian Kouamé,Aris Thessaloniki,GR1,Centre-Forward,1997-12-06,right,2027-06-30,1800000.0,2027-01-02
+1077335,Christos Kamtsis,Aris Thessaloniki,GR1,Centre-Back,2007-09-30,right,2029-06-30,,2027-01-02
+1309504,Diallo Sanoussi,Aris Thessaloniki,GR1,Central Midfield,2006-05-29,left,2029-06-30,50000.0,2027-01-02
+271335,Fabiano,Aris Thessaloniki,GR1,Centre-Back,1991-11-18,right,2027-06-30,400000.0,2027-01-02
+249157,Fredrik Jensen,Aris Thessaloniki,GR1,Attacking Midfield,1997-09-09,right,2028-06-30,1800000.0,2027-01-02
+136643,Giannis Gianniotas,Aris Thessaloniki,GR1,Right Winger,1993-04-29,right,2027-06-30,200000.0,2027-01-02
+532858,Jérémy Petris,Aris Thessaloniki,GR1,Right-Back,1998-01-28,right,2030-06-30,1500000.0,2027-01-02
+1076130,Konstantinos Charoupas,Aris Thessaloniki,GR1,Attacking Midfield,2007-09-21,right,2027-06-30,250000.0,2027-01-02
+370885,Konstantinos Galanopoulos,Aris Thessaloniki,GR1,Central Midfield,1997-12-28,right,2027-06-30,600000.0,2027-01-02
+354741,Loren Morón,Aris Thessaloniki,GR1,Centre-Forward,1993-12-30,right,2027-06-30,1500000.0,2027-01-02
+494847,Lovro Majkic,Aris Thessaloniki,GR1,Goalkeeper,1999-10-08,right,2028-06-30,450000.0,2027-01-02
+1111051,Mamadou Gning,Aris Thessaloniki,GR1,Attacking Midfield,2006-12-22,right,2029-06-30,100000.0,2027-01-02
+277118,Manu García,Aris Thessaloniki,GR1,Attacking Midfield,1998-01-02,right,2029-06-30,3500000.0,2027-01-02
+398808,Martin Hongla,Aris Thessaloniki,GR1,Defensive Midfield,1998-03-16,right,2029-06-30,1200000.0,2027-01-02
+1564468,Matar Thiam,Aris Thessaloniki,GR1,Defender,2008-04-21,,2030-06-30,100000.0,2027-01-02
+878416,Michalis Voriazidis,Aris Thessaloniki,GR1,Central Midfield,2004-10-01,right,2029-06-30,400000.0,2027-01-02
+590841,Migouel Alfarela,Aris Thessaloniki,GR1,Centre-Forward,1997-11-15,,2028-06-30,450000.0,2027-01-02
+282727,Monchu,Aris Thessaloniki,GR1,Central Midfield,1999-09-13,right,2029-06-30,4000000.0,2027-01-02
+379168,Noah Fadiga,Aris Thessaloniki,GR1,Right-Back,1999-12-03,right,2028-06-30,2000000.0,2027-01-02
+424881,Omar Richards,Aris Thessaloniki,GR1,Left-Back,1998-02-15,left,2030-06-30,2000000.0,2027-01-02
+481117,Othmane Boussaid,Aris Thessaloniki,GR1,Left Winger,2000-03-07,right,2028-06-30,1000000.0,2027-01-02
+361254,Rafa Mir,Aris Thessaloniki,GR1,Centre-Forward,1997-06-18,right,2027-06-30,3000000.0,2027-01-02
+527026,Ricardo Velho,Aris Thessaloniki,GR1,Goalkeeper,1998-08-20,right,2030-06-30,3500000.0,2027-01-02
+1405457,Sarafianos Papasarafianos,Aris Thessaloniki,GR1,Central Midfield,2009-01-31,right,2028-06-30,200000.0,2027-01-02
+262861,Sebastián Palacios,Aris Thessaloniki,GR1,Right Winger,1992-01-20,right,2028-06-30,500000.0,2027-01-02
+187798,Sokratis Dioudis,Aris Thessaloniki,GR1,Goalkeeper,1993-02-03,right,2027-06-30,175000.0,2027-01-02
+384060,Tino Kadewere,Aris Thessaloniki,GR1,Centre-Forward,1996-01-05,right,2028-06-30,1500000.0,2027-01-02
+346472,Tom Dele-Bashiru,Aris Thessaloniki,GR1,Defensive Midfield,1999-09-17,right,2029-06-30,1500000.0,2027-01-02
+417575,Uros Racic,Aris Thessaloniki,GR1,Defensive Midfield,1998-03-17,both,2029-06-30,4000000.0,2027-01-02
+381206,Adrián Riera,Asteras Aktor,GR1,Attacking Midfield,1996-04-19,right,2027-06-30,200000.0,2027-01-02
+745366,Alex Mendez,Asteras Aktor,GR1,Left-Back,2001-07-28,left,2028-06-30,400000.0,2027-01-02
+609651,Alexandros Tereziou,Asteras Aktor,GR1,Left-Back,2000-03-01,left,2027-06-30,250000.0,2027-01-02
+933884,Antonis Papakanellos,Asteras Aktor,GR1,Attacking Midfield,2005-08-11,right,2027-06-30,600000.0,2027-01-02
+433652,Benjamin Kimpioka,Asteras Aktor,GR1,Left Winger,2000-02-21,right,2028-06-30,400000.0,2027-01-02
+953172,Bruno Pérez,Asteras Aktor,GR1,Attacking Midfield,2002-03-18,right,2027-06-30,300000.0,2027-01-02
+1177743,Chrysanthos Gezos,Asteras Aktor,GR1,Left-Back,2005-09-28,left,2029-06-30,150000.0,2027-01-02
+157543,Dimitrios Kourbelis,Asteras Aktor,GR1,Defensive Midfield,1993-11-02,right,2028-06-30,700000.0,2027-01-02
+895906,Dimitrios Laskaris,Asteras Aktor,GR1,Centre-Back,2005-09-29,right,2029-06-30,450000.0,2027-01-02
+456523,Eder González,Asteras Aktor,GR1,Defensive Midfield,1997-01-07,right,2027-06-30,700000.0,2027-01-02
+293771,Evgeniy Yablonskiy,Asteras Aktor,GR1,Defensive Midfield,1995-05-10,right,2027-06-30,400000.0,2027-01-02
+61887,Federico Macheda,Asteras Aktor,GR1,Centre-Forward,1991-08-22,right,2027-06-30,150000.0,2027-01-02
+661140,Franco Orozco,Asteras Aktor,GR1,Right Winger,2002-01-09,right,2027-06-30,600000.0,2027-01-02
+271773,Franz Brorsson,Asteras Aktor,GR1,Centre-Back,1996-01-30,right,2028-06-30,800000.0,2027-01-02
+355761,Giannis Bouzoukis,Asteras Aktor,GR1,Attacking Midfield,1998-03-27,left,2028-06-30,450000.0,2027-01-02
+929205,Giannis Gitersos,Asteras Aktor,GR1,Centre-Forward,2005-05-23,,2029-06-30,350000.0,2027-01-02
+436916,Giannis Kotsiras,Asteras Aktor,GR1,Right-Back,1992-12-16,right,2028-06-30,400000.0,2027-01-02
+334538,Jordan Silva,Asteras Aktor,GR1,Centre-Back,1994-07-30,right,2028-06-30,350000.0,2027-01-02
+610570,Julián Bartolo,Asteras Aktor,GR1,Attacking Midfield,1996-04-15,left,2027-06-30,800000.0,2027-01-02
+401583,Julián Chicco,Asteras Aktor,GR1,Defensive Midfield,1998-01-13,right,2027-06-30,400000.0,2027-01-02
+490763,Kalvin Ketu,Asteras Aktor,GR1,Right Winger,1997-06-06,right,2027-06-30,450000.0,2027-01-02
+932259,Konstantinos Chrysopoulos,Asteras Aktor,GR1,Centre-Back,2003-05-21,left,2029-06-30,500000.0,2027-01-02
+1307557,Matias Zogu,Asteras Aktor,GR1,Defensive Midfield,2009-01-12,left,,125000.0,2027-01-02
+311146,Nikola Sipcic,Asteras Aktor,GR1,Centre-Back,1995-05-17,right,2027-06-30,300000.0,2027-01-02
+73700,Nikolaos Kaltsas,Asteras Aktor,GR1,Right Winger,1990-05-03,right,2027-06-30,100000.0,2027-01-02
+169687,Nikolaos Papadopoulos,Asteras Aktor,GR1,Goalkeeper,1990-04-11,right,2027-06-30,125000.0,2027-01-02
+234733,Panagiotis Deligiannidis,Asteras Aktor,GR1,Right-Back,1996-08-29,right,2028-06-30,350000.0,2027-01-02
+868887,Ricardinho,Asteras Aktor,GR1,Centre-Forward,2001-04-23,right,2028-06-30,500000.0,2027-01-02
+914853,Spyros Angelidis,Asteras Aktor,GR1,Goalkeeper,2005-01-28,,2028-06-30,150000.0,2027-01-02
+938412,Theofilos Kakadiaris,Asteras Aktor,GR1,Goalkeeper,2007-01-17,,2030-06-30,200000.0,2027-01-02
+420921,Vasilios Chatziemmanouil,Asteras Aktor,GR1,Goalkeeper,1999-08-09,left,2027-06-30,350000.0,2027-01-02
+1075990,Anastasios Kotsis,Atromitos Athens,GR1,Central Midfield,2007-01-12,right,2029-06-30,100000.0,2027-01-02
+724034,Athanasios Karamanis,Atromitos Athens,GR1,Central Midfield,2003-10-14,right,2028-06-30,400000.0,2027-01-02
+435605,Cristopher Núñez,Atromitos Athens,GR1,Attacking Midfield,1997-12-08,right,2027-06-30,600000.0,2027-01-02
+178425,Dani García,Atromitos Athens,GR1,Defensive Midfield,1990-05-24,right,2027-06-30,400000.0,2027-01-02
+402970,Dimitrios Stavropoulos,Atromitos Athens,GR1,Centre-Back,1997-05-01,right,2029-06-30,600000.0,2027-01-02
+598153,Dimitrios Tsakmakis,Atromitos Athens,GR1,Centre-Back,1999-07-28,both,2027-06-30,300000.0,2027-01-02
+1076005,Elton Hoxha,Atromitos Athens,GR1,Attacking Midfield,2006-04-11,both,2027-06-30,,2027-01-02
+672024,Georgios Papadopoulos,Atromitos Athens,GR1,Left-Back,2002-10-18,left,2027-06-30,300000.0,2027-01-02
+369111,Georgios Tzovaras,Atromitos Athens,GR1,Left Winger,1999-11-03,left,2028-06-30,250000.0,2027-01-02
+684519,Gerasimos Mitoglou,Atromitos Athens,GR1,Centre-Back,1999-10-20,right,2027-06-30,500000.0,2027-01-02
+130353,Hördur Magnússon,Atromitos Athens,GR1,Centre-Back,1993-02-11,left,2028-06-30,400000.0,2027-01-02
+131827,Jere Uronen,Atromitos Athens,GR1,Left-Back,1994-07-13,left,2027-06-30,600000.0,2027-01-02
+496767,Juan José Perea,Atromitos Athens,GR1,Centre-Forward,2000-02-23,right,2028-06-30,700000.0,2027-01-02
+687035,Kelvin Ofori,Atromitos Athens,GR1,Right Winger,2001-07-27,left,2028-06-30,500000.0,2027-01-02
+1031565,Konstantinos Batos,Atromitos Athens,GR1,Left Winger,2006-04-05,right,2028-06-30,50000.0,2027-01-02
+182682,Lefteris Choutesiotis,Atromitos Athens,GR1,Goalkeeper,1994-07-20,right,2028-06-30,400000.0,2027-01-02
+390125,Lefteris Lyratzis,Atromitos Athens,GR1,Right-Back,2000-02-22,right,2028-06-30,700000.0,2027-01-02
+815007,Mattheos Mountes,Atromitos Athens,GR1,Right-Back,2003-11-17,right,2027-06-30,600000.0,2027-01-02
+938388,Panagiotis Tsantilas,Atromitos Athens,GR1,Centre-Forward,2004-03-01,left,2028-06-30,500000.0,2027-01-02
+1113379,Petros Tsagdis,Atromitos Athens,GR1,Centre-Back,2008-02-26,right,2029-06-30,,2027-01-02
+353403,Samuel Moutoussamy,Atromitos Athens,GR1,Central Midfield,1996-08-12,left,2027-06-30,1200000.0,2027-01-02
+250870,Seny Dieng,Atromitos Athens,GR1,Goalkeeper,1994-11-23,right,2027-06-30,700000.0,2027-01-02
+456449,Serginho,Atromitos Athens,GR1,Left Winger,1995-04-06,right,2027-06-30,500000.0,2027-01-02
+237923,Sotiris Tsiloulis,Atromitos Athens,GR1,Right Winger,1995-02-14,right,2027-06-30,300000.0,2027-01-02
+933897,Spyros Abartzidis,Atromitos Athens,GR1,Attacking Midfield,2005-01-24,right,2028-06-30,50000.0,2027-01-02
+1077560,Stavros Pnevmonidis,Atromitos Athens,GR1,Attacking Midfield,2006-08-07,right,2027-06-30,1500000.0,2027-01-02
+68033,Steven Zuber,Atromitos Athens,GR1,Left Winger,1991-08-17,right,2027-06-30,400000.0,2027-01-02
+464530,Theocharis Tsingaras,Atromitos Athens,GR1,Central Midfield,2000-08-20,right,2027-06-30,800000.0,2027-01-02
+1405465,Vangelis Paliouras,Atromitos Athens,GR1,Centre-Forward,2009-02-22,right,2028-06-30,,2027-01-02
+457620,Vasilios Athanasiou,Atromitos Athens,GR1,Goalkeeper,1999-07-24,right,2027-06-30,175000.0,2027-01-02
+1153661,Adam Zulevic,Iraklis Thessaloniki,GR1,Centre-Forward,2007-09-14,,2027-06-30,400000.0,2027-01-02
+376484,Carles Soria,Iraklis Thessaloniki,GR1,Right-Back,1996-10-08,right,2027-06-30,450000.0,2027-01-02
+941868,Carlos Rodríguez,Iraklis Thessaloniki,GR1,Central Midfield,2004-05-18,,2027-06-30,75000.0,2027-01-02
+937949,Dani Muñoz,Iraklis Thessaloniki,GR1,Left-Back,2006-07-19,left,2027-06-30,50000.0,2027-01-02
+296695,Elvir Koljic,Iraklis Thessaloniki,GR1,Centre-Forward,1995-07-08,right,2027-06-30,600000.0,2027-01-02
+234888,Georgios Athanasiadis,Iraklis Thessaloniki,GR1,Goalkeeper,1993-04-07,right,2027-06-30,450000.0,2027-01-02
+342172,Georgios Giannoutsos,Iraklis Thessaloniki,GR1,Centre-Back,1998-07-16,left,2027-06-30,200000.0,2027-01-02
+1033404,Georgios Karakasidis,Iraklis Thessaloniki,GR1,Goalkeeper,2005-01-31,,2027-06-30,75000.0,2027-01-02
+282371,Ivi López,Iraklis Thessaloniki,GR1,Attacking Midfield,1994-06-29,right,2027-06-30,600000.0,2027-01-02
+186380,Jakub Hromada,Iraklis Thessaloniki,GR1,Defensive Midfield,1996-05-25,right,2027-06-30,450000.0,2027-01-02
+295663,Kristjan Kushta,Iraklis Thessaloniki,GR1,Centre-Forward,1997-12-16,right,2027-06-30,250000.0,2027-01-02
+612143,Kylian Kaïboue,Iraklis Thessaloniki,GR1,Defensive Midfield,1998-08-20,left,2028-06-30,700000.0,2027-01-02
+223965,Marco Krainz,Iraklis Thessaloniki,GR1,Central Midfield,1997-05-17,right,2027-06-30,375000.0,2027-01-02
+291399,Nanu,Iraklis Thessaloniki,GR1,Right-Back,1994-05-17,right,2027-06-30,300000.0,2027-01-02
+168959,Nemanja Radoja,Iraklis Thessaloniki,GR1,Defensive Midfield,1993-02-06,right,2027-06-30,275000.0,2027-01-02
+938058,Nikolaos Anastasiadis,Iraklis Thessaloniki,GR1,Defensive Midfield,2003-07-01,,2027-06-30,,2027-01-02
+583628,Orestis Tsintonis,Iraklis Thessaloniki,GR1,Attacking Midfield,1999-03-16,,2027-06-30,200000.0,2027-01-02
+403089,Panagiotis Panagiotidis,Iraklis Thessaloniki,GR1,Defensive Midfield,1998-08-04,left,2027-06-30,300000.0,2027-01-02
+164729,Panagiotis Tsintotas,Iraklis Thessaloniki,GR1,Goalkeeper,1993-07-04,right,2028-06-30,175000.0,2027-01-02
+404383,Pedro Marques,Iraklis Thessaloniki,GR1,Centre-Forward,1998-04-25,right,2027-06-30,800000.0,2027-01-02
+277500,Piña,Iraklis Thessaloniki,GR1,Centre-Back,1994-10-30,right,2028-06-30,300000.0,2027-01-02
+136645,Praxitelis Vouros,Iraklis Thessaloniki,GR1,Centre-Back,1995-05-05,right,2028-06-30,375000.0,2027-01-02
+325994,Rasmus Lauritsen,Iraklis Thessaloniki,GR1,Centre-Back,1996-02-27,right,2027-06-30,600000.0,2027-01-02
+496871,Rob Nizet,Iraklis Thessaloniki,GR1,Left-Back,2002-04-14,left,2027-06-30,300000.0,2027-01-02
+236956,Soufiane Chakla,Iraklis Thessaloniki,GR1,Centre-Back,1993-09-02,right,2027-06-30,350000.0,2027-01-02
+554398,Vasilios Sourlis,Iraklis Thessaloniki,GR1,Central Midfield,2002-11-16,right,2027-06-30,450000.0,2027-01-02
+970339,Vitor Meer,Iraklis Thessaloniki,GR1,Left-Back,2004-06-21,left,2027-06-30,275000.0,2027-01-02
+258011,Xande Silva,Iraklis Thessaloniki,GR1,Left Winger,1997-03-16,right,2027-06-30,500000.0,2027-01-02
+283473,Yoel Bárcenas,Iraklis Thessaloniki,GR1,Right Winger,1993-10-23,right,2027-06-30,500000.0,2027-01-02
+524988,Yohan Roche,Iraklis Thessaloniki,GR1,Centre-Back,1997-07-07,both,2027-06-30,500000.0,2027-01-02
+1270449,Aarón Martin,Kalamata FC,GR1,Central Midfield,2006-11-24,right,2029-06-30,500000.0,2027-01-02
+332973,Ahmad Mendes Moreira,Kalamata FC,GR1,Left Winger,1995-06-27,left,2027-06-30,350000.0,2027-01-02
+1077556,Argyrios Liatsikouras,Kalamata FC,GR1,Defensive Midfield,2006-12-20,right,2027-06-30,450000.0,2027-01-02
+377665,Arnór Sigurdsson,Kalamata FC,GR1,Left Winger,1999-05-15,right,2028-06-30,1000000.0,2027-01-02
+925584,Axel Guessand,Kalamata FC,GR1,Centre-Back,2004-11-06,left,2028-06-30,300000.0,2027-01-02
+1278607,Ben Zidane,Kalamata FC,GR1,Central Midfield,2005-10-01,left,2027-06-30,100000.0,2027-01-02
+346549,Dawid Kurminowski,Kalamata FC,GR1,Centre-Forward,1999-02-24,right,2028-06-30,400000.0,2027-01-02
+924598,Dimitrios Naoumis,Kalamata FC,GR1,Left-Back,2004-08-03,left,2027-06-30,100000.0,2027-01-02
+1099728,Djibril Diarra,Kalamata FC,GR1,Central Midfield,2004-04-30,right,2028-06-30,350000.0,2027-01-02
+1383946,Erik Hamza,Kalamata FC,GR1,Attacking Midfield,2007-08-24,left,2027-06-30,800000.0,2027-01-02
+960948,Eugene Frimpong,Kalamata FC,GR1,Central Midfield,2003-02-02,left,2029-06-30,125000.0,2027-01-02
+156676,Giannis Gelios,Kalamata FC,GR1,Goalkeeper,1992-04-24,right,2027-06-30,175000.0,2027-01-02
+1011262,Gonzalo Piñeiro,Kalamata FC,GR1,Defensive Midfield,2000-10-03,right,2027-06-30,300000.0,2027-01-02
+340308,Ilias Chatzitheodoridis,Kalamata FC,GR1,Left-Back,1997-11-05,left,2027-06-30,450000.0,2027-01-02
+355336,Josete Miranda,Kalamata FC,GR1,Left Winger,1998-07-22,right,2027-06-30,300000.0,2027-01-02
+648076,Jovanny Bolívar,Kalamata FC,GR1,Centre-Forward,2001-12-16,right,2027-06-30,700000.0,2027-01-02
+608432,Juan Cataldi,Kalamata FC,GR1,Central Midfield,1998-12-17,right,2028-06-30,300000.0,2027-01-02
+521455,Julio Alonso,Kalamata FC,GR1,Left-Back,1998-12-14,left,2028-06-30,600000.0,2027-01-02
+697407,Julián Bonetto,Kalamata FC,GR1,Right Winger,1994-06-10,right,2027-06-30,200000.0,2027-01-02
+691355,Junior Bakayoko,Kalamata FC,GR1,Centre-Back,1994-12-02,,2028-06-30,100000.0,2027-01-02
+842479,Kenneth Vargas,Kalamata FC,GR1,Right Winger,2002-04-17,right,2027-06-30,600000.0,2027-01-02
+572043,Marcelino Carreazo,Kalamata FC,GR1,Defensive Midfield,1999-12-17,right,2028-06-30,700000.0,2027-01-02
+262105,Nikola Vasiljevic,Kalamata FC,GR1,Goalkeeper,1996-06-24,right,2028-06-30,350000.0,2027-01-02
+584493,Panagiotis Ginis,Kalamata FC,GR1,Goalkeeper,1999-01-23,right,2027-06-30,250000.0,2027-01-02
+554394,Panagiotis Panagiotou,Kalamata FC,GR1,Centre-Back,2002-01-16,right,2027-06-30,275000.0,2027-01-02
+1509208,Pavlos Varelas,Kalamata FC,GR1,Goalkeeper,2008-01-15,,2027-06-30,,2027-01-02
+613704,Petros Kaloutsikidis,Kalamata FC,GR1,Right-Back,2001-03-28,right,2028-06-30,500000.0,2027-01-02
+445101,Rodrigues,Kalamata FC,GR1,Centre-Back,1997-10-10,right,2028-06-30,700000.0,2027-01-02
+1040122,Savvas Mouzakis,Kalamata FC,GR1,Centre-Forward,2004-11-06,right,2027-06-30,50000.0,2027-01-02
+1539256,Stavros Angelis,Kalamata FC,GR1,Centre-Forward,1999-12-18,,2027-06-30,50000.0,2027-01-02
+348298,Stefanos Stroungis,Kalamata FC,GR1,Centre-Back,1997-10-09,right,2028-06-30,400000.0,2027-01-02
+629879,Uros Ignjatovic,Kalamata FC,GR1,Right-Back,2001-02-18,right,2028-06-30,500000.0,2027-01-02
+1223254,Álex Pérez,Kalamata FC,GR1,Centre-Back,2006-05-10,right,2028-06-30,25000.0,2027-01-02
+441383,Alex Petkov,Kifisia FC,GR1,Centre-Back,1999-07-25,right,2028-06-30,500000.0,2027-01-02
+279829,Alexandros Anagnostopoulos,Kifisia FC,GR1,Goalkeeper,1994-08-18,right,2027-06-30,200000.0,2027-01-02
+1077463,Alexandros Pothas,Kifisia FC,GR1,Central Midfield,2006-12-11,right,2028-06-30,50000.0,2027-01-02
+724036,Apostolos Christopoulos,Kifisia FC,GR1,Centre-Forward,2003-01-29,right,2029-06-30,350000.0,2027-01-02
+450790,Benny,Kifisia FC,GR1,Attacking Midfield,1997-12-04,left,2027-06-30,750000.0,2027-01-02
+770418,Clément Jolibois,Kifisia FC,GR1,Centre-Back,1997-09-03,right,2027-06-30,400000.0,2027-01-02
+604864,Dimitrios Theodoridis,Kifisia FC,GR1,Centre-Forward,2002-08-08,both,2029-06-30,450000.0,2027-01-02
+1177793,Filippos Roberts,Kifisia FC,GR1,Goalkeeper,2005-04-26,,2027-06-30,,2027-01-02
+898021,Georgios Kyriopoulos,Kifisia FC,GR1,Right Winger,2004-08-24,left,2027-06-30,350000.0,2027-01-02
+1432506,Georgios Zygouras,Kifisia FC,GR1,Defender,2007-07-04,,2029-06-30,,2027-01-02
+659713,Gerson Sousa,Kifisia FC,GR1,Right Winger,2002-05-10,right,2028-06-30,600000.0,2027-01-02
+934991,Giannis Doiranlis,Kifisia FC,GR1,Central Midfield,2002-09-27,left,2029-06-30,350000.0,2027-01-02
+187908,Hugo Sousa,Kifisia FC,GR1,Centre-Back,1992-06-04,right,2027-06-30,125000.0,2027-01-02
+692609,Imam Jagne,Kifisia FC,GR1,Central Midfield,2003-10-01,right,2027-06-30,500000.0,2027-01-02
+302525,Ioannis Kousoulos,Kifisia FC,GR1,Defensive Midfield,1996-06-14,right,2027-06-30,300000.0,2027-01-02
+594273,Jeremy Antonisse,Kifisia FC,GR1,Left Winger,2002-03-29,right,2027-06-30,800000.0,2027-01-02
+905015,Jon de Luis,Kifisia FC,GR1,Centre-Back,2003-08-05,left,2029-06-30,350000.0,2027-01-02
+331498,Jordi Mboula,Kifisia FC,GR1,Right Winger,1999-03-16,right,2027-06-30,450000.0,2027-01-02
+336747,Jorge Pombo,Kifisia FC,GR1,Attacking Midfield,1994-02-22,right,2028-06-30,275000.0,2027-01-02
+353271,Konstantinos Apostolakis,Kifisia FC,GR1,Right-Back,1999-05-28,right,2027-06-30,125000.0,2027-01-02
+668684,Konstantinos Lampsias,Kifisia FC,GR1,Right-Back,2002-09-18,both,2027-06-30,50000.0,2027-01-02
+1008763,Konstantinos Polykratis,Kifisia FC,GR1,Left-Back,2006-07-02,,2028-06-30,300000.0,2027-01-02
+623718,Konstantinos Roukounakis,Kifisia FC,GR1,Defensive Midfield,2001-07-17,left,2029-06-30,500000.0,2027-01-02
+418652,Leroy Abanda,Kifisia FC,GR1,Left-Back,2000-06-07,left,2027-06-30,450000.0,2027-01-02
+1123980,Loukas Stamellos,Kifisia FC,GR1,Goalkeeper,2008-03-28,right,2029-06-30,,2027-01-02
+733904,Michalis Patiras,Kifisia FC,GR1,Right Winger,2004-05-13,left,2029-06-30,150000.0,2027-01-02
+450233,Moisés Ramírez,Kifisia FC,GR1,Goalkeeper,2000-09-09,right,2027-06-30,800000.0,2027-01-02
+1077519,Nektarios Kaloskamis,Kifisia FC,GR1,Centre-Back,2007-01-10,,2027-06-30,75000.0,2027-01-02
+481682,Pavlos Mavroudis,Kifisia FC,GR1,Defensive Midfield,2001-01-12,right,2027-06-30,50000.0,2027-01-02
+401029,Roshon van Eijma,Kifisia FC,GR1,Centre-Back,1998-06-09,right,2027-06-30,400000.0,2027-01-02
+592498,Tiago Manso,Kifisia FC,GR1,Right-Back,1999-12-13,right,2027-06-30,900000.0,2027-01-02
+1479362,Vangelis Manganas,Kifisia FC,GR1,Central Midfield,2003-10-17,both,2027-06-30,100000.0,2027-01-02
+190941,Ángelo Sagal,Kifisia FC,GR1,Left Winger,1993-04-18,left,2027-06-30,350000.0,2027-01-02
+433979,Adrian Șut,Levadiakos,GR1,Defensive Midfield,1999-04-30,right,2027-06-30,2000000.0,2027-01-02
+636441,Agustín Urzi,Levadiakos,GR1,Left Winger,2000-05-04,left,2027-06-30,700000.0,2027-01-02
+670828,Alexandru Pantea,Levadiakos,GR1,Right-Back,2003-09-11,right,2027-06-30,700000.0,2027-01-02
+479589,Aliou Badji,Levadiakos,GR1,Centre-Forward,1997-10-10,right,2027-06-30,400000.0,2027-01-02
+621910,Apostolos Tsilingiris,Levadiakos,GR1,Goalkeeper,2000-09-06,right,2027-06-30,150000.0,2027-01-02
+468036,Dimitrios Emmanouilidis,Levadiakos,GR1,Left Winger,2000-10-24,right,2028-06-30,500000.0,2027-01-02
+462141,Georgios Kornezos,Levadiakos,GR1,Centre-Back,1998-02-23,right,2027-06-30,250000.0,2027-01-02
+292357,Georgios Manthatis,Levadiakos,GR1,Right-Back,1997-05-11,right,2027-06-30,350000.0,2027-01-02
+532390,Georgios Nikas,Levadiakos,GR1,Central Midfield,1999-09-17,right,2027-06-30,450000.0,2027-01-02
+481692,Georgios Vrakas,Levadiakos,GR1,Attacking Midfield,2001-04-28,right,2029-06-30,350000.0,2027-01-02
+435288,Giannis Kosti,Levadiakos,GR1,Central Midfield,2000-03-17,right,2028-06-30,1000000.0,2027-01-02
+584490,Giannis Tsivelekidis,Levadiakos,GR1,Centre-Back,1999-06-04,left,2027-06-30,350000.0,2027-01-02
+908300,Gregorio Rodríguez,Levadiakos,GR1,Right Winger,2000-01-17,right,2027-06-30,600000.0,2027-01-02
+392777,Jonathan Panzo,Levadiakos,GR1,Centre-Back,2000-10-25,left,2027-06-30,1000000.0,2027-01-02
+470324,Juan Bauzá,Levadiakos,GR1,Attacking Midfield,1996-05-03,right,2028-06-30,350000.0,2027-01-02
+875294,Konstantinos Goumas,Levadiakos,GR1,Attacking Midfield,2005-03-12,,2029-06-30,500000.0,2027-01-02
+863831,Lamarana Jallow,Levadiakos,GR1,Central Midfield,2002-03-21,right,2028-06-30,250000.0,2027-01-02
+510388,Lucas Anacker,Levadiakos,GR1,Goalkeeper,1996-09-22,right,2027-06-30,250000.0,2027-01-02
+1227246,Mahamadou Balde,Levadiakos,GR1,Left Winger,2007-01-30,both,2027-06-30,400000.0,2027-01-02
+586746,Marios Vichos,Levadiakos,GR1,Left-Back,2000-01-14,left,2029-06-30,800000.0,2027-01-02
+160438,Mohamed Elneny,Levadiakos,GR1,Defensive Midfield,1992-07-11,right,2027-06-30,600000.0,2027-01-02
+1577858,Mohamed Ndiaye,Levadiakos,GR1,Defensive Midfield,2007-05-01,left,2030-06-30,150000.0,2027-01-02
+911232,Moses Cobnan,Levadiakos,GR1,Right Winger,2002-09-10,left,2027-06-30,800000.0,2027-01-02
+1072067,Nikolaos Tsaras,Levadiakos,GR1,Centre-Back,2006-03-13,left,2027-06-30,,2027-01-02
+912586,Niv Eliasi,Levadiakos,GR1,Goalkeeper,2002-02-21,left,2027-06-30,800000.0,2027-01-02
+205054,Norbert Gyömbér,Levadiakos,GR1,Centre-Back,1992-07-03,right,2027-06-30,300000.0,2027-01-02
+797100,Octavian Popescu,Levadiakos,GR1,Left Winger,2002-12-27,right,2027-06-30,600000.0,2027-01-02
+144304,Ognjen Ozegovic,Levadiakos,GR1,Centre-Forward,1994-06-09,right,2027-06-30,400000.0,2027-01-02
+586744,Panagiotis Liagas,Levadiakos,GR1,Centre-Back,1999-11-05,right,2028-06-30,800000.0,2027-01-02
+342776,Panagiotis Symelidis,Levadiakos,GR1,Left Winger,1992-11-03,right,2028-06-30,100000.0,2027-01-02
+741359,Stelios Vallindras,Levadiakos,GR1,Goalkeeper,2005-05-03,,2028-06-30,,2027-01-02
+990262,Taxiarchis Filon,Levadiakos,GR1,Centre-Back,2005-03-16,both,2029-06-30,350000.0,2027-01-02
+289587,Aaron Leya Iseka,OFI Crete,GR1,Centre-Forward,1997-11-15,right,2027-06-30,350000.0,2027-01-02
+255688,Achilleas Poungouras,OFI Crete,GR1,Centre-Back,1995-12-13,both,2027-06-30,400000.0,2027-01-02
+323740,Aitor Cantalapiedra,OFI Crete,GR1,Right Winger,1996-02-10,left,2028-06-30,1800000.0,2027-01-02
+402887,Anastasios Chatzigiovanis,OFI Crete,GR1,Left Winger,1997-05-31,right,2027-06-30,600000.0,2027-01-02
+157535,Andreas Bouchalakis,OFI Crete,GR1,Central Midfield,1993-04-05,left,2028-06-30,300000.0,2027-01-02
+341680,Athanasios Androutsos,OFI Crete,GR1,Central Midfield,1997-05-06,right,2029-06-30,1200000.0,2027-01-02
+1413814,Athanasios Sitmalidis,OFI Crete,GR1,Left Winger,2008-05-18,right,2028-06-30,150000.0,2027-01-02
+356546,Borja González,OFI Crete,GR1,Right-Back,1995-11-17,right,2027-06-30,450000.0,2027-01-02
+470240,Christos Sielis,OFI Crete,GR1,Centre-Back,2000-02-02,right,2028-06-30,700000.0,2027-01-02
+292772,Dimitrios Nikolaou,OFI Crete,GR1,Centre-Back,1998-08-13,left,2027-06-30,800000.0,2027-01-02
+1177817,Emmanouil Chnaris,OFI Crete,GR1,Central Midfield,2008-03-24,left,2029-06-30,,2027-01-02
+1035199,Fotis Koutsoupias,OFI Crete,GR1,Right-Back,2006-07-13,right,2027-06-30,,2027-01-02
+534675,Georgios Kanellopoulos,OFI Crete,GR1,Central Midfield,2000-01-29,right,2028-06-30,450000.0,2027-01-02
+815104,Giannis Apostolakis,OFI Crete,GR1,Central Midfield,2004-09-24,left,2029-06-30,2000000.0,2027-01-02
+895547,Giannis Theodosoulakis,OFI Crete,GR1,Centre-Forward,2004-09-11,right,2027-06-30,1000000.0,2027-01-02
+197126,Kenan Kodro,OFI Crete,GR1,Centre-Forward,1993-08-19,right,2027-06-30,450000.0,2027-01-02
+808866,Klidman Lilo,OFI Crete,GR1,Goalkeeper,2003-01-31,right,2029-06-30,600000.0,2027-01-02
+898807,Konstantinos Kostoulas,OFI Crete,GR1,Centre-Back,2005-02-08,right,2029-06-30,1500000.0,2027-01-02
+1101914,Konstantinos Lagoudakis,OFI Crete,GR1,Centre-Back,2008-01-15,right,2029-06-30,,2027-01-02
+585858,Kresimir Krizmanic,OFI Crete,GR1,Centre-Back,2000-07-03,left,2028-06-30,1200000.0,2027-01-02
+283060,Lorenzo Dickmann,OFI Crete,GR1,Right-Back,1996-09-24,right,2028-06-30,500000.0,2027-01-02
+1066827,Manuel Kalafatis,OFI Crete,GR1,Goalkeeper,2005-03-23,right,2027-06-30,,2027-01-02
+623072,Nikolaos Athanasiou,OFI Crete,GR1,Left-Back,2001-03-16,left,2027-06-30,1800000.0,2027-01-02
+567668,Nikolaos Christogeorgos,OFI Crete,GR1,Goalkeeper,2000-01-03,right,2028-06-30,1800000.0,2027-01-02
+143852,Nikolaos Marinakis,OFI Crete,GR1,Right-Back,1993-09-12,right,2027-06-30,100000.0,2027-01-02
+530131,Panagiotis Katsikas,OFI Crete,GR1,Goalkeeper,1999-03-10,right,2027-06-30,200000.0,2027-01-02
+1118088,Pavlos Kenourgiakis,OFI Crete,GR1,Left-Back,2008-03-06,right,2028-06-30,150000.0,2027-01-02
+192409,Taxiarchis Fountas,OFI Crete,GR1,Left Winger,1995-09-04,right,2029-06-30,1800000.0,2027-01-02
+840101,Thiago Nuss,OFI Crete,GR1,Left Winger,2001-02-02,right,2028-06-30,2000000.0,2027-01-02
+1077465,Thiago Romano,OFI Crete,GR1,Right Winger,2006-06-23,left,2029-06-30,200000.0,2027-01-02
+295744,Zisis Karachalios,OFI Crete,GR1,Defensive Midfield,1996-01-10,right,2027-06-30,500000.0,2027-01-02
+837619,Armando González,Olympiacos Piraeus,GR1,Centre-Forward,2003-04-20,right,2031-06-30,10000000.0,2027-01-02
+521127,Ayoub El Kaabi,Olympiacos Piraeus,GR1,Centre-Forward,1993-06-25,left,2028-06-30,3000000.0,2027-01-02
+502017,Balsa Popovic,Olympiacos Piraeus,GR1,Goalkeeper,2000-06-10,right,2030-06-30,1500000.0,2027-01-02
+701325,Bruno Onyemaechi,Olympiacos Piraeus,GR1,Left-Back,1999-04-03,left,2028-06-30,2500000.0,2027-01-02
+334557,Chiquinho,Olympiacos Piraeus,GR1,Attacking Midfield,1995-07-19,right,2029-06-30,4500000.0,2027-01-02
+1077564,Christos Filis,Olympiacos Piraeus,GR1,Defensive Midfield,2007-06-25,left,2029-06-30,600000.0,2027-01-02
+733579,Clayton,Olympiacos Piraeus,GR1,Centre-Forward,1999-01-11,right,2029-06-30,4000000.0,2027-01-02
+498237,David Carmo,Olympiacos Piraeus,GR1,Centre-Back,1999-07-19,left,2029-06-30,7000000.0,2027-01-02
+616296,Dimitrios Stournaras,Olympiacos Piraeus,GR1,Goalkeeper,2001-05-30,right,2029-06-30,300000.0,2027-01-02
+257448,Gelson Martins,Olympiacos Piraeus,GR1,Right Winger,1995-05-11,right,2028-06-30,2000000.0,2027-01-02
+936981,Gustavo Puerta,Olympiacos Piraeus,GR1,Central Midfield,2003-07-23,right,2030-06-30,16000000.0,2027-01-02
+982575,Gustavo Sá,Olympiacos Piraeus,GR1,Attacking Midfield,2004-11-11,right,2027-06-30,18000000.0,2027-01-02
+895326,Joel Roca,Olympiacos Piraeus,GR1,Left Winger,2005-06-07,right,2029-06-30,6000000.0,2027-01-02
+663244,Jota Silva,Olympiacos Piraeus,GR1,Left Winger,1999-08-01,right,2029-06-30,11000000.0,2027-01-02
+157539,Konstantinos Fortounis,Olympiacos Piraeus,GR1,Attacking Midfield,1992-10-16,both,2028-06-30,1000000.0,2027-01-02
+387626,Leon Bailey,Olympiacos Piraeus,GR1,Right Winger,1997-08-09,left,2029-06-30,7000000.0,2027-01-02
+487834,Lorenzo Pirola,Olympiacos Piraeus,GR1,Centre-Back,2002-02-20,left,2028-06-30,12000000.0,2027-01-02
+1010577,Lorenzo Scipioni,Olympiacos Piraeus,GR1,Defensive Midfield,2004-11-24,right,2029-06-30,3000000.0,2027-01-02
+242661,Manolis Saliakas,Olympiacos Piraeus,GR1,Right-Back,1996-09-12,right,2029-06-30,1800000.0,2027-01-02
+583404,Marcus Pedersen,Olympiacos Piraeus,GR1,Right-Back,2000-07-16,right,2030-06-30,5000000.0,2027-01-02
+598399,Marius Mouandilmadji,Olympiacos Piraeus,GR1,Centre-Forward,1998-01-22,right,2029-06-30,6000000.0,2027-01-02
+461701,Nair Tiknizyan,Olympiacos Piraeus,GR1,Left-Back,1999-05-12,left,2030-06-30,7000000.0,2027-01-02
+324351,Panagiotis Retsos,Olympiacos Piraeus,GR1,Centre-Back,1998-08-09,right,2028-06-30,8000000.0,2027-01-02
+148252,Remo Freuler,Olympiacos Piraeus,GR1,Central Midfield,1992-04-15,right,2028-06-30,2000000.0,2027-01-02
+221958,Roman Yaremchuk,Olympiacos Piraeus,GR1,Centre-Forward,1995-11-27,right,2028-06-30,3000000.0,2027-01-02
+742803,Santiago Hezze,Olympiacos Piraeus,GR1,Defensive Midfield,2001-10-22,right,2028-06-30,12000000.0,2027-01-02
+85941,Stefan Ortega,Olympiacos Piraeus,GR1,Goalkeeper,1992-11-06,right,2027-06-30,2500000.0,2027-01-02
+1060252,Theofanis Bakoulas,Olympiacos Piraeus,GR1,Defensive Midfield,2005-01-04,right,2028-06-30,750000.0,2027-01-02
+386726,Yusuf Yazıcı,Olympiacos Piraeus,GR1,Attacking Midfield,1997-01-29,left,2027-06-30,2500000.0,2027-01-02
+958649,Zinedin Smajlović,Olympiacos Piraeus,GR1,Centre-Back,2003-12-20,both,2030-06-30,4500000.0,2027-01-02
+224884,Abdul Rahman Baba,PAOK Thessaloniki,GR1,Left-Back,1994-07-02,left,2027-06-30,1800000.0,2027-01-02
+206843,Andrija Živković,PAOK Thessaloniki,GR1,Right Winger,1996-07-11,left,2031-06-30,8000000.0,2027-01-02
+1076214,Anestis Mythou,PAOK Thessaloniki,GR1,Centre-Forward,2007-05-22,both,2028-06-30,3500000.0,2027-01-02
+390539,Antonis Tsiftsis,PAOK Thessaloniki,GR1,Goalkeeper,1999-07-21,both,2029-06-30,1200000.0,2027-01-02
+229804,Aritz Elustondo,PAOK Thessaloniki,GR1,Centre-Back,1994-03-28,right,2028-06-30,1200000.0,2027-01-02
+285323,Baptiste Santamaria,PAOK Thessaloniki,GR1,Defensive Midfield,1995-03-09,right,2027-06-30,2000000.0,2027-01-02
+480705,Cherif Ndiaye,PAOK Thessaloniki,GR1,Centre-Forward,1996-01-23,right,2027-06-30,4500000.0,2027-01-02
+580978,Christos Zafeiris,PAOK Thessaloniki,GR1,Central Midfield,2003-02-23,right,2029-12-31,12000000.0,2027-01-02
+546212,Diego Costa,PAOK Thessaloniki,GR1,Centre-Back,1999-07-21,right,2027-06-30,9000000.0,2027-01-02
+1076199,Dimitrios Bataoulas,PAOK Thessaloniki,GR1,Centre-Back,2007-03-14,both,2028-06-30,400000.0,2027-01-02
+1143479,Dimitrios Berdos,PAOK Thessaloniki,GR1,Left Winger,2008-05-27,right,2029-06-30,400000.0,2027-01-02
+1075793,Dimitrios Chatsidis,PAOK Thessaloniki,GR1,Right Winger,2006-06-14,left,2028-06-30,1500000.0,2027-01-02
+295630,Dimitrios Giannoulis,PAOK Thessaloniki,GR1,Left-Back,1995-10-17,left,2029-06-30,3500000.0,2027-01-02
+733581,Dimitrios Monastirlis,PAOK Thessaloniki,GR1,Goalkeeper,2004-03-22,right,2027-06-30,350000.0,2027-01-02
+212832,Dimitrios Pelkas,PAOK Thessaloniki,GR1,Attacking Midfield,1993-10-26,right,2027-06-30,1000000.0,2027-01-02
+591797,Dimitrios Tsopouroglou,PAOK Thessaloniki,GR1,Central Midfield,2002-06-21,right,2027-06-30,500000.0,2027-01-02
+287183,Fedor Chalov,PAOK Thessaloniki,GR1,Centre-Forward,1998-04-10,right,2027-06-30,3000000.0,2027-01-02
+1076195,Georgios Kosidis,PAOK Thessaloniki,GR1,Right-Back,2007-06-13,right,2027-06-30,300000.0,2027-01-02
+464528,Giannis Michailidis,PAOK Thessaloniki,GR1,Centre-Back,2000-02-18,left,2030-06-30,4000000.0,2027-01-02
+362562,Greg Taylor,PAOK Thessaloniki,GR1,Left-Back,1997-11-05,left,2028-06-30,3500000.0,2027-01-02
+260053,Jiri Pavlenka,PAOK Thessaloniki,GR1,Goalkeeper,1992-04-14,right,2027-06-30,600000.0,2027-01-02
+258883,Jonjoe Kenny,PAOK Thessaloniki,GR1,Right-Back,1997-03-15,right,2028-06-30,2500000.0,2027-01-02
+221540,Kiril Despodov,PAOK Thessaloniki,GR1,Right Winger,1996-11-11,right,2029-06-30,4000000.0,2027-01-02
+567492,Konstantinos Balomenos,PAOK Thessaloniki,GR1,Goalkeeper,2002-03-11,right,2027-06-30,300000.0,2027-01-02
+374954,Kristijan Jakic,PAOK Thessaloniki,GR1,Defensive Midfield,1997-05-14,right,2027-06-30,4500000.0,2027-01-02
+481173,Mady Camara,PAOK Thessaloniki,GR1,Central Midfield,1997-02-28,right,2027-06-30,4000000.0,2027-01-02
+895606,Ognjen Ugresic,PAOK Thessaloniki,GR1,Central Midfield,2006-07-15,right,2031-06-30,10000000.0,2027-01-02
+144244,Pantelis Hatzidiakos,PAOK Thessaloniki,GR1,Centre-Back,1997-01-18,right,2029-06-30,2500000.0,2027-01-02
+640026,Shola Shoretire,PAOK Thessaloniki,GR1,Right Winger,2004-02-02,both,2028-06-30,2000000.0,2027-01-02
+344869,Simon Banza,PAOK Thessaloniki,GR1,Centre-Forward,1996-08-13,right,2027-06-30,7000000.0,2027-01-02
+164913,Soualiho Meïté,PAOK Thessaloniki,GR1,Defensive Midfield,1994-03-17,right,2027-06-30,1000000.0,2027-01-02
+731771,Taha Ali,PAOK Thessaloniki,GR1,Left Winger,1998-07-01,right,2029-06-30,2000000.0,2027-01-02
+76028,Taison,PAOK Thessaloniki,GR1,Left Winger,1988-01-13,right,2027-06-30,200000.0,2027-01-02
+750904,Tom Louchet,PAOK Thessaloniki,GR1,Central Midfield,2003-05-04,both,2030-06-30,5000000.0,2027-01-02
+1024285,Adriano Jagusic,Panathinaikos,GR1,Attacking Midfield,2005-09-06,left,2030-06-30,5000000.0,2027-01-02
+485584,Anass Salah-Eddine,Panathinaikos,GR1,Left-Back,2002-01-18,left,2027-06-30,7500000.0,2027-01-02
+905184,Andreas Tetteh,Panathinaikos,GR1,Centre-Forward,2001-05-25,right,2029-06-30,8000000.0,2027-01-02
+593482,Azzedine Ounahi,Panathinaikos,GR1,Central Midfield,2000-04-19,right,2030-06-30,14000000.0,2027-01-02
+1405490,Christos Gitonas,Panathinaikos,GR1,Goalkeeper,2009-09-28,left,2029-06-30,,2027-01-02
+317806,Cyriel Dessers,Panathinaikos,GR1,Centre-Forward,1994-12-08,right,2028-06-30,3000000.0,2027-01-02
+262523,Davide Calabria,Panathinaikos,GR1,Right-Back,1996-12-06,right,2028-06-30,4500000.0,2027-01-02
+543513,Elmin Rastoder,Panathinaikos,GR1,Centre-Forward,2001-10-07,right,2030-06-30,3500000.0,2027-01-02
+282199,Erik Palmer-Brown,Panathinaikos,GR1,Centre-Back,1997-04-24,right,2027-06-30,1200000.0,2027-01-02
+676318,Facundo Pellistri,Panathinaikos,GR1,Right Winger,2001-12-20,right,2028-06-30,4500000.0,2027-01-02
+1047109,Georgios Katris,Panathinaikos,GR1,Centre-Back,2005-10-14,right,2030-06-30,1000000.0,2027-01-02
+311178,Georgios Kyriakopoulos,Panathinaikos,GR1,Left-Back,1996-02-05,left,2029-06-30,2000000.0,2027-01-02
+1077461,Giannis Bokos,Panathinaikos,GR1,Right Winger,2007-02-03,right,2027-06-30,300000.0,2027-01-02
+1340846,Iason Nebis,Panathinaikos,GR1,Centre-Forward,2009-02-09,right,2029-06-30,,2027-01-02
+635336,Imrân Louza,Panathinaikos,GR1,Central Midfield,1999-05-01,left,2029-06-30,7500000.0,2027-01-02
+283170,Iñaki Peña,Panathinaikos,GR1,Goalkeeper,1999-03-02,right,2029-06-30,6000000.0,2027-01-02
+684998,Kings Kangwa,Panathinaikos,GR1,Central Midfield,1999-04-06,right,2030-06-30,4500000.0,2027-01-02
+242637,Konstantinos Kotsaris,Panathinaikos,GR1,Goalkeeper,1996-07-25,right,2028-06-30,400000.0,2027-01-02
+354587,Levi García,Panathinaikos,GR1,Centre-Forward,1997-11-20,left,2027-06-30,6000000.0,2027-01-02
+360791,Lucas Chaves,Panathinaikos,GR1,Goalkeeper,1995-08-09,right,2027-06-30,800000.0,2027-01-02
+46001,Moussa Sissoko,Panathinaikos,GR1,Central Midfield,1989-08-16,right,2027-06-30,100000.0,2027-01-02
+1487539,Panagiotis Biniaris,Panathinaikos,GR1,Central Midfield,2009-07-25,left,2028-06-30,300000.0,2027-01-02
+905189,Pavlos Pantelidis,Panathinaikos,GR1,Right Winger,2002-09-16,right,2029-06-30,800000.0,2027-01-02
+242273,Pedro Chirivella,Panathinaikos,GR1,Defensive Midfield,1997-05-23,right,2027-06-30,4500000.0,2027-01-02
+354340,Rick van Drongelen,Panathinaikos,GR1,Centre-Back,1998-12-20,left,2030-06-30,8000000.0,2027-01-02
+1305935,Santino Andino,Panathinaikos,GR1,Left Midfield,2005-10-25,right,2030-06-30,8000000.0,2027-01-02
+1031590,Sotiris Kontouris,Panathinaikos,GR1,Central Midfield,2005-02-24,right,2029-06-30,1500000.0,2027-01-02
+111196,Stefan de Vrij,Panathinaikos,GR1,Centre-Back,1992-02-05,right,2027-06-30,1800000.0,2027-01-02
+137648,Sverrir Ingi Ingason,Panathinaikos,GR1,Centre-Back,1993-08-05,right,2028-06-30,1000000.0,2027-01-02
+623561,Triantafyllos Tsapras,Panathinaikos,GR1,Right-Back,2001-10-22,right,2030-06-30,2500000.0,2027-01-02
+1329907,Vasilios Lavdas,Panathinaikos,GR1,Centre-Back,2009-01-22,right,2029-06-30,,2027-01-02
+906748,Vicente Taborda,Panathinaikos,GR1,Attacking Midfield,2001-06-14,right,2029-06-30,6000000.0,2027-01-02
+564529,Victor Kristiansen,Panathinaikos,GR1,Left-Back,2002-12-16,left,2027-06-30,5000000.0,2027-01-02
+854325,Étienne Camara,Panathinaikos,GR1,Defensive Midfield,2003-03-30,left,2030-06-30,5000000.0,2027-01-02
+1008755,Adriano Bregou,Panetolikos,GR1,Attacking Midfield,2006-04-09,right,2028-06-30,450000.0,2027-01-02
+506009,Amine Bassi,Panetolikos,GR1,Attacking Midfield,1997-11-27,right,2028-06-30,1500000.0,2027-01-02
+672314,Apostolos Apostolopoulos,Panetolikos,GR1,Left-Back,2002-12-11,left,2027-06-30,450000.0,2027-01-02
+1311080,Aristidis Albanis,Panetolikos,GR1,Centre-Forward,2007-06-01,right,2029-06-30,,2027-01-02
+735342,Athanasios Prodromitis,Panetolikos,GR1,Centre-Back,2004-02-29,both,2029-06-30,250000.0,2027-01-02
+136647,Charalampos Mavrias,Panetolikos,GR1,Right-Back,1994-02-21,right,2027-06-30,300000.0,2027-01-02
+454626,Christian Manrique,Panetolikos,GR1,Left-Back,1998-10-02,left,2027-06-30,450000.0,2027-01-02
+1076039,David Galiatsos,Panetolikos,GR1,Centre-Back,2006-02-01,right,2027-06-30,200000.0,2027-01-02
+549014,Diego Esteban,Panetolikos,GR1,Left Winger,2000-04-07,left,2027-06-30,500000.0,2027-01-02
+1075718,Efthymios Papazois,Panetolikos,GR1,Goalkeeper,2007-09-06,,2027-06-30,,2027-01-02
+673067,Elias Olsson,Panetolikos,GR1,Centre-Back,2003-04-23,left,2027-06-30,250000.0,2027-01-02
+1466750,Endri Goxhaj,Panetolikos,GR1,Midfielder,2009-06-30,,2029-06-30,,2027-01-02
+537439,Giannis Satsias,Panetolikos,GR1,Central Midfield,2002-12-28,right,2027-06-30,600000.0,2027-01-02
+501569,Gustav Granath,Panetolikos,GR1,Centre-Back,1997-02-15,right,2027-06-30,400000.0,2027-01-02
+661855,Jeyson Chura,Panetolikos,GR1,Attacking Midfield,2002-02-03,left,2028-06-30,300000.0,2027-01-02
+481680,Konstantinos Thymianis,Panetolikos,GR1,Defensive Midfield,2001-02-28,right,2028-06-30,450000.0,2027-01-02
+586925,Kosta Aleksic,Panetolikos,GR1,Centre-Forward,1998-03-09,right,2027-06-30,450000.0,2027-01-02
+735339,Lampros Smyrlis,Panetolikos,GR1,Left Winger,2004-07-12,both,2028-06-30,250000.0,2027-01-02
+477922,Lazar Kojic,Panetolikos,GR1,Central Midfield,1999-12-11,right,2027-06-30,450000.0,2027-01-02
+865028,Lenny Lobato,Panetolikos,GR1,Left Winger,2001-02-03,left,2028-12-31,600000.0,2027-01-02
+565774,Mahala Opoku,Panetolikos,GR1,Right Winger,2001-07-13,left,2028-06-30,400000.0,2027-01-02
+324882,Marvelous Nakamba,Panetolikos,GR1,Defensive Midfield,1994-01-19,left,2027-06-30,600000.0,2027-01-02
+682588,Mateo Mejía,Panetolikos,GR1,Centre-Forward,2003-03-31,right,2027-06-30,400000.0,2027-01-02
+624163,Michalis Pardalos,Panetolikos,GR1,Goalkeeper,2001-03-02,right,2027-06-30,75000.0,2027-01-02
+485424,Moussa Djenepo,Panetolikos,GR1,Left Winger,1998-06-15,right,2028-06-30,800000.0,2027-01-02
+615300,Nikola Stajic,Panetolikos,GR1,Centre-Back,2001-09-08,left,2027-06-30,500000.0,2027-01-02
+542824,Novica Erakovic,Panetolikos,GR1,Central Midfield,1999-11-12,right,2028-06-30,450000.0,2027-01-02
+986786,Salifou Soumah,Panetolikos,GR1,Right Winger,2003-10-03,left,2027-06-30,800000.0,2027-01-02
+668683,Vangelis Nikolaou,Panetolikos,GR1,Attacking Midfield,2004-06-03,both,2028-06-30,300000.0,2027-01-02
+450427,Vasilios Xenopoulos,Panetolikos,GR1,Goalkeeper,1998-05-20,right,2028-06-30,300000.0,2027-01-02
+537841,Yevgeniy Kucherenko,Panetolikos,GR1,Goalkeeper,1999-08-27,left,2027-12-31,450000.0,2027-01-02
+649035,Youssouph Badji,Panetolikos,GR1,Centre-Forward,2001-12-20,right,2027-06-30,700000.0,2027-01-02
+1149666,Alexandros Garavelas,Volos FC,GR1,Attacking Midfield,2008-06-26,,2029-06-30,,2027-01-02
+136109,Alexei Koselev,Volos FC,GR1,Goalkeeper,1993-11-19,right,2027-06-30,200000.0,2027-01-02
+1308212,Athanasios Papathanasiou-Gerofokas,Volos FC,GR1,Goalkeeper,2006-04-20,right,2027-06-30,50000.0,2027-01-02
+591360,Derek Agyakwa,Volos FC,GR1,Centre-Back,2001-12-19,right,2028-06-30,450000.0,2027-01-02
+251295,Dženis Burnić,Volos FC,GR1,Defensive Midfield,1998-05-22,left,2027-06-30,800000.0,2027-01-02
+1546790,Fabio Refatllari,Volos FC,GR1,Defensive Midfield,2009-08-21,both,2029-06-30,100000.0,2027-01-02
+858886,Georgios Charalaboglou,Volos FC,GR1,Centre-Forward,2004-11-05,both,2029-06-30,350000.0,2027-01-02
+238856,Georgios Mygas,Volos FC,GR1,Right-Back,1994-04-07,right,2027-06-30,250000.0,2027-01-02
+242758,Giannis Kargas,Volos FC,GR1,Centre-Back,1994-12-09,right,2028-06-30,250000.0,2027-01-02
+549012,Gustavo Furtado,Volos FC,GR1,Left Winger,2001-02-14,left,2027-06-30,600000.0,2027-01-02
+447221,Hamza Mendyl,Volos FC,GR1,Left-Back,1997-10-21,left,2027-06-30,700000.0,2027-01-02
+800364,Hatim Es-Saoubi,Volos FC,GR1,Centre-Back,2000-12-13,right,2027-06-30,800000.0,2027-01-02
+459115,Jan Hurtado,Volos FC,GR1,Centre-Forward,2000-03-05,right,2028-06-30,400000.0,2027-01-02
+340491,Joca,Volos FC,GR1,Right Winger,1996-01-30,right,2027-06-30,500000.0,2027-01-02
+295622,Keidi Bare,Volos FC,GR1,Central Midfield,1997-08-28,right,2027-06-30,600000.0,2027-01-02
+1077364,Konstantinos Lykourinos,Volos FC,GR1,Left-Back,2006-07-24,left,2027-06-30,150000.0,2027-01-02
+292356,Lazaros Labrou,Volos FC,GR1,Left Winger,1997-12-19,right,2027-06-30,700000.0,2027-01-02
+735366,Lefteris Tasiouras,Volos FC,GR1,Right-Back,2004-03-01,right,2028-06-30,200000.0,2027-01-02
+324352,Marios Siabanis,Volos FC,GR1,Goalkeeper,1999-09-28,left,2027-06-30,700000.0,2027-01-02
+831492,Matías González,Volos FC,GR1,Attacking Midfield,2002-02-28,left,2028-06-30,450000.0,2027-01-02
+615182,Maximiliano Comba,Volos FC,GR1,Right Winger,1994-01-16,right,2027-06-30,300000.0,2027-01-02
+332142,Quentin Lecoeuche,Volos FC,GR1,Left-Back,1994-02-04,left,2027-06-30,250000.0,2027-01-02
+410185,Ronaël Pierre-Gabriel,Volos FC,GR1,Right-Back,1998-06-13,right,2027-06-30,600000.0,2027-01-02
+113707,Rémy Cabella,Volos FC,GR1,Attacking Midfield,1990-03-08,right,2027-06-30,600000.0,2027-01-02
+554402,Stefanos Katsikas,Volos FC,GR1,Right-Back,2002-02-28,right,2028-06-30,300000.0,2027-01-02
+451672,Vasilios Grosdis,Volos FC,GR1,Central Midfield,2002-01-17,left,2028-06-30,350000.0,2027-01-02
+391332,Xesc Regis,Volos FC,GR1,Right Winger,1996-09-30,right,2027-06-30,500000.0,2027-01-02
+469669,Yvan Neyou,Volos FC,GR1,Defensive Midfield,1997-01-03,right,2027-06-30,1000000.0,2027-01-02
 182913,Adrien Rabiot,AC Milan,IT1,Central Midfield,1995-04-03,left,2028-06-30,18000000.0,2026-12-22
 381950,Alexis Saelemaekers,AC Milan,IT1,Right Midfield,1999-06-27,right,2031-06-30,18000000.0,2026-12-22
 964087,Alphadjo Cisse,AC Milan,IT1,Attacking Midfield,2006-10-22,right,2030-06-30,40000000.0,2026-12-22
@@ -6436,6 +7229,783 @@ player_id,name,current_club_name,tm_league,sub_position,date_of_birth,foot,contr
 388067,Stefan Drljaca,VfB Stuttgart,L1,Goalkeeper,1999-04-20,right,2027-06-30,250000.0,2026-12-16
 616344,Tiago Tomás,VfB Stuttgart,L1,Right Winger,2002-06-16,right,2029-06-30,12000000.0,2026-12-16
 960462,Yanik Spalt,VfB Stuttgart,L1,Central Midfield,2007-09-03,left,2031-06-30,10000000.0,2026-12-16
+938155,Adrian Gill,Atlanta United FC,MLS1,Central Midfield,2006-01-03,right,2027-06-30,400000.0,2027-01-02
+1094203,Adyn Torres,Atlanta United FC,MLS1,Defensive Midfield,2007-11-13,right,,100000.0,2027-01-02
+793361,Ajani Fortune,Atlanta United FC,MLS1,Central Midfield,2002-12-30,,2029-06-30,1200000.0,2027-01-02
+255450,Aleksey Miranchuk,Atlanta United FC,MLS1,Attacking Midfield,1995-10-17,left,2027-12-31,6000000.0,2027-01-02
+1017418,Braden Dunham,Atlanta United FC,MLS1,Centre-Back,2007-03-10,,2029-06-30,,2027-01-02
+237662,Breel Embolo,Atlanta United FC,MLS1,Centre-Forward,1997-02-14,right,2030-06-30,15000000.0,2027-01-02
+692091,Cameron Dunbar,Atlanta United FC,MLS1,Left Winger,2002-10-22,both,2027-06-30,200000.0,2027-01-02
+1054467,Cooper Sanchez,Atlanta United FC,MLS1,Central Midfield,2008-03-26,,2027-12-31,3000000.0,2027-01-02
+1190006,Dominik Chong Qui,Atlanta United FC,MLS1,Left-Back,2007-12-29,left,2028-12-31,300000.0,2027-01-02
+448920,Enea Mihaj,Atlanta United FC,MLS1,Centre-Back,1998-07-05,right,2028-12-31,3500000.0,2027-01-02
+567249,Giuliano Galoppo,Atlanta United FC,MLS1,Central Midfield,1999-06-18,right,2027-06-30,3000000.0,2027-01-02
+830606,Italo Jenkins,Atlanta United FC,MLS1,Right Winger,2005-06-19,right,2028-06-30,,2027-01-02
+1193839,James Donaldson,Atlanta United FC,MLS1,Goalkeeper,2009-03-20,,,,2027-01-02
+1223311,Jayden Hibbert,Atlanta United FC,MLS1,Goalkeeper,2004-08-05,right,2027-12-31,300000.0,2027-01-02
+1054465,Jonathan Ransom,Atlanta United FC,MLS1,Goalkeeper,2008-01-08,,2028-12-31,,2027-01-02
+273000,Júnior Alonso,Atlanta United FC,MLS1,Centre-Back,1993-02-09,left,2029-06-30,1000000.0,2027-01-02
+1190005,Kaiden Moore,Atlanta United FC,MLS1,Centre-Back,2007-05-11,,2026-12-31,,2027-01-02
+75462,Lucas Hoyos,Atlanta United FC,MLS1,Goalkeeper,1989-04-29,right,2027-06-30,125000.0,2027-01-02
+943910,Luke Brennan,Atlanta United FC,MLS1,Right Midfield,2005-02-24,right,2027-12-31,400000.0,2027-01-02
+793359,Matthew Edwards,Atlanta United FC,MLS1,Centre-Back,2003-02-17,,2027-12-31,600000.0,2027-01-02
+1106325,Mauricio Amaro,Atlanta United FC,MLS1,Central Midfield,2005-07-19,right,2029-06-30,2500000.0,2027-01-02
+272999,Miguel Almirón,Atlanta United FC,MLS1,Right Winger,1994-02-10,left,2027-12-31,5000000.0,2027-01-02
+271478,Paulo Díaz,Atlanta United FC,MLS1,Centre-Back,1994-08-25,right,2028-06-30,2000000.0,2027-01-02
+1271391,Santiago Pita,Atlanta United FC,MLS1,Attacking Midfield,2007-06-01,left,2027-12-31,,2027-01-02
+476237,Steven Alzate,Atlanta United FC,MLS1,Central Midfield,1998-09-08,right,2030-12-31,2000000.0,2027-01-02
+950131,Tomás Jacob,Atlanta United FC,MLS1,Centre-Back,2004-04-20,right,2029-06-30,4000000.0,2027-01-02
+318521,Tristan Muyumba,Atlanta United FC,MLS1,Defensive Midfield,1997-03-07,right,2027-12-31,1800000.0,2027-01-02
+627219,Will Reilly,Atlanta United FC,MLS1,Central Midfield,2002-12-13,right,2027-12-31,400000.0,2027-01-02
+634692,Yannick Bright,Atlanta United FC,MLS1,Defensive Midfield,2001-09-03,right,2028-12-31,2000000.0,2027-01-02
+322077,Besard Šabović,Austin FC,MLS1,Central Midfield,1998-01-05,right,2027-12-31,1500000.0,2027-01-02
+300600,Brad Stuver,Austin FC,MLS1,Goalkeeper,1991-04-16,,2027-12-31,200000.0,2027-01-02
+389255,Brandon Vazquez,Austin FC,MLS1,Centre-Forward,1998-10-14,right,2028-12-31,4000000.0,2027-01-02
+236590,Christian Ramirez,Austin FC,MLS1,Centre-Forward,1991-04-04,right,2028-06-30,150000.0,2027-01-02
+1246034,Christopher Applewhite,Austin FC,MLS1,Centre-Back,2007-08-23,,2027-06-30,150000.0,2027-01-02
+504143,Damian Las,Austin FC,MLS1,Goalkeeper,2002-04-11,right,2027-12-31,200000.0,2027-01-02
+1010296,Ervin Torres,Austin FC,MLS1,Central Midfield,2007-11-14,,2028-12-31,1200000.0,2027-01-02
+465822,Facundo Torres,Austin FC,MLS1,Right Winger,2000-04-13,left,2030-06-30,10000000.0,2027-01-02
+740293,Guilherme Biro,Austin FC,MLS1,Left-Back,2000-05-01,left,2027-12-31,2500000.0,2027-01-02
+490362,Jack Elliott,Austin FC,MLS1,Centre-Back,1995-08-25,,2028-06-30,2500000.0,2027-01-02
+735811,Jon Bell,Austin FC,MLS1,Centre-Back,1997-08-26,left,2028-06-30,500000.0,2027-01-02
+562553,Jon Gallagher,Austin FC,MLS1,Right-Back,1996-02-23,right,2028-06-30,1500000.0,2027-01-02
+636694,Jorge Alastuey,Austin FC,MLS1,Central Midfield,2003-05-14,left,2027-06-30,600000.0,2027-01-02
+657225,Joseph Rosales,Austin FC,MLS1,Left-Back,2000-11-06,left,2029-06-30,2500000.0,2027-01-02
+740102,Mateja Đorđević,Austin FC,MLS1,Centre-Back,2003-01-17,right,2028-12-31,800000.0,2027-01-02
+1642108,Matthew van Horn,Austin FC,MLS1,Midfielder,2004-09-07,,2027-06-30,,2027-01-02
+994268,Micah Burton,Austin FC,MLS1,Attacking Midfield,2006-03-26,right,2027-12-31,300000.0,2027-01-02
+221873,Mikkel Desler,Austin FC,MLS1,Right-Back,1995-02-19,right,2027-12-31,1000000.0,2027-01-02
+315289,Myrto Uzuni,Austin FC,MLS1,Left Winger,1995-05-31,right,2027-12-31,3000000.0,2027-01-02
+364299,Obinna Nwobodo,Austin FC,MLS1,Defensive Midfield,1996-11-29,right,2027-12-31,2500000.0,2027-01-02
+244271,Oleksandr Svatok,Austin FC,MLS1,Centre-Back,1994-09-27,right,2027-12-31,1000000.0,2027-01-02
+383109,Przemysław Płacheta,Austin FC,MLS1,Left Winger,1998-03-23,left,2029-12-31,1000000.0,2027-01-02
+763768,Bode Hidalgo,CF Montréal,MLS1,Right-Back,2002-02-22,right,2027-12-31,1200000.0,2027-01-02
+745451,Brandan Craig,CF Montréal,MLS1,Centre-Back,2004-04-07,right,2030-06-30,600000.0,2027-01-02
+650863,Brayan Ceballos,CF Montréal,MLS1,Centre-Back,2001-05-24,right,2027-12-31,1500000.0,2027-01-02
+642967,Brayan Vera,CF Montréal,MLS1,Centre-Back,1999-01-15,left,2028-06-30,1500000.0,2027-01-02
+856498,Daniel Pereira,CF Montréal,MLS1,Central Midfield,2000-07-14,right,2028-06-30,2500000.0,2027-01-02
+325603,Daniel Ríos,CF Montréal,MLS1,Centre-Forward,1995-02-22,right,2029-06-30,500000.0,2027-01-02
+568179,Dante Sealy,CF Montréal,MLS1,Right Winger,2003-04-17,left,2027-12-31,1500000.0,2027-01-02
+702692,Dawid Bugaj,CF Montréal,MLS1,Right-Back,2004-07-09,right,2027-12-31,800000.0,2027-01-02
+746832,Efraín Morales,CF Montréal,MLS1,Centre-Back,2004-03-04,right,2028-12-31,800000.0,2027-01-02
+790733,Emil Gazdov,CF Montréal,MLS1,Goalkeeper,2003-09-11,right,2027-06-30,175000.0,2027-01-02
+1455817,Félix Samson,CF Montréal,MLS1,Centre-Back,2007-10-26,right,2028-12-31,,2027-01-02
+1082915,Gennadiy Synchuk,CF Montréal,MLS1,Right Winger,2006-07-10,left,2028-12-31,3500000.0,2027-01-02
+724439,Jalen Neal,CF Montréal,MLS1,Centre-Back,2003-08-24,right,2027-12-31,800000.0,2027-01-02
+1164972,Josh Nteziryayo,CF Montréal,MLS1,Defensive Midfield,2008-11-15,,2028-12-31,,2027-01-02
+494826,Luca Petrasso,CF Montréal,MLS1,Left-Back,2000-06-16,left,2029-06-30,800000.0,2027-01-02
+688614,Noah Streit,CF Montréal,MLS1,Right Winger,2005-10-11,right,2029-06-30,800000.0,2027-01-02
+1039953,Olger Escobar,CF Montréal,MLS1,Attacking Midfield,2006-09-11,left,2027-12-31,800000.0,2027-01-02
+1640536,Osato Enabulele,CF Montréal,MLS1,Midfielder,2007-03-31,right,,,2027-01-02
+1341188,Owen Graham-Roache,CF Montréal,MLS1,Centre-Forward,2008-02-11,right,2029-06-30,150000.0,2027-01-02
+207593,Prince Owusu,CF Montréal,MLS1,Centre-Forward,1997-01-07,left,2028-06-30,4500000.0,2027-01-02
+1407420,Samsy Keita,CF Montréal,MLS1,Goalkeeper,2009-07-27,right,2029-06-30,200000.0,2027-01-02
+189019,Samuel Piette,CF Montréal,MLS1,Defensive Midfield,1994-11-12,right,2027-12-31,500000.0,2027-01-02
+459842,Sébastian Breza,CF Montréal,MLS1,Goalkeeper,1998-03-15,right,2026-12-31,450000.0,2027-01-02
+670119,Victor Loturi,CF Montréal,MLS1,Central Midfield,2001-05-21,right,2027-12-31,1800000.0,2027-01-02
+661147,Wikelman Carmona,CF Montréal,MLS1,Attacking Midfield,2003-02-24,left,2027-12-31,3000000.0,2027-01-02
+272642,Allan Saint-Maximin,Charlotte FC,MLS1,Left Winger,1997-03-12,right,2029-06-30,5000000.0,2027-01-02
+1305202,Andrew Johnson,Charlotte FC,MLS1,Centre-Back,2004-02-03,right,2027-06-30,100000.0,2027-01-02
+1112735,Andrew Privett,Charlotte FC,MLS1,Centre-Back,2000-08-02,,2028-12-31,1000000.0,2027-01-02
+865590,Archie Goodwin,Charlotte FC,MLS1,Centre-Forward,2004-11-07,right,2028-12-31,750000.0,2027-01-02
+1140229,Aron John,Charlotte FC,MLS1,Central Midfield,2006-04-03,right,2028-06-30,75000.0,2027-01-02
+91317,Ashley Westwood,Charlotte FC,MLS1,Defensive Midfield,1990-04-01,right,2027-12-31,300000.0,2027-01-02
+1132631,Baye Coulibaly,Charlotte FC,MLS1,Central Midfield,2006-01-08,,2028-12-31,1200000.0,2027-01-02
+271183,Brandt Bronico,Charlotte FC,MLS1,Central Midfield,1995-06-20,,2027-12-31,1200000.0,2027-01-02
+627198,Chituru Odunze,Charlotte FC,MLS1,Goalkeeper,2002-10-14,left,2027-12-31,100000.0,2027-01-02
+378260,David Schnegg,Charlotte FC,MLS1,Left-Back,1998-09-29,left,2027-12-31,1800000.0,2027-01-02
+198516,Harry Toffolo,Charlotte FC,MLS1,Left-Back,1995-08-19,left,2028-12-31,2000000.0,2027-01-02
+638732,Henry Kessler,Charlotte FC,MLS1,Centre-Back,1998-06-25,,2027-06-30,1500000.0,2027-01-02
+895650,Hugo Mbongue,Charlotte FC,MLS1,Centre-Forward,2004-07-27,,2027-06-30,,2027-01-02
+950443,Idan Toklomati,Charlotte FC,MLS1,Centre-Forward,2004-08-09,right,2029-06-30,6000000.0,2027-01-02
+1115454,Isaac Walker,Charlotte FC,MLS1,Goalkeeper,2000-07-03,,2027-06-30,,2027-01-02
+133831,Kristijan Kahlina,Charlotte FC,MLS1,Goalkeeper,1992-07-24,right,2027-12-31,1000000.0,2027-01-02
+315762,Luca de la Torre,Charlotte FC,MLS1,Central Midfield,1998-05-23,right,2029-06-30,2500000.0,2027-01-02
+886747,Matthew Corcoran,Charlotte FC,MLS1,Defensive Midfield,2006-02-17,right,2027-12-31,4000000.0,2027-01-02
+1246704,Morrison,Charlotte FC,MLS1,Centre-Back,2004-12-21,right,2029-12-31,4000000.0,2027-01-02
+121276,Nathan Byrne,Charlotte FC,MLS1,Right-Back,1992-06-05,right,2027-12-31,400000.0,2027-01-02
+1520098,Nathan Richmond,Charlotte FC,MLS1,Right Winger,2004-01-26,,2027-06-30,150000.0,2027-01-02
+790704,Nick Holliday,Charlotte FC,MLS1,Goalkeeper,2006-01-17,,2027-12-31,,2027-01-02
+1000273,Nimfasha Berchimas,Charlotte FC,MLS1,Left Winger,2008-02-22,right,2027-12-31,1500000.0,2027-01-02
+263804,Pep Biel,Charlotte FC,MLS1,Attacking Midfield,1996-09-05,left,2027-12-31,5500000.0,2027-01-02
+1111922,Rodolfo Aloko,Charlotte FC,MLS1,Right Winger,2006-12-26,right,2030-06-30,4000000.0,2027-01-02
+353479,Tyler Miller,Charlotte FC,MLS1,Goalkeeper,1993-03-12,right,2028-06-30,100000.0,2027-01-02
+1516900,Will Cleary,Charlotte FC,MLS1,Right-Back,2003-02-17,,2027-06-30,500000.0,2027-01-02
+370683,Andreas Hanche-Olsen,Chicago Fire FC,MLS1,Centre-Back,1997-01-17,right,2031-06-30,2500000.0,2027-01-02
+638408,Andrew Gutman,Chicago Fire FC,MLS1,Left-Back,1996-10-02,left,2029-06-30,1500000.0,2027-01-02
+448470,André Franco,Chicago Fire FC,MLS1,Attacking Midfield,1998-04-12,left,2028-06-30,1200000.0,2027-01-02
+249102,Anton Salétros,Chicago Fire FC,MLS1,Central Midfield,1996-04-12,left,2028-12-31,2000000.0,2027-01-02
+502671,Anzor Mekvabishvili,Chicago Fire FC,MLS1,Defensive Midfield,2001-06-05,right,2029-06-30,2500000.0,2027-01-02
+765504,Chris Brady,Chicago Fire FC,MLS1,Goalkeeper,2004-03-03,right,2029-12-31,3000000.0,2027-01-02
+1054471,Christopher Cupps,Chicago Fire FC,MLS1,Centre-Back,2008-05-26,,2028-12-31,100000.0,2027-01-02
+1356044,Dean Boltz,Chicago Fire FC,MLS1,Centre-Forward,2006-06-07,right,2027-12-31,125000.0,2027-01-02
+890368,Djé D'Avilla,Chicago Fire FC,MLS1,Defensive Midfield,2003-05-05,right,2028-12-31,5000000.0,2027-01-02
+1162205,Dylan Borso,Chicago Fire FC,MLS1,Right Winger,2006-06-02,left,2028-12-31,200000.0,2027-01-02
+673925,Johan Gómez,Chicago Fire FC,MLS1,Attacking Midfield,2001-07-23,both,2029-06-30,800000.0,2027-01-02
+292818,Jonathan Bamba,Chicago Fire FC,MLS1,Left Winger,1996-03-26,right,2027-12-31,3000000.0,2027-01-02
+635864,Jonathan Dean,Chicago Fire FC,MLS1,Right-Back,1997-05-15,right,2027-12-31,1000000.0,2027-01-02
+398015,Josh Cohen,Chicago Fire FC,MLS1,Goalkeeper,1992-08-18,left,2027-06-30,100000.0,2027-01-02
+741501,Leonardo Barroso,Chicago Fire FC,MLS1,Right-Back,2005-06-12,both,2028-12-31,1000000.0,2027-01-02
+421807,Maren Haile-Selassie,Chicago Fire FC,MLS1,Right Midfield,1999-03-13,right,2029-06-30,2500000.0,2027-01-02
+345621,Mauricio Pineda,Chicago Fire FC,MLS1,Centre-Back,1997-10-17,right,2027-12-31,1200000.0,2027-01-02
+1378320,Mbekezeli Mbokazi,Chicago Fire FC,MLS1,Centre-Back,2005-09-19,left,2029-12-31,10000000.0,2027-01-02
+819603,Noah Allen,Chicago Fire FC,MLS1,Left-Back,2004-04-28,left,2028-12-31,2000000.0,2027-01-02
+271098,Philip Zinckernagel,Chicago Fire FC,MLS1,Right Winger,1994-12-16,right,2028-06-30,3500000.0,2027-01-02
+1151605,Puso Dithejane,Chicago Fire FC,MLS1,Right Winger,2004-07-24,,2030-06-30,1000000.0,2027-01-02
+38253,Robert Lewandowski,Chicago Fire FC,MLS1,Centre-Forward,1988-08-21,right,2028-06-30,6000000.0,2027-01-02
+1193854,Robert Turdean,Chicago Fire FC,MLS1,Attacking Midfield,2010-01-14,right,2028-12-31,200000.0,2027-01-02
+173573,Robin Lod,Chicago Fire FC,MLS1,Central Midfield,1993-04-17,left,2028-06-30,800000.0,2027-01-02
+497574,Sam Rogers,Chicago Fire FC,MLS1,Centre-Back,1999-05-17,right,2028-06-30,400000.0,2027-01-02
+905485,Sam Williams,Chicago Fire FC,MLS1,Defensive Midfield,2005-03-18,right,2027-12-31,200000.0,2027-01-02
+830604,Sergio Oregel,Chicago Fire FC,MLS1,Central Midfield,2005-05-16,right,2028-12-31,800000.0,2027-01-02
+698536,Viktor Radojević,Chicago Fire FC,MLS1,Left-Back,2004-07-14,left,2028-12-31,1500000.0,2027-01-02
+998664,Adam Beaudry,Colorado Rapids,MLS1,Goalkeeper,2006-04-18,right,2027-12-31,200000.0,2027-01-02
+1046963,Bryce Jamison,Colorado Rapids,MLS1,Right Winger,2006-01-06,right,2027-12-31,350000.0,2027-01-02
+746837,Darren Yapi,Colorado Rapids,MLS1,Centre-Forward,2004-11-19,,2029-06-30,2500000.0,2027-01-02
+1495908,Donavan Phillip,Colorado Rapids,MLS1,Centre-Forward,2005-01-04,right,2027-12-31,400000.0,2027-01-02
+996140,Georgi Minoungou,Colorado Rapids,MLS1,Right Winger,2002-07-25,right,2028-12-31,1500000.0,2027-01-02
+1395892,Grant Gilmore,Colorado Rapids,MLS1,Centre-Back,2008-06-15,,2029-12-31,,2027-01-02
+718312,Hamzat Ojediran,Colorado Rapids,MLS1,Defensive Midfield,2003-11-14,right,2029-06-30,4000000.0,2027-01-02
+543501,Ibrahim Sadiq,Colorado Rapids,MLS1,Right Winger,2000-05-07,right,2028-06-30,1500000.0,2027-01-02
+990810,Jackson Travis,Colorado Rapids,MLS1,Left-Back,2004-02-23,left,2027-12-31,800000.0,2027-01-02
+504205,Josh Atencio,Colorado Rapids,MLS1,Defensive Midfield,2002-01-31,right,2027-12-31,2000000.0,2027-01-02
+268302,Keegan Rosenberry,Colorado Rapids,MLS1,Right-Back,1993-12-11,,2027-12-31,500000.0,2027-01-02
+707272,Loïc Williams,Colorado Rapids,MLS1,Centre-Back,2002-01-07,left,2030-06-30,3000000.0,2027-01-02
+1381205,Mamadou Billo Diop,Colorado Rapids,MLS1,Centre-Forward,2006-09-14,,2028-06-30,100000.0,2027-01-02
+502075,Morgan Whittaker,Colorado Rapids,MLS1,Right Winger,2001-01-07,left,2030-06-30,12000000.0,2027-01-02
+1330885,Nathan Tchoumba,Colorado Rapids,MLS1,Defensive Midfield,2010-11-24,,2030-06-30,,2027-01-02
+469782,Nicolas Hansen,Colorado Rapids,MLS1,Goalkeeper,2001-07-10,right,2028-12-31,600000.0,2027-01-02
+895884,Noah Cobb,Colorado Rapids,MLS1,Centre-Back,2005-07-20,,2027-12-31,1000000.0,2027-01-02
+795738,Paxten Aaronson,Colorado Rapids,MLS1,Attacking Midfield,2003-08-26,right,2030-12-31,6000000.0,2027-01-02
+478940,Reggie Cannon,Colorado Rapids,MLS1,Right-Back,1998-06-11,right,2027-12-31,1200000.0,2027-01-02
+1002520,Sayed Abu Farkhi,Colorado Rapids,MLS1,Centre-Forward,2006-05-11,both,2030-06-30,4500000.0,2027-01-02
+1135160,Sydney Wathuta,Colorado Rapids,MLS1,Central Midfield,2004-06-11,right,2027-06-30,100000.0,2027-01-02
+677832,Theodore Ku-DiPietro,Colorado Rapids,MLS1,Attacking Midfield,2002-01-28,,2027-12-31,800000.0,2027-01-02
+1019470,Wayne Frederick,Colorado Rapids,MLS1,Central Midfield,2004-06-13,,2030-06-30,1200000.0,2027-01-02
+481116,Youssef Maziz,Colorado Rapids,MLS1,Attacking Midfield,1998-06-24,right,2028-06-30,1000000.0,2027-01-02
+1007397,Zackory Campagnolo,Colorado Rapids,MLS1,Goalkeeper,2007-03-12,right,2028-12-31,,2027-01-02
+491296,Anass Zaroury,Columbus Crew,MLS1,Left Winger,2000-11-07,right,2027-06-30,6000000.0,2027-01-02
+221025,André Gomes,Columbus Crew,MLS1,Central Midfield,1993-07-30,right,2027-06-30,2500000.0,2027-01-02
+621369,Andrés Herrera,Columbus Crew,MLS1,Right-Back,1998-11-03,right,2029-06-30,1500000.0,2027-01-02
+309110,Brais Méndez,Columbus Crew,MLS1,Attacking Midfield,1997-01-07,left,2029-06-30,6500000.0,2027-01-02
+345627,Brooks Lennon,Columbus Crew,MLS1,Right-Back,1997-09-22,right,2027-06-30,1800000.0,2027-01-02
+1381733,Cesar Ruvalcaba,Columbus Crew,MLS1,Centre-Back,2001-07-13,,2027-12-31,400000.0,2027-01-02
+1163430,Chase Adams,Columbus Crew,MLS1,Centre-Forward,2008-04-17,,2029-06-30,300000.0,2027-01-02
+508941,Dylan Chambost,Columbus Crew,MLS1,Central Midfield,1997-08-19,left,2029-06-30,3000000.0,2027-01-02
+286384,Eric Bailly,Columbus Crew,MLS1,Centre-Back,1994-04-12,right,2027-06-30,1000000.0,2027-01-02
+662739,Gonzalo Tapia,Columbus Crew,MLS1,Centre-Forward,2002-02-18,right,2027-06-30,5000000.0,2027-01-02
+162569,Josef Martínez,Columbus Crew,MLS1,Centre-Forward,1993-05-19,right,2027-06-30,1200000.0,2027-01-02
+1401287,Kevin Gbamblé,Columbus Crew,MLS1,Right Winger,2006-12-31,,2029-06-30,250000.0,2027-01-02
+851803,Lautaro Giaccone,Columbus Crew,MLS1,Right Winger,2001-02-01,,2027-06-30,1000000.0,2027-01-02
+688739,Luke Pruter,Columbus Crew,MLS1,Goalkeeper,2001-09-03,right,2027-12-31,25000.0,2027-01-02
+363466,Malte Amundsen,Columbus Crew,MLS1,Left-Back,1998-02-11,left,2027-12-31,3000000.0,2027-01-02
+674013,Mohamed Farsi,Columbus Crew,MLS1,Right Midfield,1999-12-16,right,2027-12-31,3000000.0,2027-01-02
+354667,Nicholas Hagen,Columbus Crew,MLS1,Goalkeeper,1996-08-02,right,2027-12-31,200000.0,2027-01-02
+649397,Patrick Schulte,Columbus Crew,MLS1,Goalkeeper,2001-03-13,,2027-12-31,3500000.0,2027-01-02
+170904,Rudy Camacho,Columbus Crew,MLS1,Centre-Back,1991-03-05,,2027-06-30,100000.0,2027-01-02
+465819,Santiago Rodríguez,Columbus Crew,MLS1,Attacking Midfield,2000-01-08,right,2030-06-30,6000000.0,2027-01-02
+600170,Sean Zawadzki,Columbus Crew,MLS1,Centre-Back,2000-04-21,,2030-12-31,4000000.0,2027-01-02
+666929,Sekou Bangoura,Columbus Crew,MLS1,Central Midfield,2002-04-05,right,2029-06-30,1200000.0,2027-01-02
+1013475,Stanislav Lapkes,Columbus Crew,MLS1,Goalkeeper,2006-03-03,,2027-12-31,,2027-01-02
+1093277,Taha Habroune,Columbus Crew,MLS1,Central Midfield,2006-02-05,right,2027-12-31,8000000.0,2027-01-02
+1007407,Tarun Karumanchi,Columbus Crew,MLS1,Defensive Midfield,2003-04-01,right,2027-06-30,500000.0,2027-01-02
+1182320,Tristan Brown,Columbus Crew,MLS1,Left-Back,2007-10-17,,2028-12-31,150000.0,2027-01-02
+422929,Wessam Abou Ali,Columbus Crew,MLS1,Centre-Forward,1999-01-04,right,2027-12-31,6000000.0,2027-01-02
+346467,Andre Dozzell,D.C. United,MLS1,Central Midfield,1999-05-02,left,2028-06-30,2000000.0,2027-01-02
+610629,Gabriel Segal,D.C. United,MLS1,Centre-Forward,2001-05-17,,2027-06-30,100000.0,2027-01-02
+994277,Gavin Turner,D.C. United,MLS1,Attacking Midfield,2007-01-05,both,2027-12-31,100000.0,2027-01-02
+1457747,Grant Leveille,D.C. United,MLS1,Goalkeeper,2008-07-03,right,2029-06-30,,2027-01-02
+1128650,Hakim Karamoko,D.C. United,MLS1,Centre-Forward,2005-11-01,,2027-12-31,50000.0,2027-01-02
+1214955,Hosei Kijima,D.C. United,MLS1,Central Midfield,2002-07-01,,2027-12-31,400000.0,2027-01-02
+943908,Isaiah Chisolm,D.C. United,MLS1,Centre-Forward,2005-04-18,,2028-06-30,,2027-01-02
+912098,Jackson Hopkins,D.C. United,MLS1,Attacking Midfield,2004-07-01,,2029-06-30,1800000.0,2027-01-02
+1244507,Kamil Castillo,D.C. United,MLS1,Central Midfield,2010-01-03,right,2030-06-30,,2027-01-02
+641029,Keisuke Kurokawa,D.C. United,MLS1,Left-Back,1997-04-13,left,2029-06-30,1200000.0,2027-01-02
+1145045,Kimito Nono,D.C. United,MLS1,Right-Back,2002-03-26,right,2029-06-30,1500000.0,2027-01-02
+399990,Kye Rowles,D.C. United,MLS1,Centre-Back,1998-06-24,left,2027-12-31,1500000.0,2027-01-02
+547786,Louis Munteanu,D.C. United,MLS1,Centre-Forward,2002-06-16,right,2029-06-30,5000000.0,2027-01-02
+972456,Lucas Bartlett,D.C. United,MLS1,Centre-Back,1997-07-26,,2027-12-31,1500000.0,2027-01-02
+592379,Matti Peltola,D.C. United,MLS1,Defensive Midfield,2002-07-03,right,2027-12-31,1500000.0,2027-01-02
+994598,Nathan Ordaz,D.C. United,MLS1,Centre-Forward,2004-01-12,left,2029-12-31,2000000.0,2027-01-02
+1492790,Nikola Marković,D.C. United,MLS1,Centre-Back,2004-07-22,,2029-06-30,300000.0,2027-01-02
+1458009,Oscar Avilez,D.C. United,MLS1,Left Winger,2010-03-04,,2028-12-31,200000.0,2027-01-02
+627227,Peglow,D.C. United,MLS1,Left Winger,2002-01-07,right,2027-12-31,1800000.0,2027-01-02
+1129767,Richie Aman,D.C. United,MLS1,Midfielder,2004-03-16,,2027-06-30,150000.0,2027-01-02
+126630,Sean Johnson,D.C. United,MLS1,Goalkeeper,1989-05-31,right,2027-06-30,200000.0,2027-01-02
+644798,Sean Nealis,D.C. United,MLS1,Centre-Back,1997-01-13,right,2026-12-31,1000000.0,2027-01-02
+237666,Silvan Hefti,D.C. United,MLS1,Right-Back,1997-10-25,right,2027-06-30,1000000.0,2027-01-02
+492252,Tai Baribo,D.C. United,MLS1,Centre-Forward,1998-01-15,right,2030-06-30,6000000.0,2027-01-02
+1186346,Ademar Chávez,FC Cincinnati,MLS1,Attacking Midfield,2009-01-12,left,2029-12-31,50000.0,2027-01-02
+1073380,Andrei Chirilă,FC Cincinnati,MLS1,Centre-Back,2008-08-15,left,2029-06-30,500000.0,2027-01-02
+794116,Ayoub Jabbari,FC Cincinnati,MLS1,Centre-Forward,2000-01-30,right,2028-12-31,1500000.0,2027-01-02
+989271,Bryan Ramírez,FC Cincinnati,MLS1,Right Winger,2000-08-11,left,2029-06-30,3000000.0,2027-01-02
+1330907,Connor Dale,FC Cincinnati,MLS1,Goalkeeper,2010-06-29,right,2029-06-30,,2027-01-02
+493758,David Douděra,FC Cincinnati,MLS1,Right Midfield,1998-05-31,right,2028-06-30,3000000.0,2027-01-02
+856791,Ender Echenique,FC Cincinnati,MLS1,Right Winger,2004-04-02,right,2028-12-31,2500000.0,2027-01-02
+375564,Evan Louro,FC Cincinnati,MLS1,Goalkeeper,1996-01-19,,2027-06-30,150000.0,2027-01-02
+323874,Evander,FC Cincinnati,MLS1,Attacking Midfield,1998-06-09,right,2027-12-31,16000000.0,2027-01-02
+999302,Gerardo Valenzuela,FC Cincinnati,MLS1,Attacking Midfield,2004-09-28,right,2027-12-31,2500000.0,2027-01-02
+415666,José Martínez,FC Cincinnati,MLS1,Defensive Midfield,1994-08-07,right,2027-06-30,800000.0,2027-01-02
+830108,Julián Malatini,FC Cincinnati,MLS1,Centre-Back,2001-05-31,right,2027-06-30,2000000.0,2027-01-02
+1257409,Kenji Mboma Dem,FC Cincinnati,MLS1,Centre-Forward,2002-01-22,left,2027-12-31,2000000.0,2027-01-02
+967000,Kristian Fletcher,FC Cincinnati,MLS1,Centre-Forward,2005-08-06,,2027-06-30,400000.0,2027-01-02
+429271,Kyle Smith,FC Cincinnati,MLS1,Right-Back,1992-01-09,,2027-06-30,200000.0,2027-01-02
+482072,Kévin Denkey,FC Cincinnati,MLS1,Centre-Forward,2000-11-30,right,2028-12-31,18000000.0,2027-01-02
+468022,Miles Robinson,FC Cincinnati,MLS1,Centre-Back,1997-03-14,right,2027-12-31,3000000.0,2027-01-02
+307890,Nick Hagglund,FC Cincinnati,MLS1,Centre-Back,1992-09-14,right,2027-12-31,200000.0,2027-01-02
+1001936,Paul Walters,FC Cincinnati,MLS1,Goalkeeper,2004-04-11,right,2027-12-31,100000.0,2027-01-02
+563033,Pavel Bucha,FC Cincinnati,MLS1,Central Midfield,1998-03-11,right,2027-12-31,5000000.0,2027-01-02
+972454,Roman Celentano,FC Cincinnati,MLS1,Goalkeeper,2000-09-14,right,2027-12-31,2500000.0,2027-01-02
+1018754,Samuel Gidi,FC Cincinnati,MLS1,Central Midfield,2004-04-15,right,2028-12-31,3500000.0,2027-01-02
+1008431,Stiven Jimenez,FC Cincinnati,MLS1,Central Midfield,2007-06-24,right,2028-01-31,200000.0,2027-01-02
+509916,Tom Barlow,FC Cincinnati,MLS1,Centre-Forward,1995-07-08,,2026-12-31,300000.0,2027-01-02
+339340,Tyrell Malacia,FC Cincinnati,MLS1,Left-Back,1999-08-17,left,2027-06-30,4000000.0,2027-01-02
+1246471,Ștefan Chirilă,FC Cincinnati,MLS1,Centre-Forward,2007-01-15,right,2028-12-31,200000.0,2027-01-02
+1458004,Benji Flowers,FC Dallas,MLS1,Left Winger,2011-04-14,,2031-06-30,,2027-01-02
+876809,Bernard Kamungo,FC Dallas,MLS1,Right Winger,2002-01-01,left,2027-12-31,1000000.0,2027-01-02
+1356836,Caleb Swann,FC Dallas,MLS1,Central Midfield,2007-02-04,,2027-12-31,100000.0,2027-01-02
+544931,Christian Cappis,FC Dallas,MLS1,Central Midfield,1999-08-13,both,2027-12-31,800000.0,2027-01-02
+530421,Daniel,FC Dallas,MLS1,Goalkeeper,1994-05-06,right,2026-12-31,600000.0,2027-01-02
+1237900,Daniel Job,FC Dallas,MLS1,Left Winger,2005-08-26,right,2030-06-30,4000000.0,2027-01-02
+917594,Diego García,FC Dallas,MLS1,Central Midfield,2006-10-17,,2027-12-31,75000.0,2027-01-02
+867483,Geovane Jesus,FC Dallas,MLS1,Right-Back,2001-07-31,right,2026-12-31,400000.0,2027-01-02
+744853,Herman Johansson,FC Dallas,MLS1,Right Midfield,1997-10-16,right,2029-06-30,1800000.0,2027-01-02
+803018,Joaquín Valiente,FC Dallas,MLS1,Attacking Midfield,2001-04-13,left,2028-06-30,3500000.0,2027-01-02
+749407,Jonathan Sirois,FC Dallas,MLS1,Goalkeeper,2001-06-27,right,2027-12-31,800000.0,2027-01-02
+1384705,Joshua Torquato,FC Dallas,MLS1,Left-Back,2007-07-24,,2027-12-31,200000.0,2027-01-02
+1086377,Kaick,FC Dallas,MLS1,Defensive Midfield,2005-11-29,,2029-06-30,6000000.0,2027-01-02
+1284488,Kaka Scabin,FC Dallas,MLS1,Centre-Back,2007-01-03,,2027-12-31,,2027-01-02
+1214806,Logan Farrington,FC Dallas,MLS1,Centre-Forward,2001-12-14,,2028-06-30,6000000.0,2027-01-02
+1105464,Nicholas Simmonds,FC Dallas,MLS1,Centre-Forward,2006-12-17,right,2029-06-30,100000.0,2027-01-02
+830602,Nolan Norris,FC Dallas,MLS1,Left-Back,2005-02-17,left,2029-06-30,1000000.0,2027-01-02
+491738,Osaze Urhoghide,FC Dallas,MLS1,Centre-Back,2000-07-04,right,2028-12-31,3000000.0,2027-01-02
+659802,Patrickson Delgado,FC Dallas,MLS1,Defensive Midfield,2003-10-17,right,2027-12-31,2500000.0,2027-01-02
+387110,Petar Musa,FC Dallas,MLS1,Centre-Forward,1998-03-04,right,2027-12-31,12000000.0,2027-01-02
+258070,Ramiro,FC Dallas,MLS1,Central Midfield,1993-05-22,right,2027-12-31,500000.0,2027-01-02
+984971,Ran Binyamin,FC Dallas,MLS1,Central Midfield,2004-02-06,right,2029-06-30,1500000.0,2027-01-02
+1492796,Ricky Louis,FC Dallas,MLS1,Centre-Forward,2004-10-04,right,2028-06-30,75000.0,2027-01-02
+724414,Sam Sarver,FC Dallas,MLS1,Right Winger,2003-03-03,,2027-12-31,800000.0,2027-01-02
+654766,Santiago Moreno,FC Dallas,MLS1,Right Winger,2000-04-21,right,2027-12-31,3000000.0,2027-01-02
+336168,Shaq Moore,FC Dallas,MLS1,Right-Back,1996-11-02,right,2028-06-30,1500000.0,2027-01-02
+1499041,Slade Starnes,FC Dallas,MLS1,Centre-Back,2003-10-10,,2027-06-30,,2027-01-02
+1175220,Álvaro Augusto,FC Dallas,MLS1,Centre-Back,2005-04-17,right,2028-06-30,200000.0,2027-01-02
+1501088,Agustin Resch,Houston Dynamo FC,MLS1,Centre-Back,2002-02-28,,2030-06-30,1500000.0,2027-01-02
+422699,Agustín Bouzat,Houston Dynamo FC,MLS1,Defensive Midfield,1994-03-28,left,2028-06-30,500000.0,2027-01-02
+435488,Artur,Houston Dynamo FC,MLS1,Defensive Midfield,1996-03-11,right,2027-12-31,3000000.0,2027-01-02
+1376943,Blake Gillingham,Houston Dynamo FC,MLS1,Goalkeeper,2002-10-11,,2027-12-31,150000.0,2027-01-02
+1018734,Diego Rosas,Houston Dynamo FC,MLS1,Right Winger,2005-01-19,,2028-06-30,,2027-01-02
+1089572,Duncan McGuire,Houston Dynamo FC,MLS1,Centre-Forward,2001-02-05,right,2029-06-30,1500000.0,2027-01-02
+884070,Felipe Andrade,Houston Dynamo FC,MLS1,Left-Back,2002-05-29,right,2029-06-30,2000000.0,2027-01-02
+459242,Franco Negri,Houston Dynamo FC,MLS1,Left-Back,1995-02-20,left,2028-06-30,400000.0,2027-01-02
+1517854,Gilberto Rivera,Houston Dynamo FC,MLS1,Central Midfield,2004-11-28,,2027-06-30,,2027-01-02
+444920,Guilherme,Houston Dynamo FC,MLS1,Left Winger,1995-04-13,left,2028-06-30,2800000.0,2027-01-02
+647958,Ibrahim Aliyu,Houston Dynamo FC,MLS1,Centre-Forward,2002-01-16,,2027-12-31,1000000.0,2027-01-02
+130768,Jonathan Bond,Houston Dynamo FC,MLS1,Goalkeeper,1993-05-19,right,2027-12-31,500000.0,2027-01-02
+604069,Lawrence Ennali,Houston Dynamo FC,MLS1,Left Winger,2002-03-07,right,2027-12-31,2500000.0,2027-01-02
+1018733,Logan Erb,Houston Dynamo FC,MLS1,Goalkeeper,2004-01-07,,2027-06-30,,2027-01-02
+468302,Lucas Halter,Houston Dynamo FC,MLS1,Centre-Back,2000-05-02,right,2030-06-30,2000000.0,2027-01-02
+467623,Lyle Foster,Houston Dynamo FC,MLS1,Centre-Forward,2000-09-03,right,2027-06-30,5000000.0,2027-01-02
+373916,Marcelo Saracchi,Houston Dynamo FC,MLS1,Left-Back,1998-04-23,left,2029-06-30,1000000.0,2027-01-02
+431475,Mateusz Bogusz,Houston Dynamo FC,MLS1,Attacking Midfield,2001-08-22,right,2028-06-30,8000000.0,2027-01-02
+1241473,Matthew Arana,Houston Dynamo FC,MLS1,Central Midfield,2010-08-28,right,2028-06-30,400000.0,2027-01-02
+1225121,Pedro Cruz,Houston Dynamo FC,MLS1,Goalkeeper,2004-03-05,right,2028-06-30,,2027-01-02
+1015089,Sebastián Rodríguez,Houston Dynamo FC,MLS1,Central Midfield,2007-09-13,right,2027-12-31,25000.0,2027-01-02
+1122697,Tate Lampman,Houston Dynamo FC,MLS1,Centre-Back,2006-09-09,,2029-06-30,,2027-01-02
+1335512,Alexander Shaw,Inter Miami CF,MLS1,Central Midfield,2008-04-03,,2027-06-30,400000.0,2027-01-02
+16306,Casemiro,Inter Miami CF,MLS1,Defensive Midfield,1992-02-23,right,2027-06-30,5000000.0,2027-01-02
+1046966,Cesar Abadia,Inter Miami CF,MLS1,Left-Back,2006-02-21,,2027-06-30,100000.0,2027-01-02
+1387079,Daniel Sumalla,Inter Miami CF,MLS1,Centre-Back,2007-06-25,right,2027-06-30,,2027-01-02
+914681,David Ruíz,Inter Miami CF,MLS1,Central Midfield,2004-02-08,right,2028-12-31,1200000.0,2027-01-02
+439750,Dayne St. Clair,Inter Miami CF,MLS1,Goalkeeper,1997-05-09,left,2027-06-30,3500000.0,2027-01-02
+1096186,Dániel Pintér,Inter Miami CF,MLS1,Left Winger,2007-06-06,,2028-06-30,600000.0,2027-01-02
+1160854,Elías Báez,Inter Miami CF,MLS1,Left-Back,2004-10-18,left,2028-12-31,3000000.0,2027-01-02
+642759,Facundo Mura,Inter Miami CF,MLS1,Right-Back,1999-03-23,right,2029-06-30,2000000.0,2027-01-02
+1317620,Fricio Caicedo,Inter Miami CF,MLS1,Centre-Back,2008-04-17,left,2027-06-30,800000.0,2027-01-02
+401572,Germán Berterame,Inter Miami CF,MLS1,Centre-Forward,1998-11-13,right,2029-06-30,10000000.0,2027-01-02
+896536,Gonzalo Luján,Inter Miami CF,MLS1,Centre-Back,2001-04-27,right,2027-12-31,2000000.0,2027-01-02
+744586,Ian Fray,Inter Miami CF,MLS1,Centre-Back,2002-08-31,right,2029-06-30,2000000.0,2027-01-02
+28003,Lionel Messi,Inter Miami CF,MLS1,Right Winger,1987-06-24,left,2028-12-31,15000000.0,2027-01-02
+1020589,Lovend's Delinois,Inter Miami CF,MLS1,Right Winger,2004-10-05,,2027-06-30,150000.0,2027-01-02
+644782,Luis Barraza,Inter Miami CF,MLS1,Goalkeeper,1996-11-08,,2027-06-30,200000.0,2027-01-02
+1213080,Mateo Silvetti,Inter Miami CF,MLS1,Left Winger,2006-01-14,right,2029-12-31,6000000.0,2027-01-02
+1382553,Preston Plambeck,Inter Miami CF,MLS1,Left Midfield,2005-12-20,,2027-06-30,300000.0,2027-01-02
+1124298,Riquelme Fillipi,Inter Miami CF,MLS1,Left Winger,2006-09-15,right,2030-06-30,3500000.0,2027-01-02
+661126,Rocco Ríos Novo,Inter Miami CF,MLS1,Goalkeeper,2002-06-04,right,2029-06-30,400000.0,2027-01-02
+255901,Rodrigo De Paul,Inter Miami CF,MLS1,Central Midfield,1994-05-24,right,2029-12-31,8000000.0,2027-01-02
+1007387,Santi Morales,Inter Miami CF,MLS1,Central Midfield,2007-02-09,right,2027-12-31,125000.0,2027-01-02
+872184,Tadeo Allende,Inter Miami CF,MLS1,Right Winger,1999-02-20,right,2030-06-30,3500000.0,2027-01-02
+858719,Telasco Segovia,Inter Miami CF,MLS1,Central Midfield,2003-04-02,right,2029-12-31,7000000.0,2027-01-02
+1064191,Tomás Avilés,Inter Miami CF,MLS1,Defensive Midfield,2004-02-03,right,2027-12-31,2200000.0,2027-01-02
+994254,Tyler Hall,Inter Miami CF,MLS1,Centre-Back,2006-02-05,right,2027-12-31,100000.0,2027-01-02
+271072,Aaron Long,Los Angeles FC,MLS1,Centre-Back,1992-10-12,right,2027-12-31,500000.0,2027-01-02
+569033,Armindo Sieb,Los Angeles FC,MLS1,Second Striker,2003-02-17,both,2029-06-30,2000000.0,2027-01-02
+999364,Cabral Carter,Los Angeles FC,MLS1,Goalkeeper,2004-07-05,,2027-12-31,100000.0,2027-01-02
+1008508,Christian Díaz,Los Angeles FC,MLS1,Centre-Back,2006-03-30,right,2027-06-30,,2027-01-02
+1010904,DeCarlo Guerra,Los Angeles FC,MLS1,Defensive Midfield,2008-02-01,right,,,2027-01-02
+236045,Denis Bouanga,Los Angeles FC,MLS1,Left Winger,1994-11-11,right,2028-12-31,6000000.0,2027-01-02
+459466,Eddie Segura,Los Angeles FC,MLS1,Centre-Back,1997-02-02,right,2030-06-30,2000000.0,2027-01-02
+1054491,Ethan Scally,Los Angeles FC,MLS1,Goalkeeper,2008-06-08,right,2030-06-30,,2027-01-02
+91845,Heung-min Son,Los Angeles FC,MLS1,Left Winger,1992-07-08,both,2027-12-31,10000000.0,2027-01-02
+978037,Igor Jesus,Los Angeles FC,MLS1,Defensive Midfield,2003-03-07,right,2028-12-31,3000000.0,2027-01-02
+637632,Jacob Shaffelburg,Los Angeles FC,MLS1,Left Winger,1999-11-26,left,2027-12-31,2000000.0,2027-01-02
+460529,Jeremy Ebobisse,Los Angeles FC,MLS1,Centre-Forward,1997-02-14,,2027-12-31,600000.0,2027-01-02
+1046464,Jude Terry,Los Angeles FC,MLS1,Central Midfield,2008-10-08,right,2027-12-31,2500000.0,2027-01-02
+504152,Kenny Nielsen,Los Angeles FC,MLS1,Centre-Back,2002-02-13,,2027-12-31,200000.0,2027-01-02
+222565,Mark Delgado,Los Angeles FC,MLS1,Central Midfield,1995-05-16,,2028-12-31,2000000.0,2027-01-02
+589006,Mathieu Choinière,Los Angeles FC,MLS1,Central Midfield,1999-02-07,right,2028-12-31,2000000.0,2027-01-02
+256354,Ryan Hollingshead,Los Angeles FC,MLS1,Left-Back,1991-04-16,right,2027-12-31,300000.0,2027-01-02
+446093,Ryan Porteous,Los Angeles FC,MLS1,Centre-Back,1999-03-25,right,2028-12-31,3000000.0,2027-01-02
+638798,Ryan Raposo,Los Angeles FC,MLS1,Left Midfield,1999-03-05,both,2028-06-30,500000.0,2027-01-02
+268176,Sergi Palencia,Los Angeles FC,MLS1,Right-Back,1996-03-23,right,2028-12-31,2500000.0,2027-01-02
+983022,Sergio Vásquez,Los Angeles FC,MLS1,Defensive Midfield,2004-01-04,right,2030-06-30,1000000.0,2027-01-02
+1225124,Thayllon,Los Angeles FC,MLS1,Right Winger,2006-08-18,left,2027-06-30,1500000.0,2027-01-02
+310662,Timothy Tillman,Los Angeles FC,MLS1,Central Midfield,1999-01-04,right,2028-12-31,3000000.0,2027-01-02
+343153,Yevgen Cheberko,Los Angeles FC,MLS1,Centre-Back,1998-01-23,left,2029-12-31,1200000.0,2027-01-02
+686597,Calegari,Los Angeles Galaxy,MLS1,Right-Back,2002-02-27,right,2029-06-30,2500000.0,2027-01-02
+927635,Carlos Garcés,Los Angeles Galaxy,MLS1,Centre-Back,2001-10-11,right,2028-12-31,800000.0,2027-01-02
+667157,Elijah Wynder,Los Angeles Galaxy,MLS1,Central Midfield,2003-03-10,,2027-12-31,1200000.0,2027-01-02
+1382515,Eric Preston,Los Angeles Galaxy,MLS1,Left Winger,2008-01-31,,2027-06-30,,2027-01-02
+156779,Erik Thommy,Los Angeles Galaxy,MLS1,Attacking Midfield,1994-08-20,right,2027-06-30,1000000.0,2027-01-02
+1010906,Harbor Miller,Los Angeles Galaxy,MLS1,Right-Back,2007-06-21,right,2027-12-31,1500000.0,2027-01-02
+336163,JT Marcinkowski,Los Angeles Galaxy,MLS1,Goalkeeper,1997-05-09,right,2029-06-30,600000.0,2027-01-02
+185636,Jakob Glesnes,Los Angeles Galaxy,MLS1,Centre-Back,1994-03-25,right,2029-06-30,1500000.0,2027-01-02
+351504,John Nelson,Los Angeles Galaxy,MLS1,Left-Back,1998-07-11,left,2028-06-30,800000.0,2027-01-02
+1242125,Jose Magaña,Los Angeles Galaxy,MLS1,Centre-Back,2007-01-07,right,2028-12-31,,2027-01-02
+534435,Joseph Paintsil,Los Angeles Galaxy,MLS1,Left Winger,1998-02-01,right,2027-12-31,5000000.0,2027-01-02
+661128,Julián Aude,Los Angeles Galaxy,MLS1,Left-Back,2003-03-24,left,2027-12-31,2000000.0,2027-01-02
+610628,Justin Haak,Los Angeles Galaxy,MLS1,Centre-Back,2001-09-12,,2027-06-30,3000000.0,2027-01-02
+489463,Kyogo Furuhashi,Los Angeles Galaxy,MLS1,Centre-Forward,1995-01-20,right,2031-06-30,1200000.0,2027-01-02
+1220232,Lucas Sanabria,Los Angeles Galaxy,MLS1,Defensive Midfield,2003-12-26,right,2029-12-31,3000000.0,2027-01-02
+35207,Marco Reus,Los Angeles Galaxy,MLS1,Attacking Midfield,1989-05-31,right,2027-12-31,1500000.0,2027-01-02
+994253,Riley Dalgado,Los Angeles Galaxy,MLS1,Left-Back,2006-08-13,left,2027-12-31,,2027-01-02
+331511,Riqui Puig,Los Angeles Galaxy,MLS1,Central Midfield,1999-08-13,right,2027-12-31,6000000.0,2027-01-02
+251836,Robert Taylor,Los Angeles Galaxy,MLS1,Left Winger,1994-10-21,right,2030-06-30,800000.0,2027-01-02
+679569,Sebastian Conlon,Los Angeles Galaxy,MLS1,Goalkeeper,2003-06-02,,2028-06-30,,2027-01-02
+85370,Sergi Roberto,Los Angeles Galaxy,MLS1,Central Midfield,1992-02-07,right,2028-06-30,1000000.0,2027-01-02
+1523289,Troy Elgersma,Los Angeles Galaxy,MLS1,Left Winger,2004-05-17,,2027-06-30,300000.0,2027-01-02
+1244461,Vinny Garcia,Los Angeles Galaxy,MLS1,Central Midfield,2010-06-25,left,2029-12-31,,2027-01-02
+972467,Anthony Markanich Jr.,Minnesota United FC,MLS1,Left-Back,1999-12-26,,2028-12-31,5000000.0,2027-01-02
+669202,Bongokuhle Hlongwane,Minnesota United FC,MLS1,Right Winger,2000-06-20,right,2027-12-31,2000000.0,2027-01-02
+876386,Britton Fischer,Minnesota United FC,MLS1,Centre-Back,2004-02-25,right,2027-12-31,150000.0,2027-01-02
+628806,Carlos Harvey,Minnesota United FC,MLS1,Defensive Midfield,2000-02-03,right,2028-12-31,500000.0,2027-01-02
+1152597,Darius Randell,Minnesota United FC,MLS1,Right Winger,2007-08-25,right,2027-12-31,150000.0,2027-01-02
+993090,Devin Padelford,Minnesota United FC,MLS1,Left-Back,2003-01-03,left,2026-12-31,600000.0,2027-01-02
+723561,Drake Callender,Minnesota United FC,MLS1,Goalkeeper,1997-10-07,,2029-06-30,1200000.0,2027-01-02
+721602,Ho-yeon Jung,Minnesota United FC,MLS1,Central Midfield,2000-09-28,,2027-12-31,900000.0,2027-01-02
+867873,Jefferson Díaz,Minnesota United FC,MLS1,Centre-Back,2000-12-05,right,2031-06-30,1500000.0,2027-01-02
+424043,Joaquín Pereyra,Minnesota United FC,MLS1,Central Midfield,1998-12-01,left,2028-12-31,6000000.0,2027-01-02
+1246468,Kayne Rizvanovich,Minnesota United FC,MLS1,Goalkeeper,2007-10-26,,2027-12-31,100000.0,2027-01-02
+589737,Kelvin Yeboah,Minnesota United FC,MLS1,Centre-Forward,2000-05-06,right,2027-12-31,8000000.0,2027-01-02
+1065039,Kenyel Michel,Minnesota United FC,MLS1,Right Winger,2004-09-17,left,2027-12-31,1000000.0,2027-01-02
+1377910,Kieran Chandler,Minnesota United FC,MLS1,Left-Back,2005-06-09,left,2027-12-31,50000.0,2027-01-02
+1234055,Mamadou Dieng,Minnesota United FC,MLS1,Centre-Forward,2004-02-04,both,2027-12-31,250000.0,2027-01-02
+1004299,Marcus Caldeira,Minnesota United FC,MLS1,Centre-Forward,2004-10-14,right,2027-06-30,3500000.0,2027-01-02
+405568,Maurice Malone,Minnesota United FC,MLS1,Centre-Forward,2000-08-17,left,2030-06-30,1000000.0,2027-01-02
+1073177,Mauricio González,Minnesota United FC,MLS1,Left Winger,2004-09-15,,2030-06-30,1800000.0,2027-01-02
+682933,Morris Duggan,Minnesota United FC,MLS1,Centre-Back,2000-10-24,left,2030-06-30,2500000.0,2027-01-02
+957224,Nectarios Triantis,Minnesota United FC,MLS1,Central Midfield,2003-05-11,right,2029-12-31,3500000.0,2027-01-02
+863144,Nicolás Romero,Minnesota United FC,MLS1,Centre-Back,2003-11-28,left,2027-12-31,2000000.0,2027-01-02
+947362,Owen Gene,Minnesota United FC,MLS1,Central Midfield,2003-03-19,right,2027-12-31,1800000.0,2027-01-02
+504208,Peter Stroud,Minnesota United FC,MLS1,Central Midfield,2002-04-23,right,2030-06-30,600000.0,2027-01-02
+533565,Tomás Chancalay,Minnesota United FC,MLS1,Left Winger,1999-01-01,right,2028-06-30,2500000.0,2027-01-02
+199559,Wil Trapp,Minnesota United FC,MLS1,Defensive Midfield,1993-01-15,,2028-06-30,400000.0,2027-01-02
+833817,Ahmed Qasem,Nashville SC,MLS1,Left Winger,2003-07-12,left,2027-12-31,3000000.0,2027-01-02
+1356045,Alex Harris,Nashville SC,MLS1,Right Winger,2005-02-16,,2027-12-31,200000.0,2027-01-02
+413690,Alex Muyl,Nashville SC,MLS1,Right Winger,1995-09-30,right,2029-06-30,1800000.0,2027-01-02
+145838,Andy Nájar,Nashville SC,MLS1,Right-Back,1993-03-16,right,2026-12-31,400000.0,2027-01-02
+747967,Brian Schwake,Nashville SC,MLS1,Goalkeeper,2001-08-24,right,2026-12-31,3000000.0,2027-01-02
+314853,Bryan Acosta,Nashville SC,MLS1,Central Midfield,1993-11-24,right,2027-06-30,500000.0,2027-01-02
+1504946,Charles-Emile Brunet,Nashville SC,MLS1,Defensive Midfield,2003-11-26,,2026-12-31,200000.0,2027-01-02
+278992,Cristian Espinoza,Nashville SC,MLS1,Right Winger,1995-04-03,right,2028-12-31,4000000.0,2027-01-02
+271198,Daniel Lovitz,Nashville SC,MLS1,Left-Back,1991-08-27,left,2028-06-30,200000.0,2027-01-02
+432700,Edvard Tagseth,Nashville SC,MLS1,Central Midfield,2001-01-23,left,2027-12-31,3000000.0,2027-01-02
+526466,Elias Saad,Nashville SC,MLS1,Left Winger,1999-12-27,right,2027-06-30,2000000.0,2027-01-02
+1393963,Famara Camara,Nashville SC,MLS1,Defensive Midfield,2005-04-10,right,2029-06-30,1000000.0,2027-01-02
+146155,Hany Mukhtar,Nashville SC,MLS1,Attacking Midfield,1995-03-21,both,2027-12-31,4000000.0,2027-01-02
+1168008,Isaiah Jones,Nashville SC,MLS1,Central Midfield,2006-04-08,right,2027-12-31,,2027-01-02
+356497,Jeison Palacios,Nashville SC,MLS1,Centre-Back,1994-03-20,right,2028-06-30,500000.0,2027-01-02
+1214906,Malachi Jones,Nashville SC,MLS1,Left Winger,2003-09-23,left,2027-12-31,500000.0,2027-01-02
+658529,Maxwell Woledzi,Nashville SC,MLS1,Centre-Back,2001-07-02,right,2028-12-31,5000000.0,2027-01-02
+1152155,Owen Presthus,Nashville SC,MLS1,Right-Back,2006-02-21,both,2027-06-30,50000.0,2027-01-02
+867762,Patrick Yazbek,Nashville SC,MLS1,Central Midfield,2002-04-05,right,2027-12-31,3500000.0,2027-01-02
+793957,Reed Baker-Whiting,Nashville SC,MLS1,Left-Back,2005-03-31,right,2028-12-31,2500000.0,2027-01-02
+398402,Sam Surridge,Nashville SC,MLS1,Centre-Forward,1998-07-28,right,2028-06-30,8000000.0,2027-01-02
+1088718,Shak Mohammed,Nashville SC,MLS1,Right Winger,2003-08-27,,2027-06-30,150000.0,2027-01-02
+746834,Thomas Williams,Nashville SC,MLS1,Centre-Back,2004-08-15,,2027-12-31,175000.0,2027-01-02
+799682,Warren Madrigal,Nashville SC,MLS1,Left Winger,2004-07-24,right,2029-06-30,2000000.0,2027-01-02
+1022044,Will Mackay,Nashville SC,MLS1,Goalkeeper,2008-03-21,,,,2027-01-02
+989980,Xavier Valdez,Nashville SC,MLS1,Goalkeeper,2003-11-23,right,2027-12-31,75000.0,2027-01-02
+1151028,Zidane Yáñez,Nashville SC,MLS1,Centre-Forward,2008-01-26,right,2028-12-31,,2027-01-02
+600481,Alhassan Yusuf,New England Revolution,MLS1,Central Midfield,2000-07-20,right,2027-12-31,3500000.0,2027-01-02
+940016,Brooklyn Raines,New England Revolution,MLS1,Central Midfield,2005-03-11,right,2029-06-30,8000000.0,2027-01-02
+127987,Carles Gil,New England Revolution,MLS1,Attacking Midfield,1992-11-22,left,2028-06-30,1500000.0,2027-01-02
+889425,Cody Baker,New England Revolution,MLS1,Right-Back,2004-01-04,right,2027-12-31,200000.0,2027-01-02
+1150821,Cristiano Oliveira,New England Revolution,MLS1,Attacking Midfield,2008-03-30,right,2029-12-31,125000.0,2027-01-02
+1050888,Damario McIntosh,New England Revolution,MLS1,Right-Back,2007-08-17,right,2028-12-31,,2027-01-02
+1360939,Donovan Parisian,New England Revolution,MLS1,Goalkeeper,2004-09-27,,2027-12-31,100000.0,2027-01-02
+703460,Dor Turgeman,New England Revolution,MLS1,Centre-Forward,2003-10-24,both,2028-12-31,5000000.0,2027-01-02
+249030,Dániel Gazdag,New England Revolution,MLS1,Attacking Midfield,1996-03-02,right,2027-12-31,2000000.0,2027-01-02
+1000301,Ethan Kohler,New England Revolution,MLS1,Centre-Back,2005-05-20,right,2029-06-30,2000000.0,2027-01-02
+627205,Griffin Yow,New England Revolution,MLS1,Right Winger,2002-09-25,right,2029-06-30,1500000.0,2027-01-02
+945017,Ilay Feingold,New England Revolution,MLS1,Right-Back,2004-08-23,right,2027-12-31,3000000.0,2027-01-02
+417346,Jack Harrison,New England Revolution,MLS1,Left Winger,1996-11-20,left,2030-06-30,5000000.0,2027-01-02
+349707,Jackson Yueill,New England Revolution,MLS1,Central Midfield,1997-03-19,,2027-12-31,800000.0,2027-01-02
+866086,Joshua Wynder,New England Revolution,MLS1,Centre-Back,2005-05-02,right,2027-06-30,1200000.0,2027-01-02
+1383098,Judah Siqueira,New England Revolution,MLS1,Central Midfield,2009-03-27,,2028-06-30,200000.0,2027-01-02
+606872,Leonardo Campana,New England Revolution,MLS1,Centre-Forward,2000-07-24,left,2027-12-31,2000000.0,2027-01-02
+1022383,Luca Langoni,New England Revolution,MLS1,Right Winger,2002-02-09,right,2027-12-31,5000000.0,2027-01-02
+402004,Mamadou Fofana,New England Revolution,MLS1,Centre-Back,1998-01-21,both,2027-12-31,2000000.0,2027-01-02
+893664,Marcos Zambrano,New England Revolution,MLS1,Centre-Forward,2005-01-20,right,2027-12-31,150000.0,2027-01-02
+354613,Matt Polster,New England Revolution,MLS1,Defensive Midfield,1993-06-08,right,2027-12-31,400000.0,2027-01-02
+425306,Matt Turner,New England Revolution,MLS1,Goalkeeper,1994-06-24,right,2027-12-31,2000000.0,2027-01-02
+1016918,Peyton Miller,New England Revolution,MLS1,Left-Back,2007-11-08,left,2029-06-30,10000000.0,2027-01-02
+1245612,Tylon Smith,New England Revolution,MLS1,Centre-Back,2005-05-09,right,2027-06-30,200000.0,2027-01-02
+393327,Will Sands,New England Revolution,MLS1,Left-Back,2000-07-06,left,2030-06-30,1800000.0,2027-01-02
+907131,Agustín Ojeda,New York City FC,MLS1,Left Winger,2004-06-19,right,2028-12-31,10000000.0,2027-01-02
+385918,Aiden O'Neill,New York City FC,MLS1,Defensive Midfield,1998-07-04,right,2028-12-31,3000000.0,2027-01-02
+479870,Alonso Martínez,New York City FC,MLS1,Centre-Forward,1998-10-15,right,2027-12-31,4000000.0,2027-01-02
+491536,Andrés Perea,New York City FC,MLS1,Defensive Midfield,2000-11-14,right,2028-06-30,2500000.0,2027-01-02
+852024,Bénie Traoré,New York City FC,MLS1,Left Winger,2002-11-30,right,2030-06-30,6000000.0,2027-01-02
+1009730,Drew Baiera,New York City FC,MLS1,Right-Back,2007-02-28,,2027-12-31,200000.0,2027-01-02
+367436,Greg Ranjitsingh,New York City FC,MLS1,Goalkeeper,1993-07-18,,2028-06-30,75000.0,2027-01-02
+321070,Hannes Wolf,New York City FC,MLS1,Right Winger,1999-04-16,left,2027-12-31,5000000.0,2027-01-02
+1158466,Jacob Arroyave,New York City FC,MLS1,Central Midfield,2007-11-12,,2027-12-31,,2027-01-02
+393321,James Sands,New York City FC,MLS1,Defensive Midfield,2000-07-06,right,2030-06-30,5000000.0,2027-01-02
+1042945,Jonathan Shore,New York City FC,MLS1,Central Midfield,2007-04-13,,2027-12-31,2500000.0,2027-01-02
+673432,Jovan Mijatovic,New York City FC,MLS1,Centre-Forward,2005-07-11,left,2028-12-31,1200000.0,2027-01-02
+984053,Julián Fernández,New York City FC,MLS1,Right Winger,2004-01-30,left,2027-12-31,3800000.0,2027-01-02
+691326,Kai Trewin,New York City FC,MLS1,Defensive Midfield,2001-05-18,right,2029-06-30,1800000.0,2027-01-02
+437874,Kevin O'Toole,New York City FC,MLS1,Left-Back,1998-12-14,left,2029-06-30,1200000.0,2027-01-02
+500309,Matt Freese,New York City FC,MLS1,Goalkeeper,1998-09-02,right,2030-12-31,2500000.0,2027-01-02
+1249896,Max Murray,New York City FC,MLS1,Centre-Back,2002-04-08,right,2027-12-31,150000.0,2027-01-02
+822074,Mitja Ilenič,New York City FC,MLS1,Right-Back,2004-12-26,right,2026-12-31,1200000.0,2027-01-02
+989968,Máximo Carrizo,New York City FC,MLS1,Central Midfield,2008-02-28,left,2027-12-31,400000.0,2027-01-02
+1377781,Nico Cavallo,New York City FC,MLS1,Left-Back,2001-12-27,,2027-12-31,600000.0,2027-01-02
+739315,Nicolás Fernández Mercau,New York City FC,MLS1,Centre-Forward,2000-01-11,left,2029-12-31,12000000.0,2027-01-02
+1238722,Peter Molinari,New York City FC,MLS1,Defensive Midfield,2009-01-28,right,2028-12-31,,2027-01-02
+792345,Raul Gustavo,New York City FC,MLS1,Centre-Back,1999-04-24,left,2027-12-31,1500000.0,2027-01-02
+677512,Talles Magno,New York City FC,MLS1,Left Winger,2002-06-26,right,2027-12-31,3500000.0,2027-01-02
+627200,Tayvon Gray,New York City FC,MLS1,Right-Back,2002-08-19,right,2029-06-30,3000000.0,2027-01-02
+465105,Tomás Romero,New York City FC,MLS1,Goalkeeper,2000-12-19,right,2028-06-30,150000.0,2027-01-02
+125781,Antoine Griezmann,Orlando City SC,MLS1,Second Striker,1991-03-21,left,2028-06-30,6000000.0,2027-01-02
+1272232,Bernardo Rhein,Orlando City SC,MLS1,Left-Back,2007-09-21,,2028-06-30,400000.0,2027-01-02
+491596,Braian Ojeda,Orlando City SC,MLS1,Defensive Midfield,2000-06-27,right,2029-06-30,4000000.0,2027-01-02
+1341173,Clovis Archange,Orlando City SC,MLS1,Centre-Back,2008-07-01,,2027-12-31,,2027-01-02
+1245667,Colin Guske,Orlando City SC,MLS1,Defensive Midfield,2007-01-29,right,2027-12-31,400000.0,2027-01-02
+638741,Daryl Dike,Orlando City SC,MLS1,Centre-Forward,2000-06-03,right,2027-06-30,1000000.0,2027-01-02
+371864,David Brekalo,Orlando City SC,MLS1,Centre-Back,1998-12-03,right,2027-12-31,3500000.0,2027-01-02
+469135,Eduard Atuesta,Orlando City SC,MLS1,Central Midfield,1997-06-18,right,2029-06-30,3500000.0,2027-01-02
+405187,Griffin Dorsey,Orlando City SC,MLS1,Right-Back,1999-03-05,right,2028-06-30,1800000.0,2027-01-02
+1056807,Gustavo Caraballo,Orlando City SC,MLS1,Right Winger,2008-08-29,left,2027-12-31,250000.0,2027-01-02
+1503054,Harvey Sarajian,Orlando City SC,MLS1,Left Winger,2005-01-26,,2028-06-30,200000.0,2027-01-02
+1012174,Iago Teodoro,Orlando City SC,MLS1,Centre-Back,2005-04-18,right,2029-06-30,2500000.0,2027-01-02
+498686,Iván Angulo,Orlando City SC,MLS1,Left Winger,1999-03-22,right,2026-12-31,4000000.0,2027-01-02
+750807,Javier Otero,Orlando City SC,MLS1,Goalkeeper,2002-11-18,,2027-12-31,150000.0,2027-01-02
+813063,Joran Gerbet,Orlando City SC,MLS1,Defensive Midfield,2001-06-30,,2027-12-31,500000.0,2027-01-02
+1008429,Justin Ellis,Orlando City SC,MLS1,Centre-Forward,2007-05-14,right,2027-06-30,8000000.0,2027-01-02
+1253921,Luis Otávio,Orlando City SC,MLS1,Defensive Midfield,2007-04-12,right,2028-06-30,5000000.0,2027-01-02
+395928,Marco Pašalić,Orlando City SC,MLS1,Right Winger,2000-09-14,left,2027-12-31,5000000.0,2027-01-02
+440988,Martín Ojeda,Orlando City SC,MLS1,Attacking Midfield,1998-11-27,left,2029-06-30,9000000.0,2027-01-02
+189014,Maxime Crépeau,Orlando City SC,MLS1,Goalkeeper,1994-05-11,right,2028-06-30,1500000.0,2027-01-02
+938123,Nicolás Rodríguez,Orlando City SC,MLS1,Right Winger,2004-04-25,left,2027-12-31,700000.0,2027-01-02
+999129,Nolan Miller,Orlando City SC,MLS1,Centre-Back,2004-08-03,,2027-06-30,500000.0,2027-01-02
+1083095,Tiago,Orlando City SC,MLS1,Left Winger,2005-04-08,right,2028-06-30,3500000.0,2027-01-02
+1363136,Tristan Himes,Orlando City SC,MLS1,Goalkeeper,2003-07-15,,2027-06-30,,2027-01-02
+1214898,Tyrese Spicer,Orlando City SC,MLS1,Left Winger,2000-12-04,left,2028-06-30,800000.0,2027-01-02
+1110258,Vinícius Nogueira,Orlando City SC,MLS1,Left-Back,2001-12-11,left,2027-06-30,1500000.0,2027-01-02
+1049104,Zakaria Taifi,Orlando City SC,MLS1,Right-Back,2005-10-01,right,2027-12-31,1000000.0,2027-01-02
+860812,Agustín Anello,Philadelphia Union,MLS1,Left Winger,2002-04-22,right,2029-06-30,1500000.0,2027-01-02
+244149,Andre Blake,Philadelphia Union,MLS1,Goalkeeper,1990-11-21,right,2027-12-31,300000.0,2027-01-02
+1006612,Andrew Rick,Philadelphia Union,MLS1,Goalkeeper,2006-01-30,,2028-12-31,300000.0,2027-01-02
+972143,Ben Bender,Philadelphia Union,MLS1,Central Midfield,2001-03-07,right,2027-06-30,500000.0,2027-01-02
+1110360,Bruno Damiani,Philadelphia Union,MLS1,Centre-Forward,2002-04-18,left,2028-12-31,4000000.0,2027-01-02
+1008440,CJ Olney Jr.,Philadelphia Union,MLS1,Left Midfield,2006-12-16,right,2028-12-31,250000.0,2027-01-02
+1009732,Cavan Sullivan,Philadelphia Union,MLS1,Right Midfield,2009-09-28,left,2028-12-31,15000000.0,2027-01-02
+628834,Danley Jean Jacques,Philadelphia Union,MLS1,Defensive Midfield,2000-05-20,right,2029-06-30,4000000.0,2027-01-02
+1022814,Eddy Davis III,Philadelphia Union,MLS1,Centre-Forward,2006-06-17,right,2027-12-31,200000.0,2027-01-02
+1309585,Ezekiel Alladoh,Philadelphia Union,MLS1,Centre-Forward,2005-09-13,left,2028-12-31,3000000.0,2027-01-02
+1279774,Finn Sundstrom,Philadelphia Union,MLS1,Centre-Back,2006-11-19,,2028-12-31,200000.0,2027-01-02
+999299,Frankie Westfield,Philadelphia Union,MLS1,Right-Back,2005-12-09,right,2028-12-31,5000000.0,2027-01-02
+1280147,Geiner Martínez,Philadelphia Union,MLS1,Centre-Back,2003-01-09,right,2028-06-30,500000.0,2027-01-02
+497142,George Marks,Philadelphia Union,MLS1,Goalkeeper,1999-11-10,,2027-06-30,100000.0,2027-01-02
+469860,Indiana Vassilev,Philadelphia Union,MLS1,Right Winger,2001-02-16,left,2028-12-31,3500000.0,2027-01-02
+403690,Japhet Sery Larsen,Philadelphia Union,MLS1,Centre-Back,2000-04-10,right,2029-06-30,1200000.0,2027-01-02
+565000,Jesús Bueno,Philadelphia Union,MLS1,Defensive Midfield,1999-04-15,right,2026-12-31,800000.0,2027-01-02
+699208,Jovan Lukić,Philadelphia Union,MLS1,Central Midfield,2002-01-20,right,2029-06-30,5000000.0,2027-01-02
+357842,Kai Wagner,Philadelphia Union,MLS1,Left-Back,1997-02-15,left,2029-06-30,3000000.0,2027-01-02
+1009733,Kellan LeBlanc,Philadelphia Union,MLS1,Right Midfield,2008-03-17,,2030-12-31,,2027-01-02
+1315993,Malik Jakupović,Philadelphia Union,MLS1,Centre-Forward,2009-06-24,right,2030-06-30,5000000.0,2027-01-02
+637271,Milan Iloski,Philadelphia Union,MLS1,Centre-Forward,1999-07-29,right,2027-12-31,5000000.0,2027-01-02
+610627,Nathan Harriel,Philadelphia Union,MLS1,Right-Back,2001-04-23,right,2029-06-30,3000000.0,2027-01-02
+1007391,Neil Pierre,Philadelphia Union,MLS1,Centre-Back,2007-10-19,right,2031-06-30,10000000.0,2027-01-02
+1117720,Philippe Ndinga,Philadelphia Union,MLS1,Left-Back,2005-06-03,right,2029-06-30,1000000.0,2027-01-02
+1415136,Pierce Holbrook,Philadelphia Union,MLS1,Goalkeeper,2003-04-10,,2027-06-30,,2027-01-02
+795232,Quinn Sullivan,Philadelphia Union,MLS1,Central Midfield,2004-03-27,right,2027-12-31,8000000.0,2027-01-02
+1159253,Sal Olivas,Philadelphia Union,MLS1,Centre-Forward,2006-07-11,,2028-12-31,100000.0,2027-01-02
+1382108,Stas Korzeniowski,Philadelphia Union,MLS1,Centre-Forward,2003-01-30,,2027-12-31,300000.0,2027-01-02
+1013240,Alex Bonetig,Portland Timbers,MLS1,Centre-Back,2002-08-20,left,2028-06-30,1500000.0,2027-01-02
+798687,Antony,Portland Timbers,MLS1,Left Winger,2001-09-08,right,2027-12-31,5000000.0,2027-01-02
+329713,Ariel Lassiter,Portland Timbers,MLS1,Right Winger,1994-09-27,both,2027-12-31,500000.0,2027-01-02
+562389,Brandon Bye,Portland Timbers,MLS1,Right-Back,1995-11-29,,2027-12-31,1500000.0,2027-01-02
+605144,Cole Bassett,Portland Timbers,MLS1,Attacking Midfield,2001-07-28,both,2027-12-31,3500000.0,2027-01-02
+719442,David Da Costa,Portland Timbers,MLS1,Attacking Midfield,2001-01-05,right,2028-12-31,7000000.0,2027-01-02
+77163,Diego Chará,Portland Timbers,MLS1,Central Midfield,1986-04-05,right,2027-06-30,100000.0,2027-01-02
+1279978,Eric Izoita,Portland Timbers,MLS1,Central Midfield,2007-09-08,,2028-06-30,1000000.0,2027-01-02
+245315,Eric Miller,Portland Timbers,MLS1,Right-Back,1993-01-15,right,2027-06-30,150000.0,2027-01-02
+724809,Finn Surman,Portland Timbers,MLS1,Centre-Back,2003-09-23,right,2027-12-31,6000000.0,2027-01-02
+1346952,Gage Guerra,Portland Timbers,MLS1,Centre-Forward,2002-12-21,,2027-12-31,400000.0,2027-01-02
+617576,Hunter Sulte,Portland Timbers,MLS1,Goalkeeper,2002-04-25,,2028-06-30,150000.0,2027-01-02
+1372673,Ian Smith,Portland Timbers,MLS1,Left-Back,2002-07-26,left,2027-12-31,600000.0,2027-01-02
+429217,James Pantemis,Portland Timbers,MLS1,Goalkeeper,1997-02-21,,2030-06-30,1000000.0,2027-01-02
+659838,Jimer Fory,Portland Timbers,MLS1,Left-Back,2002-05-24,left,2028-12-31,2000000.0,2027-01-02
+348630,Joao Ortiz,Portland Timbers,MLS1,Defensive Midfield,1996-05-01,,2027-12-31,1500000.0,2027-01-02
+441738,Joel Waterman,Portland Timbers,MLS1,Centre-Back,1996-01-24,right,2027-12-31,1500000.0,2027-01-02
+662451,José Caicedo,Portland Timbers,MLS1,Defensive Midfield,2002-05-23,right,2030-06-30,3500000.0,2027-01-02
+659826,Juan Mosquera,Portland Timbers,MLS1,Right-Back,2002-09-05,right,2027-12-31,3000000.0,2027-01-02
+499859,Kristoffer Velde,Portland Timbers,MLS1,Left Winger,1999-09-09,right,2028-12-31,6000000.0,2027-01-02
+428745,Ronald Hernández,Portland Timbers,MLS1,Right-Back,1997-09-21,right,2027-06-30,800000.0,2027-01-02
+886748,Sam Joseph,Portland Timbers,MLS1,Goalkeeper,2003-07-09,,2028-06-30,,2027-01-02
+1046965,Sawyer Jura,Portland Timbers,MLS1,Right-Back,2006-03-09,,2027-12-31,,2027-01-02
+207015,Vincent Janssen,Portland Timbers,MLS1,Centre-Forward,1994-06-15,left,2028-06-30,3000000.0,2027-01-02
+1242126,Aiden Hezarkhani,Real Salt Lake City,MLS1,Right Winger,2007-06-28,right,2028-12-31,5000000.0,2027-01-02
+1368117,Antonio Riquelme,Real Salt Lake City,MLS1,Central Midfield,2008-08-08,,2029-12-31,,2027-01-02
+1109953,Ariath Piol,Real Salt Lake City,MLS1,Centre-Forward,2004-10-11,right,2027-12-31,400000.0,2027-01-02
+1011269,Chance Cowell,Real Salt Lake City,MLS1,Left Winger,2008-07-05,right,2028-12-31,,2027-01-02
+255916,DeAndre Yedlin,Real Salt Lake City,MLS1,Right-Back,1993-07-09,right,2027-12-31,500000.0,2027-01-02
+880626,Diego Luna,Real Salt Lake City,MLS1,Left Midfield,2003-09-07,right,2027-12-31,6000000.0,2027-01-02
+987508,Diego Rocío,Real Salt Lake City,MLS1,Right Winger,2007-09-05,right,2028-12-31,,2027-01-02
+699488,Dominik Marczuk,Real Salt Lake City,MLS1,Right Winger,2003-11-01,both,2027-12-31,1200000.0,2027-01-02
+999057,Dušan Žagar,Real Salt Lake City,MLS1,Left Winger,2006-10-28,right,2029-06-30,1500000.0,2027-01-02
+670168,Emeka Eneli,Real Salt Lake City,MLS1,Defensive Midfield,1999-10-18,,2028-12-31,1500000.0,2027-01-02
+1002551,Gio Villa,Real Salt Lake City,MLS1,Right-Back,2008-01-03,right,2028-12-31,,2027-01-02
+892004,Griffin Dillon,Real Salt Lake City,MLS1,Central Midfield,2003-04-25,,2027-12-31,600000.0,2027-01-02
+1214849,Jason Shokalook,Real Salt Lake City,MLS1,Centre-Forward,2002-09-30,,2027-12-31,250000.0,2027-01-02
+989937,Juan Jose Arias,Real Salt Lake City,MLS1,Centre-Back,2004-01-08,right,2029-06-30,1200000.0,2027-01-02
+446106,Juan Manuel Sanabria,Real Salt Lake City,MLS1,Left-Back,2000-03-29,left,2030-06-30,4000000.0,2027-01-02
+334597,Justen Glad,Real Salt Lake City,MLS1,Centre-Back,1997-02-28,,2027-12-31,3000000.0,2027-01-02
+746830,Kobi Henry,Real Salt Lake City,MLS1,Centre-Back,2004-04-26,right,2027-12-31,800000.0,2027-01-02
+1357578,Lineker Rodrigues,Real Salt Lake City,MLS1,Centre-Forward,2002-03-12,,2027-06-30,150000.0,2027-01-02
+921995,Luc De Fougerolles,Real Salt Lake City,MLS1,Centre-Back,2005-10-12,right,2027-06-30,8000000.0,2027-01-02
+1054541,Luca Moisa,Real Salt Lake City,MLS1,Central Midfield,2008-04-20,,2027-12-31,600000.0,2027-01-02
+511534,Lukas Engel,Real Salt Lake City,MLS1,Left-Back,1998-12-14,left,2028-06-30,3000000.0,2027-01-02
+1368116,Max Kerkvliet,Real Salt Lake City,MLS1,Goalkeeper,2005-10-01,,2027-12-31,,2027-01-02
+691786,Morgan Guilavogui,Real Salt Lake City,MLS1,Right Winger,1998-03-10,right,2029-06-30,5000000.0,2027-01-02
+343334,Noel Caliskan,Real Salt Lake City,MLS1,Central Midfield,2000-08-29,,2029-06-30,2500000.0,2027-01-02
+1054495,Omar Marquez,Real Salt Lake City,MLS1,Right Winger,2008-02-21,right,2028-12-31,,2027-01-02
+1007389,Owen Anderson,Real Salt Lake City,MLS1,Attacking Midfield,2007-06-06,right,2028-12-31,125000.0,2027-01-02
+103916,Rafael Cabral,Real Salt Lake City,MLS1,Goalkeeper,1990-05-20,right,2027-12-31,200000.0,2027-01-02
+644781,Sam Junqua,Real Salt Lake City,MLS1,Left-Back,1996-11-09,left,2028-06-30,800000.0,2027-01-02
+1090787,Sergi Solans,Real Salt Lake City,MLS1,Centre-Forward,2003-02-26,right,2030-06-30,8000000.0,2027-01-02
+241501,Stijn Spierings,Real Salt Lake City,MLS1,Central Midfield,1996-03-12,right,2028-06-30,1800000.0,2027-01-02
+513963,Taylor Booth,Real Salt Lake City,MLS1,Right Winger,2001-05-31,right,2027-06-30,800000.0,2027-01-02
+1407404,Van Parker,Real Salt Lake City,MLS1,Right Winger,2009-01-29,,2030-06-30,,2027-01-02
+884244,AJ Marcucci,Red Bull New York,MLS1,Goalkeeper,1999-07-31,,2029-12-31,150000.0,2027-01-02
+1193844,Adri Mehmeti,Red Bull New York,MLS1,Defensive Midfield,2009-04-06,right,2028-12-31,10000000.0,2027-01-02
+1019928,Aiden Jarvis,Red Bull New York,MLS1,Central Midfield,2006-11-14,right,2028-12-31,,2027-01-02
+1056759,Andy Rojas,Red Bull New York,MLS1,Left Winger,2005-12-05,right,2028-12-31,800000.0,2027-01-02
+699461,Cameron Harper,Red Bull New York,MLS1,Right Winger,2001-11-19,right,2027-12-31,600000.0,2027-01-02
+1386480,Dennis Nelich,Red Bull New York,MLS1,Left Winger,2008-03-03,,2028-06-30,200000.0,2027-01-02
+638385,Dylan Nealis,Red Bull New York,MLS1,Right-Back,1998-07-30,right,2027-12-31,2000000.0,2027-01-02
+111078,Emil Forsberg,Red Bull New York,MLS1,Left Winger,1991-10-23,right,2027-06-30,1500000.0,2027-01-02
+242284,Ethan Horvath,Red Bull New York,MLS1,Goalkeeper,1995-06-09,right,2027-06-30,1000000.0,2027-01-02
+640852,Jahkeele Marshall-Rutty,Red Bull New York,MLS1,Right-Back,2004-06-16,,2027-12-31,3000000.0,2027-01-02
+950873,Jorge Ruvalcaba,Red Bull New York,MLS1,Left Winger,2001-07-23,right,2030-06-30,6000000.0,2027-01-02
+1054470,Julian Hall,Red Bull New York,MLS1,Centre-Forward,2008-03-24,right,2030-06-30,12000000.0,2027-01-02
+1097930,Julián Bazán,Red Bull New York,MLS1,Centre-Back,2005-11-25,right,2028-06-30,1200000.0,2027-01-02
+796429,Justin Che,Red Bull New York,MLS1,Right-Back,2003-11-18,right,2028-12-31,1500000.0,2027-01-02
+1273983,Matthew Dos Santos,Red Bull New York,MLS1,Left-Back,2008-06-05,left,2029-06-30,5000000.0,2027-01-02
+1226831,Mijahir Jiménez,Red Bull New York,MLS1,Centre-Forward,2007-03-28,,2028-06-30,800000.0,2027-01-02
+1143504,Mohammed Sofo,Red Bull New York,MLS1,Left Winger,2004-11-30,right,2027-12-31,2000000.0,2027-01-02
+1202094,Nehuén Benedetti,Red Bull New York,MLS1,Central Midfield,2005-02-24,right,2029-12-31,100000.0,2027-01-02
+1002223,Omar Valencia,Red Bull New York,MLS1,Left-Back,2004-06-08,left,2027-12-31,1000000.0,2027-01-02
+892175,Rafael Mosquera,Red Bull New York,MLS1,Left Winger,2005-05-24,left,2028-12-31,300000.0,2027-01-02
+452392,Robert Voloder,Red Bull New York,MLS1,Centre-Back,2001-05-09,left,2028-12-31,600000.0,2027-01-02
+1135739,Ronald Donkor,Red Bull New York,MLS1,Central Midfield,2004-11-20,,2030-06-30,4000000.0,2027-01-02
+1511477,Sekou Kone,Red Bull New York,MLS1,Defensive Midfield,2007-02-09,,2028-06-30,1000000.0,2027-01-02
+817115,Serge Ngoma,Red Bull New York,MLS1,Right Winger,2005-07-09,right,2027-12-31,300000.0,2027-01-02
+1132396,Tanner Rosborough,Red Bull New York,MLS1,Centre-Forward,2008-03-21,,2028-12-31,200000.0,2027-01-02
+1193840,Tobias Szewczyk,Red Bull New York,MLS1,Goalkeeper,2009-01-26,right,2029-12-31,,2027-01-02
+886501,Wiktor Bogacz,Red Bull New York,MLS1,Centre-Forward,2004-07-14,both,2028-12-31,1000000.0,2027-01-02
+763798,Alejandro Alvarado,San Diego FC,MLS1,Central Midfield,2003-07-29,right,2027-12-31,600000.0,2027-01-02
+342389,Anders Dreyer,San Diego FC,MLS1,Right Winger,1998-05-02,left,2029-06-30,15000000.0,2027-01-02
+161671,Aníbal Godoy,San Diego FC,MLS1,Defensive Midfield,1990-02-10,left,2028-06-30,100000.0,2027-01-02
+1516901,Bryan Zamblé,San Diego FC,MLS1,Left Winger,2008-02-19,,2027-06-30,1200000.0,2027-01-02
+532096,CJ dos Santos,San Diego FC,MLS1,Goalkeeper,2000-08-24,right,2027-12-31,1000000.0,2027-01-02
+321155,Christopher McVey,San Diego FC,MLS1,Centre-Back,1997-04-12,right,2027-12-31,2000000.0,2027-01-02
+447482,Dagur Dan Þórhallsson,San Diego FC,MLS1,Right-Back,2000-05-02,right,2028-06-30,1200000.0,2027-01-02
+1388879,David Mimbang,San Diego FC,MLS1,Central Midfield,2008-08-15,right,2027-06-30,150000.0,2027-01-02
+1010300,David Vazquez,San Diego FC,MLS1,Right Midfield,2006-02-22,left,2027-12-31,2000000.0,2027-01-02
+978562,Duran Ferree,San Diego FC,MLS1,Goalkeeper,2006-09-28,right,2027-12-31,1200000.0,2027-01-02
+645589,Elias Achouri,San Diego FC,MLS1,Left Winger,1999-02-10,right,2029-06-30,3000000.0,2027-01-02
+813107,Gabriel Pirani,San Diego FC,MLS1,Attacking Midfield,2002-04-12,right,2027-12-31,1500000.0,2027-01-02
+316889,Hirving Lozano,San Diego FC,MLS1,Left Winger,1995-07-30,right,2028-12-31,2500000.0,2027-01-02
+1371974,Ian Pilcher,San Diego FC,MLS1,Centre-Back,2003-03-21,left,2027-12-31,500000.0,2027-01-02
+257324,Jeppe Tverskov,San Diego FC,MLS1,Defensive Midfield,1993-03-12,right,2027-12-31,500000.0,2027-01-02
+1234665,Kieran Sargeant,San Diego FC,MLS1,Left-Back,2003-05-15,left,2027-06-30,1500000.0,2027-01-02
+1355954,Manu Duah,San Diego FC,MLS1,Centre-Back,2005-06-05,,2030-06-30,3500000.0,2027-01-02
+269878,Marcus Ingvartsen,San Diego FC,MLS1,Centre-Forward,1996-01-04,left,2027-12-31,4000000.0,2027-01-02
+407663,Onni Valakari,San Diego FC,MLS1,Attacking Midfield,1999-08-18,left,2028-12-31,5000000.0,2027-01-02
+994258,Oscar Verhoeven,San Diego FC,MLS1,Right-Back,2006-05-31,right,2027-12-31,2000000.0,2027-01-02
+951659,Osvald Søe,San Diego FC,MLS1,Centre-Back,2005-11-05,right,2028-06-30,500000.0,2027-01-02
+351477,Pablo Sisniega,San Diego FC,MLS1,Goalkeeper,1995-07-07,right,2027-06-30,150000.0,2027-01-02
+994266,Pedro Soma,San Diego FC,MLS1,Defensive Midfield,2006-06-30,both,2027-12-31,800000.0,2027-01-02
+994607,Remi Okunlola,San Diego FC,MLS1,Right-Back,2005-06-22,,2029-06-30,,2027-01-02
+904001,Alejandro Cano,San Jose Earthquakes,MLS1,Centre-Back,2004-05-21,right,2028-06-30,,2027-01-02
+201574,Angus Gunn,San Jose Earthquakes,MLS1,Goalkeeper,1996-01-22,right,2030-06-30,1000000.0,2027-01-02
+1245678,Beau Leroux,San Jose Earthquakes,MLS1,Central Midfield,2003-08-31,,2028-06-30,4000000.0,2027-01-02
+736752,Benji Kikanović,San Jose Earthquakes,MLS1,Right-Back,2000-01-06,right,2029-06-30,1200000.0,2027-01-02
+262999,Cristian Arango,San Jose Earthquakes,MLS1,Centre-Forward,1995-03-09,right,2027-12-31,1200000.0,2027-01-02
+638416,Daniel Munie,San Jose Earthquakes,MLS1,Centre-Back,2000-02-10,right,2028-12-31,3000000.0,2027-01-02
+672100,Darius Johnson,San Jose Earthquakes,MLS1,Left Winger,2000-03-15,right,2027-06-30,175000.0,2027-01-02
+367552,Dave Romney,San Jose Earthquakes,MLS1,Centre-Back,1993-06-12,,2027-06-30,400000.0,2027-01-02
+637146,DeJuan Jones,San Jose Earthquakes,MLS1,Left-Back,1997-06-24,right,2027-12-31,2000000.0,2027-01-02
+354886,Earl Edwards Jr.,San Jose Earthquakes,MLS1,Goalkeeper,1992-01-24,,2027-06-30,100000.0,2027-01-02
+260655,Eduard Löwen,San Jose Earthquakes,MLS1,Central Midfield,1997-01-28,right,2028-06-30,4000000.0,2027-01-02
+994264,Edwyn Mendoza,San Jose Earthquakes,MLS1,Defensive Midfield,2006-05-03,right,2027-12-31,,2027-01-02
+795230,Jack Jasinski,San Jose Earthquakes,MLS1,Right-Back,2003-12-04,,2027-06-30,600000.0,2027-01-02
+405189,Jack Maher,San Jose Earthquakes,MLS1,Centre-Back,1999-10-28,,2027-12-31,1800000.0,2027-01-02
+1214952,Jamar Ricketts,San Jose Earthquakes,MLS1,Left-Back,2001-10-24,left,2029-06-30,1200000.0,2027-01-02
+1193846,Kaedren Spivey,San Jose Earthquakes,MLS1,Central Midfield,2009-05-28,right,2028-12-31,,2027-01-02
+1038441,Luka Jovanović,San Jose Earthquakes,MLS1,Centre-Forward,2005-05-20,right,2028-06-30,1000000.0,2027-01-02
+1356043,Max Floriani,San Jose Earthquakes,MLS1,Centre-Back,2003-02-06,right,2027-12-31,300000.0,2027-01-02
+1015639,Nick Fernández,San Jose Earthquakes,MLS1,Defensive Midfield,2001-12-22,right,2027-12-31,600000.0,2027-01-02
+973420,Niko Tsakiris,San Jose Earthquakes,MLS1,Central Midfield,2005-06-19,left,2029-06-30,8000000.0,2027-01-02
+972453,Ousseni Bouda,San Jose Earthquakes,MLS1,Right Winger,2000-04-28,right,2027-12-31,3000000.0,2027-01-02
+855145,Preston Judd,San Jose Earthquakes,MLS1,Centre-Forward,1999-05-28,,2029-06-30,5000000.0,2027-01-02
+1365590,Reid Roberts,San Jose Earthquakes,MLS1,Centre-Back,2003-12-09,left,2029-06-30,2500000.0,2027-01-02
+1007386,Rohan Rajagopal,San Jose Earthquakes,MLS1,Defensive Midfield,2007-06-12,right,2027-12-31,,2027-01-02
+434676,Ronaldo Vieira,San Jose Earthquakes,MLS1,Central Midfield,1998-07-19,right,2027-12-31,1500000.0,2027-01-02
+1586036,Samson Kpardeh,San Jose Earthquakes,MLS1,Striker,2005-09-11,,2028-06-30,,2027-01-02
+170527,Timo Werner,San Jose Earthquakes,MLS1,Centre-Forward,1996-03-06,right,2028-06-30,3000000.0,2027-01-02
+1291682,Tomo Allen,San Jose Earthquakes,MLS1,Centre-Forward,2007-07-03,left,2029-06-30,,2027-01-02
+1523066,Zach Bohane,San Jose Earthquakes,MLS1,Right Winger,2004-06-24,,2028-06-30,,2027-01-02
+43228,Albert Rusnák,Seattle Sounders FC,MLS1,Attacking Midfield,1994-07-07,right,2029-06-30,2500000.0,2027-01-02
+635673,Andrew Thomas,Seattle Sounders FC,MLS1,Goalkeeper,1998-09-01,right,2027-12-31,1500000.0,2027-01-02
+354792,Cristian Roldán,Seattle Sounders FC,MLS1,Central Midfield,1995-06-03,right,2027-12-31,3000000.0,2027-01-02
+562494,Danny Musovski,Seattle Sounders FC,MLS1,Centre-Forward,1995-11-30,right,2028-06-30,2000000.0,2027-01-02
+336382,Dejan Joveljić,Seattle Sounders FC,MLS1,Centre-Forward,1999-08-07,right,2030-06-30,5500000.0,2027-01-02
+636081,Hassani Dotson,Seattle Sounders FC,MLS1,Central Midfield,1997-08-06,right,2028-06-30,2500000.0,2027-01-02
+507901,Jackson Ragen,Seattle Sounders FC,MLS1,Centre-Back,1998-09-24,,2027-12-31,2500000.0,2027-01-02
+474249,Jesús Ferreira,Seattle Sounders FC,MLS1,Centre-Forward,2000-12-24,right,2027-12-31,4000000.0,2027-01-02
+337807,Jordan Morris,Seattle Sounders FC,MLS1,Centre-Forward,1994-10-26,right,2027-12-31,2000000.0,2027-01-02
+1129770,Kalani Kossa-Rienzi,Seattle Sounders FC,MLS1,Right-Back,2002-06-27,right,2030-06-30,1500000.0,2027-01-02
+1002283,Max Anchor,Seattle Sounders FC,MLS1,Goalkeeper,2004-07-21,,2027-06-30,150000.0,2027-01-02
+619303,Nikola Petković,Seattle Sounders FC,MLS1,Central Midfield,2003-02-23,right,2027-12-31,800000.0,2027-01-02
+436332,Nouhou,Seattle Sounders FC,MLS1,Left-Back,1997-06-23,left,2029-06-30,3000000.0,2027-01-02
+189876,Paul Arriola,Seattle Sounders FC,MLS1,Right Winger,1995-02-05,right,2027-12-31,1800000.0,2027-01-02
+503092,Paul Rothrock,Seattle Sounders FC,MLS1,Left Winger,1999-01-09,right,2029-06-30,2500000.0,2027-01-02
+618984,Pedro de la Vega,Seattle Sounders FC,MLS1,Right Winger,2001-02-07,right,2027-12-31,1000000.0,2027-01-02
+609381,Peter Kingston,Seattle Sounders FC,MLS1,Defensive Midfield,2001-07-14,right,2027-06-30,800000.0,2027-01-02
+636207,Ryan Sailor,Seattle Sounders FC,MLS1,Centre-Back,1998-11-27,right,2027-06-30,200000.0,2027-01-02
+1123280,Sebastian Gomez,Seattle Sounders FC,MLS1,Attacking Midfield,2006-05-21,right,2029-12-31,800000.0,2027-01-02
+999382,Snyder Brunell,Seattle Sounders FC,MLS1,Defensive Midfield,2007-03-27,both,2028-12-31,3000000.0,2027-01-02
+99617,Stefan Frei,Seattle Sounders FC,MLS1,Goalkeeper,1986-04-20,,2027-06-30,100000.0,2027-01-02
+994256,Stuart Hawkins,Seattle Sounders FC,MLS1,Centre-Back,2006-09-18,,2027-12-31,1500000.0,2027-01-02
+562560,Álex Roldán,Seattle Sounders FC,MLS1,Right-Back,1996-07-28,right,2029-06-30,3000000.0,2027-01-02
+919262,André Luiz,Sporting Kansas City,MLS1,Right Winger,2002-02-23,left,2031-06-30,15000000.0,2027-01-02
+627141,Calvin Harris,Sporting Kansas City,MLS1,Right Winger,2000-03-20,right,2027-06-30,1200000.0,2027-01-02
+666545,Capita,Sporting Kansas City,MLS1,Left Winger,2002-01-10,left,2029-06-30,1800000.0,2027-01-02
+1135016,Cielo Tschantret,Sporting Kansas City,MLS1,Defensive Midfield,2006-02-22,,2027-12-31,50000.0,2027-01-02
+1095789,Diego Borges,Sporting Kansas City,MLS1,Centre-Back,2004-12-15,,2030-06-30,800000.0,2027-01-02
+286596,Emir Karić,Sporting Kansas City,MLS1,Left-Back,1997-06-09,left,2028-06-30,1200000.0,2027-01-02
+1245665,Ian James,Sporting Kansas City,MLS1,Centre-Back,2008-06-06,right,2027-12-31,800000.0,2027-01-02
+1073381,Jack Kortkamp,Sporting Kansas City,MLS1,Goalkeeper,2008-01-28,right,2027-12-31,,2027-01-02
+1130945,Jacob Bartlett,Sporting Kansas City,MLS1,Defensive Midfield,2005-10-07,,2027-12-31,1000000.0,2027-01-02
+658053,Jake Davis,Sporting Kansas City,MLS1,Right-Back,2002-01-03,right,2027-12-31,1800000.0,2027-01-02
+649400,Jansen Miller,Sporting Kansas City,MLS1,Centre-Back,2002-02-10,right,2027-12-31,800000.0,2027-01-02
+1024533,Jayden Reid,Sporting Kansas City,MLS1,Left-Back,2001-08-30,left,2027-12-31,600000.0,2027-01-02
+887792,Justin Reynolds,Sporting Kansas City,MLS1,Right-Back,2004-08-04,right,2027-12-31,200000.0,2027-01-02
+1492798,Kwaku Agyabeng,Sporting Kansas City,MLS1,Central Midfield,2006-06-27,,2028-06-30,1000000.0,2027-01-02
+663424,Lasse Berg Johnsen,Sporting Kansas City,MLS1,Central Midfield,1999-08-18,right,2028-06-30,3000000.0,2027-01-02
+817133,Moisés Mosquera,Sporting Kansas City,MLS1,Centre-Back,2001-05-24,right,2031-06-30,3000000.0,2027-01-02
+922600,Oliver Møller-Jensen,Sporting Kansas City,MLS1,Central Midfield,2003-10-07,,,,2027-01-02
+468540,Or Blorian,Sporting Kansas City,MLS1,Centre-Back,2000-03-07,,2029-06-30,2000000.0,2027-01-02
+797414,Owen Wolff,Sporting Kansas City,MLS1,Central Midfield,2004-12-30,,2031-06-30,4000000.0,2027-01-02
+1007381,Rubén Ramos Jr.,Sporting Kansas City,MLS1,Attacking Midfield,2007-01-22,right,2027-06-30,175000.0,2027-01-02
+1299718,Seymour Reid,Sporting Kansas City,MLS1,Centre-Forward,2008-03-04,right,2027-06-30,400000.0,2027-01-02
+482647,Stefan Cleveland,Sporting Kansas City,MLS1,Goalkeeper,1994-05-25,,2027-12-31,150000.0,2027-01-02
+1246384,Taylor Calheira,Sporting Kansas City,MLS1,Centre-Forward,2002-04-26,,2028-06-30,800000.0,2027-01-02
+1214947,Wyatt Meyer,Sporting Kansas City,MLS1,Centre-Back,2001-01-11,,2027-12-31,800000.0,2027-01-02
+1427160,Zamir Loyo Reynaga,Sporting Kansas City,MLS1,Attacking Midfield,2011-01-20,,2031-06-30,,2027-01-02
+531835,Zorhan Bassong,Sporting Kansas City,MLS1,Central Midfield,1999-05-07,left,2029-06-30,1000000.0,2027-01-02
+368942,Alexandru Mățan,St. Louis CITY SC,MLS1,Attacking Midfield,1999-08-29,right,2029-06-30,2500000.0,2027-01-02
+1010909,Andrew Samuels,St. Louis CITY SC,MLS1,Goalkeeper,2005-03-18,,2027-06-30,,2027-01-02
+236792,Ben Lundt,St. Louis CITY SC,MLS1,Goalkeeper,1995-09-24,right,2027-12-31,200000.0,2027-01-02
+1007384,Caden Glover,St. Louis CITY SC,MLS1,Centre-Forward,2007-03-08,right,2027-12-31,150000.0,2027-01-02
+345577,Carlo Holse,St. Louis CITY SC,MLS1,Attacking Midfield,1999-06-02,left,2029-06-30,6000000.0,2027-01-02
+367423,Chris Durkin,St. Louis CITY SC,MLS1,Defensive Midfield,2000-02-08,right,2028-06-30,3500000.0,2027-01-02
+504189,Conrad Wallem,St. Louis CITY SC,MLS1,Right Midfield,2000-06-09,right,2029-06-30,3500000.0,2027-01-02
+820241,Damion Downs,St. Louis CITY SC,MLS1,Centre-Forward,2004-07-06,right,2027-06-30,3000000.0,2027-01-02
+724413,Daniel Edelman,St. Louis CITY SC,MLS1,Defensive Midfield,2003-04-28,both,2029-06-30,4000000.0,2027-01-02
+971613,Dante Polvara,St. Louis CITY SC,MLS1,Centre-Back,2000-06-21,right,2028-06-30,2000000.0,2027-01-02
+1038821,Fallou Fall,St. Louis CITY SC,MLS1,Centre-Back,2004-04-15,left,2028-12-31,2800000.0,2027-01-02
+821032,Jaziel Orozco,St. Louis CITY SC,MLS1,Right-Back,2004-06-02,right,2029-06-30,500000.0,2027-01-02
+657940,Lukas MacNaughton,St. Louis CITY SC,MLS1,Centre-Back,1995-03-08,right,2027-06-30,800000.0,2027-01-02
+898751,Mamadou Mbacke,St. Louis CITY SC,MLS1,Centre-Back,2002-11-21,right,2028-06-30,200000.0,2027-01-02
+982582,Miguel Perez,St. Louis CITY SC,MLS1,Central Midfield,2005-04-28,left,2027-12-31,500000.0,2027-01-02
+1039275,MyKhi Joyner,St. Louis CITY SC,MLS1,Left Midfield,2006-08-30,,2028-12-31,150000.0,2027-01-02
+978696,Palmer Ault,St. Louis CITY SC,MLS1,Centre-Forward,2004-04-19,,2027-06-30,150000.0,2027-01-02
+371267,Rafael Navarro,St. Louis CITY SC,MLS1,Centre-Forward,2000-04-14,right,2030-06-30,12000000.0,2027-01-02
+625617,Rafael Santos,St. Louis CITY SC,MLS1,Left-Back,1998-02-05,left,2027-06-30,800000.0,2027-01-02
+59027,Roman Bürki,St. Louis CITY SC,MLS1,Goalkeeper,1990-11-14,right,2027-12-31,1000000.0,2027-01-02
+846899,Simon Becher,St. Louis CITY SC,MLS1,Centre-Forward,1999-07-20,,2028-06-30,2000000.0,2027-01-02
+998204,Tahir Reid-Brown,St. Louis CITY SC,MLS1,Left-Back,2006-07-02,left,2027-12-31,200000.0,2027-01-02
+187491,Timo Baumgartl,St. Louis CITY SC,MLS1,Centre-Back,1996-03-04,right,2028-06-30,1000000.0,2027-01-02
+442470,Tomas Totland,St. Louis CITY SC,MLS1,Right-Back,1999-09-28,right,2029-06-30,1500000.0,2027-01-02
+1094202,Tyson Pearce,St. Louis CITY SC,MLS1,Right-Back,2007-08-12,,2027-12-31,100000.0,2027-01-02
+1305096,Zach Zengue,St. Louis CITY SC,MLS1,Left Winger,2004-01-30,,2027-12-31,200000.0,2027-01-02
+1520103,Zack Lillington,St. Louis CITY SC,MLS1,Centre-Back,2004-06-15,,2028-06-30,,2027-01-02
+1001941,Adam Pearlman,Toronto FC,MLS1,Centre-Back,2005-04-05,,2027-12-31,250000.0,2027-01-02
+1001937,Adisa De Rosario,Toronto FC,MLS1,Goalkeeper,2004-10-27,right,2027-12-31,,2027-01-02
+853948,Alejandro Piedrahita,Toronto FC,MLS1,Left Winger,2002-09-03,right,2027-06-30,800000.0,2027-01-02
+1001938,Alonso Coello,Toronto FC,MLS1,Central Midfield,1999-10-12,right,2027-12-31,1000000.0,2027-01-02
+1164955,Antone Bossenberry,Toronto FC,MLS1,Central Midfield,2008-08-14,,2029-06-30,100000.0,2027-01-02
+484756,Djordje Mihailovic,Toronto FC,MLS1,Attacking Midfield,1998-11-10,,2028-12-31,5500000.0,2027-01-02
+321946,Dániel Sallói,Toronto FC,MLS1,Left Winger,1996-07-19,both,2027-12-31,2500000.0,2027-01-02
+999298,Jackson Gilman,Toronto FC,MLS1,Centre-Back,2004-04-29,right,2027-06-30,800000.0,2027-01-02
+393325,Josh Sargent,Toronto FC,MLS1,Centre-Forward,2000-02-20,right,2031-06-30,15000000.0,2027-01-02
+1010899,Lazar Stefanović,Toronto FC,MLS1,Centre-Back,2006-08-10,both,2028-12-31,300000.0,2027-01-02
+972875,Luka Gavran,Toronto FC,MLS1,Goalkeeper,2000-05-09,,2027-12-31,1200000.0,2027-01-02
+1010912,Markus Cimermančič,Toronto FC,MLS1,Central Midfield,2004-10-01,,2027-12-31,250000.0,2027-01-02
+739438,Matheus Pereira,Toronto FC,MLS1,Left-Back,2000-12-21,left,2028-06-30,1500000.0,2027-01-02
+842357,Nelson Palacio,Toronto FC,MLS1,Central Midfield,2001-06-16,right,2027-12-31,1000000.0,2027-01-02
+704499,Nicksoen Gomis,Toronto FC,MLS1,Centre-Back,2002-03-15,both,2027-12-31,500000.0,2027-01-02
+251302,Niklas Dorsch,Toronto FC,MLS1,Defensive Midfield,1998-01-15,right,2031-06-30,3500000.0,2027-01-02
+1067263,Richard Chukwu,Toronto FC,MLS1,Centre-Back,2008-02-25,left,2030-06-30,2000000.0,2027-01-02
+417348,Richie Laryea,Toronto FC,MLS1,Right-Back,1995-01-07,right,2027-12-31,1000000.0,2027-01-02
+1164963,Stefan Kapor,Toronto FC,MLS1,Centre-Back,2009-04-04,,2029-12-31,,2027-01-02
+568535,Theo Corbeanu,Toronto FC,MLS1,Right Winger,2002-05-17,left,2028-12-31,2500000.0,2027-01-02
+245337,Walker Zimmerman,Toronto FC,MLS1,Centre-Back,1993-05-19,right,2028-06-30,1200000.0,2027-01-02
+215473,William Yarbrough,Toronto FC,MLS1,Goalkeeper,1989-03-20,right,2027-06-30,75000.0,2027-01-02
+384129,Adrián Zendejas,Vancouver Whitecaps FC,MLS1,Goalkeeper,1995-08-30,right,2028-06-30,150000.0,2027-01-02
+944536,Aleksa Cvetković,Vancouver Whitecaps FC,MLS1,Defensive Midfield,2005-05-13,right,2030-06-30,3000000.0,2027-01-02
+323872,Andrés Cubas,Vancouver Whitecaps FC,MLS1,Defensive Midfield,1996-05-22,right,2028-06-30,4500000.0,2027-01-02
+741044,Belal Halbouni,Vancouver Whitecaps FC,MLS1,Centre-Back,1999-12-29,right,2028-06-30,300000.0,2027-01-02
+562555,Brian White,Vancouver Whitecaps FC,MLS1,Centre-Forward,1996-02-03,right,2027-12-31,5000000.0,2027-01-02
+1241373,Bruno Caicedo,Vancouver Whitecaps FC,MLS1,Left Winger,2005-01-15,right,2029-06-30,8000000.0,2027-01-02
+568696,Cheikh Sabaly,Vancouver Whitecaps FC,MLS1,Left Winger,1999-03-04,right,2029-06-30,2500000.0,2027-01-02
+381187,Emmanuel Sabbi,Vancouver Whitecaps FC,MLS1,Right Winger,1997-12-24,right,2027-12-31,3000000.0,2027-01-02
+1393222,Emrick Fotsing,Vancouver Whitecaps FC,MLS1,Central Midfield,2007-09-27,right,2030-06-30,300000.0,2027-01-02
+802143,Isaac Boehmer,Vancouver Whitecaps FC,MLS1,Goalkeeper,2001-11-20,right,2027-12-31,250000.0,2027-01-02
+1067259,Jeevan Badwal,Vancouver Whitecaps FC,MLS1,Central Midfield,2006-03-11,,2027-12-31,3000000.0,2027-01-02
+1164982,Johnny Selemani,Vancouver Whitecaps FC,MLS1,Left Winger,2008-03-16,,2030-06-30,400000.0,2027-01-02
+865641,Kenji Cabrera,Vancouver Whitecaps FC,MLS1,Left Winger,2003-01-27,right,2028-12-31,1600000.0,2027-01-02
+939647,Kwasi Poku,Vancouver Whitecaps FC,MLS1,Centre-Forward,2003-02-06,,2028-06-30,200000.0,2027-01-02
+1067266,Liam MacKenzie,Vancouver Whitecaps FC,MLS1,Attacking Midfield,2007-03-15,right,2028-12-31,200000.0,2027-01-02
+1034052,Mihail Gherasimencov,Vancouver Whitecaps FC,MLS1,Left-Back,2005-03-25,left,2028-06-30,800000.0,2027-01-02
+728312,Oliver Larraz,Vancouver Whitecaps FC,MLS1,Central Midfield,2001-09-16,right,2027-06-30,2500000.0,2027-01-02
+657271,Ralph Priso,Vancouver Whitecaps FC,MLS1,Defensive Midfield,2002-08-02,left,2029-06-30,3000000.0,2027-01-02
+1273985,Rayan Elloumi,Vancouver Whitecaps FC,MLS1,Centre-Forward,2007-09-17,right,2028-12-31,1500000.0,2027-01-02
+671799,Rui Modesto,Vancouver Whitecaps FC,MLS1,Right Winger,1999-10-07,right,2030-06-30,1000000.0,2027-01-02
+193081,Ryan Gauld,Vancouver Whitecaps FC,MLS1,Attacking Midfield,1995-12-16,left,2027-12-31,3800000.0,2027-01-02
+1254833,Sebastián Ramírez,Vancouver Whitecaps FC,MLS1,Defensive Midfield,2006-02-09,right,2027-06-30,200000.0,2027-01-02
+1005510,Tate Johnson,Vancouver Whitecaps FC,MLS1,Left-Back,2005-07-10,left,2030-06-30,4500000.0,2027-01-02
+58358,Thomas Müller,Vancouver Whitecaps FC,MLS1,Second Striker,1989-09-13,right,2027-06-30,4000000.0,2027-01-02
+562383,Tristan Blackmon,Vancouver Whitecaps FC,MLS1,Centre-Back,1996-08-12,right,2030-06-30,3500000.0,2027-01-02
+806496,Yadaly Diaby,Vancouver Whitecaps FC,MLS1,Centre-Forward,2000-08-09,right,2030-06-30,1200000.0,2027-01-02
+309196,Yohei Takaoka,Vancouver Whitecaps FC,MLS1,Goalkeeper,1996-03-16,right,2027-06-30,3500000.0,2027-01-02
+958473,Édier Ocampo,Vancouver Whitecaps FC,MLS1,Right-Back,2003-10-03,right,2027-12-31,5000000.0,2027-01-02
 989995,Caleb Kramer,ADO Den Haag,NL1,Goalkeeper,2006-08-01,,2027-06-30,,2026-12-16
 703626,Cameron Peupion,ADO Den Haag,NL1,Left Winger,2002-09-23,right,2027-06-30,450000.0,2026-12-16
 1088642,Dani van Loenen,ADO Den Haag,NL1,Left Winger,2007-02-12,,2029-06-30,,2026-12-16
@@ -6977,7 +8547,6 @@ player_id,name,current_club_name,tm_league,sub_position,date_of_birth,foot,contr
 325448,Sebastian Madejski,Cracovia,PL1,Goalkeeper,1997-01-02,,2028-06-30,300000.0,2026-12-16
 987494,Siem Eyob-Abraha,Cracovia,PL1,Centre-Forward,2008-03-01,right,2028-06-30,,2026-12-16
 920939,Vincent Burlet,Cracovia,PL1,Left-Back,2005-09-23,left,2030-06-30,1000000.0,2026-12-16
-886501,Wiktor Bogacz,Cracovia,PL1,Centre-Forward,2004-07-14,both,2026-12-31,1000000.0,2026-12-16
 1297028,Wiktor Dej,Cracovia,PL1,Central Midfield,2007-11-19,both,2029-06-30,25000.0,2026-12-16
 261155,Adam Zrelak,GKS Katowice,PL1,Centre-Forward,1994-05-05,left,2027-06-30,200000.0,2026-12-16
 128804,Adrian Błąd,GKS Katowice,PL1,Attacking Midfield,1991-04-16,both,2027-06-30,,2026-12-16
