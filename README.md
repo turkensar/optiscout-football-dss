@@ -1,6 +1,8 @@
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://optiscout-turkensar.streamlit.app)
 [![tests](https://github.com/turkensar/optiscout-football-dss/actions/workflows/tests.yml/badge.svg)](https://github.com/turkensar/optiscout-football-dss/actions/workflows/tests.yml)
 
+**Türkçe** · [English](README.en.md)
+
 # ⚽ OptiScout: Data-Driven Football Scouting & Squad Optimization DSS
 
 Avrupa'nın 5 büyük ligi (Premier League, La Liga, Serie A, Bundesliga, Ligue 1) ile **Süper Lig dahil 17 ek ligin** (toplam 22 lig, ~7.500 oyuncu) **2026-2027 sezonu FBref** verileri üzerine inşa edilmiş; **Veri Mühendisliği**, **İstatistiksel Benzerlik Analizi (stil + seviye hibrit benzerliği)**, **Makine Öğrenmesi (piyasa değeri regresyonu)** ve **Yöneylem Araştırması (Mixed-Integer Linear Programming - MILP)** yöntemlerini birleştiren interaktif bir **Karar Destek Sistemi (Decision Support System - DSS)**.
@@ -217,7 +219,7 @@ boşluk FotMob'un sezon istatistik dosyalarıyla doldurulur (`scripts/update_fot
   kaleden çıkış. Bunlar skora, benzerliğe ve değer modeline girmez (`data_processor.FOTMOB_DETAIL`).
   Şuta yol açan hata Arjantin ve Çekya'da verilmiyor. FotMob 90 dakikalık listelere yalnızca takımının
   maçlarının yaklaşık yarısında oynayanları alır; sınırın altındaki oyuncuda bu metrikler boştur.
-- **Oyuncu sayfalarından gelenler (yalnızca sayfaları okunan ligler; ilk olarak Süper Lig):** çalım yeme, isabetli orta, penaltısız xG, oyuncu
+- **Oyuncu sayfalarından gelenler (Süper Lig ve 5 büyük lig):** çalım yeme, isabetli orta, penaltısız xG, oyuncu
   sahadayken yenen gol ve rakibin xG'si, gollerin atılış biçimi, kalecide gole yol açan hata
   (`scripts/update_fotmob_pages.py` → `data/fotmob_pages.csv`). Profilde gösterilir, skora girmez. Her oyuncunun
   sayfası tek tek ve yavaş okunduğu için haftalık işe bağlı değildir; elle yenilenir. Uzun çekimde `--missing`
@@ -578,6 +580,7 @@ Uygulama çok sayfalıdır: soldaki menüden sayfa seçilir ve her sayfa yalnız
 * **Profilde değer tahmini ve form geçmişi:** değer modelinin oyuncunun kendi değerini görmeden yaptığı performans değeri, piyasa değeri ve fırsat katsayısı (tahmin / değer; 1,5 ve üstü "ucuz", 0,67 ve altı "pahalı"); ayrıca kulüp dahil tahmin ve kulüp etkisi (büyük kulüpte artı, küçük kulüpte eksi). Form geçmişi, her veri güncellemesinde `data/history`'ye yazılan anlık görüntülerden OptiScout skoru ve toplam dakika grafiğidir; dakika eklenmeden değişen skor gürültü olarak belirtilir.
 * **İzleme listesi** (`watchlist.py`): profilden ⭐ ile eklenir; not ve etiket tutulur. Streamlit Cloud'da kalıcı kayıt alanı olmadığından liste oturumdadır; JSON olarak indirilip sonra geri yüklenir (veri güncellemesinde oyuncu kimliği değişse bile ad + kulüple yeniden bulunur).
 * **Bellek:** Streamlit Community Cloud ~1 GB'ı aşan uygulamayı kapatır. Büyük tablolar önbellekte tek kopya tutulur ve sayfalara `ui.memory.share()` ile verilir; süreç boşalan belleği her çalıştırmanın sonunda sisteme iade eder (`ui/memory.py`).
+* **Dil desteği** (`i18n.py`, `locales/en.json`): arayüz, tablolar, grafikler, scout raporu ve kartlar Türkçe ve İngilizcedir. Metinler kodda Türkçe yazılır ve `T(...)` ile gösterilir; `?lang=en` uygulamayı İngilizce açar. Yeni bir metin eklenince İngilizcesi `locales/en.json`'a yazılır, `tests/test_i18n.py` eksikleri yakalar. Metodoloji sayfasının İngilizcesi `README.en.md`'den gelir; README değişince o da güncellenmelidir.
 * Sayfalar kenar çubuğundaki ayarları `ui.page_setup()` ile alır; hesaplama modülleri (`data_processor.py`, `squad_optimizer.py`...) arayüzden bağımsızdır.
 
 ---

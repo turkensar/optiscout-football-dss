@@ -3,6 +3,8 @@ import pandas as pd
 from scipy.sparse import coo_array
 from scipy.optimize import Bounds, LinearConstraint, milp
 
+from i18n import T
+
 
 # Transfermarkt alt mevkileri (sub_position) -> taktik rol uygunluk katsayısı.
 # 1.0 = doğal rolü, < 1.0 = oynayabilir ama skoru o oranda indirimli sayılır.
@@ -253,7 +255,7 @@ class SquadOptimizer:
             names = self.df.drop_duplicates("Player_ID").set_index("Player_ID")["Player"]
             missing = [pid for pid in locked if pid not in set(pool["Player_ID"])]
             if missing:
-                lock_issue = ("Kilitli oyuncunun maliyeti bilinmiyor (bütçeli çözümde kullanılamaz): "
+                lock_issue = (T("Kilitli oyuncunun maliyeti bilinmiyor (bütçeli çözümde kullanılamaz): ")
                               + ", ".join(str(names.get(m, m)) for m in missing))
             else:
                 req = self.FORMATIONS[formation]
@@ -262,7 +264,8 @@ class SquadOptimizer:
                     ok = any(r in req and (allow_out_of_position or f >= 1.0)
                              for row in rows for r, f in self.eligible_roles(row).items())
                     if not ok:
-                        lock_issue = f"{names.get(pid, pid)} bu dizilişte oynayabileceği bir role sahip değil"
+                        lock_issue = T("{player} bu dizilişte oynayabileceği bir role sahip değil",
+                                       player=names.get(pid, pid))
                         break
         if lock_issue:
             return {"status": "Infeasible", "squad": pd.DataFrame(), "lock_issue": lock_issue,
@@ -281,7 +284,7 @@ class SquadOptimizer:
         if res["status"] != "Optimal":
             res["diagnosis"] = self.explain_infeasible(pool, formation, solve_kwargs, res)
         if locked and res["status"] != "Optimal":
-            res["lock_issue"] = ("Kilitli oyuncular diğer kısıtlarla (bütçe, yaş ortalaması, kulüp başına "
+            res["lock_issue"] = T("Kilitli oyuncular diğer kısıtlarla (bütçe, yaş ortalaması, kulüp başına "
                                  "oyuncu sınırı, diziliş) birlikte sağlanamıyor")
         if res["status"] == "Optimal":
             res["squad"]["Locked"] = res["squad"]["Player_ID"].isin(locked)
@@ -553,14 +556,15 @@ class SquadOptimizer:
         result = result or {}
         status = result.get("solver_status")
         if status is not None and status not in (2,):
-            return {"reason": "solver", "message": "Çözücü bir sonuca ulaşamadı (süre sınırı ya da sayısal sorun): "
+            return {"reason": "solver", "message": T("Çözücü bir sonuca ulaşamadı (süre sınırı ya da sayısal sorun): ")
                     + result.get("solver_message", "")}
         req = self.FORMATIONS[formation]
         allow = solve_kwargs.get("allow_out_of_position", True)
         emergency = solve_kwargs.get("emergency_mask")
         if len(pool) < 11:
             return {"reason": "roles", "missing_roles": list(req),
-                    "message": f"Havuzda yalnızca {len(pool)} oyuncu var; 11 kurulamaz. Lig/yaş filtrelerini genişletin."}
+                    "message": T("Havuzda yalnızca {n} oyuncu var; 11 kurulamaz. Lig/yaş filtrelerini genişletin.",
+                                 n=len(pool))}
         if emergency is None:
             people = {r: set() for r in req}
             for rec in pool.to_dict("records"):
@@ -570,8 +574,8 @@ class SquadOptimizer:
             missing = [r for r, n in req.items() if len(people[r]) < n]
             if missing:
                 return {"reason": "roles", "missing_roles": missing,
-                        "message": "Şu roller için havuzda yeterli oyuncu yok: " + ", ".join(missing)
-                                   + ". Lig, yaş ya da süre filtrelerini gevşetin."}
+                        "message": T("Şu roller için havuzda yeterli oyuncu yok: {roles}. Lig, yaş ya da süre "
+                                     "filtrelerini gevşetin.", roles=", ".join(missing))}
         cost, budget = solve_kwargs.get("cost"), solve_kwargs.get("budget_eur")
         if cost is not None and budget is not None:
             relaxed = dict(solve_kwargs, budget_eur=None, sale_mask=None, sale_value=None, max_sales=None)
@@ -580,12 +584,13 @@ class SquadOptimizer:
                 need = cheapest.get("total_cost_eur")
                 if need is not None:
                     return {"reason": "budget", "min_budget_eur": need,
-                            "message": f"Bütçe yetmiyor: bu kısıtlarla en ucuz kadro {_fmt_eur(need)} tutuyor "
-                                       f"(bütçe {_fmt_eur(budget)}). Bütçeyi en az {_fmt_eur(max(need - budget, 0))} "
-                                       "artırın ya da kısıtları (kulüp kotası, öncelikli mevkiler, gerçekçilik) gevşetin."}
+                            "message": T("Bütçe yetmiyor: bu kısıtlarla en ucuz kadro {need} tutuyor (bütçe {budget}). "
+                                         "Bütçeyi en az {gap} artırın ya da kısıtları (kulüp kotası, öncelikli "
+                                         "mevkiler, gerçekçilik) gevşetin.", need=_fmt_eur(need),
+                                         budget=_fmt_eur(budget), gap=_fmt_eur(max(need - budget, 0)))}
         return {"reason": "constraints",
-                "message": "Kısıtlar birlikte sağlanamıyor (kulüp başına oyuncu sınırı, yaş ortalaması, öncelikli "
-                           "mevkiler ya da kilitli oyuncular). Bunlardan birini gevşetin."}
+                "message": T("Kısıtlar birlikte sağlanamıyor (kulüp başına oyuncu sınırı, yaş ortalaması, öncelikli "
+                           "mevkiler ya da kilitli oyuncular). Bunlardan birini gevşetin.")}
 
     def plan_transfers(
         self,

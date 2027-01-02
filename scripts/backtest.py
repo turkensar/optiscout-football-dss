@@ -38,6 +38,8 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if BASE_DIR not in sys.path:
     sys.path.insert(0, BASE_DIR)
 
+from i18n import T, decimal, get_language, set_language  # noqa: E402
+
 DATA_DIR = os.path.join(BASE_DIR, "data")
 R2 = "https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data"
 SEASONS_PATH = os.path.join(DATA_DIR, "fotmob_history_seasons.json")
@@ -384,63 +386,81 @@ def run_next_update(tm: dict, start: str) -> dict:
 
 # ---------------------------------------------------------------- rapor
 def _pct(x, sign=False) -> str:
-    return f"{'+' if sign and x > 0 else '−' if x < 0 else ''}%{abs(x) * 100:.0f}"
+    return T("{sign}%{x:.0f}", sign="+" if sign and x > 0 else "−" if x < 0 else "", x=abs(x) * 100)
 
 
 def _tr(x, digits=1) -> str:
-    return f"{x:.{digits}f}".replace(".", ",").replace("-", "−")
+    return decimal(f"{x:.{digits}f}").replace("-", "−")
 
 
 def _qtable(rows: list) -> list:
-    out = ["| Modele göre | Fırsat katsayısı | Oyuncu | Ortanca değişim | %25+ artan | %25+ düşen |",
+    out = [T("| Modele göre | Fırsat katsayısı | Oyuncu | Ortanca değişim | %25+ artan | %25+ düşen |"),
            "| :--- | ---: | ---: | ---: | ---: | ---: |"]
-    return out + [f"| {r['group']} | {_tr(r['ratio'], 2)} | {r['n']} | {_pct(r['median'], True)} | {_pct(r['up'])} | "
+    return out + [f"| {T(r['group'])} | {_tr(r['ratio'], 2)} | {r['n']} | {_pct(r['median'], True)} | {_pct(r['up'])} | "
                   f"{_pct(r['down'])} |" for r in rows]
 
 
 def to_markdown(rep: dict) -> str:
-    L = ["# Geriye Dönük Test: Model Gerçekten İşe Yarıyor mu?", ""]
+    L = [T("# Geriye Dönük Test: Model Gerçekten İşe Yarıyor mu?"), ""]
     b, a = rep.get("next_update"), rep.get("year")
     if b:
         o, p, gp = b["opportunities"], b["opportunity_peers"], b["opportunity_good_peers"]
-        L += [f"## Bir sonraki Transfermarkt güncellemesi ({b['start']} → {b['end']})", "",
-              f"Yaz değerleri ve sonbahar performansıyla tahmin yapıldı, sonra kış değerlerine bakıldı "
-              f"({b['n']} oyuncu, {len(b['leagues'])} lig).", ""] + _qtable(b["quintiles"]) + [
-              "", "Değeri en az %25 artanların oranı (27 yaş ve altı, €1M ve üstü):", "",
-              "| Grup | Oyuncu | %25+ artan | Ortanca değişim |", "| :--- | ---: | ---: | ---: |",
-              f"| **Fırsat listesi** (rolünde en iyi %25, katsayı ≥ 1,5) | {o['n']} | **{_pct(o['up'])}** | {_pct(o['median'], True)} |",
-              f"| Aynı derecede iyi oynayan ama ucuz görünmeyen (katsayı < 1,5) | {gp['n']} | {_pct(gp['up'])} | {_pct(gp['median'], True)} |",
-              f"| Listede olmayan herkes | {p['n']} | {_pct(p['up'])} | {_pct(p['median'], True)} |", "",
-              f"- Yaş, lig, rol ve başlangıç değeri sabit tutulunca etki {_tr(b['effect']['effect'], 2)} "
-              f"(t = {_tr(b['effect']['t'])}). OptiScout skoru tek başına daha güçlü bir gösterge "
-              f"(t = {_tr(b['effect_score']['t'])}).", ""]
+        L += [T("## Bir sonraki Transfermarkt güncellemesi ({start} → {end})", start=b['start'], end=b['end']), "",
+              T("Yaz değerleri ve sonbahar performansıyla tahmin yapıldı, sonra kış değerlerine bakıldı ({n} oyuncu, "
+                "{v} lig).",
+                n=b['n'], v=len(b['leagues'])), ""] + _qtable(b["quintiles"]) + [
+              "", T("Değeri en az %25 artanların oranı (27 yaş ve altı, €1M ve üstü):"), "",
+              T("| Grup | Oyuncu | %25+ artan | Ortanca değişim |"), "| :--- | ---: | ---: | ---: |",
+              T("| **Fırsat listesi** (rolünde en iyi %25, katsayı ≥ 1,5) | {n} | **{v}** | {v2} |",
+                n=o['n'], v=_pct(o['up']), v2=_pct(o['median'], True)),
+              T("| Aynı derecede iyi oynayan ama ucuz görünmeyen (katsayı < 1,5) | {n} | {v} | {v2} |",
+                n=gp['n'], v=_pct(gp['up']), v2=_pct(gp['median'], True)),
+              T("| Listede olmayan herkes | {n} | {v} | {v2} |",
+                n=p['n'], v=_pct(p['up']), v2=_pct(p['median'], True)), "",
+              T("- Yaş, lig, rol ve başlangıç değeri sabit tutulunca etki {v} (t = {v2}). OptiScout skoru tek başına "
+                "daha güçlü bir gösterge (t = {v3}).",
+                v=_tr(b['effect']['effect'], 2), v2=_tr(b['effect']['t']), v3=_tr(b['effect_score']['t'])), ""]
     if a:
-        L += [f"## Bir yıl sonrası ({', '.join(a['seasons'])} sezonları)", "",
-              f"Her sezonun bitiminde, 1 Temmuz'da bilinenlerle tahmin yapıldı; bir yıl sonraki değere bakıldı "
-              f"({a['n']} oyuncu-sezon, 12 Avrupa ligi).", ""] + _qtable(a["quintiles"]) + [
-              "", "Yaş, lig, mevki ve başlangıç değeri sabit tutulunca etkiler (t > 2 anlamlı sayılır):", "",
-              "| Sezon | Basit model | Gelişmiş model (FotMob metrikleriyle) | Yalnızca FotMob reytingi |",
+        L += [T("## Bir yıl sonrası ({v} sezonları)", v=', '.join(a['seasons'])), "",
+              T("Her sezonun bitiminde, 1 Temmuz'da bilinenlerle tahmin yapıldı; bir yıl sonraki değere bakıldı ({n} "
+                "oyuncu-sezon, 12 Avrupa ligi).",
+                n=a['n']), ""] + _qtable(a["quintiles"]) + [
+              "", T("Yaş, lig, mevki ve başlangıç değeri sabit tutulunca etkiler (t > 2 anlamlı sayılır):"), "",
+              T("| Sezon | Basit model | Gelişmiş model (FotMob metrikleriyle) | Yalnızca FotMob reytingi |"),
               "| :--- | ---: | ---: | ---: |"]
-        L += [f"| {e['season']} | {_tr(e['basic']['effect'], 3)} (t {_tr(e['basic']['t'])}) | "
+        L += [f"| {T(e['season'])} | {_tr(e['basic']['effect'], 3)} (t {_tr(e['basic']['t'])}) | "
               f"{_tr(e['rich']['effect'], 3)} (t {_tr(e['rich']['t'])}) | t {_tr(e['rating']['t'])} |" for e in a["effects"]]
         g = a["growth"]
         if g["models"]:
-            L += ["", f"**Değer artışını doğrudan öğrenen model** (önceki sezonlarla eğitildi, {g['test_season']} sezonunda "
-                  f"sınandı; o sezonda en az %25 değerlenenlerin genel oranı {_pct(g['all']['up'])}):", "",
-                  "| Girdiler | Sıralama korelasyonu | İlk %10'da %25+ artan | Son %10'da %25+ artan |",
+            L += ["", T("**Değer artışını doğrudan öğrenen model** (önceki sezonlarla eğitildi, {test_season} "
+                        "sezonunda sınandı; o sezonda en az %25 değerlenenlerin genel oranı {v}):",
+                        test_season=g['test_season'], v=_pct(g['all']['up'])), "",
+                  T("| Girdiler | Sıralama korelasyonu | İlk %10'da %25+ artan | Son %10'da %25+ artan |"),
                   "| :--- | ---: | ---: | ---: |"]
-            L += [f"| {m['model']} | {_tr(m['rank_corr'], 2)} | {_pct(m['top10']['up'])} | {_pct(m['bottom10']['up'])} |"
+            L += [f"| {T(m['model'])} | {_tr(m['rank_corr'], 2)} | {_pct(m['top10']['up'])} | {_pct(m['bottom10']['up'])} |"
                   for m in g["models"]]
         L += [""]
-    L += ["## Nasıl okunmalı", "",
-          "- Ölçülen şey Transfermarkt değeridir; gerçek bonservis ya da sahadaki başarı değildir.",
-          "- Kış testindeki sinyalin bir kısmı, Transfermarkt'ın modelin de gördüğü sonbahar performansına tepki "
-          "vermesidir: modelin asıl becerisi, piyasa güncellenmeden önce doğru yönü görmektir.",
-          "- Bir yıl sonrası için etki küçüktür (yaz güncellemesi sezonu zaten fiyatlamıştır); genç yaş, tek başına "
-          "çok daha güçlü bir değer artışı göstergesidir.",
-          "- Son değeri bulunmayan oyuncular (ligi bırakan, kapsam dışına giden) sayılmadı; sonuçlar bu yüzden "
-          "biraz iyimser olabilir.", ""]
+    L += [T("## Nasıl okunmalı"), "",
+          T("- Ölçülen şey Transfermarkt değeridir; gerçek bonservis ya da sahadaki başarı değildir."),
+          T("- Kış testindeki sinyalin bir kısmı, Transfermarkt'ın modelin de gördüğü sonbahar performansına tepki "
+            "vermesidir: modelin asıl becerisi, piyasa güncellenmeden önce doğru yönü görmektir."),
+          T("- Bir yıl sonrası için etki küçüktür (yaz güncellemesi sezonu zaten fiyatlamıştır); genç yaş, tek "
+            "başına çok daha güçlü bir değer artışı göstergesidir."),
+          T("- Son değeri bulunmayan oyuncular (ligi bırakan, kapsam dışına giden) sayılmadı; sonuçlar bu yüzden "
+            "biraz iyimser olabilir."), ""]
     return "\n".join(L)
+
+
+def write_markdown(rep: dict) -> None:
+    """Raporu iki dilde yazar: backtest_report.md (Türkçe) ve backtest_report.en.md (Metodoloji sayfasının İngilizcesi)."""
+    previous = get_language()
+    try:
+        for code, path in (("tr", MD_PATH), ("en", MD_PATH.replace(".md", ".en.md"))):
+            set_language(code)
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(to_markdown(rep))
+    finally:
+        set_language(previous)
 
 
 def main(argv=None) -> int:
@@ -463,8 +483,7 @@ def main(argv=None) -> int:
     with open(JSON_PATH, "w", encoding="utf-8") as f:
         json.dump(rep, f, ensure_ascii=False, indent=1)
         f.write("\n")
-    with open(MD_PATH, "w", encoding="utf-8") as f:
-        f.write(to_markdown(rep))
+    write_markdown(rep)
     print(f"Yazildi: {JSON_PATH}, {MD_PATH}")
     return 0
 

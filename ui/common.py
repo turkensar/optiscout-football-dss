@@ -11,7 +11,8 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
-from data_processor import (BIG5_LEAGUE_STRENGTH, DEFAULT_LEAGUE_STRENGTH, ROLE_GROUP_LABELS,
+from data_processor import (BIG5_LEAGUE_STRENGTH, DEFAULT_LEAGUE_STRENGTH,
+                            ROLE_GROUP_LABELS as _ROLE_GROUP_LABELS,
                             UNKNOWN_LEAGUE_STRENGTH,
                             FootballDataProcessor, load_data_versions,
                             add_decision_score, applicable_sub_scores)
@@ -25,15 +26,19 @@ try:
     from scripts.import_tm_live import TM_LEAGUES as TM_LEAGUE_NAMES
 except ImportError:  # betik yoksa adlar kod olarak gosterilir
     TM_LEAGUE_NAMES = {}
+from i18n import T, T_any, TMap, get_language, thousands, upper
 from ui.memory import share
 from value_growth import GrowthModel, load_report as load_growth_report
 from value_model import MarketValueModel
+
+# Sayfalar rol adlarını geçerli dilde görür
+ROLE_GROUP_LABELS = TMap(_ROLE_GROUP_LABELS)
 
 
 
 # Büyük tablolar cache_resource'ta tek kopya tutulur (cache_data her çalıştırmada ve her oturumda yeni bir
 # kopya çıkarır); sayfalara share() ile verilir. max_entries: her süre/katsayı ayarı ayrı tablo demektir.
-@st.cache_resource(max_entries=3, show_spinner="Veri hazırlanıyor...")
+@st.cache_resource(max_entries=3, show_spinner="Veri hazırlanıyor / Preparing data...")
 def _processed(data_key):
     """data_key = (minimum dakika, ((lig, katsayı), ...)). Tek bir anahtar olarak
     taşınır; böylece aşağıdaki önbellekli fonksiyonlar her iki ayar değişince de yenilenir."""
@@ -67,7 +72,7 @@ def extra_leagues() -> list:
 # Aşağıdaki fonksiyonlar sonuçlarını girdilerine göre önbelleğe alır; böylece örneğin
 # 1. sekmedeki yaş filtresi değişince MILP ve benzerlik hesabı tekrar yapılmaz.
 # Listeler önbellek anahtarı olabilmesi için tuple olarak geçirilir.
-LEAGUE_FOLDER_NAMES = {
+LEAGUE_FOLDER_NAMES = TMap({
     "premier_league": "Premier League", "la_liga": "La Liga", "bundesliga": "Bundesliga",
     "serie_a": "Serie A", "ligue_1": "Ligue 1", "super_lig": "Süper Lig",
     "primeira_liga": "Primeira Liga", "eredivisie": "Eredivisie", "belgian_pro_league": "Belçika",
@@ -76,7 +81,7 @@ LEAGUE_FOLDER_NAMES = {
     "danish_superliga": "Danimarka", "scottish_premiership": "İskoçya", "czech_first_league": "Çekya",
     "croatian_football_league": "Hırvatistan", "ekstraklasa": "Polonya",
     "super_league_greece": "Yunanistan", "serbian_superliga": "Sırbistan",
-}
+})
 
 
 @st.cache_resource(show_spinner=False)
@@ -107,7 +112,7 @@ def cached_similar_players(min_minutes: int, target_key: str, top_n: int, max_ag
     )
 
 
-FOOT_TR = {"left": "Sol", "right": "Sağ", "both": "Çift"}
+FOOT_TR = TMap({"left": "Sol", "right": "Sağ", "both": "Çift"})
 
 
 # Kulübün kendi kadrosu için alt süre eşiği: süre filtresine takılan kendi oyuncuları da mevcut
@@ -132,14 +137,19 @@ def _optimizer(min_minutes, score_mix: tuple, own_pool: bool = False) -> SquadOp
                           own_pool=pool)
 
 
-@st.cache_data(max_entries=64, show_spinner="Optimum 11 hesaplanıyor...")
-def cached_optimize(min_minutes: int, score_mix: tuple, leagues: tuple, excluded_squads: tuple, **kwargs):
+@st.cache_data(max_entries=64, show_spinner="Optimum 11 hesaplanıyor / Solving the best XI...")
+def _cached_optimize(lang: str, min_minutes: int, score_mix: tuple, leagues: tuple, excluded_squads: tuple, **kwargs):
     return _optimizer(min_minutes, score_mix).optimize_starting_xi(
         selected_leagues=list(leagues), excluded_squads=list(excluded_squads), **kwargs
     )
 
 
-@st.cache_data(max_entries=16, show_spinner="Bütçe eğrisi hesaplanıyor...")
+def cached_optimize(*args, **kwargs):
+    """Çözülemezse dönen açıklama geçerli dilde yazıldığı için dil önbellek anahtarına girer."""
+    return _cached_optimize(get_language(), *args, **kwargs)
+
+
+@st.cache_data(max_entries=16, show_spinner="Bütçe eğrisi hesaplanıyor / Solving the budget curve...")
 def cached_frontier(min_minutes: int, score_mix: tuple, leagues: tuple, excluded_squads: tuple,
                     budgets: tuple, **kwargs):
     return _optimizer(min_minutes, score_mix).budget_frontier(
@@ -147,16 +157,21 @@ def cached_frontier(min_minutes: int, score_mix: tuple, leagues: tuple, excluded
     )
 
 
-@st.cache_data(max_entries=32, show_spinner="Transfer planı hesaplanıyor...")
-def cached_transfer_plan(min_minutes: int, score_mix: tuple, leagues: tuple, club: str,
-                         protected_ids: tuple = None, style_weight: float = 0.0, **kwargs):
+@st.cache_data(max_entries=32, show_spinner="Transfer planı hesaplanıyor / Solving the transfer plan...")
+def _cached_transfer_plan(lang: str, min_minutes: int, score_mix: tuple, leagues: tuple, club: str,
+                          protected_ids: tuple = None, style_weight: float = 0.0, **kwargs):
     return _optimizer(min_minutes, score_mix, own_pool=True).plan_transfers(
         club, target_leagues=list(leagues),
         protected_ids=list(protected_ids) if protected_ids is not None else None,
         style_fit=cached_style_fit(club) if style_weight else None, style_weight=style_weight, **kwargs)
 
 
-@st.cache_data(max_entries=16, show_spinner="Alternatif planlar hesaplanıyor...")
+def cached_transfer_plan(*args, **kwargs):
+    """Bkz. cached_optimize: dil anahtara girer."""
+    return _cached_transfer_plan(get_language(), *args, **kwargs)
+
+
+@st.cache_data(max_entries=16, show_spinner="Alternatif planlar hesaplanıyor / Solving alternative plans...")
 def cached_alternative_plans(min_minutes: int, score_mix: tuple, leagues: tuple, club: str, skip_ids: tuple,
                              protected_ids: tuple = None, style_weight: float = 0.0, **kwargs):
     return _optimizer(min_minutes, score_mix, own_pool=True).alternative_plans(
@@ -165,7 +180,7 @@ def cached_alternative_plans(min_minutes: int, score_mix: tuple, leagues: tuple,
         style_fit=cached_style_fit(club) if style_weight else None, style_weight=style_weight, **kwargs)
 
 
-@st.cache_data(max_entries=16, show_spinner="Bütçe eğrisi hesaplanıyor (her bütçe için plan yeniden çözülür)...")
+@st.cache_data(max_entries=16, show_spinner="Bütçe eğrisi hesaplanıyor / Solving the plan for every budget...")
 def cached_transfer_frontier(min_minutes: int, score_mix: tuple, leagues: tuple, club: str, budgets: tuple,
                              protected_ids: tuple = None, style_weight: float = 0.0, **kwargs):
     return _optimizer(min_minutes, score_mix, own_pool=True).transfer_frontier(
@@ -213,7 +228,7 @@ def cached_decision_df(min_minutes, score_mix: tuple):
 # dosyalarının imzasına bakılır; değişmişse bütün önbellek temizlenir.
 _APP_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repo kökü
 _WATCHED_MODULES = ["data_processor.py", "squad_optimizer.py", "similarity_engine.py", "value_model.py",
-                    "headtohead.py", "team_style.py", "tactical_role.py", "value_growth.py"]
+                    "headtohead.py", "team_style.py", "tactical_role.py", "value_growth.py", "i18n.py"]
 
 
 def _data_signature() -> tuple:
@@ -259,8 +274,8 @@ def cached_history():
     return share(_history())
 
 
-# Tablolarda kod adları yerine okunur Türkçe başlıklar gösterilir
-COLUMN_LABELS = {
+# Tablolarda kod adları yerine okunur başlıklar gösterilir (İngilizceleri locales/en.json)
+COLUMN_LABELS = TMap({
     "Player": "Oyuncu", "Squad": "Kulüp", "League": "Lig", "Age": "Yaş", "Min": "Dakika",
     "Score_Group": "Rol", "TM_Sub_Position": "Alt Mevki (TM)", "TM_Foot": "Ayak", "Play_Style_Label": "Oyun Tarzı", "Assigned_Role": "Görev",
     "Gls": "Gol", "Ast": "Asist", "Gls_p90": "Gol/90", "Ast_p90": "Asist/90",
@@ -281,17 +296,17 @@ COLUMN_LABELS = {
     "Decision_Score": "Karar Skoru", "Reputation_Score": "Kalıcı Kalite", "Coach_Score": "Hoca Tercihi", "Impact_Score": "Takıma Etki", "Contract_Expiry": "Sözleşme Bitişi", "Est_Fee_M": "Tahmini Bedel",
     "Attacking_Score": "Hücum", "Creativity_Score": "Yaratıcılık", "Defensive_Score": "Savunma",
     "Goalkeeping_Score": "Kalecilik", "Discipline_Score": "Disiplin", "Saves_p90": "Kurtarış/90",
-}
-SUB_POSITION_TR = {
+})
+SUB_POSITION_TR = TMap({
     "Goalkeeper": "Kaleci", "Centre-Back": "Stoper", "Left-Back": "Sol Bek", "Right-Back": "Sağ Bek",
     "Defensive Midfield": "Ön Libero", "Central Midfield": "Merkez Orta Saha",
     "Attacking Midfield": "10 Numara", "Left Midfield": "Sol Orta Saha", "Right Midfield": "Sağ Orta Saha",
     "Left Winger": "Sol Kanat", "Right Winger": "Sağ Kanat", "Second Striker": "İkinci Forvet",
     "Centre-Forward": "Santrfor",
-}
+})
 
 
-AXIS_LABELS = {
+AXIS_LABELS = TMap({
     "Sh/90": "Şut/90", "SoT/90": "İsabetli Şut/90", "Gls_p90": "Gol/90", "Ast_p90": "Asist/90",
     "Crs_p90": "Orta/90", "TklW_p90": "Top Kapma/90", "Int_p90": "Araya Girme/90",
     "GA_non_pk_p90": "Penaltısız Gol+Asist/90", "Def_Actions_p90": "Savunma Aksiyonu/90",
@@ -300,35 +315,38 @@ AXIS_LABELS = {
     "Recoveries_p90": "Top Kazanma/90", "Poss_Won_Att3rd_p90": "Son Üçte Birde Top Kazanma/90",
     "Duels_Won_p90": "Kazanılan İkili Mücadele/90", "Aerials_Won_p90": "Kazanılan Hava Topu/90",
     "Final_Third_Passes_p90": "Son Üçte Birde İsabetli Pas/90",
-}
+})
 
 
 def show_table(frame, **kwargs):
-    """st.dataframe sarmalayıcısı: Türkçe başlıklar, rol adları ve sayı biçimleri."""
+    """st.dataframe sarmalayıcısı: okunur başlıklar, rol adları ve sayı biçimleri."""
     t = frame.copy()
     if "Score_Group" in t.columns:
         t["Score_Group"] = t["Score_Group"].map(lambda g: ROLE_GROUP_LABELS.get(g, g))
     if "TM_Sub_Position" in t.columns:
         t["TM_Sub_Position"] = t["TM_Sub_Position"].map(lambda v: SUB_POSITION_TR.get(v, v) if isinstance(v, str) else "—")
+    for col in ("Play_Style_Label", "Contract_Label", "Contract_Source", "Importance_Label"):
+        if col in t.columns:
+            t[col] = t[col].map(T_any)
     if "Contract_Source" in t.columns:
-        t["Contract_Source"] = t["Contract_Source"].replace("Yaz transferi", "⚠️ Yaz transferi")
+        t["Contract_Source"] = t["Contract_Source"].replace("Yaz transferi", T("⚠️ Yaz transferi"))
     if "Age" in t.columns:
         t["Age"] = t["Age"].round(0).astype("Int64")
-    t = t.rename(columns=COLUMN_LABELS)
+    t = t.rename(columns=dict(COLUMN_LABELS))
     config = {
-        "Piyasa Değeri": st.column_config.NumberColumn(format="€%.1fM"),
-        "Tahmini Değer": st.column_config.NumberColumn(format="€%.1fM"),
-        "Tahmini Bedel": st.column_config.NumberColumn(format="€%.1fM"),
-        "Satış Geliri": st.column_config.NumberColumn(format="€%.1fM"),
-        "Fırsat Katsayısı": st.column_config.NumberColumn(format="%.1fx"),
-        "Artma %": st.column_config.ProgressColumn(format="%%%d", min_value=0, max_value=100),
-        "Düşme %": st.column_config.NumberColumn(format="%%%d"),
-        "Rol Uyumu": st.column_config.NumberColumn(format="%.2f"),
+        T("Piyasa Değeri"): st.column_config.NumberColumn(format="€%.1fM"),
+        T("Tahmini Değer"): st.column_config.NumberColumn(format="€%.1fM"),
+        T("Tahmini Bedel"): st.column_config.NumberColumn(format="€%.1fM"),
+        T("Satış Geliri"): st.column_config.NumberColumn(format="€%.1fM"),
+        T("Fırsat Katsayısı"): st.column_config.NumberColumn(format="%.1fx"),
+        T("Artma %"): st.column_config.ProgressColumn(format=T("%%%d"), min_value=0, max_value=100),
+        T("Düşme %"): st.column_config.NumberColumn(format=T("%%%d")),
+        T("Rol Uyumu"): st.column_config.NumberColumn(format="%.2f"),
     }
-    for col in ["OptiScout", "Rol Skoru", "Benzerlik", "Karar Skoru", "Kalıcı Kalite", "Takıma Etki", "Kazanç", "Hücum", "Yaratıcılık",
-                "Savunma", "Kalecilik", "Disiplin"]:
+    for col in ["OptiScout", T("Rol Skoru"), T("Benzerlik"), T("Karar Skoru"), T("Kalıcı Kalite"), T("Takıma Etki"),
+                T("Kazanç"), T("Hücum"), T("Yaratıcılık"), T("Savunma"), T("Kalecilik"), T("Disiplin")]:
         config[col] = st.column_config.NumberColumn(format="%.1f")
-    for col in ["Gol/90", "Asist/90", "Savunma Aks./90", "PS'siz G+A/90", "Kurtarış/90"]:
+    for col in [T("Gol/90"), T("Asist/90"), T("Savunma Aks./90"), T("PS'siz G+A/90"), T("Kurtarış/90")]:
         config[col] = st.column_config.NumberColumn(format="%.2f")
     config.update(kwargs.pop("column_config", {}) or {})
     kwargs.setdefault("hide_index", True)
@@ -361,14 +379,14 @@ def player_table(frame, row_keys, key: str, **kwargs):
     return event
 
 
-@st.cache_resource(max_entries=2, show_spinner="Değer modeli eğitiliyor...")
+@st.cache_resource(max_entries=2, show_spinner="Değer modeli eğitiliyor / Training the value model...")
 def cached_value_model(min_minutes):
     """Bütün oturumlar aynı nesneyi kullanır: sayfalar tablolarını değiştirmeden önce kopyalamalı."""
     df, _, _ = load_processed_data(min_minutes)
     return MarketValueModel(df).fit()
 
 
-@st.cache_data(max_entries=4, show_spinner="Değer artışı hesaplanıyor...")
+@st.cache_data(max_entries=4, show_spinner="Değer artışı hesaplanıyor / Estimating value growth...")
 def cached_growth(min_minutes) -> pd.DataFrame:
     """Uygun oyuncular + bir yıl içinde %25+ artma / düşme olasılığı, yüzde (value_growth.py)."""
     df, _, _ = load_processed_data(min_minutes)
@@ -486,10 +504,11 @@ def _add_point_labels(fig, frame, x_col, y_col, label_col, max_labels=15, width_
 
 
 def draw_tactical_pitch(xi_df, has_values: bool = False,
-                        title: str = "⚽ Optimum İlk 11 Saha Dizilişi (Taktik Tahtası)",
+                        title: str = None,
                         home_club: str = None, narrow: bool = False) -> go.Figure:
     """home_club verilirse o kulübün oyuncularında kulüp adı yazılmaz (dar sahada etiketler kısalır).
     narrow: saha yan yana iki sütundan birinde çiziliyor; etiket yerleşimi dar genişliğe göre yapılır."""
+    title = title or T("⚽ Optimum İlk 11 Saha Dizilişi (Taktik Tahtası)")
     fig = go.Figure()
 
     pitch_shapes = [
@@ -529,11 +548,12 @@ def draw_tactical_pitch(xi_df, has_values: bool = False,
                 ring_colors.append("#facc15" if is_new else "white")
                 ring_widths.append(5 if is_new else 2)
                 natural = row.get("TM_Sub_Position")
-                natural_tr = SUB_POSITION_TR.get(natural, "mevki bilinmiyor") if isinstance(natural, str) else "mevki bilinmiyor"
+                natural_tr = (SUB_POSITION_TR.get(natural) if isinstance(natural, str) else None) \
+                    or T("mevki bilinmiyor")
                 labels.append(
                     f"<b>{'★ ' if is_new else ''}{'🔒 ' if row.get('Locked', False) else ''}{row['Player']}</b>"
                     f"{'*' if row['Out_Of_Position'] else ''}"
-                    f"{'<br><i>(asıl: ' + natural_tr + ')</i>' if row['Out_Of_Position'] else ''}"
+                    f"{T('<br><i>(asıl: ') + natural_tr + ')</i>' if row['Out_Of_Position'] else ''}"
                     f"<br>{role}{'' if row['Squad'] == home_club else ' · ' + row['Squad']} ("
                     f"{row['OptiScout_Score']}"
                     f"{'→' + str(row['Effective_Score']) if row['Out_Of_Position'] and 'Effective_Score' in row else ''})"

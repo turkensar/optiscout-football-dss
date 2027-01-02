@@ -12,19 +12,20 @@ import os
 import numpy as np
 import pandas as pd
 
-from data_processor import ROLE_GROUP_LABELS, applicable_sub_scores
+from data_processor import applicable_sub_scores
+from i18n import T, TMap, decimal, upper
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 HISTORY_DIR = os.path.join(BASE_DIR, "data", "history")
 FONT_DIR = os.path.join(BASE_DIR, "assets", "fonts")
 
-ROLE_TR = {"GK": "Kaleci", "LB": "Sol bek", "RB": "Sağ bek", "CB": "Stoper", "LWB": "Sol kanat bek",
+ROLE_TR = TMap({"GK": "Kaleci", "LB": "Sol bek", "RB": "Sağ bek", "CB": "Stoper", "LWB": "Sol kanat bek",
            "RWB": "Sağ kanat bek", "DM": "Ön libero", "CM": "Merkez orta saha", "AM": "10 numara",
            "LW": "Sol kanat", "RW": "Sağ kanat", "LM": "Sol orta saha", "RM": "Sağ orta saha",
-           "ST": "Santrfor"}
+           "ST": "Santrfor"})
 
-SUB_LABELS = {"Attacking_Score": "Hücum", "Creativity_Score": "Yaratıcılık", "Defensive_Score": "Savunma",
-              "Impact_Score": "Takıma etki", "Goalkeeping_Score": "Kalecilik", "Discipline_Score": "Disiplin"}
+SUB_LABELS = TMap({"Attacking_Score": "Hücum", "Creativity_Score": "Yaratıcılık", "Defensive_Score": "Savunma",
+              "Impact_Score": "Takıma etki", "Goalkeeping_Score": "Kalecilik", "Discipline_Score": "Disiplin"})
 
 # (sütun, etiket, biçim, yüksek mi iyi)
 _DEF = ("Def_Actions_p90", "Top kapma + pas arası /90", "{:.2f}", True)
@@ -59,13 +60,13 @@ ROLE_STATS["DF"], ROLE_STATS["MF"], ROLE_STATS["FW"] = ROLE_STATS["CB"], ROLE_ST
 
 
 def tr_num(text: str) -> str:
-    """Türkçe ondalık: 1.25 -> 1,25."""
-    return text.replace(".", ",")
+    """Türkçe ondalık: 1.25 -> 1,25 (İngilizcede nokta kalır)."""
+    return decimal(text)
 
 
 def tr_upper(text: str) -> str:
     """Türkçe büyük harf: 'Beşiktaş' -> 'BEŞİKTAŞ' (str.upper 'i'yi 'I' yapar)."""
-    return str(text).replace("i", "İ").replace("ı", "I").upper()
+    return upper(text)
 
 
 def score_texts(a: float, b: float):
@@ -117,7 +118,7 @@ def _role_of(row) -> str:
 def player_comparison(df: pd.DataFrame, pid_a: str, pid_b: str) -> pd.DataFrame:
     """İki oyuncuyu karşılaştıran satırlar: skorlar, alt skorlar ve rollerine uygun istatistikler.
 
-    Sütunlar: Group (Skor/Alt skor/İstatistik), Label, A, B, A_Text, B_Text, Higher_Better, Winner.
+    Sütunlar: Group (Skor/Alt skor/İstatistik/Bilgi; hep Türkçe), Label (geçerli dilde), A, B, A_Text, B_Text, Higher_Better, Winner.
     Oyuncu birden fazla kulüp satırında görünüyorsa (sezon içi transfer) en çok oynadığı satır alınır.
     """
     def pick(pid):
@@ -132,7 +133,8 @@ def player_comparison(df: pd.DataFrame, pid_a: str, pid_b: str) -> pd.DataFrame:
     def add(group, label, va, vb, fmt="{:.1f}", hib=True):
         if pd.isna(va) and pd.isna(vb):
             return
-        rows.append({"Group": group, "Label": label, "A": va, "B": vb,
+        fmt = T(fmt)  # yüzde işaretinin yeri dile göre değişir: %65 / 65%
+        rows.append({"Group": group, "Label": T(label), "A": va, "B": vb,
                      "A_Text": "—" if pd.isna(va) else tr_num(fmt.format(va)),
                      "B_Text": "—" if pd.isna(vb) else tr_num(fmt.format(vb)), "Higher_Better": hib})
 
@@ -234,7 +236,7 @@ def _base(title: str, subtitle: str, footer: str):
     from PIL import Image, ImageDraw
     img = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(img)
-    d.text((64, 56), "OPTISCOUT · KAFA KAFAYA", font=_font("Inter-Bold.otf", 22), fill=MUTED)
+    d.text((64, 56), T("OPTISCOUT · KAFA KAFAYA"), font=_font("Inter-Bold.otf", 22), fill=MUTED)
     d.text((64, 96), title, font=_fit(d, title, "InterDisplay-ExtraBold.otf", 64, W - 128), fill=TXT)
     if subtitle:
         d.text((64, 178), subtitle, font=_fit(d, subtitle, "Inter-Regular.otf", 26, W - 128), fill=MUTED)
@@ -251,7 +253,7 @@ def _png(img) -> bytes:
 
 def render_team_card(name_a: str, name_b: str, m: pd.DataFrame, footer: str) -> bytes:
     s = matchup_summary(m)
-    img, d = _base(f"{name_a} – {name_b}", "Mevkidaş eşleşmeler · OptiScout form skoru (rol içi 0–100)", footer)
+    img, d = _base(f"{name_a} – {name_b}", T("Mevkidaş eşleşmeler · OptiScout form skoru (rol içi 0–100)"), footer)
     y = 236
     big = _font("InterDisplay-ExtraBold.otf", 92)
     d.text((64, y), str(s["a_wins"]), font=big, fill=COL_A)
@@ -261,7 +263,7 @@ def render_team_card(name_a: str, name_b: str, m: pd.DataFrame, footer: str) -> 
     d.text((W - 64, y + 108), tr_upper(name_b), font=_fit(d, tr_upper(name_b), "Inter-Bold.otf", 22, 420),
            fill=COL_B, anchor="ra")
     if s["draws"]:
-        d.text((W // 2, y + 40), f"{s['draws']} berabere", font=lbl, fill=MUTED, anchor="ma")
+        d.text((W // 2, y + 40), T("{n} berabere", n=s["draws"]), font=lbl, fill=MUTED, anchor="ma")
     y += 170
     n = len(m)
     row_h = min(78, (H - 120 - y) // max(n, 1))

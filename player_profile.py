@@ -14,6 +14,7 @@ import pandas as pd
 
 from data_processor import FOTMOB_DETAIL, ROLE_GROUP_LABELS, applicable_sub_scores
 from headtohead import ROLE_STATS, SUB_LABELS, tr_num
+from i18n import T, T_any
 from value_model import UNDERPRICED_RATIO
 
 # Radara ve güçlü/zayıf yönlere girebilmesi için rol grubunda en az bu kadar değer olmalı
@@ -77,7 +78,7 @@ def _percentile(values: pd.Series, x: float, higher_better: bool) -> float:
 def profile_table(pool: pd.DataFrame, row_key: str) -> pd.DataFrame:
     """Oyuncunun profil metrikleri.
 
-    Sütunlar: Group ("Alt skor" / "İstatistik"), Metric, Label, Value, Value_Text, Percentile,
+    Sütunlar: Group ("Alt skor" / "İstatistik", hep Türkçe), Metric, Label (geçerli dilde), Value, Value_Text, Percentile,
     Higher_Better, Peers (karşılaştırılan oyuncu sayısı).
     """
     p = pick_row(pool, row_key)
@@ -98,8 +99,8 @@ def profile_table(pool: pd.DataFrame, row_key: str) -> pd.DataFrame:
         n = int(peers[col].notna().sum())
         if pd.isna(x) or n < MIN_PEERS:
             continue
-        rows.append({"Group": "İstatistik", "Metric": col, "Label": label, "Value": float(x),
-                     "Value_Text": tr_num(fmt.format(x)), "Percentile": _percentile(peers[col], x, hib),
+        rows.append({"Group": "İstatistik", "Metric": col, "Label": T(label), "Value": float(x),
+                     "Value_Text": tr_num(T(fmt).format(x)), "Percentile": _percentile(peers[col], x, hib),
                      "Higher_Better": hib, "Peers": n})
     out = pd.DataFrame(rows, columns=["Group", "Metric", "Label", "Value", "Value_Text", "Percentile",
                                       "Higher_Better", "Peers"])
@@ -124,8 +125,8 @@ def detail_table(pool: pd.DataFrame, row_key: str) -> pd.DataFrame:
             continue
         n = int(peers[p90].notna().sum())
         pct = _percentile(peers[p90], p[p90], direction != "-") if n >= MIN_PEERS else np.nan
-        rows.append({"Metric": col, "Label": label, "Total": int(round(p[col])), "Per90": float(p[p90]),
-                     "Percentile": pct, "Direction": DIRECTION_TR[direction], "Peers": n})
+        rows.append({"Metric": col, "Label": T(label), "Total": int(round(p[col])), "Per90": float(p[p90]),
+                     "Percentile": pct, "Direction": T(DIRECTION_TR[direction]), "Peers": n})
     out = pd.DataFrame(rows, columns=["Metric", "Label", "Total", "Per90", "Percentile", "Direction", "Peers"])
     out["Percentile"] = out["Percentile"].astype(float).round(0)
     return out
@@ -155,9 +156,9 @@ def page_table(pool: pd.DataFrame, row_key: str, pages: pd.DataFrame) -> pd.Data
             continue
         rate = peers[col] / peers["FP_Min"] * 90
         x, n = me[col] / me["FP_Min"] * 90, int(rate.notna().sum())
-        rows.append({"Metric": col, "Label": label, "Total": round(float(me[col]), 1), "Per90": round(float(x), 2),
+        rows.append({"Metric": col, "Label": T(label), "Total": round(float(me[col]), 1), "Per90": round(float(x), 2),
                      "Percentile": _percentile(rate, x, direction[0] != "-") if n >= MIN_PEERS else np.nan,
-                     "Direction": DIRECTION_TR[direction], "Peers": n})
+                     "Direction": T(DIRECTION_TR[direction]), "Peers": n})
     out = pd.DataFrame(rows, columns=cols)
     out["Percentile"] = out["Percentile"].astype(float).round(0)
     return out
@@ -171,11 +172,11 @@ def goal_breakdown(row_key: str, pages: pd.DataFrame) -> str:
     r = me.iloc[0]
 
     def parts(items):
-        return ", ".join(f"{int(r[c])} {t}" for c, t in items if r[c] > 0)
+        return ", ".join(f"{int(r[c])} {T(t)}" for c, t in items if r[c] > 0)
     how = parts([("FP_Goals_Left", "sol ayak"), ("FP_Goals_Right", "sağ ayak"), ("FP_Goals_Head", "kafa")])
     where = parts([("FP_Goals_OutBox", "ceza sahası dışından"), ("FP_Goals_FK", "serbest vuruştan"),
                    ("FP_Goals_Pen", "penaltı")])
-    return f"{int(r['FP_Goals'])} gol: " + " · ".join(x for x in (how, where) if x)
+    return T("{n} gol: ", n=int(r["FP_Goals"])) + " · ".join(x for x in (how, where) if x)
 
 
 def strengths_weaknesses(table: pd.DataFrame, n: int = 4) -> tuple:
@@ -192,8 +193,8 @@ def describe(pct: float) -> str:
     if pd.isna(pct):
         return "—"
     if pct >= 50:
-        return f"rolünde ilk %{max(1, round(100 - pct))}"
-    return f"rolünde son %{max(1, round(pct))}"
+        return T("rolünde ilk %{pct}", pct=max(1, round(100 - pct)))
+    return T("rolünde son %{pct}", pct=max(1, round(pct)))
 
 
 def header(row: pd.Series) -> dict:
@@ -204,7 +205,7 @@ def header(row: pd.Series) -> dict:
         "club": row.get("Squad"),
         "league": row.get("League"),
         "age": None if pd.isna(row.get("Age")) else int(row.get("Age")),
-        "role": ROLE_GROUP_LABELS.get(g, g),
+        "role": T_any(ROLE_GROUP_LABELS.get(g, g)),
         "sub_position": row.get("TM_Sub_Position"),
         "foot": row.get("TM_Foot"),
         "height": row.get("TM_Height_cm"),
@@ -212,7 +213,7 @@ def header(row: pd.Series) -> dict:
         "score": row.get("OptiScout_Score"),
         "confidence": row.get("Score_Confidence"),
         "value_eur": row.get("Market_Value_EUR"),
-        "contract": row.get("Contract_Label"),
+        "contract": T_any(row.get("Contract_Label")),
         "contract_expiry": row.get("Contract_Expiry"),
     }
 
@@ -225,12 +226,12 @@ OVERPRICED_RATIO = 0.67   # bu kat ve altı: performansına göre pahalı
 def value_verdict(ratio) -> tuple:
     """Fırsat katsayısı (model tahmini / piyasa değeri) -> (kısa yorum, renk)."""
     if ratio is None or pd.isna(ratio):
-        return "Tahmin yok", "gray"
+        return T("Tahmin yok"), "gray"
     if ratio >= UNDERPRICED_RATIO:
-        return "Performansına göre ucuz (fırsat olabilir)", "green"
+        return T("Performansına göre ucuz (fırsat olabilir)"), "green"
     if ratio <= OVERPRICED_RATIO:
-        return "Performansına göre pahalı", "red"
-    return "Değerine yakın fiyatlanmış", "blue"
+        return T("Performansına göre pahalı"), "red"
+    return T("Değerine yakın fiyatlanmış"), "blue"
 
 
 def form_summary(series: pd.DataFrame) -> dict:

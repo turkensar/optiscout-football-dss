@@ -27,6 +27,7 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, BASE_DIR)
 
 from data_processor import FootballDataProcessor  # noqa: E402
+from i18n import translate  # noqa: E402
 
 DATA_DIR = os.path.join(BASE_DIR, "data")
 REPORT_MD = os.path.join(DATA_DIR, "quality_report.md")
@@ -123,36 +124,41 @@ def build_report(df: pd.DataFrame, previous: dict = None, prev_mv: pd.DataFrame 
         "multi_club_players": int(df.loc[df["Player_ID"].duplicated(), "Player_ID"].nunique()),
         "left_club_rows": int(df["Left_Club"].sum()) if "Left_Club" in df else 0,
     }
-    warnings = []
+    found = []  # (Türkçe metin, değerler): iki dilde yazılır
     for _, r in leagues.iterrows():
         if r["Value_%"] < MIN_MATCH_RATE:
-            warnings.append(f"{r['League']}: piyasa değeri eşleşmesi düşük (%{r['Value_%']}).")
+            found.append(("{league}: piyasa değeri eşleşmesi düşük (%{rate}).",
+                          {"league": r["League"], "rate": r["Value_%"]}))
     prev_leagues = {r["League"]: r for r in (previous or {}).get("leagues", [])}
     for _, r in leagues.iterrows():
         old = prev_leagues.get(r["League"])
         if not old:
             continue
         if old["Value_%"] - r["Value_%"] >= MATCH_DROP_PP:
-            warnings.append(f"{r['League']}: piyasa değeri eşleşmesi %{old['Value_%']} → %{r['Value_%']} düştü.")
+            found.append(("{league}: piyasa değeri eşleşmesi %{before} → %{after} düştü.",
+                          {"league": r["League"], "before": old["Value_%"], "after": r["Value_%"]}))
         if old["Rows"] and (old["Rows"] - r["Rows"]) / old["Rows"] > ROWS_DROP_SHARE:
-            warnings.append(f"{r['League']}: oyuncu kaydı {old['Rows']} → {r['Rows']} azaldı.")
+            found.append(("{league}: oyuncu kaydı {before} → {after} azaldı.",
+                          {"league": r["League"], "before": old["Rows"], "after": r["Rows"]}))
     for league in set(prev_leagues) - set(leagues["League"]):
-        warnings.append(f"{league}: lig veriden kayboldu.")
+        found.append(("{league}: lig veriden kayboldu.", {"league": league}))
     changes = value_changes(prev_mv, cur_mv) if prev_mv is not None and cur_mv is not None else None
     if changes and changes["unusual_jumps"]:
-        warnings.append(f"{len(changes['unusual_jumps'])} oyuncunun piyasa değeri olağan dışı değişti "
-                        f"(>%{int(VALUE_JUMP_SHARE * 100)} ve ≥ €{VALUE_JUMP_MIN_EUR / 1e6:.0f}M); kontrol edin.")
+        found.append(("{n} oyuncunun piyasa değeri olağan dışı değişti (>%{share} ve ≥ €{eur:.0f}M); kontrol edin.",
+                      {"n": len(changes["unusual_jumps"]), "share": int(VALUE_JUMP_SHARE * 100),
+                       "eur": VALUE_JUMP_MIN_EUR / 1e6}))
     ages = source_ages(today)
     for key, days in ages.items():
         if days > STALE_DAYS and not key.startswith("transfermarkt_snapshot"):
-            warnings.append(f"Kaynak eski: {key} {days} gündür güncellenmedi.")
+            found.append(("Kaynak eski: {key} {days} gündür güncellenmedi.", {"key": key, "days": days}))
     return {
         "date": today.isoformat(),
         "summary": summary,
         "leagues": leagues.to_dict("records"),
         "changes": changes,
         "source_age_days": ages,
-        "warnings": warnings,
+        "warnings": [translate("tr", text, **values) for text, values in found],
+        "warnings_en": [translate("en", text, **values) for text, values in found],
     }
 
 

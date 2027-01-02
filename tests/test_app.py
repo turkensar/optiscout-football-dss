@@ -73,7 +73,7 @@ def test_interactions_run_without_errors(app):
 
     # Kafa kafaya: oyuncu moduna gec (kart ve form grafigi uretilir)
     app.switch_page("views/compare.py").run()
-    app.radio(key="h2h_mode").set_value("Oyuncu vs oyuncu").run()
+    app.radio(key="h2h_mode").set_value("player").run()
     _no_errors(app)
     assert app.get("download_button"), "paylasilabilir kart indirme dugmesi yok"
 
@@ -89,3 +89,28 @@ def test_interactions_run_without_errors(app):
     assert len(app.session_state["watchlist"]) == 1
     app.switch_page("views/watchlist_page.py").run()
     _no_errors(app)
+
+
+def test_every_page_runs_in_english():
+    """?lang=en: bütün sayfalar İngilizce açılır; dil değişince kenar çubuğundaki seçim kaybolmaz."""
+    import i18n
+    i18n.set_language("en")  # test aracı format_func'ı kendi iş parçacığında da çağırır
+    try:
+        at = AppTest.from_file(os.path.join(ROOT, "app.py"), default_timeout=600)
+        at.query_params["lang"] = "en"
+        at.run()
+        _no_errors(at)
+        assert at.sidebar.slider(key="side_min_mins").label == "Minimum Playing Time (Minutes)"
+        for page in PAGES:
+            at.switch_page(page).run()
+            _no_errors(at)
+        at.switch_page("views/opportunities.py").run()
+        at.radio(key="opp_list").set_value("growth").run()
+        _no_errors(at)
+        at.sidebar.slider(key="side_min_mins").set_value(450).run()
+        at.sidebar.radio(key="lang").set_value("tr").run()
+        _no_errors(at)
+        assert at.sidebar.slider(key="side_min_mins").label == "Minimum Süre Filtresi (Dakika)"
+        assert at.sidebar.slider(key="side_min_mins").value == 450
+    finally:
+        i18n.set_language("tr")

@@ -65,7 +65,7 @@ def test_league_filter_does_not_change_scores():
     from ui import common
     pool = common._optimizer.__wrapped__ if hasattr(common._optimizer, "__wrapped__") else common._optimizer
     full = pool(270, (0.7, 0.2)).df.set_index("Row_Key")["Decision_Score"]
-    res = common.cached_optimize.__wrapped__(270, (0.7, 0.2), ("Süper Lig",), ())
+    res = common._cached_optimize.__wrapped__("tr", 270, (0.7, 0.2), ("Süper Lig",), ())
     xi = res["squad"]
     assert (xi["League"] == "Süper Lig").all()
     assert xi["Decision_Score"].tolist() == full.reindex(xi["Row_Key"]).tolist()

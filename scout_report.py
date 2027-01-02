@@ -12,6 +12,7 @@ import math
 import pandas as pd
 
 from headtohead import BG, CARD, DIM, LINE, MUTED, TXT, _fit, _font, tr_num, tr_upper
+from i18n import T, thousands
 import player_profile as pp
 
 W, H = 1240, 1754  # A4 dikey, 150 dpi
@@ -39,9 +40,9 @@ def _subtitle(info: dict, sub_position_tr: dict = None) -> str:
         if sp != info.get("role"):
             parts.append(sp)
     if info.get("age") is not None:
-        parts.append(f"{info['age']} yaş")
+        parts.append(T("{age} yaş", age=info["age"]))
     if isinstance(info.get("foot"), str):
-        parts.append(_FOOT.get(info["foot"], info["foot"]))
+        parts.append(T(_FOOT.get(info["foot"], info["foot"])))
     if info.get("height") is not None and pd.notna(info.get("height")):
         parts.append(tr_num(f"{info['height'] / 100:.2f}") + " m")
     return " · ".join(str(p) for p in parts if p)
@@ -66,11 +67,12 @@ def _radar(img, cx, cy, radius, labels, values):
     d.line(pts + [pts[0]], fill=GREEN, width=4, joint="curve")
     for p in pts:
         d.ellipse((p[0] - 6, p[1] - 6, p[0] + 6, p[1] + 6), fill=GREEN)
-    lf, vf = _font("Inter-Bold.otf", 19), _font("InterDisplay-ExtraBold.otf", 22)
+    short = {T(k): T(v) for k, v in _RADAR_SHORT.items()}
+    vf = _font("InterDisplay-ExtraBold.otf", 22)
     for lab, v, a in zip(labels, values, ang):
         x, y = cx + (radius + 26) * math.cos(a), cy + (radius + 26) * math.sin(a)
         anchor_x = "l" if math.cos(a) > 0.25 else ("r" if math.cos(a) < -0.25 else "m")
-        lab = _RADAR_SHORT.get(lab, lab)
+        lab = short.get(lab, lab)
         f = _fit(d, lab, "Inter-Bold.otf", 19, 230, 13)
         d.text((x, y - 12), lab, font=f, fill=MUTED, anchor=anchor_x + "m")
         d.text((x, y + 13), f"{v:.0f}", font=vf, fill=TXT, anchor=anchor_x + "m")
@@ -85,7 +87,7 @@ def render_scout_report(info: dict, table: pd.DataFrame, similar: pd.DataFrame =
     d = ImageDraw.Draw(img)
     M = 72
     # Başlık
-    d.text((M, 64), "OPTISCOUT · SCOUT RAPORU", font=_font("Inter-Bold.otf", 24), fill=MUTED)
+    d.text((M, 64), T("OPTISCOUT · SCOUT RAPORU"), font=_font("Inter-Bold.otf", 24), fill=MUTED)
     name = str(info.get("name", ""))
     d.text((M, 104), name, font=_fit(d, name, "InterDisplay-ExtraBold.otf", 76, W - 2 * M), fill=TXT)
     sub = _subtitle(info, sub_position_tr)
@@ -94,11 +96,11 @@ def render_scout_report(info: dict, table: pd.DataFrame, similar: pd.DataFrame =
     # Özet kutuları
     conf = info.get("confidence")
     boxes = [
-        ("OPTISCOUT", "—" if pd.isna(info.get("score")) else tr_num(f"{info['score']:.1f}"), "rol içi 0–100"),
-        ("DAKİKA", "—" if info.get("minutes") is None else f"{info['minutes']:,}".replace(",", "."),
-         f"güven %{conf:.0f}" if conf is not None and pd.notna(conf) else ""),
-        ("PİYASA DEĞERİ", _money(info.get("value_eur")), "Transfermarkt"),
-        ("SÖZLEŞME", info.get("contract") if isinstance(info.get("contract"), str) else "—",
+        ("OPTISCOUT", "—" if pd.isna(info.get("score")) else tr_num(f"{info['score']:.1f}"), T("rol içi 0–100")),
+        (T("DAKİKA"), "—" if info.get("minutes") is None else thousands(info["minutes"]),
+         T("güven %{conf:.0f}", conf=conf) if conf is not None and pd.notna(conf) else ""),
+        (T("PİYASA DEĞERİ"), _money(info.get("value_eur")), "Transfermarkt"),
+        (T("SÖZLEŞME"), info.get("contract") if isinstance(info.get("contract"), str) else "—",
          info.get("contract_expiry") if isinstance(info.get("contract_expiry"), str) else ""),
     ]
     bw, by, bh, gap = (W - 2 * M - 3 * 20) // 4, 262, 150, 20
@@ -115,13 +117,13 @@ def render_scout_report(info: dict, table: pd.DataFrame, similar: pd.DataFrame =
     # Radar
     top = by + bh + 40
     d.rounded_rectangle((M, top, W - M, top + RADAR_H), radius=22, fill=CARD)
-    d.text((M + 28, top + 24), tr_upper(f"Rolündeki oyunculara göre yüzdelik · {info.get('role', '')}"),
+    d.text((M + 28, top + 24), tr_upper(T("Rolündeki oyunculara göre yüzdelik · {role}", role=info.get("role", ""))),
            font=_font("Inter-Bold.otf", 20), fill=MUTED)
     radar = table.dropna(subset=["Percentile"]).drop_duplicates("Label").head(12)
     if len(radar) >= 3:
         _radar(img, W // 2, top + RADAR_H // 2 + 38, 185, radar["Label"].tolist(), radar["Percentile"].tolist())
         d = ImageDraw.Draw(img)
-        d.text((W - M - 28, top + RADAR_H - 24), "koyu halka: rol ortalaması (50)", font=_font("Inter-Regular.otf", 16),
+        d.text((W - M - 28, top + RADAR_H - 24), T("koyu halka: rol ortalaması (50)"), font=_font("Inter-Regular.otf", 16),
                fill=DIM, anchor="rs")
 
     # Güçlü yönler / gelişim alanları
@@ -129,8 +131,8 @@ def render_scout_report(info: dict, table: pd.DataFrame, similar: pd.DataFrame =
     top2 = top + RADAR_H + 26
     colw = (W - 2 * M - 30) // 2
     for j, (title, rows, col, empty) in enumerate([
-        ("GÜÇLÜ YÖNLER", strong, GREEN, "Rolünde ilk %30'a giren metriği yok"),
-        ("GELİŞİM ALANLARI", weak, RED, "Rolünde son %35'te kalan metriği yok"),
+        (T("GÜÇLÜ YÖNLER"), strong, GREEN, T("Rolünde ilk %30'a giren metriği yok")),
+        (T("GELİŞİM ALANLARI"), weak, RED, T("Rolünde son %35'te kalan metriği yok")),
     ]):
         x = M + j * (colw + 30)
         d.rounded_rectangle((x, top2, x + colw, top2 + SW_H), radius=22, fill=CARD)
@@ -148,12 +150,12 @@ def render_scout_report(info: dict, table: pd.DataFrame, similar: pd.DataFrame =
     # Benzer oyuncular
     top3 = top2 + SW_H + 26
     d.rounded_rectangle((M, top3, W - M, H - 120), radius=22, fill=CARD)
-    d.text((M + 28, top3 + 24), "BENZER OYUNCULAR · stil + seviye benzerliği", font=_font("Inter-Bold.otf", 20),
+    d.text((M + 28, top3 + 24), T("BENZER OYUNCULAR · stil + seviye benzerliği"), font=_font("Inter-Bold.otf", 20),
            fill=MUTED)
     if similar is not None and not similar.empty:
         hf, rf = _font("Inter-Bold.otf", 16), _font("Inter-Regular.otf", 21)
-        cols = [(M + 28, "OYUNCU", "l"), (M + 470, "KULÜP", "l"), (W - M - 330, "BENZERLİK", "r"),
-                (W - M - 180, "OPTISCOUT", "r"), (W - M - 28, "DEĞER", "r")]
+        cols = [(M + 28, T("OYUNCU"), "l"), (M + 470, T("KULÜP"), "l"), (W - M - 330, T("BENZERLİK"), "r"),
+                (W - M - 180, "OPTISCOUT", "r"), (W - M - 28, T("DEĞER"), "r")]
         for x, h, a in cols:
             d.text((x, top3 + 66), h, font=hf, fill=DIM, anchor=a + "a")
         for k, (_, r) in enumerate(similar.head(5).iterrows()):
@@ -165,7 +167,7 @@ def render_scout_report(info: dict, table: pd.DataFrame, similar: pd.DataFrame =
             d.text((W - M - 180, y), tr_num(f"{r['OptiScout_Score']:.1f}"), font=rf, fill=TXT, anchor="ra")
             d.text((W - M - 28, y), _money(r.get("Market_Value_EUR")), font=rf, fill=TXT, anchor="ra")
     else:
-        d.text((M + 28, top3 + 70), "Benzer oyuncu bulunamadı.", font=_font("Inter-Regular.otf", 20), fill=DIM)
+        d.text((M + 28, top3 + 70), T("Benzer oyuncu bulunamadı."), font=_font("Inter-Regular.otf", 20), fill=DIM)
 
     # Alt bilgi
     d.line((M, H - 92, W - M, H - 92), fill=LINE, width=2)

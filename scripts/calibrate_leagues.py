@@ -36,6 +36,8 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if BASE_DIR not in sys.path:
     sys.path.insert(0, BASE_DIR)
 
+from i18n import T, decimal, get_language, set_language  # noqa: E402
+
 DATA_DIR = os.path.join(BASE_DIR, "data")
 SEASONS_PATH = os.path.join(DATA_DIR, "fotmob_history_seasons.json")
 JSON_PATH = os.path.join(DATA_DIR, "league_strength.json")
@@ -329,38 +331,53 @@ def build(raw: pd.DataFrame, games: pd.DataFrame, players: pd.DataFrame, cut: fl
 
 # ---------------------------------------------------------------- rapor
 def _tr(x, digits=2) -> str:
-    return "—" if x is None else f"{x:.{digits}f}".replace(".", ",").replace("-", "−")
+    return "—" if x is None else decimal(f"{x:.{digits}f}").replace("-", "−")
 
 
 def to_markdown(r: dict) -> str:
     v = r["validation"]
-    L = ["# Lig Katsayıları Nasıl Ölçüldü?", "",
-         f"Katsayı, \"bu ligdeki üretim Big-5'te ne kadar eder?\" sorusunun cevabıdır. {r['pairs']} ardışık sezon "
-         f"çiftindeki **{r['movers']} lig değişikliğinden** (FotMob, {len(LEAGUES)} lig) ve Avrupa kupalarıyla birbirine "
-         "bağlanan maç sonuçlarından (transfermarkt-datasets) ölçüldü.", "",
-         "| Lig | Katsayı | Eski varsayım | Oyuncu ölçümü | Lig değiştiren | Kulüp ölçümü |",
+    L = [T("# Lig Katsayıları Nasıl Ölçüldü?"), "",
+         T("Katsayı, \"bu ligdeki üretim Big-5'te ne kadar eder?\" sorusunun cevabıdır. {pairs} ardışık sezon "
+           "çiftindeki **{movers} lig değişikliğinden** (FotMob, {n} lig) ve Avrupa kupalarıyla birbirine bağlanan "
+           "maç sonuçlarından (transfermarkt-datasets) ölçüldü.",
+           pairs=r['pairs'], movers=r['movers'], n=len(LEAGUES)), "",
+         T("| Lig | Katsayı | Eski varsayım | Oyuncu ölçümü | Lig değiştiren | Kulüp ölçümü |"),
          "| :--- | ---: | ---: | ---: | ---: | ---: |"]
     for name, x in r["leagues"].items():
         L.append(f"| {name} | **{_tr(x['strength'])}** | {_tr(x['assumed'])} | {_tr(x['player'])} | {x['movers']} | {_tr(x['club'])} |")
-    L += ["", f"## Doğrulama ({v['cut']} ve sonrasında lig değiştirenler)", "",
-          f"Katsayılar yalnızca {v['cut']} öncesiyle hesaplanıp sonraki transferlerde sınandı. \"Gerçek / beklenen\" 1'e ne "
-          "kadar yakınsa o kadar iyi.", "",
-          "| Üretim | Katsayılar | Tahmin hatası | Big-5'e gidenler: gerçek / beklenen | Big-5'ten çıkanlar: gerçek / beklenen |",
+    L += ["", T("## Doğrulama ({cut} ve sonrasında lig değiştirenler)", cut=v['cut']), "",
+          T("Katsayılar yalnızca {cut} öncesiyle hesaplanıp sonraki transferlerde sınandı. \"Gerçek / beklenen\" 1'e "
+            "ne kadar yakınsa o kadar iyi.",
+            cut=v['cut']), "",
+          T("| Üretim | Katsayılar | Tahmin hatası | Big-5'e gidenler: gerçek / beklenen | Big-5'ten çıkanlar: "
+            "gerçek / beklenen |"),
           "| :--- | :--- | ---: | ---: | ---: |"]
-    for col, label in (("GA", "Gol+asist"), ("SH", "Şut")):
-        for k, n in (("none", "katsayı yok"), ("assumed", "eski varsayım"), ("calibrated", "**ölçülen**")):
+    for col, label in (("GA", T("Gol+asist")), ("SH", T("Şut"))):
+        for k, n in (("none", T("katsayı yok")), ("assumed", T("eski varsayım")), ("calibrated", T("**ölçülen**"))):
             x = v[col][k]
             L.append(f"| {label} ({v[col]['n']} transfer) | {n} | {_tr(x['error'], 3)} | {_tr(x['to_big5'])} | {_tr(x['from_big5'])} |")
-    L += ["", "## Sınırlar", "",
-          "- Kulüpler, istatistiğin söylediğinden iyi olduğuna inandıkları oyuncuyu alır; bu yüzden oyuncu ölçümü ligleri "
-          "olduğundan biraz güçlü gösterebilir.",
-          "- Katsayı gol+asist ve şuttan ölçüldü; savunma metriklerine de aynı katsayı uygulanır.",
-          "- MLS, Brezilya, Arjantin ve Championship için kulüp ölçümü yoktur (UEFA kupalarında oynamazlar). "
-          "Sırbistan ve Çekya'da lig değiştiren oyuncu azdır; katsayıları daha belirsizdir.",
-          "- Big-5'in kendi içindeki ölçülen farklar (Premier League = 1): "
+    L += ["", T("## Sınırlar"), "",
+          T("- Kulüpler, istatistiğin söylediğinden iyi olduğuna inandıkları oyuncuyu alır; bu yüzden oyuncu ölçümü "
+            "ligleri olduğundan biraz güçlü gösterebilir."),
+          T("- Katsayı gol+asist ve şuttan ölçüldü; savunma metriklerine de aynı katsayı uygulanır."),
+          T("- MLS, Brezilya, Arjantin ve Championship için kulüp ölçümü yoktur (UEFA kupalarında oynamazlar). "
+            "Sırbistan ve Çekya'da lig değiştiren oyuncu azdır; katsayıları daha belirsizdir."),
+          T("- Big-5'in kendi içindeki ölçülen farklar (Premier League = 1): ")
           + ", ".join(f"{k} {_tr(x)}" for k, x in r["big5_gaps"].items())
-          + ". Uygulama bilerek daha yumuşak farklar kullanır.", ""]
+          + T(". Uygulama bilerek daha yumuşak farklar kullanır."), ""]
     return "\n".join(L)
+
+
+def write_markdown(rep: dict) -> None:
+    """Raporu iki dilde yazar: league_strength.md (Türkçe) ve league_strength.en.md (Metodoloji sayfasının İngilizcesi)."""
+    previous = get_language()
+    try:
+        for code, path in (("tr", MD_PATH), ("en", MD_PATH.replace(".md", ".en.md"))):
+            set_language(code)
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(to_markdown(rep))
+    finally:
+        set_language(previous)
 
 
 def main(argv=None) -> int:
@@ -382,8 +399,7 @@ def main(argv=None) -> int:
     with open(JSON_PATH, "w", encoding="utf-8") as f:
         json.dump(rep, f, ensure_ascii=False, indent=1)
         f.write("\n")
-    with open(MD_PATH, "w", encoding="utf-8") as f:
-        f.write(to_markdown(rep))
+    write_markdown(rep)
     print(f"Yazildi: {JSON_PATH}, {MD_PATH}")
     return 0
 
